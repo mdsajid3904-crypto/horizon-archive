@@ -12,6 +12,7 @@ import time
 import shutil
 import urllib.request
 import urllib.parse
+import urllib.error
 from typing import Optional, Tuple
 
 from engine.config import (
@@ -53,6 +54,7 @@ class MediaFetcher:
         self.pixabay_key = PIXABAY_API_KEY
         self.cf_account = CLOUDFLARE_ACCOUNT_ID
         self.cf_token = CLOUDFLARE_API_TOKEN
+        self._flux_exhausted = False
 
     def fetch_scene_visual(
         self,
@@ -95,9 +97,23 @@ class MediaFetcher:
                 if res:
                     return res
 
-        # 3. Fallback / AI: Cloudflare Workers AI (Flux-1-schnell, brand/watermark purged)
-        print(f"  [+] Scene {scene_idx}: Synthesizing Cloudflare Flux AI visual...")
-        return self._generate_flux_image(flux_prompt, scene_idx, is_shorts=is_shorts)
+        # 3. Primary AI: Cloudflare Workers AI (Flux-1-schnell, brand/watermark purged)
+        if not self._flux_exhausted:
+            print(f"  [+] Scene {scene_idx}: Synthesizing Cloudflare Flux AI visual...")
+            flux_res = self._generate_flux_image(flux_prompt, scene_idx, is_shorts=is_shorts)
+            if flux_res:
+                return flux_res
+
+        # 4. High-Res Photo Fallback: Pixabay Photos (zero audio -> zero Warner Music risk!)
+        if self.pixabay_key:
+            for q in [clean_keywords, " ".join(clean_keywords.split()[:2]), "deep space nebula"]:
+                if not q:
+                    continue
+                photo_res = self._search_pixabay_photo(q, used_ids, scene_idx, is_shorts=is_shorts)
+                if photo_res:
+                    return photo_res
+
+        return (self._generate_fallback_image(scene_idx, is_shorts=is_shorts), "image", None)
 
     def _clean_keywords(self, keywords: str) -> str:
         words = [w.strip(",.") for w in (keywords or "").split() if len(w) > 2][:3]
@@ -205,13 +221,43 @@ class MediaFetcher:
             pass
         return None
 
+    def _search_pixabay_photo(
+        self, query: str, used_ids: set, scene_idx: int, is_shorts: bool = True
+    ) -> Optional[Tuple[str, str, str]]:
+        """Fetches high-res halal Pixabay still photography (zero audio, zero Rights Manager risk)."""
+        try:
+            encoded = urllib.parse.quote(query)
+            orientation = "vertical" if is_shorts else "horizontal"
+            url = (
+                f"https://pixabay.com/api/?key={self.pixabay_key}&q={encoded}"
+                f"&image_type=photo&orientation={orientation}&safesearch=true&per_page=25"
+            )
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                hits = [h for h in data.get("hits", []) if self._is_halal_tags(h.get("tags", ""))]
+                available = [h for h in hits if str(h.get("id")) not in used_ids] or hits
+                if available:
+                    chosen = random.choice(available[:5])
+                    pic_id = str(chosen["id"])
+                    img_url = chosen.get("largeImageURL") or chosen.get("webformatURL")
+                    if img_url:
+                        out_path = str(TEMP_DIR / f"scene_{scene_idx}_pixabay_{pic_id}.jpg")
+                        self._download_file(img_url, out_path)
+                        db.record_used_media_id(pic_id, "pixabay_photo")
+                        print(f"  [✓] Scene {scene_idx}: Pixabay HD photo downloaded (ID: {pic_id})")
+                        return (out_path, "image", pic_id)
+        except Exception as e:
+            print(f"  [WARN] Pixabay photo query '{query}' failed: {e}")
+        return None
+
     def _generate_flux_image(
         self, prompt: str, scene_idx: int, is_shorts: bool = True
-    ) -> Tuple[str, str, Optional[str]]:
-        """Generates brand-free 8K documentary photography via Cloudflare Flux with 429 rate-limit resilience."""
+    ) -> Optional[Tuple[str, str, Optional[str]]]:
+        """Generates brand-free 8K documentary photography via Cloudflare Flux with quota detection."""
         out_path = str(TEMP_DIR / f"scene_{scene_idx}_flux.png")
-        if not (self.cf_account and self.cf_token):
-            return (self._generate_fallback_image(scene_idx, is_shorts=is_shorts), "image", None)
+        if not (self.cf_account and self.cf_token) or self._flux_exhausted:
+            return None
 
         clean_p = sanitize_flux_prompt(prompt)
         locked_prompt = (
@@ -235,20 +281,30 @@ class MediaFetcher:
                         with open(out_path, "wb") as f:
                             f.write(img_bytes)
                         print(f"  [✓] Scene {scene_idx}: Cloudflare Flux AI image generated cleanly!")
-                        # Add brief pacing delay to prevent 429 burst limit
                         time.sleep(2.5)
                         return (out_path, "image", None)
-            except Exception as e:
-                err_str = str(e)
-                if "429" in err_str:
+            except urllib.error.HTTPError as e:
+                err_body = ""
+                try:
+                    err_body = e.read().decode("utf-8", errors="ignore")
+                except Exception:
+                    pass
+                if e.code == 429 and ("4006" in err_body or "10,000 neurons" in err_body.lower()):
+                    print("  [WARN] Cloudflare daily 10,000 neurons quota exhausted (4006) — switching to Pixabay HD Photos!")
+                    self._flux_exhausted = True
+                    return None
+                if e.code == 429:
                     wait_sec = 6 + (attempt * 4)
                     print(f"  [WARN] Cloudflare Flux rate limited (429) at scene {scene_idx}. Backing off {wait_sec}s (attempt {attempt+1}/3)...")
                     time.sleep(wait_sec)
                 else:
-                    print(f"  [WARN] Cloudflare Flux error at scene {scene_idx}: {e}")
+                    print(f"  [WARN] Cloudflare Flux HTTP {e.code} at scene {scene_idx}: {err_body[:150]}")
                     time.sleep(2)
+            except Exception as e:
+                print(f"  [WARN] Cloudflare Flux error at scene {scene_idx}: {e}")
+                time.sleep(2)
 
-        return (self._generate_fallback_image(scene_idx, is_shorts=is_shorts), "image", None)
+        return None
 
     def _generate_fallback_image(self, scene_idx: int, is_shorts: bool = True) -> str:
         """

@@ -1,0 +1,4233 @@
+{
+  "settings": {
+    "master_mode": "full_auto",
+    "shorts_engine_enabled": true,
+    "long_engine_enabled": true,
+    "yt_enabled": true,
+    "fb_enabled": true,
+    "tt_enabled": true,
+    "daily_shorts_count": 2,
+    "long_video_days": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "posting_times_bst": [
+      "16:00",
+      "23:00",
+      "03:00"
+    ],
+    "is_paused": false,
+    "custom_topic_queue": [],
+    "last_title_style": ""
+  },
+  "used_topics": [
+    {
+      "topic_slug": "black-hole-gamma-rays",
+      "core_subject": "Gamma Ray Bursts from Black Hole Mergers",
+      "title": "Black Hole Merger Shockwaves",
+      "script_hash": "7a8874bc4efaa41924c669893a188f1b9b504b9d619506c641fe56273a52dee0",
+      "video_type": "short",
+      "created_at": "2026-11-23T18:22:21.307362+00:00"
+    },
+    {
+      "topic_slug": "saturns-hexagon-storm",
+      "core_subject": "Saturn's Permanent Hexagonal Atmospheric Wave",
+      "title": "Saturn\u2019s Impossible Giant Storm",
+      "script_hash": "362be0a29332ec448badce9649a990af7749d4486d9cc343cbd4805000228ada",
+      "video_type": "short",
+      "created_at": "2026-11-23T18:28:01.587214+00:00"
+    },
+    {
+      "topic_slug": "mariana-trench-challenger-deep",
+      "core_subject": "Extreme Earth Geology",
+      "title": "The Abyssal Void",
+      "script_hash": "9bc8c4facc78d59e81c93c52c1aadf8bb2ef3194a88782093c9505fef023c894",
+      "video_type": "long",
+      "created_at": "2026-11-23T18:46:06.748672+00:00"
+    },
+    {
+      "topic_slug": "sagittarius-a-supermassive-black-hole",
+      "core_subject": "Supermassive Black Hole Sagittarius A",
+      "title": "Sagittarius A's Hidden Secrets",
+      "script_hash": "8dfd8f40b58cf37eeb1ee765880f9c06ca1ab18c37a8f1feba8ad0eb6fdf5c30",
+      "video_type": "short",
+      "created_at": "2026-11-23T19:03:57.717717+00:00"
+    },
+    {
+      "topic_slug": "magnetar-starquake-rupture",
+      "core_subject": "Magnetar Starquakes and Spacetime Ripples",
+      "title": "When Dead Stars Crack Open",
+      "script_hash": "347795832e0320d93eca372908610a760a3a80631e3a6218d28583d336bf7ee1",
+      "video_type": "short",
+      "created_at": "2026-11-24T05:54:26.656024+00:00"
+    },
+    {
+      "topic_slug": "abyssal-trenches-discovered",
+      "core_subject": "Deep Ocean Trenches",
+      "title": "1,000 Foot Trenches Found",
+      "script_hash": "cloud_abyssal-trenches-discovered",
+      "video_type": "short",
+      "created_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "topic_slug": "abyssal-volcanic-mountain-ranges",
+      "core_subject": "Oceanic Mantle Plumes and Submarine Volcanic Ranges",
+      "title": "Mountains of Fire Beneath the Sea",
+      "script_hash": "cloud_abyssal-volcanic-mountain-ranges",
+      "video_type": "short",
+      "created_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "topic_slug": "abyssal-mountain-formations",
+      "core_subject": "Abyssal Mountain Formations",
+      "title": "Mountains of the Deep",
+      "script_hash": "e0eee9c0e239202fc24aae45634fca23ad0f79c75f39c4173897d9d46cb412a1",
+      "video_type": "short",
+      "created_at": "2026-11-25T16:28:45.603197+00:00"
+    },
+    {
+      "topic_slug": "venusian-super-rotation",
+      "core_subject": "Venus Atmospheric Super-Rotation",
+      "title": "The Atmosphere That Outpaces Its Own Planet",
+      "script_hash": "0c9298d6214a422ea1bee06dcc58c356218002b5a4b8278c0c8d08e1e268b915",
+      "video_type": "short",
+      "created_at": "2026-11-25T17:01:22.017564+00:00"
+    },
+    {
+      "topic_slug": "bootes-void-the-great-empty",
+      "core_subject": "The Bo\u00f6tes Supervoid",
+      "title": "What Lies Inside the Greatest Void in Space?",
+      "script_hash": "f42af03fcd1180276d994f8a5baa25984283b917fb6dbd0a2d08b4e91cae251d",
+      "video_type": "long",
+      "created_at": "2026-11-25T19:59:41.098629+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-crust-rigidity",
+      "core_subject": "Neutron Star Crust Material Strength",
+      "title": "Ten Billion Times Stronger Than Steel",
+      "script_hash": "08e736a69ce9b3b14dac2badabab8f71c7212c9e5cb0bd3fc0e8136316e4c0d5",
+      "video_type": "short",
+      "created_at": "2026-11-26T09:48:52.262470+00:00"
+    },
+    {
+      "topic_slug": "ancient-subterranean-geothermal-cities",
+      "core_subject": "Derinkuyu Underground Complex Geology",
+      "title": "The Multi-Story City Buried Beneath Solid Rock",
+      "script_hash": "370bbbf3e521486d675e535e1cadc90d2715d18a425c6cbd228503e62a29ebab",
+      "video_type": "short",
+      "created_at": "2026-11-26T15:31:23.529313+00:00"
+    },
+    {
+      "topic_slug": "the-great-attractor-mystery",
+      "core_subject": "The Great Attractor",
+      "title": "Why Every Galaxy Is Being Pulled Here",
+      "script_hash": "9b5c38eb8f7d96342a88c25a5ced166ba0af18ab387f8214aece8f4bfd5012be",
+      "video_type": "short",
+      "created_at": "2026-11-26T21:41:53.832604+00:00"
+    },
+    {
+      "topic_slug": "mysterious-fast-radio-bursts",
+      "core_subject": "Fast Radio Bursts",
+      "title": "Cosmic Blasts",
+      "script_hash": "2ee1e553890331d5b26b9e049249bb9fd66586f2a5400affd4626a6b58ba321f",
+      "video_type": "short",
+      "created_at": "2026-11-27T09:32:21.884028+00:00"
+    },
+    {
+      "topic_slug": "boomerang-nebula-absolute-zero",
+      "core_subject": "The Boomerang Nebula",
+      "title": "One Degree Above Absolute Zero",
+      "script_hash": "972e56c3e2346121ecc249893de621e87ff7464399af54b79de42739bc4e5fad",
+      "video_type": "short",
+      "created_at": "2026-11-27T16:11:47.796461+00:00"
+    },
+    {
+      "topic_slug": "mysterious-fast-spinning-white-dwarfs",
+      "core_subject": "Fast Spinning White Dwarf Stars",
+      "title": "White Dwarf Spin Paradox",
+      "script_hash": "ec6fe7bb01da7d6e40583639aeeed50d62f45642151a4801e9bf333cc54932e7",
+      "video_type": "short",
+      "created_at": "2026-11-27T16:32:22.830816+00:00"
+    },
+    {
+      "topic_slug": "impossible-ancient-galaxy-anomaly",
+      "core_subject": "ZF-UDS-7329",
+      "title": "The Galaxy That Existed Before Time Allowed",
+      "script_hash": "0a253542810d9a36fac276393f62b64dca981ce9454104c3547e54868fce1ee7",
+      "video_type": "long",
+      "created_at": "2026-11-27T21:41:36.347055+00:00"
+    },
+    {
+      "topic_slug": "the-great-attractor-anomalous-pull",
+      "core_subject": "The Great Attractor",
+      "title": "What Is Pulling Our Entire Universe Toward A Void?",
+      "script_hash": "b3a6060a7175a46532aa4340c911b8bee9d68f3364905e8ace9bb68f18bb2ce1",
+      "video_type": "long",
+      "created_at": "2026-11-28T07:52:33.857885+00:00"
+    },
+    {
+      "topic_slug": "the-giant-arc-mystery",
+      "core_subject": "The Giant Arc in Space",
+      "title": "What Happens If Physics Can't Explain This Arc?",
+      "script_hash": "44882e6c0f08e64b1d08360d0c1153368f5245e82a8219f8adcdd77367c479b0",
+      "video_type": "short",
+      "created_at": "2026-11-28T09:09:56.970263+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-planet-wanderers",
+      "core_subject": "Rogue Planets",
+      "title": "Billions of Rogue Planets Roam Our Galaxy",
+      "script_hash": "d01ba7a0242de237805dc108248f9dab24a4eddbfbc5ec6c783cb72bdbf06106",
+      "video_type": "short",
+      "created_at": "2026-11-28T16:20:49.161245+00:00"
+    },
+    {
+      "topic_slug": "universal-ocean-quasar",
+      "core_subject": "APM 08279+5255 Cosmic Reservoir",
+      "title": "140 Trillion Earth Oceans in One Spot",
+      "script_hash": "50122ec36665bc615aab025cb058464eeab141441b6af5dec0201b4ace0b6610",
+      "video_type": "short",
+      "created_at": "2026-11-28T18:56:17.036744+00:00"
+    },
+    {
+      "topic_slug": "hoags-object-ring-galaxy",
+      "core_subject": "Hoag's Object",
+      "title": "The Impossible Circle of Ten Billion Stars",
+      "script_hash": "c31a8ec6cfe82af4afe354b1512f5dd7f3145c3159a77277f23050e4ee29aa4e",
+      "video_type": "short",
+      "created_at": "2026-11-29T09:11:28.655806+00:00"
+    },
+    {
+      "topic_slug": "hannys-voorwerp-space-ghost",
+      "core_subject": "Hanny's Voorwerp (The Quasar Echo)",
+      "title": "The Glowing Green Phantom Larger Than Our Galaxy",
+      "script_hash": "0343d89f2ecd3233821b4de8a351426601a465f1d3c73beb79bb4dccfda86cf4",
+      "video_type": "short",
+      "created_at": "2026-11-29T16:20:19.770842+00:00"
+    },
+    {
+      "topic_slug": "earth-missing-billion-years",
+      "core_subject": "The Great Unconformity",
+      "title": "Why Earth Lost a Billion Years of History",
+      "script_hash": "88a737d83335146789ce3658f9423062e258f8649d1d69fa9c42c3e4711eb2d3",
+      "video_type": "short",
+      "created_at": "2026-11-29T18:58:06.389038+00:00"
+    },
+    {
+      "topic_slug": "m87-black-hole-mystery",
+      "core_subject": "Galactic Black Hole Physics",
+      "title": "Black Hole Shadows",
+      "script_hash": "e4ddaaeca71fa57874aa90fb385a03db66544b4c24907c96512cf5e49e1275d7",
+      "video_type": "short",
+      "created_at": "2026-11-30T09:48:28.490714+00:00"
+    },
+    {
+      "topic_slug": "hercules-corona-borealis-great-wall",
+      "core_subject": "Hercules-Corona Borealis Great Wall",
+      "title": "Why This 10-Billion Light-Year Wall Exists",
+      "script_hash": "e020aa81203db805af49d7cd2c9e4602456b03229240242aa12c70311497fcdf",
+      "video_type": "short",
+      "created_at": "2026-11-30T16:40:24.413797+00:00"
+    },
+    {
+      "topic_slug": "eridanus-cold-spot-multiverse-scar",
+      "core_subject": "The CMB Cold Spot (Eridanus Supervoid)",
+      "title": "1.8 BILLION LIGHT-YEARS OF NOTHING",
+      "script_hash": "8d5e83d1287f8ab59fd72ab3a3f10991482cf589bbaec57cb348afc55586ee59",
+      "video_type": "long",
+      "created_at": "2026-11-30T19:54:35.562500+00:00"
+    },
+    {
+      "topic_slug": "eridanus-supervoid-mystery",
+      "core_subject": "The CMB Cold Spot",
+      "title": "1.8 Billion Light-Years of Pure Nothing",
+      "script_hash": "f8d9b3aba0838cbc62d2ea7e93d4e519a71a85cd682bb689b1933c94af04c1a8",
+      "video_type": "long",
+      "created_at": "2026-11-30T21:16:02.009266+00:00"
+    },
+    {
+      "topic_slug": "oklo-natural-nuclear-reactor",
+      "core_subject": "The Oklo Natural Nuclear Fission Reactor",
+      "title": "The Two-Billion-Year-Old Natural Reactor",
+      "script_hash": "011d46661187db6a26b2e7e89a2a924b8acfd07373b89231e683eb5b43139e05",
+      "video_type": "short",
+      "created_at": "2026-12-01T10:59:46.926650+00:00"
+    },
+    {
+      "topic_slug": "the-lithospheric-mystery-of-the-crustal-plate-tears",
+      "core_subject": "Oceanic Lithosphere Tearing",
+      "title": "A 1000-Mile Crack Ripping The Ocean Floor",
+      "script_hash": "f395b6698dad1a9a737df6e420e83a557e31ed77296b7684fbbe02407cc9c219",
+      "video_type": "short",
+      "created_at": "2026-12-01T17:23:29.753925+00:00"
+    },
+    {
+      "topic_slug": "the-great-red-spot-instability",
+      "core_subject": "Jupiter's Great Red Spot",
+      "title": "Why Is Jupiter's Giant Storm Shrinking?",
+      "script_hash": "4702b2e5f85136281d4d7cd3631e4cb4534e60c1cfa78db6597bd0f5cd2b94cc",
+      "video_type": "short",
+      "created_at": "2026-12-01T18:36:36.888422+00:00"
+    },
+    {
+      "topic_slug": "methuselah-star-paradox",
+      "core_subject": "HD 140283 (The Methuselah Star)",
+      "title": "The Star That Is Older Than The Universe",
+      "script_hash": "afb30ad404ec4c72a0baed9dfba2ecd555324d84c91ce8e5af95840c9335b745",
+      "video_type": "short",
+      "created_at": "2026-12-02T05:16:37.120063+00:00"
+    },
+    {
+      "topic_slug": "burning-ice-planet-paradox",
+      "core_subject": "Gliese 436 b",
+      "title": "Why This Planet Is Made Of Burning Ice",
+      "script_hash": "46a10c5084338c58db82d26312afe7b4925bc706ee59f8deb4f6261fb7701fa0",
+      "video_type": "short",
+      "created_at": "2026-12-02T13:16:31.014120+00:00"
+    },
+    {
+      "topic_slug": "ohiras-structure",
+      "core_subject": "OHIRA'S STRUCTURE",
+      "title": "Cosmic Labyrinth",
+      "script_hash": "2eb8b703b3f6239c471bedbd9b08b235775e2ce860d21dea513cc264682df8b2",
+      "video_type": "long",
+      "created_at": "2026-12-02T19:48:19.861609+00:00"
+    },
+    {
+      "topic_slug": "kuiper-cliff-mystery",
+      "core_subject": "The Kuiper Cliff",
+      "title": "Why Does Our Solar System Just Stop?",
+      "script_hash": "da83bbabc02642fe5767b8828d91b008a9cf3878a7819335c69302e4ba55049d",
+      "video_type": "short",
+      "created_at": "2026-12-03T05:19:34.077971+00:00"
+    },
+    {
+      "topic_slug": "dipole-repeller-void",
+      "core_subject": "The Dipole Repeller",
+      "title": "The Force Pushing Our Galaxy Into The Void",
+      "script_hash": "366d66d51b1fb037b4ce4775e6fb7a7d0b2101c99eddcc0c9e13f5c870476dd3",
+      "video_type": "short",
+      "created_at": "2026-12-03T13:31:17.881391+00:00"
+    },
+    {
+      "topic_slug": "the-dark-flow-mystery",
+      "core_subject": "The Dark Flow",
+      "title": "Why Our Universe Is Leaking Into The Void",
+      "script_hash": "c1955ef6edd0ac2e39327b3cc71f6d4eebc44fb1694c46800ae7e9c19482d23e",
+      "video_type": "short",
+      "created_at": "2026-12-03T19:15:02.961616+00:00"
+    },
+    {
+      "topic_slug": "fermi-bubbles-mystery",
+      "core_subject": "The Fermi Bubbles",
+      "title": "The 50,000 Light-Year Bubbles Above Our Heads",
+      "script_hash": "dc49480b3fd35d7100eeeae83f5a85995baf9cdad7790ee37522645e45fbff1b",
+      "video_type": "short",
+      "created_at": "2026-12-04T04:27:33.378470+00:00"
+    },
+    {
+      "topic_slug": "himiko-cloud-mystery",
+      "core_subject": "The Himiko Cloud",
+      "title": "A 55,000 Light-Year Blob Defying Physics",
+      "script_hash": "c93e5f695207c12ba671ed7e82b8e14c3e242069dd740c9caf05235b748cb7b6",
+      "video_type": "short",
+      "created_at": "2026-12-04T12:14:42.372664+00:00"
+    },
+    {
+      "topic_slug": "the-great-annihilator-antimatter-mystery",
+      "core_subject": "The Great Annihilator (1E1740.7-2942)",
+      "title": "3,000 Light Years of Antimatter: The Great Annihilator",
+      "script_hash": "376a6b76e017279c7f2d41d52fb7a235989a6feede7aa5507be44613860454ce",
+      "video_type": "long",
+      "created_at": "2026-12-04T21:40:34.861781+00:00"
+    },
+    {
+      "topic_slug": "iapetus-equatorial-ridge-mystery",
+      "core_subject": "The Iapetus Ridge",
+      "title": "The Moon With a Twenty-Kilometer Seam",
+      "script_hash": "0115653390f8a13559886d078b59bd66f3fb185965affabb1a68e9de163e93ab",
+      "video_type": "short",
+      "created_at": "2026-12-05T04:11:54.929703+00:00"
+    },
+    {
+      "topic_slug": "red-rectangle-nebula-geometry",
+      "core_subject": "The Red Rectangle Nebula (HD 44179)",
+      "title": "The Impossible Square in Space",
+      "script_hash": "c192f97ceb766318df6b857b885860e2e52124d0e56acffb416a91598c53c3f8",
+      "video_type": "short",
+      "created_at": "2026-12-05T12:02:08.272289+00:00"
+    },
+    {
+      "topic_slug": "the-giant-grb-ring",
+      "core_subject": "The Giant GRB Ring",
+      "title": "The Ring That Breaks Physics",
+      "script_hash": "e577914d1aa7c4df4a96f0517780d10e7cdc60fd6a76108916a41094fb259765",
+      "video_type": "short",
+      "created_at": "2026-12-05T17:55:55.842158+00:00"
+    }
+  ],
+  "used_media_ids": [
+    {
+      "clip_id": "132253",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:18.604141+00:00"
+    },
+    {
+      "clip_id": "8579",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:26.046569+00:00"
+    },
+    {
+      "clip_id": "6044",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:30.617158+00:00"
+    },
+    {
+      "clip_id": "12",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:36.368511+00:00"
+    },
+    {
+      "clip_id": "356655",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:45.381902+00:00"
+    },
+    {
+      "clip_id": "52390",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:52.694724+00:00"
+    },
+    {
+      "clip_id": "320861",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:21:58.516467+00:00"
+    },
+    {
+      "clip_id": "147239",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:26:15.687087+00:00"
+    },
+    {
+      "clip_id": "112957",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:26:21.390799+00:00"
+    },
+    {
+      "clip_id": "9151",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:26:35.677689+00:00"
+    },
+    {
+      "clip_id": "384550",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:26:50.762093+00:00"
+    },
+    {
+      "clip_id": "6045",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:27:00.347863+00:00"
+    },
+    {
+      "clip_id": "288939",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:27:09.551128+00:00"
+    },
+    {
+      "clip_id": "27770",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:27:23.507197+00:00"
+    },
+    {
+      "clip_id": "384360",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:36:23.665203+00:00"
+    },
+    {
+      "clip_id": "304019",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:36:46.238465+00:00"
+    },
+    {
+      "clip_id": "49815",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:37:02.807479+00:00"
+    },
+    {
+      "clip_id": "37712",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:37:15.278858+00:00"
+    },
+    {
+      "clip_id": "36471",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:37:26.380524+00:00"
+    },
+    {
+      "clip_id": "383969",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:37:41.683062+00:00"
+    },
+    {
+      "clip_id": "228699",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:38:09.133514+00:00"
+    },
+    {
+      "clip_id": "186085",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:38:27.075892+00:00"
+    },
+    {
+      "clip_id": "234140",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:38:56.287461+00:00"
+    },
+    {
+      "clip_id": "345244",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:39:21.104214+00:00"
+    },
+    {
+      "clip_id": "270149",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:39:42.978548+00:00"
+    },
+    {
+      "clip_id": "12912",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:40:26.478815+00:00"
+    },
+    {
+      "clip_id": "241",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:40:56.937663+00:00"
+    },
+    {
+      "clip_id": "112722",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:41:10.417758+00:00"
+    },
+    {
+      "clip_id": "13704",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:41:28.478190+00:00"
+    },
+    {
+      "clip_id": "135658",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T18:41:46.376059+00:00"
+    },
+    {
+      "clip_id": "334469",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:02:22.696603+00:00"
+    },
+    {
+      "clip_id": "19641",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:02:39.781240+00:00"
+    },
+    {
+      "clip_id": "271802",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:02:48.481522+00:00"
+    },
+    {
+      "clip_id": "271764",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:02:56.233001+00:00"
+    },
+    {
+      "clip_id": "203923",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:03:02.999185+00:00"
+    },
+    {
+      "clip_id": "271804",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:03:12.549704+00:00"
+    },
+    {
+      "clip_id": "139586",
+      "provider": "pixabay",
+      "used_at": "2026-11-23T19:03:25.018556+00:00"
+    },
+    {
+      "clip_id": "1992",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:52:38.922398+00:00"
+    },
+    {
+      "clip_id": "129936",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:52:49.889185+00:00"
+    },
+    {
+      "clip_id": "286278",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:52:57.441680+00:00"
+    },
+    {
+      "clip_id": "15795",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:53:07.963915+00:00"
+    },
+    {
+      "clip_id": "138114",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:53:22.437243+00:00"
+    },
+    {
+      "clip_id": "209690",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:53:33.352760+00:00"
+    },
+    {
+      "clip_id": "27594",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T05:53:42.652993+00:00"
+    },
+    {
+      "clip_id": "31611",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "348057",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "212604",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "24081",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "344380",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "3956",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "30142",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "140483",
+      "provider": "pixabay",
+      "used_at": "2026-11-24T20:44:00+00:00"
+    },
+    {
+      "clip_id": "341704",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:25:27.194924+00:00"
+    },
+    {
+      "clip_id": "341704",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:26:08.800496+00:00"
+    },
+    {
+      "clip_id": "238507",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:26:34.735575+00:00"
+    },
+    {
+      "clip_id": "341704",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:26:48.042281+00:00"
+    },
+    {
+      "clip_id": "1408",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:58:06.966461+00:00"
+    },
+    {
+      "clip_id": "333526",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:59:11.653796+00:00"
+    },
+    {
+      "clip_id": "361831",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T16:59:28.606662+00:00"
+    },
+    {
+      "clip_id": "65543",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:34:50.937940+00:00"
+    },
+    {
+      "clip_id": "365283",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:36:31.040348+00:00"
+    },
+    {
+      "clip_id": "339432",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:40:07.453396+00:00"
+    },
+    {
+      "clip_id": "204204",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:43:08.450344+00:00"
+    },
+    {
+      "clip_id": "283666",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:44:27.981219+00:00"
+    },
+    {
+      "clip_id": "6",
+      "provider": "pixabay",
+      "used_at": "2026-11-25T19:47:22.988131+00:00"
+    },
+    {
+      "clip_id": "384371",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T15:28:31.848565+00:00"
+    },
+    {
+      "clip_id": "384369",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T15:28:49.732293+00:00"
+    },
+    {
+      "clip_id": "312690",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T15:29:32.074614+00:00"
+    },
+    {
+      "clip_id": "384370",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T15:29:48.176063+00:00"
+    },
+    {
+      "clip_id": "293691",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:05.123772+00:00"
+    },
+    {
+      "clip_id": "115081",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:15.078348+00:00"
+    },
+    {
+      "clip_id": "320986",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:21.807636+00:00"
+    },
+    {
+      "clip_id": "247208",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:31.410823+00:00"
+    },
+    {
+      "clip_id": "293467",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:37.779637+00:00"
+    },
+    {
+      "clip_id": "305853",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:45.935086+00:00"
+    },
+    {
+      "clip_id": "96080",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:24:54.622060+00:00"
+    },
+    {
+      "clip_id": "5192",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:25:02.096752+00:00"
+    },
+    {
+      "clip_id": "138113",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:25:09.061545+00:00"
+    },
+    {
+      "clip_id": "9692",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:25:20.117271+00:00"
+    },
+    {
+      "clip_id": "108099",
+      "provider": "pixabay",
+      "used_at": "2026-11-26T21:25:26.065419+00:00"
+    },
+    {
+      "clip_id": "312292",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:26:38.662734+00:00"
+    },
+    {
+      "clip_id": "126923",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:26:51.670199+00:00"
+    },
+    {
+      "clip_id": "33154",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:27:12.762447+00:00"
+    },
+    {
+      "clip_id": "263112",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:27:31.682542+00:00"
+    },
+    {
+      "clip_id": "126925",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:27:51.779076+00:00"
+    },
+    {
+      "clip_id": "179780",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:28:55.747862+00:00"
+    },
+    {
+      "clip_id": "385491",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:28:59.435522+00:00"
+    },
+    {
+      "clip_id": "384560",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:29:05.779579+00:00"
+    },
+    {
+      "clip_id": "284181",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:29:13.137023+00:00"
+    },
+    {
+      "clip_id": "302990",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:29:19.257489+00:00"
+    },
+    {
+      "clip_id": "369425",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T09:29:23.586119+00:00"
+    },
+    {
+      "clip_id": "145739",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:24.117832+00:00"
+    },
+    {
+      "clip_id": "322026",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:29.361256+00:00"
+    },
+    {
+      "clip_id": "7980",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:37.235699+00:00"
+    },
+    {
+      "clip_id": "210933",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:43.560173+00:00"
+    },
+    {
+      "clip_id": "49381",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:47.920687+00:00"
+    },
+    {
+      "clip_id": "4968",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:51.843030+00:00"
+    },
+    {
+      "clip_id": "31420",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:03:57.936713+00:00"
+    },
+    {
+      "clip_id": "130703",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:04:03.137746+00:00"
+    },
+    {
+      "clip_id": "113733",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:04:10.657342+00:00"
+    },
+    {
+      "clip_id": "387799",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:04:16.345676+00:00"
+    },
+    {
+      "clip_id": "336603",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:04:21.276604+00:00"
+    },
+    {
+      "clip_id": "284990",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:27:43.849215+00:00"
+    },
+    {
+      "clip_id": "14378",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:27:47.635685+00:00"
+    },
+    {
+      "clip_id": "321763",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:27:51.094364+00:00"
+    },
+    {
+      "clip_id": "14900",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:27:54.853909+00:00"
+    },
+    {
+      "clip_id": "2582",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:27:58.891191+00:00"
+    },
+    {
+      "clip_id": "73925",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:01.055808+00:00"
+    },
+    {
+      "clip_id": "4873",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:03.351227+00:00"
+    },
+    {
+      "clip_id": "24858",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:05.254345+00:00"
+    },
+    {
+      "clip_id": "236",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:07.923418+00:00"
+    },
+    {
+      "clip_id": "42665",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:10.600022+00:00"
+    },
+    {
+      "clip_id": "360429",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:14.801881+00:00"
+    },
+    {
+      "clip_id": "135378",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T16:28:18.083782+00:00"
+    },
+    {
+      "clip_id": "1358",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:17:59.270625+00:00"
+    },
+    {
+      "clip_id": "174453",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:18:35.902115+00:00"
+    },
+    {
+      "clip_id": "64767",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:19:14.560470+00:00"
+    },
+    {
+      "clip_id": "341710",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:20:11.605344+00:00"
+    },
+    {
+      "clip_id": "187285",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:20:47.567386+00:00"
+    },
+    {
+      "clip_id": "4027",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:21:51.746653+00:00"
+    },
+    {
+      "clip_id": "6433",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:22:29.579715+00:00"
+    },
+    {
+      "clip_id": "191253",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:23:06.958510+00:00"
+    },
+    {
+      "clip_id": "387798",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:23:44.926433+00:00"
+    },
+    {
+      "clip_id": "275983",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:24:19.366420+00:00"
+    },
+    {
+      "clip_id": "3742",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:25:17.557264+00:00"
+    },
+    {
+      "clip_id": "188743",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:26:14.654162+00:00"
+    },
+    {
+      "clip_id": "366979",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:26:58.672114+00:00"
+    },
+    {
+      "clip_id": "383161",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:27:37.907559+00:00"
+    },
+    {
+      "clip_id": "360946",
+      "provider": "pixabay",
+      "used_at": "2026-11-27T20:28:27.176709+00:00"
+    },
+    {
+      "clip_id": "56026",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:07.069217+00:00"
+    },
+    {
+      "clip_id": "10186",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:12.023967+00:00"
+    },
+    {
+      "clip_id": "176198",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:18.493592+00:00"
+    },
+    {
+      "clip_id": "318266",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:29.495651+00:00"
+    },
+    {
+      "clip_id": "5",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:36.185566+00:00"
+    },
+    {
+      "clip_id": "337104",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:43.226517+00:00"
+    },
+    {
+      "clip_id": "213814",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:48.326121+00:00"
+    },
+    {
+      "clip_id": "10855",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:54.655109+00:00"
+    },
+    {
+      "clip_id": "179777",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:05:59.477893+00:00"
+    },
+    {
+      "clip_id": "204926",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:06:02.885884+00:00"
+    },
+    {
+      "clip_id": "144121",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T09:06:09.754863+00:00"
+    },
+    {
+      "clip_id": "312564",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:34.006492+00:00"
+    },
+    {
+      "clip_id": "2",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:39.309180+00:00"
+    },
+    {
+      "clip_id": "203660",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:43.603831+00:00"
+    },
+    {
+      "clip_id": "24211",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:47.211227+00:00"
+    },
+    {
+      "clip_id": "337911",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:52.883985+00:00"
+    },
+    {
+      "clip_id": "5232",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:10:56.652470+00:00"
+    },
+    {
+      "clip_id": "212710",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:11:00.347775+00:00"
+    },
+    {
+      "clip_id": "134108",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:11:03.319848+00:00"
+    },
+    {
+      "clip_id": "130156",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:11:07.144932+00:00"
+    },
+    {
+      "clip_id": "338848",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:11:14.309065+00:00"
+    },
+    {
+      "clip_id": "293252",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T16:11:19.725879+00:00"
+    },
+    {
+      "clip_id": "211490",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:41:34.191046+00:00"
+    },
+    {
+      "clip_id": "381972",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:41:47.035581+00:00"
+    },
+    {
+      "clip_id": "212024",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:41:53.902642+00:00"
+    },
+    {
+      "clip_id": "10447",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:41:57.618735+00:00"
+    },
+    {
+      "clip_id": "222962",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:42:00.911602+00:00"
+    },
+    {
+      "clip_id": "21531",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:42:05.496762+00:00"
+    },
+    {
+      "clip_id": "315360",
+      "provider": "pixabay",
+      "used_at": "2026-11-28T18:42:08.731136+00:00"
+    },
+    {
+      "clip_id": "140671",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:11.653903+00:00"
+    },
+    {
+      "clip_id": "68284",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:17.944606+00:00"
+    },
+    {
+      "clip_id": "317",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:23.554423+00:00"
+    },
+    {
+      "clip_id": "24243",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:26.402422+00:00"
+    },
+    {
+      "clip_id": "2118",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:29.761156+00:00"
+    },
+    {
+      "clip_id": "199934",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:33.010813+00:00"
+    },
+    {
+      "clip_id": "326556",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:39.721194+00:00"
+    },
+    {
+      "clip_id": "214592",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:45.571311+00:00"
+    },
+    {
+      "clip_id": "348760",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:49.241147+00:00"
+    },
+    {
+      "clip_id": "40041",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:55.157872+00:00"
+    },
+    {
+      "clip_id": "314154",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T09:06:58.380803+00:00"
+    },
+    {
+      "clip_id": "247106",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:09:59.333571+00:00"
+    },
+    {
+      "clip_id": "285663",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:06.144911+00:00"
+    },
+    {
+      "clip_id": "306060",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:23.150185+00:00"
+    },
+    {
+      "clip_id": "25168",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:30.262211+00:00"
+    },
+    {
+      "clip_id": "324832",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:35.031245+00:00"
+    },
+    {
+      "clip_id": "1175",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:45.264901+00:00"
+    },
+    {
+      "clip_id": "5194",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:49.139823+00:00"
+    },
+    {
+      "clip_id": "17070",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:53.344411+00:00"
+    },
+    {
+      "clip_id": "279604",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:10:57.129891+00:00"
+    },
+    {
+      "clip_id": "52993",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T16:11:03.580855+00:00"
+    },
+    {
+      "clip_id": "9184",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:42:50.376413+00:00"
+    },
+    {
+      "clip_id": "165071",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:42:55.081091+00:00"
+    },
+    {
+      "clip_id": "228847",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:08.625302+00:00"
+    },
+    {
+      "clip_id": "6439",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:23.269534+00:00"
+    },
+    {
+      "clip_id": "102852",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:27.007692+00:00"
+    },
+    {
+      "clip_id": "31377",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:30.953326+00:00"
+    },
+    {
+      "clip_id": "210926",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:41.287373+00:00"
+    },
+    {
+      "clip_id": "188436",
+      "provider": "pixabay",
+      "used_at": "2026-11-29T18:43:54.795810+00:00"
+    },
+    {
+      "clip_id": "5175",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:44:47.030453+00:00"
+    },
+    {
+      "clip_id": "8989",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:44:49.489009+00:00"
+    },
+    {
+      "clip_id": "303383",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:44:53.013408+00:00"
+    },
+    {
+      "clip_id": "388222",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:44:58.013966+00:00"
+    },
+    {
+      "clip_id": "180606",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:02.227507+00:00"
+    },
+    {
+      "clip_id": "314066",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:06.955111+00:00"
+    },
+    {
+      "clip_id": "267937",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:10.876208+00:00"
+    },
+    {
+      "clip_id": "20833",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:13.644734+00:00"
+    },
+    {
+      "clip_id": "315908",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:22.462521+00:00"
+    },
+    {
+      "clip_id": "363956",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:26.808643+00:00"
+    },
+    {
+      "clip_id": "140733",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T09:45:28.967237+00:00"
+    },
+    {
+      "clip_id": "122",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:02.556636+00:00"
+    },
+    {
+      "clip_id": "379062",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:06.729818+00:00"
+    },
+    {
+      "clip_id": "1209",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:10.772196+00:00"
+    },
+    {
+      "clip_id": "11473",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:13.484191+00:00"
+    },
+    {
+      "clip_id": "56932",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:15.748211+00:00"
+    },
+    {
+      "clip_id": "153813",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:20.464989+00:00"
+    },
+    {
+      "clip_id": "131499",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:23.988690+00:00"
+    },
+    {
+      "clip_id": "292111",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:28.261491+00:00"
+    },
+    {
+      "clip_id": "279447",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:33.485075+00:00"
+    },
+    {
+      "clip_id": "33237",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:37.130875+00:00"
+    },
+    {
+      "clip_id": "313918",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T16:33:40.877429+00:00"
+    },
+    {
+      "clip_id": "283272",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:02:42.620004+00:00"
+    },
+    {
+      "clip_id": "129643",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:03:16.046401+00:00"
+    },
+    {
+      "clip_id": "535",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:03:34.159575+00:00"
+    },
+    {
+      "clip_id": "67135",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:03:55.313604+00:00"
+    },
+    {
+      "clip_id": "49251",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:04:15.257525+00:00"
+    },
+    {
+      "clip_id": "24241",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:04:36.121432+00:00"
+    },
+    {
+      "clip_id": "370344",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:04:57.014197+00:00"
+    },
+    {
+      "clip_id": "107303",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:05:22.626196+00:00"
+    },
+    {
+      "clip_id": "43657",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:05:43.992590+00:00"
+    },
+    {
+      "clip_id": "65236",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:06:15.817099+00:00"
+    },
+    {
+      "clip_id": "270309",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:06:52.832976+00:00"
+    },
+    {
+      "clip_id": "264597",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:07:25.251619+00:00"
+    },
+    {
+      "clip_id": "387796",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:08:14.484472+00:00"
+    },
+    {
+      "clip_id": "229467",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:08:33.725532+00:00"
+    },
+    {
+      "clip_id": "41881",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T19:08:54.732036+00:00"
+    },
+    {
+      "clip_id": "321268",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T20:59:19.150565+00:00"
+    },
+    {
+      "clip_id": "31105",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:00:01.110812+00:00"
+    },
+    {
+      "clip_id": "143017",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:00:31.350896+00:00"
+    },
+    {
+      "clip_id": "133518",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:00:59.053115+00:00"
+    },
+    {
+      "clip_id": "264602",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:01:33.796024+00:00"
+    },
+    {
+      "clip_id": "205533",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:02:40.218552+00:00"
+    },
+    {
+      "clip_id": "1210",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:03:19.303161+00:00"
+    },
+    {
+      "clip_id": "7558",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:03:40.163942+00:00"
+    },
+    {
+      "clip_id": "51470",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:04:05.952150+00:00"
+    },
+    {
+      "clip_id": "3",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:04:39.920928+00:00"
+    },
+    {
+      "clip_id": "109821",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:04:59.368711+00:00"
+    },
+    {
+      "clip_id": "22555",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:05:39.008872+00:00"
+    },
+    {
+      "clip_id": "11721",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:06:09.909004+00:00"
+    },
+    {
+      "clip_id": "326419",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:06:33.259546+00:00"
+    },
+    {
+      "clip_id": "208043",
+      "provider": "pixabay",
+      "used_at": "2026-11-30T21:07:15.791655+00:00"
+    },
+    {
+      "clip_id": "245575",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:03.446263+00:00"
+    },
+    {
+      "clip_id": "7105",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:13.195507+00:00"
+    },
+    {
+      "clip_id": "2368",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:22.707142+00:00"
+    },
+    {
+      "clip_id": "226955",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:32.507805+00:00"
+    },
+    {
+      "clip_id": "117923",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:42.231276+00:00"
+    },
+    {
+      "clip_id": "258863",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:51:52.243047+00:00"
+    },
+    {
+      "clip_id": "237552",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:52:02.606304+00:00"
+    },
+    {
+      "clip_id": "181786",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:52:18.426587+00:00"
+    },
+    {
+      "clip_id": "280162",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:52:27.547937+00:00"
+    },
+    {
+      "clip_id": "377084",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:52:40.017048+00:00"
+    },
+    {
+      "clip_id": "291413",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T10:52:49.632269+00:00"
+    },
+    {
+      "clip_id": "159703",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:13:37.598598+00:00"
+    },
+    {
+      "clip_id": "262308",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:13:49.604868+00:00"
+    },
+    {
+      "clip_id": "254753",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:14:10.604574+00:00"
+    },
+    {
+      "clip_id": "1393",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:14:24.817566+00:00"
+    },
+    {
+      "clip_id": "18324",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:14:37.172241+00:00"
+    },
+    {
+      "clip_id": "283431",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:14:48.064257+00:00"
+    },
+    {
+      "clip_id": "141854",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:15:05.951209+00:00"
+    },
+    {
+      "clip_id": "16165",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:15:16.852783+00:00"
+    },
+    {
+      "clip_id": "282109",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:15:27.287172+00:00"
+    },
+    {
+      "clip_id": "204565",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T17:15:39.885213+00:00"
+    },
+    {
+      "clip_id": "171907",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:26:58.118545+00:00"
+    },
+    {
+      "clip_id": "320510",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:27:10.691366+00:00"
+    },
+    {
+      "clip_id": "127578",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:27:25.808486+00:00"
+    },
+    {
+      "clip_id": "377051",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:27:36.484704+00:00"
+    },
+    {
+      "clip_id": "121210",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:27:51.033000+00:00"
+    },
+    {
+      "clip_id": "22070",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:28:05.843130+00:00"
+    },
+    {
+      "clip_id": "12866",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:28:16.028454+00:00"
+    },
+    {
+      "clip_id": "347833",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:28:28.940426+00:00"
+    },
+    {
+      "clip_id": "1236",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:28:41.974407+00:00"
+    },
+    {
+      "clip_id": "160398",
+      "provider": "pixabay",
+      "used_at": "2026-12-01T18:28:52.401545+00:00"
+    },
+    {
+      "clip_id": "247107",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:10:31.084570+00:00"
+    },
+    {
+      "clip_id": "374634",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:10:42.744206+00:00"
+    },
+    {
+      "clip_id": "350006",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:10:55.117326+00:00"
+    },
+    {
+      "clip_id": "220645",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:11:08.947443+00:00"
+    },
+    {
+      "clip_id": "298643",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:11:24.936813+00:00"
+    },
+    {
+      "clip_id": "140670",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:11:42.725248+00:00"
+    },
+    {
+      "clip_id": "31183",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:11:56.917998+00:00"
+    },
+    {
+      "clip_id": "82360",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:12:08.105213+00:00"
+    },
+    {
+      "clip_id": "14",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:12:21.055903+00:00"
+    },
+    {
+      "clip_id": "15297",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:12:31.031003+00:00"
+    },
+    {
+      "clip_id": "215697",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T05:12:41.165025+00:00"
+    },
+    {
+      "clip_id": "257593",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:10:51.801263+00:00"
+    },
+    {
+      "clip_id": "211785",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:11:05.185413+00:00"
+    },
+    {
+      "clip_id": "1971",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:11:15.986944+00:00"
+    },
+    {
+      "clip_id": "326483",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:11:27.685123+00:00"
+    },
+    {
+      "clip_id": "54068",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:11:44.016188+00:00"
+    },
+    {
+      "clip_id": "166822",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:11:55.671974+00:00"
+    },
+    {
+      "clip_id": "14583",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T13:12:09.752183+00:00"
+    },
+    {
+      "clip_id": "141478",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:08:18.871312+00:00"
+    },
+    {
+      "clip_id": "127432",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:08:40.525902+00:00"
+    },
+    {
+      "clip_id": "139689",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:09:19.275366+00:00"
+    },
+    {
+      "clip_id": "80847",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:09:35.245043+00:00"
+    },
+    {
+      "clip_id": "77459",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:09:59.377233+00:00"
+    },
+    {
+      "clip_id": "12902",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:10:33.590297+00:00"
+    },
+    {
+      "clip_id": "160401",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:10:57.819994+00:00"
+    },
+    {
+      "clip_id": "102507",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:11:17.175867+00:00"
+    },
+    {
+      "clip_id": "152204",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:11:37.161836+00:00"
+    },
+    {
+      "clip_id": "67251",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:12:07.561461+00:00"
+    },
+    {
+      "clip_id": "215694",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:12:32.722267+00:00"
+    },
+    {
+      "clip_id": "31569",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:13:10.372624+00:00"
+    },
+    {
+      "clip_id": "137083",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:13:31.688688+00:00"
+    },
+    {
+      "clip_id": "160399",
+      "provider": "pixabay",
+      "used_at": "2026-12-02T19:13:49.064288+00:00"
+    },
+    {
+      "clip_id": "3000",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:15:27.247728+00:00"
+    },
+    {
+      "clip_id": "337",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:15:36.968366+00:00"
+    },
+    {
+      "clip_id": "57904",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:15:46.662739+00:00"
+    },
+    {
+      "clip_id": "8449",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:15:55.889850+00:00"
+    },
+    {
+      "clip_id": "10715",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:16:05.028691+00:00"
+    },
+    {
+      "clip_id": "135985",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:16:14.861899+00:00"
+    },
+    {
+      "clip_id": "170464",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:16:25.059009+00:00"
+    },
+    {
+      "clip_id": "169951",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:16:34.960876+00:00"
+    },
+    {
+      "clip_id": "264599",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:16:51.091335+00:00"
+    },
+    {
+      "clip_id": "1966",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T05:17:10.624668+00:00"
+    },
+    {
+      "clip_id": "355479",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:24:25.801203+00:00"
+    },
+    {
+      "clip_id": "227567",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:24:46.508605+00:00"
+    },
+    {
+      "clip_id": "270838",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:25:08.967845+00:00"
+    },
+    {
+      "clip_id": "205009",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:25:27.924348+00:00"
+    },
+    {
+      "clip_id": "10178",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:25:39.519821+00:00"
+    },
+    {
+      "clip_id": "307864",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:25:51.238338+00:00"
+    },
+    {
+      "clip_id": "118129",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:26:05.454467+00:00"
+    },
+    {
+      "clip_id": "7246",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T13:26:18.854059+00:00"
+    },
+    {
+      "clip_id": "305290",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:02:14.008077+00:00"
+    },
+    {
+      "clip_id": "313599",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:02:27.966014+00:00"
+    },
+    {
+      "clip_id": "283664",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:02:43.427309+00:00"
+    },
+    {
+      "clip_id": "351054",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:02:58.855233+00:00"
+    },
+    {
+      "clip_id": "65959",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:03:12.469627+00:00"
+    },
+    {
+      "clip_id": "49378",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:03:24.326932+00:00"
+    },
+    {
+      "clip_id": "199558",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:03:36.161093+00:00"
+    },
+    {
+      "clip_id": "9617",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:03:50.704861+00:00"
+    },
+    {
+      "clip_id": "9576",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:03:59.786083+00:00"
+    },
+    {
+      "clip_id": "323137",
+      "provider": "pixabay",
+      "used_at": "2026-12-03T19:04:09.481002+00:00"
+    },
+    {
+      "clip_id": "223164",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:22:58.777745+00:00"
+    },
+    {
+      "clip_id": "53082",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:23:10.987477+00:00"
+    },
+    {
+      "clip_id": "366993",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:23:21.421049+00:00"
+    },
+    {
+      "clip_id": "175323",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:23:32.779803+00:00"
+    },
+    {
+      "clip_id": "302760",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:23:43.509208+00:00"
+    },
+    {
+      "clip_id": "182517",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:23:54.416261+00:00"
+    },
+    {
+      "clip_id": "10",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:24:08.480461+00:00"
+    },
+    {
+      "clip_id": "1152",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:24:18.326848+00:00"
+    },
+    {
+      "clip_id": "93839",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:24:27.943252+00:00"
+    },
+    {
+      "clip_id": "223165",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T04:24:37.240948+00:00"
+    },
+    {
+      "clip_id": "287464",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:08:14.332973+00:00"
+    },
+    {
+      "clip_id": "56995",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:08:27.199697+00:00"
+    },
+    {
+      "clip_id": "359930",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:08:37.661750+00:00"
+    },
+    {
+      "clip_id": "133975",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:08:49.182901+00:00"
+    },
+    {
+      "clip_id": "315721",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:08:59.888258+00:00"
+    },
+    {
+      "clip_id": "273883",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:09:14.967091+00:00"
+    },
+    {
+      "clip_id": "138739",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:09:27.035842+00:00"
+    },
+    {
+      "clip_id": "170591",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:09:39.357384+00:00"
+    },
+    {
+      "clip_id": "229685",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T12:09:52.273540+00:00"
+    },
+    {
+      "clip_id": "3735",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:15:57.152838+00:00"
+    },
+    {
+      "clip_id": "5137",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:16:33.999121+00:00"
+    },
+    {
+      "clip_id": "388219",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:17:15.757466+00:00"
+    },
+    {
+      "clip_id": "231596",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:18:21.996503+00:00"
+    },
+    {
+      "clip_id": "191325",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:19:04.248137+00:00"
+    },
+    {
+      "clip_id": "180380",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:19:46.363747+00:00"
+    },
+    {
+      "clip_id": "90544",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:20:13.847588+00:00"
+    },
+    {
+      "clip_id": "1151",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:21:11.435607+00:00"
+    },
+    {
+      "clip_id": "70796",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:21:42.828107+00:00"
+    },
+    {
+      "clip_id": "202982",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:23:00.424035+00:00"
+    },
+    {
+      "clip_id": "279935",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:24:45.007329+00:00"
+    },
+    {
+      "clip_id": "288293",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:25:12.840045+00:00"
+    },
+    {
+      "clip_id": "266373",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:26:03.405734+00:00"
+    },
+    {
+      "clip_id": "235",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:27:04.157566+00:00"
+    },
+    {
+      "clip_id": "51777",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:27:43.489123+00:00"
+    },
+    {
+      "clip_id": "352344",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:28:22.032462+00:00"
+    },
+    {
+      "clip_id": "918",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:29:16.182708+00:00"
+    },
+    {
+      "clip_id": "36959",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:29:45.703915+00:00"
+    },
+    {
+      "clip_id": "2337",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:30:27.773005+00:00"
+    },
+    {
+      "clip_id": "75635",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:31:01.067248+00:00"
+    },
+    {
+      "clip_id": "101817",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:31:48.531901+00:00"
+    },
+    {
+      "clip_id": "9049",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:32:26.051443+00:00"
+    },
+    {
+      "clip_id": "1150",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:32:45.529485+00:00"
+    },
+    {
+      "clip_id": "244334",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:33:18.911651+00:00"
+    },
+    {
+      "clip_id": "9135",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:34:09.733763+00:00"
+    },
+    {
+      "clip_id": "199285",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:34:45.944406+00:00"
+    },
+    {
+      "clip_id": "15879",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:35:26.318813+00:00"
+    },
+    {
+      "clip_id": "13046",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:36:01.470448+00:00"
+    },
+    {
+      "clip_id": "125377",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:36:39.808882+00:00"
+    },
+    {
+      "clip_id": "256164",
+      "provider": "pixabay",
+      "used_at": "2026-12-04T18:37:09.567151+00:00"
+    },
+    {
+      "clip_id": "153554",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:07:30.319076+00:00"
+    },
+    {
+      "clip_id": "153559",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:07:40.166484+00:00"
+    },
+    {
+      "clip_id": "270940",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:07:50.144247+00:00"
+    },
+    {
+      "clip_id": "188595",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:08:04.176660+00:00"
+    },
+    {
+      "clip_id": "137407",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:08:20.918025+00:00"
+    },
+    {
+      "clip_id": "9183",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:08:32.463151+00:00"
+    },
+    {
+      "clip_id": "174265",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:08:43.157475+00:00"
+    },
+    {
+      "clip_id": "1418",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:08:53.678709+00:00"
+    },
+    {
+      "clip_id": "179775",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:09:06.650634+00:00"
+    },
+    {
+      "clip_id": "211988",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T04:09:21.125311+00:00"
+    },
+    {
+      "clip_id": "319471",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:55:45.481478+00:00"
+    },
+    {
+      "clip_id": "137084",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:55:55.342553+00:00"
+    },
+    {
+      "clip_id": "25047",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:56:09.645682+00:00"
+    },
+    {
+      "clip_id": "144478",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:56:20.054098+00:00"
+    },
+    {
+      "clip_id": "37783",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:56:30.711407+00:00"
+    },
+    {
+      "clip_id": "266318",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:56:43.792029+00:00"
+    },
+    {
+      "clip_id": "18241",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:57:00.023281+00:00"
+    },
+    {
+      "clip_id": "206353",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:57:13.400687+00:00"
+    },
+    {
+      "clip_id": "143452",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:57:24.818675+00:00"
+    },
+    {
+      "clip_id": "389925",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T11:57:38.930722+00:00"
+    },
+    {
+      "clip_id": "266262",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:50:18.334805+00:00"
+    },
+    {
+      "clip_id": "348489",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:50:31.787034+00:00"
+    },
+    {
+      "clip_id": "1917",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:50:44.583067+00:00"
+    },
+    {
+      "clip_id": "94422",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:50:56.098179+00:00"
+    },
+    {
+      "clip_id": "64759",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:51:05.639738+00:00"
+    },
+    {
+      "clip_id": "46767",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:51:17.795543+00:00"
+    },
+    {
+      "clip_id": "326863",
+      "provider": "pixabay",
+      "used_at": "2026-12-05T17:51:29.641490+00:00"
+    }
+  ],
+  "videos": [
+    {
+      "topic_slug": "black-hole-gamma-rays",
+      "title": "Black Hole Merger Shockwaves",
+      "script_hash": "7a8874bc4efaa41924c669893a188f1b9b504b9d619506c641fe56273a52dee0",
+      "video_type": "short",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Short_black-hole-gamma-rays.mp4",
+      "review_status": "pending_review",
+      "metadata": {
+        "duration": 27.6875,
+        "youtube": {
+          "description": "Witness the most powerful cosmic events in the universe. Gamma Ray Bursts from black hole mergers release an enormous amount of energy. These events create shockwaves that affect the surrounding space. Search 'Horizon Archive' on YouTube for the full documentary.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#science",
+            "#documentary"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "Did you know black hole mergers can release more energy than a billion supernovae? What triggers these cosmic events? #space #science #horizonarchive"
+        },
+        "tiktok": {
+          "caption": "Cosmic shockwaves from black hole mergers can travel across the universe! What secrets do these events hold? #spaceexploration #blackholes #gamma rays #horizonarchive"
+        }
+      },
+      "id": "d0feaa6d2c6402dff281aba0c0cb390e",
+      "created_at": "2026-11-23T18:22:21.547687+00:00",
+      "updated_at": "2026-11-23T18:22:21.547687+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
+    },
+    {
+      "topic_slug": "saturns-hexagon-storm",
+      "title": "Saturn\u2019s Impossible Giant Storm",
+      "script_hash": "362be0a29332ec448badce9649a990af7749d4486d9cc343cbd4805000228ada",
+      "video_type": "short",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Short_saturns-hexagon-storm.mp4",
+      "review_status": "pending_review",
+      "metadata": {
+        "duration": 48.814104199999996,
+        "youtube": {
+          "description": "Deep within the outer solar system lies a massive geometric storm larger than our entire planet. Search 'Horizon Archive' on YouTube for the full documentary.\n\n\u2022 Spans over thirty thousand kilometers across the northern pole\n\u2022 Features rotating winds exceeding three hundred miles per hour\n\u2022 Remains a persistent atmospheric anomaly defying standard physics",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#science",
+            "#documentary"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "saturn"
+          ]
+        },
+        "facebook": {
+          "caption": "A giant geometric storm has raged on Saturn for centuries. What drives this impossible planetary shape? #Saturn #SpaceScience #HorizonArchive"
+        },
+        "tiktok": {
+          "caption": "A geometric storm larger than Earth is hiding on Saturn. #space #astronomy #science #horizonarchive"
+        }
+      },
+      "id": "59cd5c4678e6360bb97299ba7ef52c5e",
+      "created_at": "2026-11-23T18:28:01.847220+00:00",
+      "updated_at": "2026-11-23T18:28:01.847220+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
+    },
+    {
+      "topic_slug": "mariana-trench-challenger-deep",
+      "title": "The Abyssal Void",
+      "script_hash": "9bc8c4facc78d59e81c93c52c1aadf8bb2ef3194a88782093c9505fef023c894",
+      "video_type": "long",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Doc_mariana-trench-challenger-deep.mp4",
+      "thumbnail_path": "K:\\all project\\horizon\\output\\Thumbnail_mariana-trench-challenger-deep.jpg",
+      "review_status": "pending_review",
+      "metadata": {
+        "duration": 271.4583432,
+        "youtube": {
+          "description": "Immerse yourself in the uncharted depths of the Mariana Trench, the lowest point on Earth, where the Challenger Deep lies in wait. Join us on a 9-minute journey to uncover the secrets of this unfathomable abyss. (0:00) Discover the immense pressure, near-freezing temperatures, and total darkness that characterize this alien environment. (1:30) Learn about the unique organisms that thrive in this inhospitable world, where life finds a way to adapt and survive. (3:00) Explore the Challenger Deep's history, from its formation to the first human expeditions that dared to venture into its depths. (5:00) If you find these deep explorations fascinating, subscribing to Horizon Archive helps us map more of the unknown. (2:30) Delve into the mysteries of the Mariana Trench, and uncover the secrets that lie within. (7:00) Join us as we explore the edge of human knowledge and the unknown. (8:30) What lies at the edge of our understanding of the universe, and how far will we push the boundaries of human exploration? (9:00)",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#deepspace",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science",
+            "deep ocean",
+            "ancient history",
+            "horizon archive",
+            "4k documentary"
+          ]
+        },
+        "facebook": {
+          "caption": "What lies at the edge of our understanding of the universe? Join us on a journey to the Mariana Trench, the lowest point on Earth, and uncover the secrets of the Challenger Deep. #documentary #space #science #deepspace #horizonarchive"
+        },
+        "tiktok": {
+          "caption": "Explore the uncharted depths of the Mariana Trench with us! Join the journey and uncover the secrets of the Challenger Deep. #documentary #space #science #deepocean #horizonarchive"
+        }
+      },
+      "id": "305c43c4506ad05bdc3f29e1fa153399",
+      "created_at": "2026-11-23T18:46:07.747822+00:00",
+      "updated_at": "2026-11-23T18:46:07.747822+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
+    },
+    {
+      "topic_slug": "sagittarius-a-supermassive-black-hole",
+      "title": "Sagittarius A's Hidden Secrets",
+      "script_hash": "8dfd8f40b58cf37eeb1ee765880f9c06ca1ab18c37a8f1feba8ad0eb6fdf5c30",
+      "video_type": "short",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Short_sagittarius-a-supermassive-black-hole.mp4",
+      "review_status": "pending_review",
+      "metadata": {
+        "duration": 34.8397448,
+        "youtube": {
+          "description": "Uncover the mysteries of Sagittarius A, the supermassive black hole at the heart of the Milky Way. \n    * Located 26,000 light-years from Earth\n    * Weighs over 4 million times the Sun\n    * Spins at 3.9 million km/h",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#science",
+            "#documentary"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "What lies at the center of the Milky Way? A black hole so massive it warps space-time. #space #science #horizonarchive"
+        },
+        "tiktok": {
+          "caption": "The universe's greatest mystery: a supermassive black hole at the Milky Way's heart! #space #blackhole #astronomy #cosmology #spaceexploration"
+        }
+      },
+      "id": "8a20f169dca3aade76e03305293615db",
+      "created_at": "2026-11-23T19:03:58.191161+00:00",
+      "updated_at": "2026-11-23T19:03:58.191161+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
+    },
+    {
+      "topic_slug": "magnetar-starquake-rupture",
+      "title": "When Dead Stars Crack Open",
+      "script_hash": "347795832e0320d93eca372908610a760a3a80631e3a6218d28583d336bf7ee1",
+      "video_type": "short",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Short_magnetar-starquake-rupture.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 45.0320528,
+        "youtube": {
+          "description": "Witness the immense destructive power of a starquake on a dead magnetar. Search Horizon Archive on YouTube for more deep space revelations.\n\u2022 Magnetars possess magnetic fields a quadrillion times stronger than Earth's.\n\u2022 A single starquake releases more energy than the Sun emits in hundreds of thousands of years.\n\u2022 The resulting crust rupture can distort global satellite signals from trillions of miles away.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#astrophysics",
+            "#cosmology",
+            "#space"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "magnetar"
+          ]
+        },
+        "facebook": {
+          "caption": "When a dead star's crust shatters, the resulting shockwave echoes across the entire galaxy. What secrets do extreme stellar remnants hide? Drop your thoughts below and search Horizon Archive on YouTube. #shorts #science #astrophysics"
+        },
+        "tiktok": {
+          "caption": "A single crack on this dead star releases unimaginable cosmic power. Search Horizon Archive on YouTube to uncover the truth. #shorts #science #astrophysics #cosmology #space"
+        }
+      },
+      "id": "8265c7a0a6d88d5e96683e66f7e4cf75",
+      "created_at": "2026-11-24T05:54:26.958630+00:00",
+      "updated_at": "2026-11-24T05:54:59.021633+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "posted"
+    },
+    {
+      "topic_slug": "abyssal-trenches-discovered",
+      "title": "1,000 Foot Trenches Found",
+      "script_hash": "auto_generated_cloud_run",
+      "video_type": "short",
+      "storage_path": "output/HorizonArchive_Short_abyssal-trenches-discovered.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 47.2
+      },
+      "id": "cloud_run_45442880200",
+      "created_at": "2026-11-24T16:56:16+00:00",
+      "updated_at": "2026-11-24T20:26:15+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "pending"
+    },
+    {
+      "topic_slug": "abyssal-mountain-formations",
+      "title": "Mountains of the Deep",
+      "script_hash": "e0eee9c0e239202fc24aae45634fca23ad0f79c75f39c4173897d9d46cb412a1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_abyssal-mountain-formations.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 43.8301298,
+        "youtube": {
+          "description": "In the dark depths of the ocean, towering mountain ranges rival those on land. These underwater giants are formed by tectonic plate movement, creating mid-ocean ridges. Here, new crust is constantly being created, pushing the seafloor upwards. Discover the secrets of these mysterious formations. Search Horizon Archive on YouTube for more mind-blowing documentaries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#deepocean",
+            "#geology"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "oceanography"
+          ]
+        },
+        "facebook": {
+          "caption": "What lies beneath the ocean's surface? Explore the mysterious world of abyssal mountain formations and uncover the secrets of the deep. #deepocean #geology #horizonarchive"
+        },
+        "tiktok": {
+          "caption": "Uncover the hidden mountains of the deep! #deepocean #geology #oceanography #horizonarchive"
+        }
+      },
+      "id": "3af9f7fb0cc9922979a16db7f5de86da",
+      "created_at": "2026-11-25T16:28:45.967046+00:00",
+      "updated_at": "2026-11-25T16:29:00.628142+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "venusian-super-rotation",
+      "title": "The Atmosphere That Outpaces Its Own Planet",
+      "script_hash": "0c9298d6214a422ea1bee06dcc58c356218002b5a4b8278c0c8d08e1e268b915",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_venusian-super-rotation.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 48.691174999999994,
+        "youtube": {
+          "description": "Explore the aerodynamic paradox of Venus, where winds circle the entire planet fifty times faster than the solid surface rotates below. Discover the extreme forces driving this hyper-velocity atmospheric anomaly.\n\u2022 Winds reach speeds of four hundred kilometers per hour in the upper cloud layers.\n\u2022 The solid planet takes two hundred forty-three Earth days to complete a single rotation.\n\u2022 Thermal tides generated by solar heating power this perpetual atmospheric engine.\nSearch 'Horizon Archive' on YouTube for more extreme planetary science.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#astrophysics",
+            "#planet",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "venus"
+          ]
+        },
+        "facebook": {
+          "caption": "How can an atmosphere spin fifty times faster than the world beneath it? Dive into the mechanics of planetary super-rotation. What drives this extreme wind speed? #shorts #science #astrophysics"
+        },
+        "tiktok": {
+          "caption": "The winds that outrun an entire planet. #shorts #science #astrophysics #space #horizonarchive"
+        }
+      },
+      "id": "346bc6681340f457346f1a5ca07f40ec",
+      "created_at": "2026-11-25T17:01:22.307636+00:00",
+      "updated_at": "2026-11-25T17:01:37.242853+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "bootes-void-the-great-empty",
+      "title": "What Lies Inside the Greatest Void in Space?",
+      "script_hash": "f42af03fcd1180276d994f8a5baa25984283b917fb6dbd0a2d08b4e91cae251d",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_bootes-void-the-great-empty.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_bootes-void-the-great-empty.jpg",
+      "review_status": "published",
+      "metadata": {
+        "duration": 633.3932212000001,
+        "youtube": {
+          "description": "A scientific expedition into the Bo\u00f6tes Supervoid, one of the largest expanses of empty space in the observable universe. Spanning hundreds of millions of light-years, this colossal region challenges our understanding of cosmic evolution and dark matter distribution.\n\nTimestamps:\n0:00 Act I - The Cosmic Desert\n2:15 Act II - Mapping the Abyss\n4:45 Act III - The Scale Paradox\n7:30 Act IV - The Final Frontier\n\nKey Discoveries:\n- The Bo\u00f6tes Supervoid measures roughly three hundred thirty million light-years in diameter.\n- Initial surveys in the nineteen eighties detected fewer than eight galaxies where thousands should exist.\n- The volume of this spatial desert could contain thousands of standard galactic superclusters.\n- Gravitational models struggle to explain how such a vast expanse formed without tearing standard cosmological frameworks.\n- Recent deep-field surveys reveal faint, isolated dwarf galaxies clinging to ancient filaments deep within the emptiness.\n\nIf you find these deep explorations fascinating, subscribing to Horizon Archive helps us map more of the unknown.",
+          "hashtags": [
+            "#bootesvoid",
+            "#space",
+            "#astronomy",
+            "#deepspace",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "bootes void",
+            "cosmic void",
+            "space documentary",
+            "astrophysics",
+            "universe",
+            "galaxy distribution",
+            "horizon archive",
+            "4k documentary"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a region of the cosmos three hundred thirty million light-years across, where almost nothing exists. How does such a colossal emptiness form in a universe driven by gravity? Join our deep dive into the Bo\u00f6tes Supervoid.\n\nWhat do you think dwells in the absolute center of cosmic emptiness?\n\n#BootesVoid #CosmicMystery #HorizonArchive"
+        },
+        "tiktok": {
+          "caption": "A giant hole in the universe where thousands of galaxies should be. #bootesvoid #space #astronomy #horizonarchive"
+        }
+      },
+      "id": "fe64c3d110e3fcd1e4f792a01fce1ead",
+      "created_at": "2026-11-25T19:59:42.123412+00:00",
+      "updated_at": "2026-11-25T19:59:51.888980+00:00",
+      "yt_status": "posted",
+      "fb_status": "failed",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "neutron-star-crust-rigidity",
+      "title": "Ten Billion Times Stronger Than Steel",
+      "script_hash": "08e736a69ce9b3b14dac2badabab8f71c7212c9e5cb0bd3fc0e8136316e4c0d5",
+      "video_type": "short",
+      "storage_path": "K:\\all project\\horizon\\output\\HorizonArchive_Short_neutron-star-crust-rigidity.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 48.9367812,
+        "youtube": {
+          "description": "Discover the most indestructible material in the known universe, forged in the crushing gravity of dead stars. Search 'Horizon Archive' on YouTube for more extreme science.\n- Neutron star crusts possess a tensile strength exceeding steel by a factor of ten billion.\n- A single cubic centimeter of this degenerate matter outweighs Mount Everest.\n- Nuclear lattice forces create a solid atomic armor unlike anything on Earth.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#astrophysics",
+            "#neutronstar",
+            "#cosmos"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "neutron star"
+          ]
+        },
+        "facebook": {
+          "caption": "Could you break a material ten billion times stronger than steel? Drop your thoughts below! #shorts #science #astrophysics"
+        },
+        "tiktok": {
+          "caption": "The hardest substance in the entire universe. #shorts #science #astrophysics #neutronstar #cosmos"
+        }
+      },
+      "id": "45e74c6d44e7cb4d212045aa2ac8d4d8",
+      "created_at": "2026-11-26T09:48:52.721494+00:00",
+      "updated_at": "2026-11-26T10:01:08.884561+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "ancient-subterranean-geothermal-cities",
+      "title": "The Multi-Story City Buried Beneath Solid Rock",
+      "script_hash": "370bbbf3e521486d675e535e1cadc90d2715d18a425c6cbd228503e62a29ebab",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_ancient-subterranean-geothermal-cities.mp4",
+      "review_status": "published",
+      "metadata": {
+        "duration": 48.451708,
+        "youtube": {
+          "description": "Discover the engineering marvel of subterranean carved cities that plunge deep into the Earth's crust. Search 'Horizon Archive' on YouTube for more untold discoveries.\n- Carved entirely from soft volcanic tufa stone without modern excavation machinery.\n- Reaches depths exceeding eighty-five meters below the surface across multiple subterranean levels.\n- Features massive rolling stone doors designed to seal entire residential corridors from intruders.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#geology",
+            "#ancientarchitecture",
+            "#earthscience"
+          ],
+          "tags": [
+            "space",
+            "universe",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "geology"
+          ]
+        },
+        "facebook": {
+          "caption": "An entire multi-level civilization built entirely beneath solid volcanic rock. How did ancient builders engineer this colossal subterranean maze? Drop your thoughts below! #HorizonArchive #Science #Geology"
+        },
+        "tiktok": {
+          "caption": "A hidden city carved eighty meters deep into solid rock. #HorizonArchive #AncientArchitecture #Geology #EarthScience #ScienceFacts"
+        }
+      },
+      "id": "fb71d2c0e05bf56a32f96c361ef167c3",
+      "created_at": "2026-11-26T15:31:24.105488+00:00",
+      "updated_at": "2026-11-26T15:42:11.218748+00:00",
+      "yt_status": "posted",
+      "fb_status": "failed",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-great-attractor-mystery",
+      "title": "Why Every Galaxy Is Being Pulled Here",
+      "script_hash": "9b5c38eb8f7d96342a88c25a5ced166ba0af18ab387f8214aece8f4bfd5012be",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-great-attractor-mystery.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 51.38,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Our entire galaxy is being dragged toward a hidden point in space at 1.3 million miles per hour. This gravitational anomaly defies the expansion of the universe and remains invisible behind cosmic dust. \n\n- Force equivalent to tens of thousands of Milky Ways.\n- Located 250 million light years away.\n- Hidden behind the galactic 'Zone of Avoidance'.\n\nSearch Horizon Archive for more deep space mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "astronomy",
+            "great attractor",
+            "physics",
+            "horizon archive",
+            "cosmos"
+          ]
+        },
+        "facebook": {
+          "caption": "Something is dragging our entire galaxy toward an invisible point in space. Is it a massive structure or a dark matter anomaly? What do you think lies at the center?"
+        }
+      },
+      "id": "60c2806545c0e04c95896955b72d373c",
+      "created_at": "2026-11-26T21:41:54.881799+00:00",
+      "updated_at": "2026-11-26T21:43:01.068200+00:00",
+      "yt_status": "posted",
+      "fb_status": "failed",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "mysterious-fast-radio-bursts",
+      "title": "Cosmic Blasts",
+      "script_hash": "2ee1e553890331d5b26b9e049249bb9fd66586f2a5400affd4626a6b58ba321f",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_mysterious-fast-radio-bursts_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 26.42,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Fast Radio Bursts are brief, intense pulses of energy from distant galaxies. They release as much energy as the sun does in an entire day. Key facts: \n      * FRBs are thought to originate from supernovae or neutron star mergers.\n      * The exact mechanisms behind FRBs are still unknown.\n      * Scientists use radio telescopes to detect and study FRBs. Search 'Horizon Archive' on YouTube for more mind-blowing content.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Cosmic blasts from nowhere, what's behind them? #space #mystery #science"
+        }
+      },
+      "id": "cad5e6f96e050938732303b4e4eeac60",
+      "created_at": "2026-11-27T09:32:22.221984+00:00",
+      "updated_at": "2026-11-27T09:32:48.563969+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "boomerang-nebula-absolute-zero",
+      "title": "One Degree Above Absolute Zero",
+      "script_hash": "972e56c3e2346121ecc249893de621e87ff7464399af54b79de42739bc4e5fad",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_boomerang-nebula-absolute-zero.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 51.65,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "The Boomerang Nebula is the coldest natural location in the known universe, defying standard stellar physics. \n\n- It measures just 1 Kelvin (-458\u00b0F).\n- It is colder than the background radiation of the Big Bang.\n- Gas expands here at 100 miles per second.\n\nSearch Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#physics"
+          ],
+          "tags": [
+            "boomerang nebula",
+            "absolute zero",
+            "coldest place in universe",
+            "space mysteries",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Colder than the afterglow of the Big Bang itself. How does a star create a sub-zero vacuum? Comment your theories below. #space #science #mystery"
+        }
+      },
+      "id": "ebec6fe3929c6c18fdb234519ecbdb49",
+      "created_at": "2026-11-27T16:11:48.834720+00:00",
+      "updated_at": "2026-11-27T16:13:12.193653+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "mysterious-fast-spinning-white-dwarfs",
+      "title": "White Dwarf Spin Paradox",
+      "script_hash": "ec6fe7bb01da7d6e40583639aeeed50d62f45642151a4801e9bf333cc54932e7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_mysterious-fast-spinning-white-dwarfs.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 24.34,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Fast spinning white dwarfs defy explanation. Key facts: they rotate up to 100 times faster than our sun, their spin periods can be as short as 5 minutes, and they can be found in binary systems. Search Horizon Archive for more mind-blowing mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Stars spinning at mind-boggling speeds, what's behind this phenomenon? #space #mystery #science"
+        }
+      },
+      "id": "fd9cd5e8c475aabc64e5d6ab9c7c50e0",
+      "created_at": "2026-11-27T16:32:23.671369+00:00",
+      "updated_at": "2026-11-27T16:33:14.272580+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "impossible-ancient-galaxy-anomaly",
+      "title": "The Galaxy That Existed Before Time Allowed",
+      "script_hash": "0a253542810d9a36fac276393f62b64dca981ce9454104c3547e54868fce1ee7",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_impossible-ancient-galaxy-anomaly.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_impossible-ancient-galaxy-anomaly_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 642.8269579999999,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep in the early universe, astronomers have discovered a physical impossibility: a massive, mature galaxy named ZF-UDS-7329 that existed just 800 million years after the Big Bang. According to our current models of physics, there simply wasn't enough time for gravity to pull this much matter together, yet this 'ghost galaxy' contains more stars than the Milky Way.\n\nThis discovery challenges the very foundation of the Lambda Cold Dark Matter model\u2014the blueprint we use to explain the history of the cosmos. If galaxies could form this quickly and reach 'quiescent' old age while the rest of the universe was still in its infancy, our timeline of cosmic evolution may be fundamentally flawed. We are forced to reconsider the role of dark matter and the speed of gravitational collapse in the high-energy environment of the primordial void.\n\nExplore the data from the James Webb Space Telescope that is currently dismantling decades of astronomical certainty. ZF-UDS-7329 isn't just a distant object; it is a sentinel at the edge of time, proving that the universe is far older, or far stranger, than we ever dared to imagine.\n\n0:00 - The Scale of the Paradox\n2:15 - Breaking the Laws of Cosmology\n5:30 - The Quenching Mystery\n8:45 - Rewriting the Big Bang Timeline\n11:20 - The Future of Physics",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#astronomy",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "JWST",
+            "ZF-UDS-7329",
+            "astrophysics",
+            "big bang theory",
+            "ancient galaxies",
+            "cosmology"
+          ]
+        },
+        "facebook": {
+          "caption": "Astronomers just found a galaxy that shouldn't exist. ZF-UDS-7329 is more massive than the Milky Way, yet it formed in a timeframe that defies the laws of physics. Are we wrong about the age of the universe? Share your theories below. #space #science #mystery"
+        }
+      },
+      "id": "00f51c72524b547d1db84bf7d1d4d605",
+      "created_at": "2026-11-27T21:41:37.754476+00:00",
+      "updated_at": "2026-11-27T21:44:07.774416+00:00",
+      "yt_status": "posted",
+      "fb_status": "failed",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-great-attractor-anomalous-pull",
+      "title": "What Is Pulling Our Entire Universe Toward A Void?",
+      "script_hash": "b3a6060a7175a46532aa4340c911b8bee9d68f3364905e8ace9bb68f18bb2ce1",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-great-attractor-anomalous-pull.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-great-attractor-anomalous-pull_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 1819.2375000000002,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the tapestry of the cosmos, a colossal gravitational anomaly is exerting an irresistible pull on our galaxy and thousands of others. This is the Great Attractor, a gravitational anchor that defies traditional mapping and remains shrouded behind the thick, light-blocking dust of the Milky Way\u2019s own galactic plane. As we map the peculiar velocities of the local universe, we confront a massive, invisible engine of mass that forces a re-evaluation of how large-scale structures form and evolve over eons. \n\nThis documentary explores the profound implications of our trajectory through the void. We analyze how the expansion of space itself competes against this localized gravitational collapse, creating a tug-of-war on a scale that dwarfs entire superclusters. By examining the redshift discrepancies and the flow of galaxies toward the Norma Cluster, we uncover the mechanics of a phenomenon that has baffled cosmologists since its discovery in the 1970s. \n\nOur journey takes us through the mathematics of gravitational lensing and dark matter distribution, seeking to quantify the sheer scale of the mass required to influence such a vast expanse of space. We reconcile the observed motion of the Milky Way with the theoretical models of the cosmic web, pushing the boundaries of what is known about the architecture of our local universe. \n\nJoin us as we peer beyond the veil of the Zone of Avoidance to calculate the ultimate fate of our cosmic neighborhood. 1. Discovery of peculiar velocity anomalies. 2. Mapping the Zone of Avoidance. 3. The influence of the Norma Cluster. 4. Gravitational lensing evidence. 5. Dark matter distribution analysis. 6. Large-scale cosmic flow. 7. Redshift velocity mapping. 8. The future collision trajectory of the local supercluster. Keywords: Great Attractor, Cosmology, Astrophysics, Galaxy Clusters, Dark Matter, Cosmic Flow, Space Documentary, Universe Evolution.",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#cosmology",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "Great Attractor",
+            "Cosmic Flow"
+          ]
+        },
+        "facebook": {
+          "caption": "A massive, invisible force is dragging our galaxy through space at millions of miles per hour. Scientists call it the Great Attractor. What could possibly have enough mass to pull an entire region of the universe toward it? Let\u2019s discuss below. #Cosmos #Astrophysics #DeepSpace"
+        }
+      },
+      "id": "30c1c4854b46186826d5631b77af4aef",
+      "created_at": "2026-11-28T07:52:35.093302+00:00",
+      "updated_at": "2026-11-28T07:58:25.779329+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-giant-arc-mystery",
+      "title": "What Happens If Physics Can't Explain This Arc?",
+      "script_hash": "44882e6c0f08e64b1d08360d0c1153368f5245e82a8219f8adcdd77367c479b0",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-giant-arc-mystery_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 51.65,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A structure spanning 3.3 billion light-years has been found, and it shouldn't exist according to modern cosmology. This Giant Arc challenges everything we know about how the universe formed.\n- It spans one-fifteenth of the observable sky.\n- It is located 9.2 billion light-years away.\n- It violates the Cosmological Principle.\nSearch Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#physics"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "cosmic web"
+          ]
+        },
+        "facebook": {
+          "caption": "A structure three billion light-years long shouldn't exist. Is our understanding of the universe fundamentally broken? Let us know your theory below! #space #science #mystery"
+        }
+      },
+      "id": "85c0cb7d6f63c91254174d968939e46a",
+      "created_at": "2026-11-28T09:09:57.696396+00:00",
+      "updated_at": "2026-11-28T09:10:23.359377+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-planet-wanderers",
+      "title": "Billions of Rogue Planets Roam Our Galaxy",
+      "script_hash": "d01ba7a0242de237805dc108248f9dab24a4eddbfbc5ec6c783cb72bdbf06106",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-planet-wanderers.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 54.91,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Billions of rogue worlds are drifting through the dark void without a host star. These orphan planets roam the galaxy in total darkness, hiding secrets that defy our current understanding of solar systems. Search Horizon Archive for more deep space mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Billions of planets are currently drifting through the dark void without a host star. Could one of these rogue worlds be heading toward us right now? #space #mystery #science"
+        }
+      },
+      "id": "35724e6300328c6d5d18deeb718d7e99",
+      "created_at": "2026-11-28T16:20:50.278393+00:00",
+      "updated_at": "2026-11-28T16:21:52.608223+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "universal-ocean-quasar",
+      "title": "140 Trillion Earth Oceans in One Spot",
+      "script_hash": "50122ec36665bc615aab025cb058464eeab141441b6af5dec0201b4ace0b6610",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_universal-ocean-quasar.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 46.61,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A quasar 12 billion light-years away holds the largest water supply in the known universe. This cosmic reservoir contains 140 trillion times more water than all Earth\u2019s oceans combined.\n\n- Located around quasar APM 08279+5255\n- Spans hundreds of light-years in diameter\n- Formed when the universe was only 1.6 billion years old\n\nSearch Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "quasar",
+            "black hole"
+          ]
+        },
+        "facebook": {
+          "caption": "There is a cloud in deep space containing 140 trillion times more water than Earth. Could life exist in a celestial ocean this massive? #space #science #mystery"
+        }
+      },
+      "id": "d1856cb3eb5d60e27843e5ff128b2531",
+      "created_at": "2026-11-28T18:56:18.066849+00:00",
+      "updated_at": "2026-11-28T18:57:41.662634+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "hoags-object-ring-galaxy",
+      "title": "The Impossible Circle of Ten Billion Stars",
+      "script_hash": "c31a8ec6cfe82af4afe354b1512f5dd7f3145c3159a77277f23050e4ee29aa4e",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_hoags-object-ring-galaxy_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 51.41,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Hoag's Object is a cosmic mystery that defies standard galactic evolution theories. This near-perfect circle of stars contains a secondary ring galaxy hidden directly behind it. \n\n1. The outer ring consists of young blue stars while the core is ancient. \n2. It spans 100,000 light-years, roughly the size of the Milky Way. \n3. No evidence of a galactic collision has ever been found here. \n\nSearch Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics",
+            "galaxy"
+          ]
+        },
+        "facebook": {
+          "caption": "A perfect ring of stars that shouldn't exist. How did two identical impossible galaxies align in one spot? #space #mystery #science"
+        }
+      },
+      "id": "d480dc7638dd10427aab3ae2bd356d2e",
+      "created_at": "2026-11-29T09:11:29.169430+00:00",
+      "updated_at": "2026-11-29T09:11:57.200173+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "hannys-voorwerp-space-ghost",
+      "title": "The Glowing Green Phantom Larger Than Our Galaxy",
+      "script_hash": "0343d89f2ecd3233821b4de8a351426601a465f1d3c73beb79bb4dccfda86cf4",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_hannys-voorwerp-space-ghost.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 55.34,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Discover Hanny's Voorwerp, a massive green gas cloud glowing with the light of a dead quasar. This cosmic echo proves that the past still haunts the present. Search Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#mystery"
+          ],
+          "tags": [
+            "space mystery",
+            "hannys voorwerp",
+            "astronomy documentary",
+            "black hole echo",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A glowing green phantom larger than our galaxy is drifting through the void. How can light exist without a source? Search Horizon Archive for more."
+        }
+      },
+      "id": "f9d22a45e23af8de7dd300161ca00fef",
+      "created_at": "2026-11-29T16:20:20.635089+00:00",
+      "updated_at": "2026-11-29T16:21:25.711127+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "earth-missing-billion-years",
+      "title": "Why Earth Lost a Billion Years of History",
+      "script_hash": "88a737d83335146789ce3658f9423062e258f8649d1d69fa9c42c3e4711eb2d3",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_earth-missing-billion-years.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 51.55,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A billion years of Earth's history is missing from the geological record. This global phenomenon, known as the Great Unconformity, leaves scientists questioning where the rock went. \n\n- The gap spans from 100 million to 1 billion years depending on the location.\n- It was first identified in the Grand Canyon by John Wesley Powell in 1869.\n- One theory suggests 'Snowball Earth' glaciers ground the crust into the sea.\n\nSearch Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#geology",
+            "#earth",
+            "#mystery"
+          ],
+          "tags": [
+            "geology",
+            "earth history",
+            "horizon archive",
+            "science documentary",
+            "nature"
+          ]
+        },
+        "facebook": {
+          "caption": "How can a billion years of rock just disappear? If the Earth's crust was scrubbed clean, where did the debris go? #geology #earth #mystery"
+        }
+      },
+      "id": "7d2743434c42ab1463dc1eb0a7d8c5a6",
+      "created_at": "2026-11-29T18:58:07.715657+00:00",
+      "updated_at": "2026-11-29T19:00:05.079821+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "m87-black-hole-mystery",
+      "title": "Black Hole Shadows",
+      "script_hash": "e4ddaaeca71fa57874aa90fb385a03db66544b4c24907c96512cf5e49e1275d7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_m87-black-hole-mystery_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 29.69,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The M87 black hole is a cosmic enigma. Scientists are still unraveling its secrets. Key facts: \n      * The M87 black hole has a mass of 6.5 billion solar masses.\n      * Its event horizon stretches over 12 million kilometers in diameter.\n      * The black hole's shadow is 3.8 million kilometers in diameter. Search Horizon Archive for more mind-blowing documentaries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "What's hiding in the heart of M87? Can we uncover its secrets? #space #science #mystery"
+        }
+      },
+      "id": "f55f6ef24e949ca0ad843d046b8c1435",
+      "created_at": "2026-11-30T09:48:28.972415+00:00",
+      "updated_at": "2026-11-30T09:48:56.737321+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "hercules-corona-borealis-great-wall",
+      "title": "Why This 10-Billion Light-Year Wall Exists",
+      "script_hash": "e020aa81203db805af49d7cd2c9e4602456b03229240242aa12c70311497fcdf",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_hercules-corona-borealis-great-wall.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 55.42,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "The Hercules-Corona Borealis Great Wall is the largest known structure in the observable universe, spanning 10 billion light-years. It challenges the Cosmological Principle which states the universe should be uniform at large scales. Verified by gamma-ray burst mapping. Search Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#cosmology"
+          ],
+          "tags": [
+            "space",
+            "universe scale",
+            "great wall",
+            "astronomy",
+            "horizon archive",
+            "cosmic mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "This structure is so large it shouldn't exist according to modern physics. How did the universe create a wall ten billion light-years long?"
+        }
+      },
+      "id": "d6b8a559b6f54469438fedf815bcf37a",
+      "created_at": "2026-11-30T16:40:25.127935+00:00",
+      "updated_at": "2026-11-30T16:41:43.961234+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "eridanus-cold-spot-multiverse-scar",
+      "title": "1.8 BILLION LIGHT-YEARS OF NOTHING",
+      "script_hash": "8d5e83d1287f8ab59fd72ab3a3f10991482cf589bbaec57cb348afc55586ee59",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_eridanus-cold-spot-multiverse-scar.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_eridanus-cold-spot-multiverse-scar_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 488.94,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the constellation of Eridanus lies a physical impossibility that defies the standard model of cosmology. This region, known as the CMB Cold Spot, is a massive expanse of nothingness spanning nearly two billion light-years where the temperature of the universe drops to inexplicable lows. While the rest of the cosmos follows a predictable pattern of heat distribution, this 'bruise' suggests something went wrong during the dawn of time.\n\nScientists are now exploring the terrifying possibility that this void is not just empty space, but a physical scar. Some theories suggest we are looking at the aftermath of a cosmic collision\u2014a point where our universe bumped into another bubble in the multiverse. If true, this anomaly is the first tangible evidence that our reality is just one of many, separated by a thin, vibrating membrane of higher-dimensional physics.\n\nBy examining the way light bends around this silent abyss, researchers are forced to confront the limits of human understanding. The sheer scale of the Eridanus anomaly challenges every law of physics we have written since the time of Newton. It remains the greatest unanswered question in the history of astronomy, a silent witness to the violent birth of the heavens and perhaps a window into what lies outside the edge of everything.",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#astronomy",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "multiverse theory",
+            "cosmic microwave background",
+            "eridanus supervoid"
+          ]
+        },
+        "facebook": {
+          "caption": "A hole in the universe spanning 1.8 billion light-years shouldn't exist. Is this the proof of a multiverse? What do you think lies inside the void? #space #science #mystery"
+        }
+      },
+      "id": "3d99272bd52bc90c003219a1f9c55424",
+      "created_at": "2026-11-30T19:54:35.580403+00:00",
+      "updated_at": "2026-11-30T20:03:26.984455+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "eridanus-supervoid-mystery",
+      "title": "1.8 Billion Light-Years of Pure Nothing",
+      "script_hash": "f8d9b3aba0838cbc62d2ea7e93d4e519a71a85cd682bb689b1933c94af04c1a8",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_eridanus-supervoid-mystery.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_eridanus-supervoid-mystery_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "en",
+        "duration": 556.5,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the Eridanus constellation lies a region of space that defies every known law of cosmology. Spanning nearly two billion light-years, this colossal expanse contains almost no matter, no stars, and no heat. It is a scar on the background of the universe that suggests our understanding of physics is incomplete.\n\nScientists first detected this anomaly as a cold spot on the Cosmic Microwave Background radiation, the afterglow of the Big Bang. While the universe is generally uniform, this specific patch is significantly colder and emptier than anything allowed by current mathematical models. It is not just a void; it is a physical paradox that challenges the very origin of existence.\n\nSome theorists propose this is the first evidence of a multiverse\u2014a bruise where our bubble universe bumped into another. Others suggest a massive cosmic defect from the dawn of time. Whatever the cause, the Eridanus Supervoid remains the largest and most terrifying structure ever identified in the dark reaches of the cosmos.",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#astronomy",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "eridanus supervoid",
+            "cmb cold spot"
+          ]
+        },
+        "facebook": {
+          "caption": "A hole in the universe spanning 1.8 billion light-years. No stars. No heat. Just a terrifying silence. Is this the first evidence of another universe? What do you think lies inside the Great Void? #space #mystery #astronomy"
+        }
+      },
+      "id": "5e2ba24cee5151955024f4b004a2c081",
+      "created_at": "2026-11-30T21:16:02.021691+00:00",
+      "updated_at": "2026-11-30T21:17:34.902571+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "oklo-natural-nuclear-reactor",
+      "title": "The Two-Billion-Year-Old Natural Reactor",
+      "script_hash": "011d46661187db6a26b2e7e89a2a924b8acfd07373b89231e683eb5b43139e05",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_oklo-natural-nuclear-reactor.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 56.33,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Two billion years ago, a geological fluke in Gabon created a self-sustaining nuclear fission reactor. \n\n- It operated for 100,000 years naturally.\n- It produced five tons of fission products.\n- The site remains perfectly contained without human engineering.\n\nSearch Horizon Archive on YouTube for the full investigation.",
+          "hashtags": [
+            "#shorts",
+            "#geology",
+            "#science",
+            "#mystery"
+          ],
+          "tags": [
+            "oklo reactor",
+            "natural nuclear reactor",
+            "geology mystery",
+            "prehistoric earth",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Earth built its own nuclear reactor 2 billion years ago. How did nature manage to contain toxic waste better than modern engineers? Tell us your theories below! #geology #science #earthmystery"
+        }
+      },
+      "id": "e3a26fbf0b8aee7bb6355809878a969e",
+      "created_at": "2026-12-01T10:59:46.951853+00:00",
+      "updated_at": "2026-12-01T11:03:04.979700+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-lithospheric-mystery-of-the-crustal-plate-tears",
+      "title": "A 1000-Mile Crack Ripping The Ocean Floor",
+      "script_hash": "f395b6698dad1a9a737df6e420e83a557e31ed77296b7684fbbe02407cc9c219",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-lithospheric-mystery-of-the-crustal-plate-tears.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 57.36,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Scientists have discovered a massive, unexplained tear in the heart of the Indian Ocean tectonic plate. This geological anomaly defies current models of how Earth's crust behaves. Search Horizon Archive for more deep-earth mysteries. \n- The tear spans over 1,000 kilometers in length. \n- It occurs within a single rigid plate rather than at boundaries. \n- Seismic activity in the region has spiked significantly since 2012.",
+          "hashtags": [
+            "#shorts",
+            "#geology",
+            "#earthscience",
+            "#mystery"
+          ],
+          "tags": [
+            "geology",
+            "earth science",
+            "horizon archive",
+            "tectonics",
+            "ocean floor"
+          ]
+        },
+        "facebook": {
+          "caption": "A 1,000-mile long scar is splitting the ocean floor in two. Is our understanding of plate tectonics fundamentally flawed? Tell us your theory below. #geology #earth #science"
+        }
+      },
+      "id": "db65b53b87865afa775f48127db4ac46",
+      "created_at": "2026-12-01T17:23:29.770675+00:00",
+      "updated_at": "2026-12-01T17:25:25.007436+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-great-red-spot-instability",
+      "title": "Why Is Jupiter's Giant Storm Shrinking?",
+      "script_hash": "4702b2e5f85136281d4d7cd3631e4cb4534e60c1cfa78db6597bd0f5cd2b94cc",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-great-red-spot-instability.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 53.04,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Jupiter's massive storm has raged for centuries, yet it is changing shape and size right before our eyes. Search Horizon Archive for the full breakdown of this planetary mystery. \n- The storm is wider than Earth\n- Wind speeds exceed 400 miles per hour\n- It has been observed since at least 1830",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Jupiter\u2019s massive storm is shrinking, but why? What happens when a hurricane larger than our planet finally disappears? #science #space #mystery"
+        }
+      },
+      "id": "2925dda213afc02ef7d5014f2b57f471",
+      "created_at": "2026-12-01T18:36:36.912081+00:00",
+      "updated_at": "2026-12-01T18:38:31.532568+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "methuselah-star-paradox",
+      "title": "The Star That Is Older Than The Universe",
+      "script_hash": "afb30ad404ec4c72a0baed9dfba2ecd555324d84c91ce8e5af95840c9335b745",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_methuselah-star-paradox_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 51.58,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "This ancient star appears to have formed before the universe even began. Known as HD 140283, its age creates a massive paradox for modern physics. \n\n- Located 200 light years away in the Libra constellation.\n- Its extremely low iron content suggests it is a first-generation cosmic relic.\n- Current age estimates sit at 14.46 billion years, exceeding the age of the cosmos.\n\nSearch Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "astronomy",
+            "physics",
+            "methuselah star",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "How can a star exist if it is older than the universe itself? This cosmic ghost is rewriting history. What do you think is wrong with our math? #space #mystery #science"
+        }
+      },
+      "id": "09f6ba4c7f15f1163b50ded99045c6b8",
+      "created_at": "2026-12-02T05:16:37.141630+00:00",
+      "updated_at": "2026-12-02T05:17:11.966387+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "burning-ice-planet-paradox",
+      "title": "Why This Planet Is Made Of Burning Ice",
+      "script_hash": "46a10c5084338c58db82d26312afe7b4925bc706ee59f8deb4f6261fb7701fa0",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_burning-ice-planet-paradox.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 50.52,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Gliese 436 b is a world that shouldn't exist. Experience the paradox of Ice Seven where extreme heat and gravity collide.\n\n- Surface temperatures reach 800 degrees Fahrenheit.\n- Gravitational pressure keeps water frozen into solid Ice Seven.\n- A massive hydrogen tail makes the planet look like a comet.\n\nSearch Horizon Archive on YouTube for more space mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "exoplanets",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "How can ice stay frozen at 800 degrees? This planetary paradox defies everything we know about physics. What other cosmic secrets are hidden in the deep? #space #science #mystery"
+        }
+      },
+      "id": "1d8409664381fe7b1fa6d15d0a191f72",
+      "created_at": "2026-12-02T13:16:31.038848+00:00",
+      "updated_at": "2026-12-02T13:17:38.588532+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "ohiras-structure",
+      "title": "Cosmic Labyrinth",
+      "script_hash": "2eb8b703b3f6239c471bedbd9b08b235775e2ce860d21dea513cc264682df8b2",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_ohiras-structure.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_ohiras-structure_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 358.632833,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "In the far reaches of the universe, a mysterious structure has been discovered, leaving scientists baffled. The OHIRA'S STRUCTURE is a complex network of galaxy filaments that seem to defy the laws of physics. Recent studies have revealed that this structure is not a random formation, but rather a highly organized system. Key discoveries include the presence of dark matter, the distribution of galaxy clusters, and the role of gravitational waves. The OHIRA'S STRUCTURE is a reminder of the awe-inspiring complexity of the universe. As we continue to explore and study this phenomenon, we may uncover new insights into the fundamental nature of space and time. The mystery of the OHIRA'S STRUCTURE is a testament to the wonders that still await us in the cosmos. Verified key discoveries include the detection of gamma-ray bursts, the observation of fast-moving galaxy clusters, and the measurement of cosmic microwave background radiation. SEO terms: OHIRA'S STRUCTURE, galaxy filaments, dark matter, gravitational waves, cosmology.",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#astronomy",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a structure so vast, it defies the laws of physics. What could be the origin of this mysterious phenomenon? #OHIRASSTRUCTURE #SpaceMystery #CosmicWonders"
+        }
+      },
+      "id": "780dc2a5ad49816fe7d6c965831d1cfe",
+      "created_at": "2026-12-02T19:48:19.888490+00:00",
+      "updated_at": "2026-12-02T19:52:20.689554+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "kuiper-cliff-mystery",
+      "title": "Why Does Our Solar System Just Stop?",
+      "script_hash": "da83bbabc02642fe5767b8828d91b008a9cf3878a7819335c69302e4ba55049d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_kuiper-cliff-mystery_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 56.52,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The Kuiper Cliff is a sudden drop-off in the density of objects at the edge of our solar system. \n\n- It occurs exactly 50 astronomical units from the Sun.\n- No known physical law explains why the debris field ends so abruptly.\n- This mystery suggests a massive undiscovered object may be clearing the area.\n\nSearch Horizon Archive for more cosmic secrets.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "solar system",
+            "kuiper belt",
+            "astrophysics",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Our solar system has a literal edge that defies physics. Why does everything just vanish at the Kuiper Cliff? #space #science #mystery"
+        }
+      },
+      "id": "3eaa9cdabfa6bbb77b87c998adac28b0",
+      "created_at": "2026-12-03T05:19:34.098507+00:00",
+      "updated_at": "2026-12-03T05:20:06.580494+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "dipole-repeller-void",
+      "title": "The Force Pushing Our Galaxy Into The Void",
+      "script_hash": "366d66d51b1fb037b4ce4775e6fb7a7d0b2101c99eddcc0c9e13f5c870476dd3",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_dipole-repeller-void.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 51.46,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "Our galaxy is being shoved across the universe by an invisible titan. Scientists discovered a massive void that repels matter with incredible force. \n\n- The Dipole Repeller pushes the Milky Way at 630km/s. \n- It is located in a region of space nearly devoid of matter. \n- This discovery explains our motion relative to the Cosmic Microwave Background. \n\nSearch Horizon Archive on YouTube.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "We aren't just being pulled; we are being pushed by a massive cosmic void. What is the Dipole Repeller? #space #mystery #science"
+        }
+      },
+      "id": "1abe8de64c92fecd7f7e1fd0af6cb226",
+      "created_at": "2026-12-03T13:31:17.899085+00:00",
+      "updated_at": "2026-12-03T13:32:22.223574+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-dark-flow-mystery",
+      "title": "Why Our Universe Is Leaking Into The Void",
+      "script_hash": "c1955ef6edd0ac2e39327b3cc71f6d4eebc44fb1694c46800ae7e9c19482d23e",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-dark-flow-mystery.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 56.18,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Entire galaxy clusters are moving at two million miles per hour toward a single point. This mysterious 'Dark Flow' suggests something massive exists outside our observable horizon. Search Horizon Archive on YouTube for more space mysteries.\n\n- Galaxy clusters are drifting toward the Centaurus and Hydra constellations.\n- The phenomenon spans at least 2.5 billion light-years of space.\n- Current laws of physics cannot explain this uniform cosmic motion.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#mystery"
+          ],
+          "tags": [
+            "dark flow",
+            "space documentary",
+            "horizon archive",
+            "multiverse",
+            "cosmology"
+          ]
+        },
+        "facebook": {
+          "caption": "Entire galaxy clusters are being sucked toward a point outside our reality. Is something pulling us? What do you think is hiding beyond the edge of space?"
+        }
+      },
+      "id": "11743775007d159ed258c7c15e99064d",
+      "created_at": "2026-12-03T19:15:03.026412+00:00",
+      "updated_at": "2026-12-03T19:17:03.826307+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "fermi-bubbles-mystery",
+      "title": "The 50,000 Light-Year Bubbles Above Our Heads",
+      "script_hash": "dc49480b3fd35d7100eeeae83f5a85995baf9cdad7790ee37522645e45fbff1b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_fermi-bubbles-mystery_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 51.34,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Two gargantuan structures made of gamma rays are towering over the Milky Way. These Fermi Bubbles span 50,000 light-years and hint at a violent past for our home galaxy. Search Horizon Archive for more deep space mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#space",
+            "#astronomy",
+            "#mystery"
+          ],
+          "tags": [
+            "fermi bubbles",
+            "milky way mystery",
+            "gamma rays",
+            "space documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Our galaxy is exhaling invisible balloons of energy 50,000 light-years tall. Could our central black hole be waking up? Tell us your theories!"
+        }
+      },
+      "id": "36d4df9f66f919d4a6131185fbe6dcb4",
+      "created_at": "2026-12-04T04:27:33.408034+00:00",
+      "updated_at": "2026-12-04T04:28:16.603831+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "himiko-cloud-mystery",
+      "title": "A 55,000 Light-Year Blob Defying Physics",
+      "script_hash": "c93e5f695207c12ba671ed7e82b8e14c3e242069dd740c9caf05235b748cb7b6",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_himiko-cloud-mystery.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 49.85,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "The Himiko Cloud is a massive, glowing mystery from the early universe that defies standard physics. Spanning 55,000 light-years, it was born just after the Big Bang. \n\n- It spans 55,000 light-years across.\n- Shines with the light of 40 billion suns.\n- Existed only 800 million years after time began.\n\nSearch Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "himiko cloud",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A 55,000 light-year blob shouldn't exist at the dawn of time. Could this rewrite our history of the universe? #space #science #mystery"
+        }
+      },
+      "id": "a0ab25768975656faea852be9dd5bb4d",
+      "created_at": "2026-12-04T12:14:42.397078+00:00",
+      "updated_at": "2026-12-04T12:15:50.792978+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-great-annihilator-antimatter-mystery",
+      "title": "3,000 Light Years of Antimatter: The Great Annihilator",
+      "script_hash": "376a6b76e017279c7f2d41d52fb7a235989a6feede7aa5507be44613860454ce",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-great-annihilator-antimatter-mystery.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-great-annihilator-antimatter-mystery_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 1938.4674999999997,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the crowded heart of our galaxy lies a source of radiation so intense and so specific that it defies standard stellar evolution models. Known as 1E1740.7-2942, or 'The Great Annihilator,' this object is a microquasar that serves as a massive factory for positrons\u2014the antimatter counterparts to electrons. This documentary explores the discovery of the 511 keV gamma-ray line, a signature of matter and antimatter meeting their mutual destruction in a cosmic forge.\n\nScientists have long struggled to explain how a single point source can populate a 3,000 light-year-wide cloud of antimatter. Through high-energy astrophysics and relativistic modeling, we examine the mechanics of its accretion disk and the terrifying power of its plasma jets. These jets accelerate particles to near-light speeds, creating a localized environment where the laws of high-energy physics are pushed to their absolute limits, mimicking the conditions of the early universe.\n\nWe analyze data from the SIGMA and INTEGRAL telescopes to map the 'annihilation radiation' that bathes the galactic center. The Great Annihilator represents a crucial bridge in our understanding of black hole dynamics, showing that even 'stellar-mass' objects can influence the chemical and particle makeup of an entire galactic sector. This deep dive questions whether such objects are rare anomalies or the primary engines behind the galactic antimatter mystery.\n\nAs we peer into the violet glow of this cosmic furnace, we confront the possibility that our galaxy is far more volatile than once believed. The Great Annihilator is not just a remnant of a dead star, but a persistent gateway where matter is converted back into pure energy, leaving behind a trail of gamma rays that can be seen across the void. This is the story of the most efficient destruction engine in the Milky Way.\n\n8 Key Discoveries:\n- The detection of the 511 keV gamma-ray spectral line signature.\n- How the Great Annihilator produces massive quantities of positrons.\n- The scale of the antimatter cloud spanning 3,000 light-years.\n- Comparison between microquasars and supermassive black holes.\n- The role of relativistic jets in transporting antimatter.\n- Why 1E1740.7-2942 is considered the most potent gamma-ray source in the galaxy.\n- The interaction between the microquasar and molecular clouds.\n- The theoretical implications for the Baryon Asymmetry problem.\n\nSEO Keywords: Great Annihilator, 1E1740.7-2942, antimatter, microquasar, gamma rays, astrophysics, black hole jets, positron annihilation, Milky Way center, space documentary",
+          "hashtags": [
+            "#documentary",
+            "#space",
+            "#science",
+            "#cosmology",
+            "#horizonarchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep in our galaxy's core, an 'Antimatter Engine' is spewing a cloud of exotic particles 3,000 light-years wide. How can a single object produce enough antimatter to light up the gamma-ray sky? Join us for an exhaustive deep-dive into The Great Annihilator. #space #astronomy #mystery"
+        }
+      },
+      "id": "39a5312c8956f039d6a3a7a603a7cc68",
+      "created_at": "2026-12-04T21:40:34.876818+00:00",
+      "updated_at": "2026-12-04T22:29:56.060661+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "iapetus-equatorial-ridge-mystery",
+      "title": "The Moon With a Twenty-Kilometer Seam",
+      "script_hash": "0115653390f8a13559886d078b59bd66f3fb185965affabb1a68e9de163e93ab",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_iapetus-equatorial-ridge-mystery_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 51.6,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A massive mountain range 20 kilometers high perfectly circles the equator of Saturn's moon Iapetus. This geometric anomaly defies standard planetary formation theories. Search Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#astronomy",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "Iapetus",
+            "Saturn moons",
+            "space mysteries",
+            "astronomy",
+            "geology",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A 20-kilometer high wall circles this moon like a giant weld. Is it a collapsed ring or a geological anomaly? Let us know your theory below! #space #science #mystery"
+        }
+      },
+      "id": "8cf9a862b3f5198c6a3e09dc27b293c5",
+      "created_at": "2026-12-05T04:11:54.948467+00:00",
+      "updated_at": "2026-12-05T04:12:26.748188+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "red-rectangle-nebula-geometry",
+      "title": "The Impossible Square in Space",
+      "script_hash": "c192f97ceb766318df6b857b885860e2e52124d0e56acffb416a91598c53c3f8",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_red-rectangle-nebula-geometry.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "west",
+        "duration": 51.65,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt"
+        ],
+        "youtube": {
+          "description": "The Red Rectangle Nebula defies the laws of cosmic fluid dynamics with its sharp 90-degree angles. Located 2,300 light-years away, this biconal structure remains one of the most symmetrical objects in the known universe.\n\n- It contains complex hydrocarbons essential for life.\n- The shape is formed by a binary star system.\n- Its rungs are spaced with mathematical precision.\n\nSearch Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#astronomy"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "nebula",
+            "astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "A perfect geometric square should not exist in the chaos of space. How did gravity create this? #space #mystery #science"
+        }
+      },
+      "id": "b203a4d83535585a83eb739312a885a4",
+      "created_at": "2026-12-05T12:02:08.285829+00:00",
+      "updated_at": "2026-12-05T12:04:10.422182+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-giant-grb-ring",
+      "title": "The Ring That Breaks Physics",
+      "script_hash": "e577914d1aa7c4df4a96f0517780d10e7cdc60fd6a76108916a41094fb259765",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-giant-grb-ring.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 42.86,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A ring of nine gamma ray bursts spans five billion light-years, breaking the rules of cosmology. This structure is so large it shouldn't exist in our current model of the universe.\n- Spans 5.6 billion light-years across.\n- Violates the Cosmological Principle.\n- Occupies 6% of the observable sky.\nSearch Horizon Archive for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics",
+            "cosmology"
+          ]
+        },
+        "facebook": {
+          "caption": "This 5-billion-light-year ring shouldn't exist. Does this prove our understanding of space is fundamentally broken? #space #mystery #science"
+        }
+      },
+      "id": "eb86830ccddf399a358ca747ca566bae",
+      "created_at": "2026-12-05T17:55:55.851608+00:00",
+      "updated_at": "2026-12-05T17:58:12.297544+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
+    }
+  ],
+  "activity_logs": [],
+  "locks": {
+    "video_generation": {
+      "is_locked": false,
+      "locked_at": 1796492934.2643702,
+      "locked_by": "shorts_pipeline"
+    }
+  }
+}

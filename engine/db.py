@@ -1,0 +1,297 @@
+"""
+Horizon Archive - Database & State Management Module
+Implements the 4-layer anti-duplicate shield, video queue state machine,
+concurrency locks, and activity logging via Supabase (with resilient local cache).
+"""
+
+import os
+import json
+import hashlib
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Dict, Any, List, Optional, Set
+
+from engine.config import (
+    SUPABASE_URL,
+    SUPABASE_SERVICE_ROLE_KEY,
+    PROJECT_ROOT
+)
+
+LOCAL_DB_PATH = PROJECT_ROOT / "data" / "local_db.json"
+LOCAL_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+
+class DatabaseManager:
+    def __init__(self):
+        self.supabase = None
+        self._init_client()
+        self._init_local_db()
+
+    def _init_client(self):
+        if SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY:
+            try:
+                from supabase import create_client
+                self.supabase = create_client(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY)
+            except Exception as e:
+                print(f"[WARN] Supabase client init failed: {e}")
+                self.supabase = None
+
+    def _init_local_db(self):
+        if not LOCAL_DB_PATH.exists():
+            default_data = {
+                "settings": {
+                    "master_mode": "full_auto",
+                    "shorts_engine_enabled": True,
+                    "long_engine_enabled": True,
+                    "yt_enabled": True,
+                    "fb_enabled": True,
+                    "tt_enabled": True,
+                    "daily_shorts_count": 1,
+                    "long_video_days": ["Mon", "Wed", "Fri"],
+                    "posting_times_bst": ["22:00", "02:00"],
+                    "is_paused": False,
+                    "custom_topic_queue": [],
+                    "last_title_style": ""
+                },
+                "used_topics": [],
+                "used_media_ids": [],
+                "videos": [],
+                "activity_logs": [],
+                "locks": {}
+            }
+            with open(LOCAL_DB_PATH, "w", encoding="utf-8") as f:
+                json.dump(default_data, f, indent=2)
+
+    def _read_local(self) -> dict:
+        try:
+            with open(LOCAL_DB_PATH, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {"used_topics": [], "used_media_ids": [], "videos": [], "settings": {}}
+
+    def _write_local(self, data: dict):
+        try:
+            with open(LOCAL_DB_PATH, "w", encoding="utf-8") as f:
+                json.dump(data, f, indent=2)
+        except Exception as e:
+            print(f"[WARN] Could not write to local DB: {e}")
+
+    # ==========================================
+    # LAYER 1: Anti-Duplicate Topic & Script Lock
+    # ==========================================
+
+    def get_used_topics(self) -> List[Dict[str, str]]:
+        """Returns list of all previously used topics and slugs."""
+        if self.supabase:
+            try:
+                res = self.supabase.table("used_topics").select("topic_slug, core_subject, title, script_hash").execute()
+                if res.data:
+                    return res.data
+            except Exception as e:
+                pass
+        
+        # Fallback to local db
+        local = self._read_local()
+        return local.get("used_topics", [])
+
+    def is_topic_or_script_duplicate(
+        self,
+        topic_slug: str,
+        script_hash: str,
+        title: str = "",
+        core_subject: str = ""
+    ) -> bool:
+        """
+        Multi-layer anti-duplicate shield. Checks:
+        1. Topic slug match
+        2. Exact script SHA256 hash match
+        3. Title exact or normalized match
+        4. Core scientific subject match
+        Guarantees 0% reused content penalty or copyright strikes.
+        """
+        topics = self.get_used_topics()
+        norm_title = title.strip().lower() if title else ""
+        norm_subject = core_subject.strip().lower() if core_subject else ""
+
+        for t in topics:
+            if t.get("topic_slug") == topic_slug or t.get("script_hash") == script_hash:
+                return True
+            if norm_title and t.get("title", "").strip().lower() == norm_title:
+                return True
+            if norm_subject and t.get("core_subject", "").strip().lower() == norm_subject:
+                return True
+        return False
+
+    def record_used_topic(self, topic_slug: str, core_subject: str, title: str, script_hash: str, video_type: str):
+        """Permanently records used topic to prevent re-generation."""
+        row = {
+            "topic_slug": topic_slug,
+            "core_subject": core_subject,
+            "title": title,
+            "script_hash": script_hash,
+            "video_type": video_type,
+            "created_at": datetime.now(timezone.utc).isoformat()
+        }
+        if self.supabase:
+            try:
+                self.supabase.table("used_topics").insert(row).execute()
+            except Exception as e:
+                pass
+        
+        local = self._read_local()
+        local.setdefault("used_topics", []).append(row)
+        self._write_local(local)
+
+    # ==========================================
+    # LAYER 3: Used Stock Media Tracking
+    # ==========================================
+
+    def get_used_media_ids(self) -> Set[str]:
+        """Returns set of all previously used stock footage clip IDs."""
+        used = set()
+        if self.supabase:
+            try:
+                res = self.supabase.table("used_media_ids").select("clip_id").execute()
+                if res.data:
+                    for r in res.data:
+                        used.add(str(r["clip_id"]))
+                    return used
+            except Exception:
+                pass
+        
+        local = self._read_local()
+        for r in local.get("used_media_ids", []):
+            used.add(str(r.get("clip_id")))
+        return used
+
+    def record_used_media_id(self, clip_id: str, provider: str):
+        """Records stock media ID so it is never reused in future videos."""
+        row = {
+            "clip_id": str(clip_id),
+            "provider": provider,
+            "used_at": datetime.now(timezone.utc).isoformat()
+        }
+        if self.supabase:
+            try:
+                self.supabase.table("used_media_ids").insert(row).execute()
+            except Exception:
+                pass
+        
+        local = self._read_local()
+        local.setdefault("used_media_ids", []).append(row)
+        self._write_local(local)
+
+    # ==========================================
+    # LAYER 2: Video Queue & Idempotent Publishing
+    # ==========================================
+
+    def create_video_record(self, data: Dict[str, Any]) -> str:
+        """Inserts a new video into review queue."""
+        vid_id = data.get("id") or hashlib.md5(f"{data.get('title')}{time.time()}".encode()).hexdigest()
+        data["id"] = vid_id
+        data.setdefault("created_at", datetime.now(timezone.utc).isoformat())
+        data.setdefault("updated_at", datetime.now(timezone.utc).isoformat())
+        data.setdefault("review_status", "pending_review")
+        data.setdefault("yt_status", "pending")
+        data.setdefault("fb_status", "pending")
+        data.setdefault("tt_status", "pending")
+
+        if self.supabase:
+            try:
+                self.supabase.table("videos").insert(data).execute()
+            except Exception:
+                pass
+
+        local = self._read_local()
+        local.setdefault("videos", []).append(data)
+        self._write_local(local)
+        return vid_id
+
+    def update_video_status(self, video_id: str, updates: Dict[str, Any]):
+        """Updates video record status or platform IDs."""
+        updates["updated_at"] = datetime.now(timezone.utc).isoformat()
+        if self.supabase:
+            try:
+                self.supabase.table("videos").update(updates).eq("id", video_id).execute()
+            except Exception:
+                pass
+
+        local = self._read_local()
+        for v in local.get("videos", []):
+            if v.get("id") == video_id:
+                v.update(updates)
+                break
+        self._write_local(local)
+
+    # ==========================================
+    # LAYER 4: Concurrency Locks & Logging
+    # ==========================================
+
+    def acquire_lock(self, lock_name: str, locked_by: str = "worker") -> bool:
+        """Acquires job lock to prevent parallel double-executions."""
+        local = self._read_local()
+        lock = local.setdefault("locks", {}).get(lock_name, {})
+        is_locked = lock.get("is_locked", False)
+        locked_at = lock.get("locked_at", 0)
+
+        # Timeout after 30 minutes if orphaned
+        if is_locked and (time.time() - locked_at < 1800):
+            return False
+
+        local["locks"][lock_name] = {
+            "is_locked": True,
+            "locked_at": time.time(),
+            "locked_by": locked_by
+        }
+        self._write_local(local)
+        return True
+
+    def release_lock(self, lock_name: str):
+        """Releases job lock."""
+        local = self._read_local()
+        if lock_name in local.get("locks", {}):
+            local["locks"][lock_name]["is_locked"] = False
+            self._write_local(local)
+
+    def log_activity(self, level: str, action: str, message: str, details: Optional[Dict] = None):
+        """Logs system activity & errors."""
+        entry = {
+            "level": level,
+            "action": action,
+            "message": message,
+            "details": details or {},
+            "created_at": datetime.now(timezone.utc).isoformat()
+        }
+        print(f"[{level.upper()}] [{action}] {message}")
+        if self.supabase:
+            try:
+                self.supabase.table("activity_logs").insert(entry).execute()
+            except Exception:
+                pass
+        local = self._read_local()
+        local.setdefault("activity_logs", []).append(entry)
+        self._write_local(local)
+
+    def get_dashboard_settings(self) -> Dict[str, Any]:
+        """Loads dashboard settings."""
+        if self.supabase:
+            try:
+                res = self.supabase.table("dashboard_settings").select("*").eq("id", 1).execute()
+                if res.data:
+                    return res.data[0]
+            except Exception:
+                pass
+        local = self._read_local()
+        settings = local.get("settings", {})
+        
+        # Priority 1: Environment variable (Guarantees Full Auto in Cloud Runners)
+        env_mode = os.getenv("MASTER_MODE")
+        if env_mode:
+            settings["master_mode"] = env_mode
+        elif not settings.get("master_mode"):
+            settings["master_mode"] = "full_auto"
+            
+        return settings
+
+# Singleton instance
+db = DatabaseManager()

@@ -365,6 +365,14 @@
       "script_hash": "e577914d1aa7c4df4a96f0517780d10e7cdc60fd6a76108916a41094fb259765",
       "video_type": "short",
       "created_at": "2026-12-05T17:55:55.842158+00:00"
+    },
+    {
+      "topic_slug": "teide-shadow-pyramid",
+      "core_subject": "Mount Teide Shadow Phenomenon",
+      "title": "The Perfect Pyramid Shadow Appearing at Sunset",
+      "script_hash": "03a059dd183446c545f874a52f97e6b429d67e07614a4b3a760ad3d0ccf4962e",
+      "video_type": "short",
+      "created_at": "2026-12-06T04:07:26.628975+00:00"
     }
   ],
   "used_media_ids": [
@@ -4220,13 +4228,54 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "teide-shadow-pyramid",
+      "title": "The Perfect Pyramid Shadow Appearing at Sunset",
+      "script_hash": "03a059dd183446c545f874a52f97e6b429d67e07614a4b3a760ad3d0ccf4962e",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_teide-shadow-pyramid_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 34.97,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Witness the impossible geometry of a mountain casting a perfect triangular shadow. Search Horizon Archive for more deep science mysteries. \n- The shadow forms a near-perfect equilateral triangle.\n- It occurs daily at sunset on Mount Teide.\n- Atmospheric conditions create a unique projection illusion.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#geology",
+            "#mystery"
+          ],
+          "tags": [
+            "space",
+            "science documentary",
+            "horizon archive",
+            "astronomy",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A mountain casts a perfect triangular shadow that defies local logic. What causes this geometric anomaly? #science #geology #mystery"
+        }
+      },
+      "id": "40c68100a04ab8d69e80dcd143f20aff",
+      "created_at": "2026-12-06T04:07:26.677715+00:00",
+      "updated_at": "2026-12-06T04:07:54.486580+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
   "locks": {
     "video_generation": {
       "is_locked": false,
-      "locked_at": 1796492934.2643702,
+      "locked_at": 1796529552.6972315,
       "locked_by": "shorts_pipeline"
     }
   }

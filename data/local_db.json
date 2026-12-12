@@ -373,6 +373,14 @@
       "script_hash": "03a059dd183446c545f874a52f97e6b429d67e07614a4b3a760ad3d0ccf4962e",
       "video_type": "short",
       "created_at": "2026-12-06T04:07:26.628975+00:00"
+    },
+    {
+      "topic_slug": "huge-lqg-cosmic-anomaly",
+      "core_subject": "Huge Large Quasar Group (Huge-LQG)",
+      "title": "The 4-Billion Light-Year Structure",
+      "script_hash": "235ef8499505a4542a5274471cb5fa9c22a4668c961ac86c9aebdcfc91494b88",
+      "video_type": "short",
+      "created_at": "2026-12-12T18:03:45.847644+00:00"
     }
   ],
   "used_media_ids": [
@@ -4269,13 +4277,60 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "huge-lqg-cosmic-anomaly",
+      "title": "The 4-Billion Light-Year Structure",
+      "script_hash": "235ef8499505a4542a5274471cb5fa9c22a4668c961ac86c9aebdcfc91494b88",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_huge-lqg-cosmic-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "duration": 35.4,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The Huge Large Quasar Group is a cosmic structure so massive it violates the Cosmological Principle. Spanning 4 billion light-years, it challenges our basic understanding of how the universe evolved.\n\n- It contains 73 individual quasars.\n- It is 1,600 times larger than the Milky Way.\n- Its existence suggests the universe is not as smooth as predicted.\n\nSearch Horizon Archive on YouTube for more.",
+          "hashtags": [
+            "#shorts",
+            "#science",
+            "#space",
+            "#cosmology"
+          ],
+          "tags": [
+            "space",
+            "astronomy",
+            "black holes",
+            "quasars",
+            "horizon archive",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "This structure is 4 billion light-years across and shouldn't exist according to physics. Is our map of the universe fundamentally broken? #space #mystery #science"
+        }
+      },
+      "id": "61b6d6fe6762aae4099a091b3c835d43",
+      "created_at": "2026-12-12T18:03:45.860688+00:00",
+      "updated_at": "2026-12-12T18:05:25.200178+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
   "locks": {
     "video_generation": {
       "is_locked": false,
-      "locked_at": 1796529552.6972315,
+      "locked_at": 1797098248.766896,
       "locked_by": "shorts_pipeline"
     }
   }

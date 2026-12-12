@@ -159,6 +159,41 @@ def _format_telegram_report(
     )
 
 
+def _cleanup_workspace_artifacts():
+    """Removes all generated video, audio, image, and subtitle files after publishing completes."""
+    removed = 0
+    for folder in (TEMP_DIR, OUTPUT_DIR):
+        if not folder.exists():
+            continue
+        for item in folder.iterdir():
+            try:
+                if item.is_file() or item.is_symlink():
+                    item.unlink(missing_ok=True)
+                    removed += 1
+            except Exception:
+                pass
+    if removed:
+        print(f"[✓] Post-upload cleanup removed {removed} temporary & rendered media files.")
+
+
+def _generate_unique_script(generator_fn, custom_topic: Optional[str], attempts: int = 2) -> Dict[str, Any]:
+    """Generates script and re-rolls if it collides with db.is_topic_or_script_duplicate."""
+    data = generator_fn(custom_topic)
+    if custom_topic:
+        return data
+    for _ in range(attempts):
+        if not db.is_topic_or_script_duplicate(
+            data.get("topic_slug", ""),
+            data.get("script_hash", ""),
+            data.get("title", ""),
+            data.get("core_subject", ""),
+        ):
+            return data
+        print(f"[WARN] Duplicate topic '{data.get('topic_slug')}' detected — regenerating fresh topic...")
+        data = generator_fn(None)
+    return data
+
+
 class VideoPipeline:
     def __init__(self):
         pass
@@ -182,7 +217,7 @@ class VideoPipeline:
             print(f"[*] Target Languages ({region.upper()}): {', '.join(l.upper() for l in active_langs)}")
 
             print("[1/6] Generating viral Halal Shorts script...")
-            script_data = script_gen.generate_shorts_script(custom_topic)
+            script_data = _generate_unique_script(script_gen.generate_shorts_script, custom_topic)
             title = script_data.get("title", "Horizon Mystery")
             topic_slug = script_data.get("topic_slug", f"horizon-{int(time.time())}")
             core_subject = script_data.get("core_subject", "Science Mystery")
@@ -344,6 +379,7 @@ class VideoPipeline:
             raise e
         finally:
             db.release_lock("video_generation")
+            _cleanup_workspace_artifacts()
 
     def run_long_video_pipeline(
         self,
@@ -366,7 +402,8 @@ class VideoPipeline:
             print(f"[*] Target Languages ({region.upper()}): {', '.join(l.upper() for l in active_langs)}")
 
             print(f"[1/7] Generating {doc_label} script...")
-            script_data = script_gen.generate_deep_dive_script(custom_topic) if is_deep_dive else script_gen.generate_long_script(custom_topic)
+            gen_fn = script_gen.generate_deep_dive_script if is_deep_dive else script_gen.generate_long_script
+            script_data = _generate_unique_script(gen_fn, custom_topic)
             title = script_data["title"]
             thumb_title = script_data.get("thumbnail_title", title[:24])
             thumb_flux_p = script_data.get("thumbnail_flux_prompt", "cosmic horizon light against deep void")
@@ -545,6 +582,7 @@ class VideoPipeline:
             raise e
         finally:
             db.release_lock("video_generation")
+            _cleanup_workspace_artifacts()
 
     def run_medium_video_pipeline(
         self,

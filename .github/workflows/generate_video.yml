@@ -3,6 +3,10 @@ name: Horizon Archive - Autonomous Video Factory
 permissions:
   contents: write
 
+concurrency:
+  group: horizon-video-factory
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
     inputs:

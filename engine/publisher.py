@@ -217,33 +217,34 @@ class SocialPublisher:
             if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 720:
                 scheduled_ts = int(schedule_time_utc.timestamp())
 
-            # Localized viral hashtags for Facebook recommendation algorithm routing
+            # Keep Gemini's unique topic hashtags intact; only add 2 concise native shelf tags if caption lacks them
             fb_viral_tags = {
-                "en": "#reels #reelsfb #science #space #universe #astronomy #documentary #viralreels",
-                "es": "#reels #reelsfb #ciencia #espacio #universo #astronomia #curiosidades #documental",
-                "de": "#reels #reelsfb #wissenschaft #weltraum #universum #astronomie #wissen #doku",
-                "fr": "#reels #reelsfb #science #espace #univers #astronomie #faits #documentaire",
-                "pt": "#reels #reelsfb #ciencia #espaco #universo #astronomia #curiosidades #fatos",
-                "ja": "#reels #reelsfb #宇宙 #科学 #天文学 #神秘 #雑学",
-                "ko": "#reels #reelsfb #우주 #과학 #천문학 #미스터리 #상식",
+                "en": "#reels #space",
+                "es": "#reels #espacio",
+                "de": "#reels #weltraum",
+                "fr": "#reels #espace",
+                "pt": "#reels #espaco",
+                "ja": "#宇宙 #科学",
+                "ko": "#우주 #과학",
             }
             fb_long_tags = {
-                "en": "#documentary #science #space #universe #astronomy #deepspace",
-                "es": "#documental #ciencia #espacio #universo #astronomia",
-                "de": "#dokumentation #wissenschaft #weltraum #universum #astronomie",
-                "fr": "#documentaire #science #espace #univers #astronomie",
-                "pt": "#documentario #ciencia #espaco #universo #astronomia",
-                "ja": "#ドキュメンタリー #宇宙 #科学 #天文学",
-                "ko": "#다큐멘터리 #우주 #과학 #천문학",
+                "en": "#documentary #science",
+                "es": "#documental #ciencia",
+                "de": "#dokumentation #wissenschaft",
+                "fr": "#documentaire #science",
+                "pt": "#documentario #ciencia",
+                "ja": "#ドキュメンタリー #宇宙",
+                "ko": "#다큐멘터리 #우주",
             }
 
             clean_desc = (description or "").strip()
+            existing_tag_count = clean_desc.count("#")
             if is_shorts:
-                if "#reels" not in clean_desc.lower():
+                if existing_tag_count < 3 and "#reels" not in clean_desc.lower():
                     tags = fb_viral_tags.get(lang.lower(), fb_viral_tags["en"])
                     clean_desc = f"{clean_desc}\n\n{tags}".strip()
             else:
-                if "#doc" not in clean_desc.lower() and "#science" not in clean_desc.lower():
+                if existing_tag_count < 3 and "#doc" not in clean_desc.lower() and "#science" not in clean_desc.lower():
                     tags = fb_long_tags.get(lang.lower(), fb_long_tags["en"])
                     clean_desc = f"{clean_desc}\n\n{tags}".strip()
 

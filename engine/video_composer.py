@@ -71,8 +71,11 @@ class VideoComposer:
 
         if media_type == "image":
             # Pre-scale image large enough for silky smooth zoompan without edge artifacts
-            motion = scene_idx % 4
-            if motion == 0:
+            # Scene 1 gets a punchier kinetic zoom-in hook to lock viewers in the first 3 seconds!
+            motion = 0 if scene_idx == 1 else (scene_idx % 4)
+            if scene_idx == 1:
+                zp = f"zoompan=z='min(zoom+0.0024,1.24)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
+            elif motion == 0:
                 # Slow Zoom In
                 zp = f"zoompan=z='min(zoom+0.0012,1.20)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
             elif motion == 1:

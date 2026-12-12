@@ -97,6 +97,13 @@ class MediaFetcher:
                 if res:
                     return res
 
+        # 2.5. For Long/Deep-Dive docs, blend genuine real-camera Pixabay HD photos every 3rd scene
+        # (conserves 33% of Cloudflare neurons AND delivers authentic documentary photography with 0% audio risk)
+        if not is_shorts and scene_idx % 3 == 0 and self.pixabay_key:
+            photo_res = self._search_pixabay_photo(clean_keywords, used_ids, scene_idx, is_shorts=False)
+            if photo_res:
+                return photo_res
+
         # 3. Primary AI: Cloudflare Workers AI (Flux-1-schnell, brand/watermark purged)
         if not self._flux_exhausted:
             print(f"  [+] Scene {scene_idx}: Synthesizing Cloudflare Flux AI visual...")
@@ -261,8 +268,9 @@ class MediaFetcher:
 
         clean_p = sanitize_flux_prompt(prompt)
         locked_prompt = (
-            f"full-bleed 8k anamorphic film cinematography, ultra detailed real camera photography, "
-            f"dramatic volumetric lighting, rich color contrast, edge-to-edge frame, "
+            f"authentic raw 35mm documentary photograph, real NASA observatory and scientific field camera aesthetic, "
+            f"natural atmospheric lighting, true optical depth of field, subtle real film grain, photorealistic textures, "
+            f"edge-to-edge frame, zero CGI, zero 3D render, zero illustration, zero cartoon, "
             f"zero logos, zero borders, zero text, no humans, no faces, no animals: {clean_p}"
         )
         url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"

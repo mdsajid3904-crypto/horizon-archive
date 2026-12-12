@@ -8,6 +8,7 @@ Generates ultra-clickable 16:9 thumbnails for Long Documentaries:
 import os
 import json
 import base64
+import shutil
 import urllib.request
 from typing import List
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
@@ -21,6 +22,7 @@ from engine.config import (
     resolve_font_for_language,
     sanitize_flux_prompt,
 )
+from engine.media_fetcher import media_fetcher
 
 
 def _split_headline_lines(title_text: str, lang: str) -> List[str]:
@@ -163,34 +165,52 @@ class ThumbnailGenerator:
         return out_path
 
     def _generate_background(self, prompt: str, target_path: str):
-        if not (self.cf_account and self.cf_token):
-            self._procedural_background(target_path)
-            return
+        clean_p = sanitize_flux_prompt(prompt).replace("abyss", "deep ocean cavern").strip()
 
-        try:
-            clean_p = sanitize_flux_prompt(prompt).replace("abyss", "deep ocean cavern").strip()
-            locked_prompt = (
-                f"high-budget dramatic science documentary cover art, extreme cosmic scale contrast, "
-                f"glowing golden volcanic energy against dark deep cobalt shadow, open dark empty sky at top, "
-                f"anamorphic 8k lens flare, ultra detailed, full bleed borderless frame, "
-                f"strictly zero logos, zero watermarks, zero typography, no letters, no humans: {clean_p}"
-            )
-            url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-            body = json.dumps({"prompt": locked_prompt, "steps": 8}).encode("utf-8")
-            req = urllib.request.Request(url, data=body, headers={
-                "Authorization": f"Bearer {self.cf_token}",
-                "Content-Type": "application/json"
-            })
-            with urllib.request.urlopen(req, timeout=35) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                if "result" in data and "image" in data["result"]:
-                    img_bytes = base64.b64decode(data["result"]["image"])
-                    with open(target_path, "wb") as f:
-                        f.write(img_bytes)
-                    print("[✓] Flux 8-step 8K Thumbnail background generated cleanly!")
+        if self.cf_account and self.cf_token and not media_fetcher._flux_exhausted:
+            try:
+                locked_prompt = (
+                    f"authentic high-budget real documentary camera photograph, NASA observatory and field lens realism, "
+                    f"extreme scale contrast, dramatic volumetric light against dark deep cobalt shadow sky at top, "
+                    f"natural optical film texture, ultra crisp 8k photo, full bleed borderless frame, "
+                    f"zero CGI, zero 3D render, zero cartoon, zero logos, zero watermarks, zero typography, no humans: {clean_p}"
+                )
+                url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+                body = json.dumps({"prompt": locked_prompt, "steps": 8}).encode("utf-8")
+                req = urllib.request.Request(url, data=body, headers={
+                    "Authorization": f"Bearer {self.cf_token}",
+                    "Content-Type": "application/json"
+                })
+                with urllib.request.urlopen(req, timeout=35) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                    if "result" in data and "image" in data["result"]:
+                        img_bytes = base64.b64decode(data["result"]["image"])
+                        with open(target_path, "wb") as f:
+                            f.write(img_bytes)
+                        print("[✓] Flux 8-step authentic documentary thumbnail background generated cleanly!")
+                        return
+            except Exception as e:
+                print(f"[WARN] Thumbnail Flux background generation failed: {e}")
+
+        # Fallback 1: Fetch real landscape HD photography from Pixabay (never a flat blue circle!)
+        if media_fetcher.pixabay_key:
+            used_ids = set()
+            kw = " ".join([w.strip(",.") for w in clean_p.split() if len(w) > 3][:3])
+            for q in [kw, "deep space nebula galaxy", "volcano cosmos earth"]:
+                if not q:
+                    continue
+                res = media_fetcher._search_pixabay_photo(q, used_ids, 0, is_shorts=False)
+                if res and os.path.exists(res[0]):
+                    shutil.copy(res[0], target_path)
+                    print(f"[✓] Thumbnail Pixabay HD fallback photo applied ({q})!")
                     return
-        except Exception as e:
-            print(f"[WARN] Thumbnail Flux background generation failed: {e}")
+
+        # Fallback 2: Reuse any real scene frame already on disk before procedural backup
+        existing = list(TEMP_DIR.glob("scene_*_flux.png")) + list(TEMP_DIR.glob("scene_*_pixabay_*.jpg"))
+        if existing:
+            shutil.copy(str(existing[0]), target_path)
+            print("[✓] Thumbnail reused high-res scene frame fallback!")
+            return
 
         self._procedural_background(target_path)
 

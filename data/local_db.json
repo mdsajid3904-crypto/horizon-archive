@@ -429,6 +429,14 @@
       "script_hash": "138b68299734e0e887a86e8f5564f1e08a8824696f3ac8b429398fcbd43ff179",
       "video_type": "short",
       "created_at": "2026-12-13T17:05:09.688692+00:00"
+    },
+    {
+      "topic_slug": "the-stellar-stream-of-palomar-5",
+      "core_subject": "Palomar 5 Stellar Stream",
+      "title": "O Fim de um Aglomerado: Estrelas Sendo Despeda\u00e7adas",
+      "script_hash": "4373e249f33c5aefb08909d4f9a1395671a4c3d338af7f54ec45342d6bbae5c5",
+      "video_type": "long",
+      "created_at": "2026-12-13T18:14:30.198804+00:00"
     }
   ],
   "used_media_ids": [
@@ -2646,6 +2654,81 @@
       "clip_id": "376926",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T17:04:52.014742+00:00"
+    },
+    {
+      "clip_id": "3033448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:01:03.642177+00:00"
+    },
+    {
+      "clip_id": "7033562",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:05:05.079963+00:00"
+    },
+    {
+      "clip_id": "5225361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:05:21.588072+00:00"
+    },
+    {
+      "clip_id": "2616537",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:05:37.430071+00:00"
+    },
+    {
+      "clip_id": "345902",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:05:53.569123+00:00"
+    },
+    {
+      "clip_id": "8005603",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:06:08.485470+00:00"
+    },
+    {
+      "clip_id": "9179924",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:06:23.364879+00:00"
+    },
+    {
+      "clip_id": "8679121",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:06:39.182186+00:00"
+    },
+    {
+      "clip_id": "11004",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:06:55.196346+00:00"
+    },
+    {
+      "clip_id": "682003",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:07:09.884855+00:00"
+    },
+    {
+      "clip_id": "6888143",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:07:25.133391+00:00"
+    },
+    {
+      "clip_id": "339507",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:07:41.546913+00:00"
+    },
+    {
+      "clip_id": "1703330",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:07:57.285080+00:00"
+    },
+    {
+      "clip_id": "668783",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:08:11.796597+00:00"
+    },
+    {
+      "clip_id": "7734792",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:08:26.704963+00:00"
     }
   ],
   "videos": [
@@ -4804,6 +4887,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-stellar-stream-of-palomar-5",
+      "title": "O Fim de um Aglomerado: Estrelas Sendo Despeda\u00e7adas",
+      "script_hash": "4373e249f33c5aefb08909d4f9a1395671a4c3d338af7f54ec45342d6bbae5c5",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-stellar-stream-of-palomar-5_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-stellar-stream-of-palomar-5_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "pt",
+        "duration": 564.880749,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Imagine a dense ball of stars, millions of years old, suddenly losing its grip on reality. High above the disk of our galaxy, a cosmic structure is being dismantled by the invisible hand of gravity, stretched into a thin, ghostly river of light that spans tens of thousands of light-years. This is not a star cluster in the traditional sense; it is a ghost in the making.\n\nAs the cluster orbits the galactic center, the sheer tidal forces of the Milky Way tear its members apart one by one. This process leaves behind a stellar highway, a silent monument to gravitational destruction. We observe these remnants not as a cohesive unit, but as a long, shimmering ribbon of ancient suns drifting into the void, forever separated from their origin point.\n\nUnderstanding these stellar streams provides a rare window into the distribution of dark matter. Because these stars act as tracer particles, their path reveals the hidden architecture of the galactic halo. By mapping the distortion of this stream, we calculate the invisible mass pulling on the galaxy, proving that what we see is merely a fraction of the total substance shaping our cosmic neighborhood.\n\nKey Discoveries: 1. Tidal stripping mechanisms in globular clusters. 2. Stellar streams as dark matter density probes. 3. The role of galactic rotation in orbital decay. 4. The transition from compact cluster to thin stellar trail. 5. Identification of retrograde orbital paths in the galactic halo.",
+          "hashtags": [
+            "#StellarStreams",
+            "#GalacticDynamics",
+            "#DarkMatterProbes",
+            "#CosmicTidalForces"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "stellar streams",
+            "galactic halo"
+          ]
+        },
+        "facebook": {
+          "caption": "A dense cluster of stars is currently being shredded by the invisible gravity of our own galaxy. These suns are being pulled into a massive, thin ribbon of light that stretches across the darkness. As the cluster dissolves, it leaves behind a trail that reveals the hidden structure of the universe. What happens to the stars that are left behind in the wake of this slow-motion celestial disintegration? #StellarStreams #CosmicPhysics #DarkMatter"
+        }
+      },
+      "id": "aa2d0c393b2503662fe438a83f6e395d",
+      "created_at": "2026-12-13T18:14:30.216735+00:00",
+      "updated_at": "2026-12-13T18:24:07.874323+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -4837,6 +4964,11 @@
       "is_locked": false,
       "locked_at": 1797181274.3677967,
       "locked_by": "shorts_short2"
+    },
+    "video_generation_pt_long": {
+      "is_locked": false,
+      "locked_at": 1797184773.3152962,
+      "locked_by": "long_pipeline"
     }
   },
   "language_history": {
@@ -4927,6 +5059,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T17:05:09.688692+00:00"
       }
+    ],
+    "pt": [
+      {
+        "topic_slug": "the-stellar-stream-of-palomar-5",
+        "core_subject": "Palomar 5 Stellar Stream",
+        "script_hash": "4373e249f33c5aefb08909d4f9a1395671a4c3d338af7f54ec45342d6bbae5c5",
+        "normalized_title": "o fim de um aglomerado estrelas sendo despeda\u00e7adas",
+        "description_signature": "b95f03aa3b1841201e74c0b818c4be4dc9bf1de3de9d5aeb355caf0b5ad6d542",
+        "description_preview": "Imagine um denso aglomerado de estrelas, com milh\u00f5es de anos, perdendo subitamente a sua coes\u00e3o. Longe do disco da nossa gal\u00e1xia, uma estrutura c\u00f3smica est\u00e1 a ser desmantelada pela gravidade, esticada num rio fantasmag\u00f3rico de luz que se estende por dezenas de milhares de anos-luz. Isto n\u00e3o \u00e9 apenas",
+        "hashtag_set": [
+          "#CorrentesEstelares",
+          "#MateriaEscura",
+          "#MecanicaGalactica",
+          "#Palomar5"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-13T18:14:30.198804+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -4996,6 +5146,19 @@
           "fb_link": "https://www.facebook.com/reel/1800204731089820",
           "scheduled": true,
           "recorded_at": "2026-12-13T17:10:02.605925+00:00"
+        }
+      },
+      "pt": {
+        "long": {
+          "title": "O Fim de um Aglomerado: Estrelas Sendo Despeda\u00e7adas",
+          "core_subject": "Palomar 5 Stellar Stream",
+          "video_type": "medium",
+          "yt_video_id": "cIxhECfNztE",
+          "yt_link": "https://www.youtube.com/watch?v=cIxhECfNztE",
+          "fb_video_id": "3281983665337271",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/3281983665337271/",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T18:24:07.869973+00:00"
         }
       }
     }

@@ -397,6 +397,14 @@
       "script_hash": "9fa340133540aa811821880181858bfecdd9b41163434d71414277fe1632acc5",
       "video_type": "short",
       "created_at": "2026-12-13T12:05:48.602054+00:00"
+    },
+    {
+      "topic_slug": "sloan-great-wall-mystery",
+      "core_subject": "Sloan Great Wall",
+      "title": "La Muralla que Rompe la F\u00edsica (Parte 1/5)",
+      "script_hash": "b50ce0c2b82cd8d1830ef516c8e750117ef98eed4f7ff62b6ce09bb9f07036b8",
+      "video_type": "short",
+      "created_at": "2026-12-13T14:29:34.637311+00:00"
     }
   ],
   "used_media_ids": [
@@ -2429,6 +2437,21 @@
       "clip_id": "326863",
       "provider": "pixabay",
       "used_at": "2026-12-05T17:51:29.641490+00:00"
+    },
+    {
+      "clip_id": "5818603",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T14:28:15.397396+00:00"
+    },
+    {
+      "clip_id": "4900998",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T14:28:23.663846+00:00"
+    },
+    {
+      "clip_id": "624518",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T14:28:32.118083+00:00"
     }
   ],
   "videos": [
@@ -4423,6 +4446,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "sloan-great-wall-mystery",
+      "title": "La Muralla que Rompe la F\u00edsica (Parte 1/5)",
+      "script_hash": "b50ce0c2b82cd8d1830ef516c8e750117ef98eed4f7ff62b6ce09bb9f07036b8",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_sloan-great-wall-mystery_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 37.78,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "The Sloan Great Wall is a cosmic filament stretching over a billion light-years. It challenges our understanding of how the universe formed after the Big Bang.\n\n- It is one of the largest known structures in the cosmos.\n- Its existence violates the cosmological principle of homogeneity.\n- It contains hundreds of thousands of galaxies in a single chain.",
+          "hashtags": [
+            "#SloanGreatWall",
+            "#CosmicFilament",
+            "#SpaceAnomaly",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "Sloan Great Wall",
+            "cosmic web",
+            "space mystery",
+            "horizon archive",
+            "galaxy filament"
+          ]
+        },
+        "facebook": {
+          "caption": "A wall of galaxies one billion light-years long shouldn't exist. The Sloan Great Wall defies every rule of cosmic evolution. #SloanGreatWall #CosmicWeb #SpaceMystery"
+        }
+      },
+      "id": "2a179a7c18b4d2135c8203c8d116858f",
+      "created_at": "2026-12-13T14:29:34.674275+00:00",
+      "updated_at": "2026-12-13T14:38:17.456185+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -4435,6 +4499,11 @@
     "video_generation_de_short2": {
       "is_locked": false,
       "locked_at": 1797163252.901283,
+      "locked_by": "shorts_short2"
+    },
+    "video_generation_es_short2": {
+      "is_locked": false,
+      "locked_at": 1797171874.0574322,
       "locked_by": "shorts_short2"
     }
   },
@@ -4456,6 +4525,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T12:05:48.602054+00:00"
       }
+    ],
+    "es": [
+      {
+        "topic_slug": "sloan-great-wall-mystery",
+        "core_subject": "Sloan Great Wall",
+        "script_hash": "b50ce0c2b82cd8d1830ef516c8e750117ef98eed4f7ff62b6ce09bb9f07036b8",
+        "normalized_title": "la muralla que rompe la f\u00edsica",
+        "description_signature": "74c172c182494733ef7a67382caeee8ea976d0901614645992c9a9c5bbb6f8c1",
+        "description_preview": "La Gran Muralla de Sloan es un filamento c\u00f3smico que se extiende por m\u00e1s de mil millones de a\u00f1os luz, desafiando por completo nuestra comprensi\u00f3n de c\u00f3mo se form\u00f3 el universo tras el Big Bang. Al albergar cientos de miles de galaxias en una sola cadena, esta megaestructura viola el principio cosmol\u00f3",
+        "hashtag_set": [
+          "#GranMurallaDeSloan",
+          "#MisteriosDelCosmos",
+          "#Astrof\u00edsica",
+          "#TejidoC\u00f3smico"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T14:29:34.637311+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -4473,6 +4560,21 @@
           "recorded_at": "2026-12-13T12:14:54.343903+00:00"
         }
       }
+    },
+    "2026-12-14": {
+      "es": {
+        "short2": {
+          "title": "La Muralla que Rompe la F\u00edsica (Parte 1/5)",
+          "core_subject": "Sloan Great Wall",
+          "video_type": "short",
+          "yt_video_id": "_X3tfd7gqo4",
+          "yt_link": "https://www.youtube.com/shorts/_X3tfd7gqo4",
+          "fb_video_id": "2203096894416512",
+          "fb_link": "https://www.facebook.com/reel/2203096894416512",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T14:38:17.447646+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -4481,6 +4583,12 @@
       "next_part": 2,
       "series_theme": "",
       "updated_at": "2026-12-13T12:14:54.347518+00:00"
+    },
+    "es": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-13T14:38:17.452228+00:00"
     }
   }
 }

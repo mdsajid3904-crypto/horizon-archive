@@ -389,6 +389,14 @@
       "script_hash": "883bf82a513f08e555a1b9757bc221b1279493bd740238aae0d4770f61acb167",
       "video_type": "short",
       "created_at": "2026-12-13T05:00:00.979803+00:00"
+    },
+    {
+      "topic_slug": "ghost-galaxy-df2-mystery",
+      "core_subject": "NGC 1052-DF2 Dark Matter Anomaly",
+      "title": "Die Galaxie, die nicht existieren d\u00fcrfte (Teil 1/5)",
+      "script_hash": "9fa340133540aa811821880181858bfecdd9b41163434d71414277fe1632acc5",
+      "video_type": "short",
+      "created_at": "2026-12-13T12:05:48.602054+00:00"
     }
   ],
   "used_media_ids": [
@@ -4374,6 +4382,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "ghost-galaxy-df2-mystery",
+      "title": "Die Galaxie, die nicht existieren d\u00fcrfte (Teil 1/5)",
+      "script_hash": "9fa340133540aa811821880181858bfecdd9b41163434d71414277fe1632acc5",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_ghost-galaxy-df2-mystery_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short2",
+        "duration": 42.05,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "NGC 1052-DF2 is a transparent ghost galaxy that defies the fundamental laws of gravity. It is the first cosmic structure ever discovered that appears to contain absolutely no dark matter.\n\n- It is roughly the size of the Milky Way but contains 200 times fewer stars.\n- Standard physics suggests a galaxy this light should have been torn apart eons ago.\n- Its existence challenges the very definition of how galaxies form in the early universe.",
+          "hashtags": [
+            "#GhostGalaxy",
+            "#DarkMatterParadox",
+            "#CosmicAnomaly",
+            "#DeepSpaceMystery"
+          ],
+          "tags": [
+            "NGC 1052-DF2",
+            "dark matter",
+            "space anomaly",
+            "horizon archive",
+            "astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "A galaxy missing 99% of its expected mass should fly apart, yet this 'ghost' remains perfectly stable. See why NGC 1052-DF2 is breaking physics. #GhostGalaxy #SpaceAnomaly #Cosmos"
+        }
+      },
+      "id": "abc6243d50b437930c13fcec07c18597",
+      "created_at": "2026-12-13T12:05:48.618868+00:00",
+      "updated_at": "2026-12-13T12:14:54.350514+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -4382,6 +4431,56 @@
       "is_locked": false,
       "locked_at": 1797137741.981291,
       "locked_by": "shorts_pipeline"
+    },
+    "video_generation_de_short2": {
+      "is_locked": false,
+      "locked_at": 1797163252.901283,
+      "locked_by": "shorts_short2"
+    }
+  },
+  "language_history": {
+    "de": [
+      {
+        "topic_slug": "ghost-galaxy-df2-mystery",
+        "core_subject": "NGC 1052-DF2 Dark Matter Anomaly",
+        "script_hash": "9fa340133540aa811821880181858bfecdd9b41163434d71414277fe1632acc5",
+        "normalized_title": "die galaxie die nicht existieren d\u00fcrfte",
+        "description_signature": "3ac94660d2be587ff23a76e4d72ab0ab3fa0c683abffab7962e06c57eaf8eaa2",
+        "description_preview": "NGC 1052-DF2 ist eine transparente Geistergalaxie, die den grundlegenden Gesetzen der Schwerkraft trotzt. Es ist die erste jemals entdeckte kosmische Struktur, die absolut keine Dunkle Materie zu enthalten scheint.\n\n- Sie ist etwa so gro\u00df wie die Milchstra\u00dfe, besitzt aber 200-mal weniger Sterne.\n- N",
+        "hashtag_set": [
+          "#Geistergalaxie",
+          "#DunkleMaterie",
+          "#Weltraumr\u00e4tsel",
+          "#Astrophysik"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T12:05:48.602054+00:00"
+      }
+    ]
+  },
+  "slot_registry": {
+    "2026-12-13": {
+      "de": {
+        "short2": {
+          "title": "Die Galaxie, die nicht existieren d\u00fcrfte (Teil 1/5)",
+          "core_subject": "NGC 1052-DF2 Dark Matter Anomaly",
+          "video_type": "short",
+          "yt_video_id": "V5Sm153rSsY",
+          "yt_link": "https://www.youtube.com/shorts/V5Sm153rSsY",
+          "fb_video_id": "2281107842817833",
+          "fb_link": "https://www.facebook.com/reel/2281107842817833",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T12:14:54.343903+00:00"
+        }
+      }
+    }
+  },
+  "series_state": {
+    "de": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-13T12:14:54.347518+00:00"
     }
   }
 }

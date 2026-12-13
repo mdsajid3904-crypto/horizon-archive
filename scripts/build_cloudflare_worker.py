@@ -109,47 +109,11 @@ export default {{
     }}
   }},
 
-  // 2. Lifelong Exact-Second Cron Trigger
+  // 2. Legacy cron triggers removed (all 28 prime-time slots now run natively in GitHub Actions)
   async scheduled(event, env, ctx) {{
-    ctx.waitUntil(triggerExactGitHubRun(event.cron));
+    // Intentionally a no-op so old Cloudflare crons never fire duplicate runs
   }}
 }};
-
-async function triggerExactGitHubRun(cron) {{
-  let mode = "auto";
-  let region = "auto";
-
-  if (cron === "20 8 * * *") {{
-    region = "asia";
-    mode = "short";
-  }} else if (cron === "20 15 * * *") {{
-    region = "west";
-    mode = "short";
-  }} else if (cron === "20 19 * * *") {{
-    region = "all";
-    mode = "auto";
-  }}
-
-  try {{
-    await fetch(`https://api.github.com/repos/${{GH_REPO}}/actions/workflows/${{GH_WORKFLOW_ID}}/dispatches`, {{
-      method: "POST",
-      headers: {{
-        "Authorization": `Bearer ${{GH_TOKEN}}`,
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "Horizon-Cloudflare-Cron",
-        "Content-Type": "application/json"
-      }},
-      body: JSON.stringify({{
-        ref: "main",
-        inputs: {{
-          mode: mode,
-          region: region,
-          topic: ""
-        }}
-      }})
-    }});
-  }} catch (e) {{}}
-}}
 
 async function handleStatusCheck(chatId) {{
   const sendTelegram = async (msg) => {{

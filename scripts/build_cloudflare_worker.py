@@ -257,11 +257,12 @@ async function handleStatusCheck(chatId) {{
       let sLive = 0, lLive = 0;
 
       try {{
-        const pageRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}?fields=id,name,followers_count&access_token=${{pageToken}}`).then((r) => r.json());
+        const fields = "id,name,followers_count,videos.limit(10){{id,length,created_time,status}}";
+        const pageRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}?fields=${{encodeURIComponent(fields)}}&access_token=${{pageToken}}`).then((r) => r.json());
         followers = parseInt(pageRes.followers_count || 0, 10);
 
-        const vidRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}/videos?fields=id,length,created_time,status,published,privacy&access_token=${{pageToken}}&limit=10`).then((r) => r.json());
-        for (const v of vidRes.data || []) {{
+        const vidData = pageRes.videos?.data || [];
+        for (const v of vidData) {{
           const st = v.status || {{}};
           const cp = st.copyright_check_status || {{}};
           const pubSt = st.publishing_phase?.publish_status;

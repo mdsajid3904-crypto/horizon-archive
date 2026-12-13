@@ -445,6 +445,14 @@
       "script_hash": "f49ee6e2bdd24d6503bf7317acc46f555ac9e6d01eadd53010ad90aaa7bd7750",
       "video_type": "short",
       "created_at": "2026-12-13T19:01:23.888169+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-j0030",
+      "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+      "title": "What Happens If A Star Has No North Pole?",
+      "script_hash": "2be194c0ce3b7e9e89c90e8453177ea8af3d8e5b9da56d2edf7fd522cff1e8c1",
+      "video_type": "long",
+      "created_at": "2026-12-13T19:53:33.983445+00:00"
     }
   ],
   "used_media_ids": [
@@ -2797,6 +2805,81 @@
       "clip_id": "8499874",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T19:00:05.038174+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:45:40.989401+00:00"
+    },
+    {
+      "clip_id": "1572408",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:48:30.807815+00:00"
+    },
+    {
+      "clip_id": "626781",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:48:44.161050+00:00"
+    },
+    {
+      "clip_id": "21849",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:48:57.550328+00:00"
+    },
+    {
+      "clip_id": "2672555",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:49:11.079578+00:00"
+    },
+    {
+      "clip_id": "2127704",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:49:24.142498+00:00"
+    },
+    {
+      "clip_id": "2695569",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:49:38.136508+00:00"
+    },
+    {
+      "clip_id": "4685227",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:49:52.321619+00:00"
+    },
+    {
+      "clip_id": "3385016",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:50:06.037040+00:00"
+    },
+    {
+      "clip_id": "11129",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:50:19.251170+00:00"
+    },
+    {
+      "clip_id": "7204076",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:50:33.118705+00:00"
+    },
+    {
+      "clip_id": "10560478",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:50:46.041631+00:00"
+    },
+    {
+      "clip_id": "2119592",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:50:59.952846+00:00"
+    },
+    {
+      "clip_id": "6365467",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:51:12.806843+00:00"
+    },
+    {
+      "clip_id": "3608029",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:51:25.896684+00:00"
     }
   ],
   "videos": [
@@ -5040,6 +5123,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-j0030",
+      "title": "What Happens If A Star Has No North Pole?",
+      "script_hash": "2be194c0ce3b7e9e89c90e8453177ea8af3d8e5b9da56d2edf7fd522cff1e8c1",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-pulsar-j0030.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-pulsar-j0030_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "en",
+        "duration": 554.538041,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the silent vacuum of our galaxy, a pulsar spins with impossible precision. Yet, contrary to every model of stellar physics, this dense object does not possess the standard magnetic poles expected of a spinning star. Instead, its magnetic field erupts from the surface in unpredictable, localized hot spots that defy current gravitational and electromagnetic theories.\n\nThis discovery challenges the fundamental understanding of how neutron stars operate. Researchers observing this entity have found that the light pulses emitted do not originate from a unified magnetic axis, but rather from a complex, fractured surface geography. The sheer energy density packed into a sphere no larger than a city is warping our perception of matter at the extreme limit.\n\nAs we analyze the light curves, we are forced to reconcile a reality where the internal structure of a star can shift its own magnetic geometry. This is not just a study of a distant beacon; it is a look into the core mechanics of the universe where symmetry breaks down entirely, leaving only the raw, chaotic output of collapsing matter in the dark.",
+          "hashtags": [
+            "#PulsarPhysics",
+            "#NeutronStarAnomaly",
+            "#StellarMagnetism",
+            "#AstrophysicsResearch"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "pulsar",
+            "neutron star"
+          ]
+        },
+        "facebook": {
+          "caption": "A star that refuses to follow the laws of magnetism. Scientists have discovered a pulsar that lacks the standard two-pole structure, instead emitting radiation from chaotic, localized surface spots. What internal mechanism could force a star to abandon its own axis? The mystery of J0030+0451 continues to baffle current physics models. #PulsarPhysics #NeutronStarAnomaly #StellarMagnetism"
+        }
+      },
+      "id": "203a0cee42b820ae8def6d4f1f0fa6bf",
+      "created_at": "2026-12-13T19:53:33.998073+00:00",
+      "updated_at": "2026-12-13T20:03:46.900500+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -5083,6 +5210,11 @@
       "is_locked": false,
       "locked_at": 1797188183.21126,
       "locked_by": "shorts_short3"
+    },
+    "video_generation_en_long": {
+      "is_locked": false,
+      "locked_at": 1797191097.674677,
+      "locked_by": "long_pipeline"
     }
   },
   "language_history": {
@@ -5188,6 +5320,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T17:05:09.688692+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-pulsar-j0030",
+        "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+        "script_hash": "2be194c0ce3b7e9e89c90e8453177ea8af3d8e5b9da56d2edf7fd522cff1e8c1",
+        "normalized_title": "what happens if a star has no north pole",
+        "description_signature": "dce7a4b59608e47c488907df2039e1aa5541f1093a2c586854757b0ebce0540d",
+        "description_preview": "Deep within the silent vacuum of our galaxy, a pulsar spins with impossible precision. Yet, contrary to every model of stellar physics, this dense object does not possess the standard magnetic poles expected of a spinning star. Instead, its magnetic field erupts from the surface in unpredictable, lo",
+        "hashtag_set": [
+          "#PulsarPhysics",
+          "#NeutronStarAnomaly",
+          "#StellarMagnetism",
+          "#AstrophysicsResearch"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-13T19:53:33.983445+00:00"
       }
     ],
     "pt": [
@@ -5287,6 +5435,17 @@
           "fb_link": "https://www.facebook.com/reel/1800204731089820",
           "scheduled": true,
           "recorded_at": "2026-12-13T17:10:02.605925+00:00"
+        },
+        "long": {
+          "title": "What Happens If A Star Has No North Pole?",
+          "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+          "video_type": "medium",
+          "yt_video_id": "opuITmFFu9Q",
+          "yt_link": "https://www.youtube.com/watch?v=opuITmFFu9Q",
+          "fb_video_id": "1395219249240324",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/1395219249240324/",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T20:03:46.897241+00:00"
         }
       },
       "pt": {

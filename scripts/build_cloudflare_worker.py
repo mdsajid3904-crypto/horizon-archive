@@ -61,6 +61,16 @@ const FLAGS = {{
   ko: "🇰🇷",
 }};
 
+const YT_CHANNEL_IDS = {{
+  en: "UCeWSXYyH0GWRTGgIdtiZ28g",
+  es: "UC27hDLJiX6PaEBnTczY34FA",
+  de: "UCKVLZzUieozc2rVDWXEpdkQ",
+  fr: "UC5xDbTE0bSrHPQ50iRSsYZA",
+  pt: "UC9SolMeXKam99OAua8rUeTA",
+  ja: "UCuROGE730JxDKUso-jRpQpQ",
+  ko: "UCzyEENzBO8yYEYKu9kqnh0A",
+}};
+
 const YT_NAMES = {{
   en: "Horizon Archive",
   es: "Español",
@@ -125,88 +135,76 @@ async function handleStatusCheck(chatId) {{
   }};
 
   try {{
-    // 1. Fetch YouTube Channels in parallel (21 requests)
+    // Fetch EN token + batch all 7 public channel subscriber counts in ONE single subrequest (saves 6 subrequests!)
+    const ytStatsMap = {{}};
+    const ytTokensMap = {{}};
+    await Promise.all(LANG_ORDER.map(async (lang) => {{
+      const rf = YT_REFRESH_TOKENS[lang];
+      if (!rf) return;
+      try {{
+        const tr = await fetch("https://oauth2.googleapis.com/token", {{
+          method: "POST",
+          headers: {{ "Content-Type": "application/x-www-form-urlencoded" }},
+          body: new URLSearchParams({{
+            client_id: YT_CLIENT_ID,
+            client_secret: YT_CLIENT_SECRET,
+            refresh_token: rf,
+            grant_type: "refresh_token",
+          }}),
+        }}).then((r) => r.json());
+        if (tr.access_token) ytTokensMap[lang] = tr.access_token;
+      }} catch (e) {{}}
+    }}));
+
+    const batchTok = ytTokensMap.en || Object.values(ytTokensMap)[0];
+    if (batchTok) {{
+      try {{
+        const allIds = LANG_ORDER.map((l) => YT_CHANNEL_IDS[l]).join(",");
+        const chBatch = await fetch(`https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${{allIds}}`, {{
+          headers: {{ Authorization: `Bearer ${{batchTok}}` }},
+        }}).then((r) => r.json());
+        for (const it of chBatch.items || []) {{
+          ytStatsMap[it.id] = parseInt(it.statistics?.subscriberCount || "0", 10);
+        }}
+      }} catch (e) {{}}
+    }}
+
+    // 1. Fetch YouTube Channels in parallel (only 3 subrequests per channel instead of 5!)
     const ytPromises = LANG_ORDER.map(async (lang, idx) => {{
       const num = idx + 1;
       const flag = FLAGS[lang];
       const name = YT_NAMES[lang];
-      const refreshToken = YT_REFRESH_TOKENS[lang];
+      const accessToken = ytTokensMap[lang];
+      const chId = YT_CHANNEL_IDS[lang];
 
-      if (!refreshToken) {{
-        return {{ num, line: `${{num}}. ${{flag}} ${{name}}: 0 Subs | 0 hrs | ⚠️ Token Error` }};
-      }}
-
-      // Refresh Google Access Token
-      const tokenRes = await fetch("https://oauth2.googleapis.com/token", {{
-        method: "POST",
-        headers: {{ "Content-Type": "application/x-www-form-urlencoded" }},
-        body: new URLSearchParams({{
-          client_id: YT_CLIENT_ID,
-          client_secret: YT_CLIENT_SECRET,
-          refresh_token: refreshToken,
-          grant_type: "refresh_token",
-        }}),
-      }}).then((r) => r.json());
-
-      const accessToken = tokenRes.access_token;
       if (!accessToken) {{
-        return {{ num, line: `${{num}}. ${{flag}} ${{name}}: 0 Subs | 0 hrs | ⚠️ Token Error` }};
+        return {{ num, line: `${{num}}. ${{flag}} ${{name}}: 0 Subs | 0h | ⚠️ Token Error` }};
       }}
 
-      let subs = 0;
+      const subs = ytStatsMap[chId] || 0;
       let watchHrs = 0;
-      let cpStatus = "✅ OK";
-      let slotSummary = "S:0L/0S | L:Wait";
-      const bdtNow = new Date(Date.now() + 6 * 3600 * 1000);
-      const todayBdt = bdtNow.toISOString().split("T")[0];
-      const bdtDay = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][bdtNow.getUTCDay()];
-      const longTypeLbl = ["Sat", "Mon", "Wed", "Fri"].includes(bdtDay) ? "8-12m" : "30-40m";
+      let cpStatus = "✅ No Copyright";
 
       try {{
-        // Channel stats & recent uploads check
-        const chRes = await fetch("https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true", {{
+        const uploadsId = chId.replace(/^UC/, "UU");
+        const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${{uploadsId}}&maxResults=5`, {{
           headers: {{ Authorization: `Bearer ${{accessToken}}` }},
         }}).then((r) => r.json());
-
-        if (chRes.items && chRes.items.length > 0) {{
-          subs = parseInt(chRes.items[0].statistics.subscriberCount || "0", 10);
-          const uploadsId = chRes.items[0].contentDetails?.relatedPlaylists?.uploads;
-          if (uploadsId) {{
-            const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${{uploadsId}}&maxResults=12`, {{
-              headers: {{ Authorization: `Bearer ${{accessToken}}` }},
-            }}).then((r) => r.json());
-            const vids = (plRes.items || []).map((it) => it.contentDetails?.videoId).filter(Boolean);
-            if (vids.length > 0) {{
-              const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=${{vids.join(",")}}`, {{
-                headers: {{ Authorization: `Bearer ${{accessToken}}` }},
-              }}).then((r) => r.json());
-              let sLive = 0, sSched = 0, lLive = 0, lSched = 0;
-              for (const v of vRes.items || []) {{
-                const st = v.status || {{}};
-                const cd = v.contentDetails || {{}};
-                if (st.uploadStatus === "rejected" || st.rejectionReason) {{
-                  cpStatus = `🚨 Rejected (${{st.rejectionReason || "Claim"}})`;
-                }}
-                if (cd.regionRestriction?.blocked && cd.regionRestriction.blocked.length > 0) {{
-                  cpStatus = "⚠️ Region Blocked";
-                }}
-                const durStr = cd.duration || "";
-                const m = durStr.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
-                const durSec = m ? (parseInt(m[1] || "0", 10) * 3600 + parseInt(m[2] || "0", 10) * 60 + parseInt(m[3] || "0", 10)) : 0;
-                const pubAt = st.publishAt || v.snippet?.publishedAt || "";
-                const pubBdt = pubAt ? new Date(new Date(pubAt).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0] : "";
-                if (pubBdt === todayBdt) {{
-                  const isLong = durSec > 90;
-                  const isSched = st.privacyStatus === "private" && Boolean(st.publishAt);
-                  if (isLong) {{
-                    if (isSched) lSched++; else if (st.privacyStatus === "public") lLive++;
-                  }} else {{
-                    if (isSched) sSched++; else if (st.privacyStatus === "public") sLive++;
-                  }}
-                }}
-              }}
-              const lState = lLive > 0 ? "Live" : (lSched > 0 ? "Sched" : "Wait");
-              slotSummary = `S:${{sLive}}L/${{sSched}}S | ${{longTypeLbl}}:${{lState}}`;
+        const vids = (plRes.items || []).map((it) => it.contentDetails?.videoId).filter(Boolean);
+        if (vids.length > 0) {{
+          const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status,contentDetails&id=${{vids.join(",")}}`, {{
+            headers: {{ Authorization: `Bearer ${{accessToken}}` }},
+          }}).then((r) => r.json());
+          for (const v of vRes.items || []) {{
+            const st = v.status || {{}};
+            const cd = v.contentDetails || {{}};
+            if (st.uploadStatus === "rejected" || st.rejectionReason) {{
+              cpStatus = `🚨 Rejected (${{st.rejectionReason || "Claim"}})`;
+              break;
+            }}
+            if (cd.regionRestriction?.blocked && cd.regionRestriction.blocked.length > 0) {{
+              cpStatus = "⚠️ Region Blocked";
+              break;
             }}
           }}
         }}
@@ -227,20 +225,10 @@ async function handleStatusCheck(chatId) {{
         }}
       }} catch (e) {{}}
 
-      return {{ num, line: `${{num}}. ${{flag}} ${{name}}: ${{subs}} Subs | ${{watchHrs}}h | ${{cpStatus}} | ${{slotSummary}}` }};
+      return {{ num, line: `${{num}}. ${{flag}} ${{name}}: ${{subs}} Subs | ${{watchHrs}} hrs | ${{cpStatus}}` }};
     }});
 
-    // 2. Fetch Facebook Pages in parallel (7 requests)
-    const bdtNowFb = new Date(Date.now() + 6 * 3600 * 1000);
-    const todayBdtFb = bdtNowFb.toISOString().split("T")[0];
-    const bdtDayFb = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][bdtNowFb.getUTCDay()];
-    const longTypeLblFb = ["Sat", "Mon", "Wed", "Fri"].includes(bdtDayFb) ? "8-12m" : "30-40m";
-    let slotRegistryToday = {{}};
-    try {{
-      const dbRes = await fetch(`https://raw.githubusercontent.com/${{GH_REPO}}/main/data/local_db.json`).then((r) => r.json());
-      slotRegistryToday = dbRes.slot_registry?.[todayBdtFb] || {{}};
-    }} catch (e) {{}}
-
+    // 2. Fetch Facebook Pages in parallel (single API request per page)
     const fbPromises = LANG_ORDER.map(async (lang, idx) => {{
       const num = idx + 1;
       const flag = FLAGS[lang];
@@ -249,40 +237,37 @@ async function handleStatusCheck(chatId) {{
       const pageToken = FB_CREDENTIALS[lang]?.access_token;
 
       if (!pageId || !pageToken) {{
-        return {{ num, line: `${{num}}. ${{flag}} ${{name}}: 0 Flw | ⚠️ Creds Missing` }};
+        return {{ num, line: `${{num}}. ${{flag}} ${{name}}: 0 Followers | ⚠️ Creds Missing` }};
       }}
 
       let followers = 0;
-      let cpStatus = "✅ OK";
-      let sLive = 0, lLive = 0;
+      let cpStatus = "✅ No Copyright";
 
       try {{
-        const fields = "id,name,followers_count,videos.limit(10){{id,length,created_time,status}}";
+        const fields = "id,name,followers_count,videos.limit(5){{id,status,published,privacy}}";
         const pageRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}?fields=${{encodeURIComponent(fields)}}&access_token=${{pageToken}}`).then((r) => r.json());
         followers = parseInt(pageRes.followers_count || 0, 10);
 
-        const vidData = pageRes.videos?.data || [];
-        for (const v of vidData) {{
+        for (const v of pageRes.videos?.data || []) {{
           const st = v.status || {{}};
           const cp = st.copyright_check_status || {{}};
           const pubSt = st.publishing_phase?.publish_status;
-          if (cp.matches_found === true) cpStatus = "🚨 Copyright Match";
-          if (pubSt === "rejected") cpStatus = "🚨 Blocked";
-          if (v.created_time) {{
-            const dStr = new Date(new Date(v.created_time).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0];
-            if (dStr === todayBdtFb) {{
-              if (parseFloat(v.length || "0") > 90) lLive++; else sLive++;
-            }}
+          if (cp.matches_found === true) {{
+            cpStatus = "🚨 Copyright Match";
+            break;
+          }}
+          if (pubSt === "rejected") {{
+            cpStatus = "🚨 Blocked / Rejected";
+            break;
+          }}
+          if (v.published === false || (v.privacy && v.privacy.value !== "EVERYONE")) {{
+            cpStatus = "⚠️ Restricted";
+            break;
           }}
         }}
       }} catch (e) {{}}
 
-      const lReg = slotRegistryToday[lang] || {{}};
-      const sSched = ["short1", "short2", "short3"].filter((k) => lReg[k]?.fb_video_id && lReg[k]?.scheduled).length;
-      const lSched = Boolean(lReg.long?.fb_video_id && lReg.long?.scheduled);
-      const lState = lLive > 0 ? "Live" : (lSched ? "Sched" : "Wait");
-
-      return {{ num, line: `${{num}}. ${{flag}} ${{name}}: ${{followers}} Flw | ${{cpStatus}} | S:${{sLive}}L/${{sSched}}S | ${{longTypeLblFb}}:${{lState}}` }};
+      return {{ num, line: `${{num}}. ${{flag}} ${{name}}: ${{followers}} Followers | ${{cpStatus}}` }};
     }});
 
     const [ytResults, fbResults] = await Promise.all([
@@ -294,8 +279,7 @@ async function handleStatusCheck(chatId) {{
     fbResults.sort((a, b) => a.num - b.num);
 
     const report =
-      `📊 HORIZON ARCHIVE — LIVE STATUS (Long: ${{longTypeLblFb}})\\n` +
-      "Legend: S=Shorts (Live/Sched) | Long (Live/Sched/Wait)\\n\\n" +
+      "📊 HORIZON ARCHIVE — LIVE STATUS\\n\\n" +
       "🎬 YOUTUBE (7 CHANNELS)\\n" +
       ytResults.map((r) => r.line).join("\\n") +
       "\\n\\n" +

@@ -453,6 +453,14 @@
       "script_hash": "2be194c0ce3b7e9e89c90e8453177ea8af3d8e5b9da56d2edf7fd522cff1e8c1",
       "video_type": "long",
       "created_at": "2026-12-13T19:53:33.983445+00:00"
+    },
+    {
+      "topic_slug": "palomar-5-stellar-stream",
+      "core_subject": "Palomar 5 Stellar Stream",
+      "title": "Gal\u00e1xia Sendo Devorada: O Fim do Palomar 5 (Parte 1/5)",
+      "script_hash": "246f8f488aef6372821efbb512608b87819758a98a07a4de115de771d1d16ebb",
+      "video_type": "short",
+      "created_at": "2026-12-13T20:18:17.187870+00:00"
     }
   ],
   "used_media_ids": [
@@ -2880,6 +2888,66 @@
       "clip_id": "3608029",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T19:51:25.896684+00:00"
+    },
+    {
+      "clip_id": "11658",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:15:58.199888+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:06.391732+00:00"
+    },
+    {
+      "clip_id": "8907389",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:14.556778+00:00"
+    },
+    {
+      "clip_id": "540589",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:22.766878+00:00"
+    },
+    {
+      "clip_id": "4167939",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:30.899083+00:00"
+    },
+    {
+      "clip_id": "10520849",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:38.908228+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:46.857170+00:00"
+    },
+    {
+      "clip_id": "10528056",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:16:54.880995+00:00"
+    },
+    {
+      "clip_id": "8175062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:17:02.979450+00:00"
+    },
+    {
+      "clip_id": "7594539",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:17:11.104366+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:17:19.049324+00:00"
+    },
+    {
+      "clip_id": "10412513",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T20:17:27.216643+00:00"
     }
   ],
   "videos": [
@@ -5167,6 +5235,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "palomar-5-stellar-stream",
+      "title": "Gal\u00e1xia Sendo Devorada: O Fim do Palomar 5 (Parte 1/5)",
+      "script_hash": "246f8f488aef6372821efbb512608b87819758a98a07a4de115de771d1d16ebb",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_palomar-5-stellar-stream_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short3",
+        "duration": 41.93,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "An ancient star cluster is currently being shredded by the gravity of the Milky Way. We observe the remnants of this cosmic demolition in real-time. \n\n- Palomar 5 is losing stars across a 30,000 light-year span. \n- Tidal forces are stretching the cluster into a thin, stellar river. \n- The final complete disintegration of this cluster is physically inevitable.",
+          "hashtags": [
+            "#Palomar5",
+            "#StellarStream",
+            "#GalacticCannibalism",
+            "#CosmicDestruction"
+          ],
+          "tags": [
+            "Palomar 5",
+            "stellar stream",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A 30,000 light-year bridge of stars is being torn apart by our own galaxy. Witness the slow-motion destruction of a massive ancient cluster. #Palomar5 #StellarStream #GalacticCannibalism"
+        }
+      },
+      "id": "44db1ec89f6d600747d5479434818c4d",
+      "created_at": "2026-12-13T20:18:17.199390+00:00",
+      "updated_at": "2026-12-13T20:30:00.040773+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -5215,6 +5324,11 @@
       "is_locked": false,
       "locked_at": 1797191097.674677,
       "locked_by": "long_pipeline"
+    },
+    "video_generation_pt_short3": {
+      "is_locked": false,
+      "locked_at": 1797192903.4797704,
+      "locked_by": "shorts_short3"
     }
   },
   "language_history": {
@@ -5354,6 +5468,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-13T18:14:30.198804+00:00"
+      },
+      {
+        "topic_slug": "palomar-5-stellar-stream",
+        "core_subject": "Palomar 5 Stellar Stream",
+        "script_hash": "246f8f488aef6372821efbb512608b87819758a98a07a4de115de771d1d16ebb",
+        "normalized_title": "gal\u00e1xia sendo devorada o fim do palomar 5",
+        "description_signature": "4573b9623d5a9418cb942d973b97d23dc862e7c1313ae5d85ea2f97fd78ba7ed",
+        "description_preview": "Um antigo aglomerado estelar est\u00e1 sendo desmantelado pela gravidade da Via L\u00e1ctea. Observamos os resqu\u00edcios dessa demoli\u00e7\u00e3o c\u00f3smica em tempo real.\n\n- O Palomar 5 perde estrelas ao longo de uma extens\u00e3o de 30.000 anos-luz.\n- For\u00e7as de mar\u00e9 esticam o aglomerado em um fino rio estelar.\n- A desintegra\u00e7\u00e3",
+        "hashtag_set": [
+          "#Palomar5",
+          "#CorrenteEstelar",
+          "#CanibalismoGalactico",
+          "#ViaLactea"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T20:18:17.187870+00:00"
       }
     ]
   },
@@ -5459,6 +5589,17 @@
           "fb_link": "https://www.facebook.com/1379805198560414/videos/3281983665337271/",
           "scheduled": true,
           "recorded_at": "2026-12-13T18:24:07.869973+00:00"
+        },
+        "short3": {
+          "title": "Gal\u00e1xia Sendo Devorada: O Fim do Palomar 5 (Parte 1/5)",
+          "core_subject": "Palomar 5 Stellar Stream",
+          "video_type": "short",
+          "yt_video_id": "xid_cW_FXMI",
+          "yt_link": "https://www.youtube.com/shorts/xid_cW_FXMI",
+          "fb_video_id": "2659370554534995",
+          "fb_link": "https://www.facebook.com/reel/2659370554534995",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T20:30:00.037446+00:00"
         }
       }
     }

@@ -15,6 +15,16 @@ const FLAGS = {
   ko: "🇰🇷",
 };
 
+const YT_CHANNEL_IDS = {
+  en: "UCeWSXYyH0GWRTGgIdtiZ28g",
+  es: "UC27hDLJiX6PaEBnTczY34FA",
+  de: "UCKVLZzUieozc2rVDWXEpdkQ",
+  fr: "UC5xDbTE0bSrHPQ50iRSsYZA",
+  pt: "UC9SolMeXKam99OAua8rUeTA",
+  ja: "UCuROGE730JxDKUso-jRpQpQ",
+  ko: "UCzyEENzBO8yYEYKu9kqnh0A",
+};
+
 const YT_NAMES = {
   en: "Horizon Archive",
   es: "Español",
@@ -75,36 +85,54 @@ async function handleStatusCheck(chatId, env) {
   };
 
   try {
-    // 1. Fetch YouTube Channels in parallel
+    // Batch all 7 public channel subscriber counts in ONE subrequest to stay strictly under 50 limit
+    const ytStatsMap = {};
+    const ytTokensMap = {};
+    await Promise.all(LANG_ORDER.map(async (lang) => {
+      const rfKey = lang === "en" ? "YOUTUBE_REFRESH_TOKEN" : `YOUTUBE_REFRESH_TOKEN_${lang.toUpperCase()}`;
+      const rf = env[rfKey];
+      if (!rf) return;
+      try {
+        const tr = await fetch("https://oauth2.googleapis.com/token", {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({
+            client_id: env.YOUTUBE_CLIENT_ID,
+            client_secret: env.YOUTUBE_CLIENT_SECRET,
+            refresh_token: rf,
+            grant_type: "refresh_token",
+          }),
+        }).then((r) => r.json());
+        if (tr.access_token) ytTokensMap[lang] = tr.access_token;
+      } catch (e) {}
+    }));
+
+    const batchTok = ytTokensMap.en || Object.values(ytTokensMap)[0];
+    if (batchTok) {
+      try {
+        const allIds = LANG_ORDER.map((l) => YT_CHANNEL_IDS[l]).join(",");
+        const chBatch = await fetch(`https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${allIds}`, {
+          headers: { Authorization: `Bearer ${batchTok}` },
+        }).then((r) => r.json());
+        for (const it of chBatch.items || []) {
+          ytStatsMap[it.id] = parseInt(it.statistics?.subscriberCount || "0", 10);
+        }
+      } catch (e) {}
+    }
+
+    // 1. Fetch YouTube Channels in parallel (3 subrequests per channel)
     const ytPromises = LANG_ORDER.map(async (lang, idx) => {
       const num = idx + 1;
       const flag = FLAGS[lang];
       const name = YT_NAMES[lang];
-      const rfKey = lang === "en" ? "YOUTUBE_REFRESH_TOKEN" : `YOUTUBE_REFRESH_TOKEN_${lang.toUpperCase()}`;
-      const refreshToken = env[rfKey];
+      const accessToken = ytTokensMap[lang];
+      const chId = YT_CHANNEL_IDS[lang];
 
-      if (!refreshToken) {
-        return { num, line: `${num}. ${flag} ${name}: 0 Subs | 0 hrs | ⚠️ Token Error` };
-      }
-
-      // Refresh Google Access Token
-      const tokenRes = await fetch("https://oauth2.googleapis.com/token", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams({
-          client_id: env.YOUTUBE_CLIENT_ID,
-          client_secret: env.YOUTUBE_CLIENT_SECRET,
-          refresh_token: refreshToken,
-          grant_type: "refresh_token",
-        }),
-      }).then((r) => r.json());
-
-      const accessToken = tokenRes.access_token;
       if (!accessToken) {
-        return { num, line: `${num}. ${flag} ${name}: 0 Subs | 0 hrs | ⚠️ Token Error` };
+        return { num, line: `${num}. ${flag} ${name}: 0 Subs | 0h | ⚠️ Token Error` };
       }
 
-      let subs = 0;
+      const subs = ytStatsMap[chId] || 0;
       let watchHrs = 0;
       let cpStatus = "✅ OK";
       let slotSummary = "S:0L/0S | L:Wait";
@@ -114,48 +142,39 @@ async function handleStatusCheck(chatId, env) {
       const longTypeLbl = ["Sat", "Mon", "Wed", "Fri"].includes(bdtDay) ? "8-12m" : "30-40m";
 
       try {
-        const chRes = await fetch("https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true", {
+        const uploadsId = chId.replace(/^UC/, "UU");
+        const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${uploadsId}&maxResults=12`, {
           headers: { Authorization: `Bearer ${accessToken}` },
         }).then((r) => r.json());
 
-        if (chRes.items && chRes.items.length > 0) {
-          subs = parseInt(chRes.items[0].statistics.subscriberCount || "0", 10);
-          const uploadsId = chRes.items[0].contentDetails?.relatedPlaylists?.uploads;
-          if (uploadsId) {
-            const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${uploadsId}&maxResults=12`, {
-              headers: { Authorization: `Bearer ${accessToken}` },
-            }).then((r) => r.json());
+        const vids = (plRes.items || []).map((it) => it.contentDetails.videoId);
+        if (vids.length > 0) {
+          const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=${vids.join(",")}`, {
+            headers: { Authorization: `Bearer ${accessToken}` },
+          }).then((r) => r.json());
 
-            const vids = (plRes.items || []).map((it) => it.contentDetails.videoId);
-            if (vids.length > 0) {
-              const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=${vids.join(",")}`, {
-                headers: { Authorization: `Bearer ${accessToken}` },
-              }).then((r) => r.json());
-
-              let sLive = 0, sSched = 0, lLive = 0, lSched = 0;
-              for (const v of vRes.items || []) {
-                if (v.status?.uploadStatus === "rejected" || v.status?.rejectionReason) {
-                  cpStatus = "⚠️ Restricted";
-                }
-                const durStr = v.contentDetails?.duration || "";
-                const m = durStr.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
-                const durSec = m ? (parseInt(m[1] || "0", 10) * 3600 + parseInt(m[2] || "0", 10) * 60 + parseInt(m[3] || "0", 10)) : 0;
-                const pubAt = v.status?.publishAt || v.snippet?.publishedAt || "";
-                const pubBdt = pubAt ? new Date(new Date(pubAt).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0] : "";
-                if (pubBdt === todayBdt) {
-                  const isLong = durSec > 90;
-                  const isSched = v.status?.privacyStatus === "private" && Boolean(v.status?.publishAt);
-                  if (isLong) {
-                    if (isSched) lSched++; else if (v.status?.privacyStatus === "public") lLive++;
-                  } else {
-                    if (isSched) sSched++; else if (v.status?.privacyStatus === "public") sLive++;
-                  }
-                }
+          let sLive = 0, sSched = 0, lLive = 0, lSched = 0;
+          for (const v of vRes.items || []) {
+            if (v.status?.uploadStatus === "rejected" || v.status?.rejectionReason) {
+              cpStatus = "⚠️ Restricted";
+            }
+            const durStr = v.contentDetails?.duration || "";
+            const m = durStr.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+            const durSec = m ? (parseInt(m[1] || "0", 10) * 3600 + parseInt(m[2] || "0", 10) * 60 + parseInt(m[3] || "0", 10)) : 0;
+            const pubAt = v.status?.publishAt || v.snippet?.publishedAt || "";
+            const pubBdt = pubAt ? new Date(new Date(pubAt).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0] : "";
+            if (pubBdt === todayBdt) {
+              const isLong = durSec > 90;
+              const isSched = v.status?.privacyStatus === "private" && Boolean(v.status?.publishAt);
+              if (isLong) {
+                if (isSched) lSched++; else if (v.status?.privacyStatus === "public") lLive++;
+              } else {
+                if (isSched) sSched++; else if (v.status?.privacyStatus === "public") sLive++;
               }
-              const lState = lLive > 0 ? "Live" : (lSched > 0 ? "Sched" : "Wait");
-              slotSummary = `S:${sLive}L/${sSched}S | ${longTypeLbl}:${lState}`;
             }
           }
+          const lState = lLive > 0 ? "Live" : (lSched > 0 ? "Sched" : "Wait");
+          slotSummary = `S:${sLive}L/${sSched}S | ${longTypeLbl}:${lState}`;
         }
 
         // YouTube Analytics API for Long Video watch time (VIDEO_ON_DEMAND)

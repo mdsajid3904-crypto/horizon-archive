@@ -381,6 +381,14 @@
       "script_hash": "235ef8499505a4542a5274471cb5fa9c22a4668c961ac86c9aebdcfc91494b88",
       "video_type": "short",
       "created_at": "2026-12-12T18:03:45.847644+00:00"
+    },
+    {
+      "topic_slug": "earths-hidden-mantle-ocean",
+      "core_subject": "Ringwoodite Mantle Reservoir",
+      "title": "Earth's Hidden Ocean Trapped Inside Solid Rock",
+      "script_hash": "883bf82a513f08e555a1b9757bc221b1279493bd740238aae0d4770f61acb167",
+      "video_type": "short",
+      "created_at": "2026-12-13T05:00:00.979803+00:00"
     }
   ],
   "used_media_ids": [
@@ -4324,13 +4332,55 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "earths-hidden-mantle-ocean",
+      "title": "Earth's Hidden Ocean Trapped Inside Solid Rock",
+      "script_hash": "883bf82a513f08e555a1b9757bc221b1279493bd740238aae0d4770f61acb167",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_earths-hidden-mantle-ocean_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "asia",
+        "duration": 35.88,
+        "languages": [
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Earth's mantle hides a reservoir of water three times the volume of all surface oceans combined. This water is trapped inside the molecular structure of a rare blue rock called ringwoodite. Search Horizon Archive on YouTube for more deep-earth mysteries.",
+          "hashtags": [
+            "#shorts",
+            "#geology",
+            "#earthscience",
+            "#mystery"
+          ],
+          "tags": [
+            "ringwoodite",
+            "earth mantle",
+            "hidden ocean",
+            "geology",
+            "horizon archive",
+            "science mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A hidden ocean three times larger than our seas is trapped 400 miles beneath us. Could this be where our water truly came from? #earth #science #mystery"
+        }
+      },
+      "id": "506e240bea06e5f5e46e34d997155245",
+      "created_at": "2026-12-13T05:00:01.006930+00:00",
+      "updated_at": "2026-12-13T05:00:33.724757+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
   "locks": {
     "video_generation": {
       "is_locked": false,
-      "locked_at": 1797098248.766896,
+      "locked_at": 1797137741.981291,
       "locked_by": "shorts_pipeline"
     }
   }

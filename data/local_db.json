@@ -477,6 +477,14 @@
       "script_hash": "e1cae8101c82412754e510f1dc042c75a4a24fadc00a074d71ce9b7167031501",
       "video_type": "short",
       "created_at": "2026-12-13T21:58:02.880095+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-v404-cygni",
+      "core_subject": "V404 Cygni Microquasar",
+      "title": "\ube5b\uc758 \uc18d\ub3c4\ub85c \ubb3c\uc9c8\uc744 \ubfdc\uc5b4\ub0b4\ub294 \uad34\ubb3c \ubcc4\uc758 \uc815\uccb4 (\ud30c\ud2b8 1/5)",
+      "script_hash": "17d2ddeaf0463089c902bbae540b7d56b64efad47c9a3acec4a64f270f696d46",
+      "video_type": "short",
+      "created_at": "2026-12-13T22:38:59.666384+00:00"
     }
   ],
   "used_media_ids": [
@@ -3084,6 +3092,61 @@
       "clip_id": "5884606",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T21:57:09.317255+00:00"
+    },
+    {
+      "clip_id": "11183",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:36:30.328677+00:00"
+    },
+    {
+      "clip_id": "8259351",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:36:40.676661+00:00"
+    },
+    {
+      "clip_id": "8268266",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:36:50.463475+00:00"
+    },
+    {
+      "clip_id": "58025",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:00.146292+00:00"
+    },
+    {
+      "clip_id": "7231312",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:10.098732+00:00"
+    },
+    {
+      "clip_id": "4892237",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:22.567730+00:00"
+    },
+    {
+      "clip_id": "9478839",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:33.114908+00:00"
+    },
+    {
+      "clip_id": "559641",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:41.479872+00:00"
+    },
+    {
+      "clip_id": "7356706",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:50.041940+00:00"
+    },
+    {
+      "clip_id": "7543646",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:37:58.513925+00:00"
+    },
+    {
+      "clip_id": "4375672",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T22:38:06.835196+00:00"
     }
   ],
   "videos": [
@@ -5494,6 +5557,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-v404-cygni",
+      "title": "\ube5b\uc758 \uc18d\ub3c4\ub85c \ubb3c\uc9c8\uc744 \ubfdc\uc5b4\ub0b4\ub294 \uad34\ubb3c \ubcc4\uc758 \uc815\uccb4 (\ud30c\ud2b8 1/5)",
+      "script_hash": "17d2ddeaf0463089c902bbae540b7d56b64efad47c9a3acec4a64f270f696d46",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-magnetar-v404-cygni_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short1",
+        "duration": 39.31,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "A microquasar is tearing its companion apart, firing relativistic jets across the galaxy. This phenomenon challenges our current understanding of accretion physics and extreme gravity.",
+          "hashtags": [
+            "#V404Cygni",
+            "#Microquasar",
+            "#RelativisticJets",
+            "#HighEnergyAstrophysics"
+          ],
+          "tags": [
+            "V404 Cygni",
+            "microquasar",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A stellar object is firing matter at 90 percent the speed of light. What energy source could possibly fuel such a violent cosmic outburst? #V404Cygni #Microquasar #RelativisticJets"
+        }
+      },
+      "id": "aa45e2c331bc1fe11e67b03bea32ee3d",
+      "created_at": "2026-12-13T22:38:59.688432+00:00",
+      "updated_at": "2026-12-13T22:43:06.650423+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -5556,6 +5660,11 @@
     "video_generation_ja_short1": {
       "is_locked": false,
       "locked_at": 1797198794.6638384,
+      "locked_by": "shorts_short1"
+    },
+    "video_generation_ko_short1": {
+      "is_locked": false,
+      "locked_at": 1797201329.4895976,
       "locked_by": "shorts_short1"
     }
   },
@@ -5747,6 +5856,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T21:58:02.880095+00:00"
       }
+    ],
+    "ko": [
+      {
+        "topic_slug": "the-rogue-magnetar-v404-cygni",
+        "core_subject": "V404 Cygni Microquasar",
+        "script_hash": "17d2ddeaf0463089c902bbae540b7d56b64efad47c9a3acec4a64f270f696d46",
+        "normalized_title": "\ube5b\uc758 \uc18d\ub3c4\ub85c \ubb3c\uc9c8\uc744 \ubfdc\uc5b4\ub0b4\ub294 \uad34\ubb3c \ubcc4\uc758 \uc815\uccb4 \ud30c\ud2b8 1 5",
+        "description_signature": "beb9c08301ca4b41ff14bd6a92cb5c4cc6b046855720f33272f94424edd17468",
+        "description_preview": "\ub9c8\uc774\ud06c\ub85c\ud018\uc774\uc0ac V404 Cygni\ub294 \ub3d9\ubc18\uc131\uc73c\ub85c\ubd80\ud130 \ubb3c\uc9c8\uc744 \ube68\uc544\ub4e4\uc5ec \uc740\ud558 \uc804\uccb4\ub97c \uac00\ub85c\uc9c0\ub974\ub294 \uc0c1\ub300\ub860\uc801 \uc81c\ud2b8\ub97c \ubc1c\uc0ac\ud569\ub2c8\ub2e4. \uc774 \uadf9\ub2e8\uc801\uc778 \uc6b0\uc8fc \ud604\uc0c1\uc740 \ud604\uc7ac \uc6b0\ub9ac\uac00 \uc54c\uace0 \uc788\ub294 \uac15\ucc29 \ubb3c\ub9ac\ud559\uacfc \uc911\ub825\uc758 \ud55c\uacc4\ub97c \uc2dc\ud5d8\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc6b0\uc8fc\uc5d0\uc11c \uac00\uc7a5 \ud3ed\ub825\uc801\uc778 \uc5d0\ub108\uc9c0\uc758 \uadfc\uc6d0\uc744 \ud30c\ud5e4\uccd0 \ubd05\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#V404\uc2dc\uadf8\ub2c8",
+          "#\ub9c8\uc774\ud06c\ub85c\ud018\uc774\uc0ac",
+          "#\uc0c1\ub300\ub860\uc801\uc81c\ud2b8",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T22:38:59.666384+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -5887,6 +6014,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-13T22:05:45.063985+00:00"
         }
+      },
+      "ko": {
+        "short1": {
+          "title": "\ube5b\uc758 \uc18d\ub3c4\ub85c \ubb3c\uc9c8\uc744 \ubfdc\uc5b4\ub0b4\ub294 \uad34\ubb3c \ubcc4\uc758 \uc815\uccb4 (\ud30c\ud2b8 1/5)",
+          "core_subject": "V404 Cygni Microquasar",
+          "video_type": "short",
+          "yt_video_id": "Ts7TqaHmT0s",
+          "yt_link": "https://www.youtube.com/shorts/Ts7TqaHmT0s",
+          "fb_video_id": "2421115185325797",
+          "fb_link": "https://www.facebook.com/reel/2421115185325797",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T22:43:06.641631+00:00"
+        }
       }
     }
   },
@@ -5914,6 +6054,12 @@
       "next_part": 2,
       "series_theme": "",
       "updated_at": "2026-12-13T22:05:45.069248+00:00"
+    },
+    "ko": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-13T22:43:06.646407+00:00"
     }
   }
 }

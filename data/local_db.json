@@ -437,6 +437,14 @@
       "script_hash": "4373e249f33c5aefb08909d4f9a1395671a4c3d338af7f54ec45342d6bbae5c5",
       "video_type": "long",
       "created_at": "2026-12-13T18:14:30.198804+00:00"
+    },
+    {
+      "topic_slug": "the-carrington-event-mystery",
+      "core_subject": "The Carrington Event Solar Superstorm",
+      "title": "El cielo que ardi\u00f3: La gran tormenta solar (Parte 2/5)",
+      "script_hash": "f49ee6e2bdd24d6503bf7317acc46f555ac9e6d01eadd53010ad90aaa7bd7750",
+      "video_type": "short",
+      "created_at": "2026-12-13T19:01:23.888169+00:00"
     }
   ],
   "used_media_ids": [
@@ -2729,6 +2737,66 @@
       "clip_id": "7734792",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T18:08:26.704963+00:00"
+    },
+    {
+      "clip_id": "5567525",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:58:33.899853+00:00"
+    },
+    {
+      "clip_id": "21911",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:58:42.894671+00:00"
+    },
+    {
+      "clip_id": "7895181",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:58:51.037702+00:00"
+    },
+    {
+      "clip_id": "5809798",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:58:59.128138+00:00"
+    },
+    {
+      "clip_id": "4409116",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:07.525070+00:00"
+    },
+    {
+      "clip_id": "8978423",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:15.720240+00:00"
+    },
+    {
+      "clip_id": "4646114",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:23.869950+00:00"
+    },
+    {
+      "clip_id": "10228621",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:32.162148+00:00"
+    },
+    {
+      "clip_id": "6044232",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:40.401699+00:00"
+    },
+    {
+      "clip_id": "3647834",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:48.395917+00:00"
+    },
+    {
+      "clip_id": "3023131",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T18:59:56.641519+00:00"
+    },
+    {
+      "clip_id": "8499874",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T19:00:05.038174+00:00"
     }
   ],
   "videos": [
@@ -4931,6 +4999,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-carrington-event-mystery",
+      "title": "El cielo que ardi\u00f3: La gran tormenta solar (Parte 2/5)",
+      "script_hash": "f49ee6e2bdd24d6503bf7317acc46f555ac9e6d01eadd53010ad90aaa7bd7750",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-carrington-event-mystery_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short3",
+        "duration": 42.0,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "A massive solar ejection hit Earth with enough force to rewrite our history. Discover the invisible atmospheric shield that barely saved our modern civilization from total collapse.",
+          "hashtags": [
+            "#CarringtonEvent",
+            "#SolarSuperstorm",
+            "#SpaceWeather",
+            "#ElectromagneticPulse"
+          ],
+          "tags": [
+            "solar flare",
+            "geomagnetic storm",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent magnetic pulse once turned the night sky into noon. If it happened today, our entire grid would vanish. #CarringtonEvent #SolarSuperstorm #SpaceWeather"
+        }
+      },
+      "id": "a2fa4654268e9e076539d9e61b17dbb3",
+      "created_at": "2026-12-13T19:01:23.903129+00:00",
+      "updated_at": "2026-12-13T19:09:45.156765+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -4969,6 +5078,11 @@
       "is_locked": false,
       "locked_at": 1797184773.3152962,
       "locked_by": "long_pipeline"
+    },
+    "video_generation_es_short3": {
+      "is_locked": false,
+      "locked_at": 1797188183.21126,
+      "locked_by": "shorts_short3"
     }
   },
   "language_history": {
@@ -5022,6 +5136,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T14:29:34.637311+00:00"
+      },
+      {
+        "topic_slug": "the-carrington-event-mystery",
+        "core_subject": "The Carrington Event Solar Superstorm",
+        "script_hash": "f49ee6e2bdd24d6503bf7317acc46f555ac9e6d01eadd53010ad90aaa7bd7750",
+        "normalized_title": "el cielo que ardi\u00f3 la gran tormenta solar",
+        "description_signature": "9c23a82cedb884eb850b0e2593ae490f75f9ff81459fca4b15682f7d87f7c1c5",
+        "description_preview": "Una eyecci\u00f3n solar masiva golpe\u00f3 la Tierra con una fuerza capaz de reescribir nuestra historia. Descubre el escudo atmosf\u00e9rico invisible que evit\u00f3 por poco el colapso total de nuestra civilizaci\u00f3n moderna.",
+        "hashtag_set": [
+          "#EventoCarrington",
+          "#TormentaSolar",
+          "#ClimaEspacial",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T19:01:23.888169+00:00"
       }
     ],
     "fr": [
@@ -5107,6 +5237,17 @@
           "fb_link": "https://www.facebook.com/reel/2203096894416512",
           "scheduled": true,
           "recorded_at": "2026-12-13T14:38:17.447646+00:00"
+        },
+        "short3": {
+          "title": "El cielo que ardi\u00f3: La gran tormenta solar (Parte 2/5)",
+          "core_subject": "The Carrington Event Solar Superstorm",
+          "video_type": "short",
+          "yt_video_id": "t2N9lF_z42Y",
+          "yt_link": "https://www.youtube.com/shorts/t2N9lF_z42Y",
+          "fb_video_id": "1640277157857200",
+          "fb_link": "https://www.facebook.com/reel/1640277157857200",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T19:09:45.153659+00:00"
         }
       },
       "de": {

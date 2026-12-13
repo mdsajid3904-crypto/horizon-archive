@@ -20,8 +20,24 @@ from engine.db import db
 BANNED_WORDS = [
     "delve into", "in a world where", "unravel", "tapestry", "testament",
     "welcome to", "don't forget to like", "smash that subscribe button",
-    "let's dive in", "fascinating journey"
+    "like and subscribe", "subscribe for more", "comment below", "pinned comment",
+    "let's dive in", "fascinating journey", "hit the bell"
 ]
+
+SERIES_BADGE_TEMPLATES = {
+    "en": "Part {part}/{total}",
+    "es": "Parte {part}/{total}",
+    "de": "Teil {part}/{total}",
+    "fr": "Partie {part}/{total}",
+    "pt": "Parte {part}/{total}",
+    "ja": "第{part}/{total}話",
+    "ko": "파트 {part}/{total}",
+}
+
+
+def format_series_badge(lang: str, part: int, total: int = 5) -> str:
+    tpl = SERIES_BADGE_TEMPLATES.get((lang or "en").lower(), "Part {part}/{total}")
+    return tpl.format(part=part, total=total)
 
 TITLE_STYLES = [
     "Curiosity Gap Question",
@@ -180,13 +196,21 @@ class ScriptGenerator:
 
         raise RuntimeError(f"All LLM providers failed: {last_err}")
 
-    def generate_shorts_script(self, custom_topic: Optional[str] = None, _retry: int = 0) -> Dict[str, Any]:
+    def generate_shorts_script(
+        self,
+        custom_topic: Optional[str] = None,
+        _retry: int = 0,
+        series_info: Optional[Dict[str, Any]] = None,
+        linked_long_video: Optional[Dict[str, Any]] = None,
+        lang: str = "en",
+    ) -> Dict[str, Any]:
         """
-        Generates a 9:16 Shorts script strictly 30-40 seconds (85-105 words)
-        across 10-12 ultra-fast visual scenes with seamless loop & high-CTR hook.
+        Generates a 9:16 Shorts script (28-42 seconds, 85-105 words) across 10-12 rapid visual scenes
+        with a 5-part numbered mini-series structure, 3s scroll-stopping hook, 2s cliffhanger CTA,
+        and dynamic topic-specific hashtags (or unsolved teaser tied to the day's Long Video).
         """
         used_topics = db.get_used_topics()
-        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics]
+        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics[-120:]]
         forbidden_str = "\n".join(forbidden_list) if forbidden_list else "None yet."
 
         settings = db.get_dashboard_settings()
@@ -194,52 +218,74 @@ class ScriptGenerator:
         available_styles = [s for s in TITLE_STYLES if s != last_style]
         chosen_style = random.choice(available_styles)
 
+        s_info = series_info or db.get_next_series_info(lang)
+        part_num = int(s_info.get("part", 1))
+        total_parts = int(s_info.get("total_parts", 5))
+        part_label = format_series_badge("en", part_num, total_parts)
+
+        if linked_long_video and linked_long_video.get("core_subject"):
+            teaser_directive = (
+                f"DAILY LONG-VIDEO TEASER MODE (Short #3): This Short MUST act as an unsolved cliffhanger teaser "
+                f"for today's full documentary '{linked_long_video.get('title')}' "
+                f"(Subject: '{linked_long_video.get('core_subject')}'). Pose the eerie central paradox and end cleanly "
+                f"on an unresolved question pointing viewers to watch the full breakdown — DO NOT invent a different unrelated topic!"
+            )
+        else:
+            next_p = part_num + 1 if part_num < total_parts else 1
+            teaser_directive = (
+                f"5-PART MINI-SERIES EPISODE ({part_label}): Build a gripping episode belonging to a numbered 5-part mini-series. "
+                f"Include '{part_label}' or 'Case #{part_num:02d}' naturally in the title. End the last scene with a 2-second "
+                f"curiosity cliffhanger teasing Part {next_p}/{total_parts} (NEVER say generic 'like and subscribe', 'follow for more', or mention comments!)."
+            )
+
         prompt = f"""
 You are the viral documentary showrunner for "{BRAND_NAME}".
 
 NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Trenches, Extreme Earth Geology, or Ancient Megastructures.
+{teaser_directive}
+
 VIRAL SHORTS RETENTION RULES:
 1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals (no birds, no fish, no turtles), ZERO musical instruments. Only cosmos, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, carved stone ruins.
-2. WORD COUNT & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 85 to 105 words (~32-38 seconds spoken). Split into 10 to 12 ultra-fast-paced scenes (~8-10 words each, every 2.8-3.3 seconds the visual changes!) so scrollers stay locked in to the very end and loop!
-3. SCROLL-STOPPING 1.5-SECOND HOOK: Scene 1 MUST hit with an immediate shocking scale comparison, impossible paradox, or unanswered question. Never start with filler or "Welcome to".
-4. INFINITE SEAMLESS LOOP: The final 5-7 words of the last scene MUST grammatically and rhythmically lead right back into Scene 1's first sentence when the video loops.
-5. TRAFFIC CTA FUNNEL: Include one gripping cliffhanger near the end telling viewers to search "{BRAND_NAME}" on YouTube before closing the loop.
-6. HIGH-CTR VIRAL TITLE (Style: {chosen_style}, STRICTLY under 50 characters):
-   - Spark deep curiosity ("Why Nothing Escapes This Cosmic Desert", "An 85-Meter City Carved Under Solid Rock"). Zero clickbait lies, zero boring textbook titles.
-7. CLEAN PIXABAY KEYWORDS & BRAND-FREE FLUX PROMPTS:
+2. WORD COUNT & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 85 to 105 words (~30-38 seconds spoken). Split into 10 to 12 ultra-fast-paced scenes (~8-10 words each, every 2.5-3.5 seconds the visual changes!) so scrollers stay locked in to the very end.
+3. SCROLL-STOPPING 3-SECOND HOOK: Scene 1 MUST hit immediately in the first 3 seconds with a shocking scale comparison, impossible paradox, or unanswered question. Never start with filler or "Welcome to".
+4. 2-SECOND CLIFFHANGER CTA: The final 2 seconds MUST end on a razor-sharp curiosity cliffhanger tied to the next episode or full investigation — ZERO "like and subscribe", ZERO "follow me", ZERO "comment below".
+5. HIGH-CTR VIRAL TITLE (Style: {chosen_style}, STRICTLY under 58 characters):
+   - Spark deep curiosity and cleanly include the series tag ({part_label}) for non-teaser shorts. Zero clickbait lies.
+6. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
+7. BRAND-FREE FLUX PROMPTS:
    - `visual_keywords`: 2-3 clean concrete visual search nouns (e.g. "deep space nebula", "volcano magma eruption", "dark ocean underwater").
-   - `flux_prompt`: Rich 8k photographic description. STRICTLY NEVER write "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo", or any magazine/brand name!
-8. ENGAGING PINNED COMMENT: Write 1 intriguing open-ended question tied specifically to this topic to trigger comment debates (under 180 chars).
-9. BANNED CLICHES: Never use {BANNED_WORDS}.
-10. FORBIDDEN PREVIOUS TOPICS (DO NOT REPEAT OR CLOSELY PARAPHRASE ANY OF THESE):
+   - `flux_prompt`: Authentic raw 35mm documentary camera / NASA observatory description. STRICTLY NEVER write "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo", or any magazine/brand name!
+8. BANNED CLICHES: Never use {BANNED_WORDS}.
+9. FORBIDDEN PREVIOUS TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
-{"CUSTOM TOPIC REQUEST: " + custom_topic if custom_topic else "Pick a fresh, jaw-dropping scientific mystery not in the forbidden list."}
+{"CUSTOM TOPIC REQUEST: " + custom_topic if custom_topic else ("Pick the core mystery from the Daily Long Video Teaser directive above." if linked_long_video else "Pick a fresh, jaw-dropping scientific mystery completely distinct from the forbidden list.")}
 
 Return a valid JSON object matching this structure (CRITICAL: output actual documentary narration and scenes data, NEVER a schema definition):
 {{
   "topic_slug": "short-unique-hyphenated-slug",
   "core_subject": "core scientific subject name",
   "title_style": "{chosen_style}",
-  "title": "High-CTR Viral Title under 50 chars",
-  "pinned_comment": "Intriguing topic question to spark viewer comments",
+  "series_part": {part_num},
+  "series_total": {total_parts},
+  "title": "High-CTR Title + ({part_label}) under 58 chars",
   "youtube_metadata": {{
-    "description": "2 gripping sentences + 3 verified bullet facts specific to this topic + Search {BRAND_NAME} CTA",
-    "hashtags": ["#shorts", "#science", "#space", "#mystery"],
-    "tags": ["space", "science documentary", "horizon archive", "astronomy", "physics"]
+    "description": "2 gripping sentences + 3 verified bullet facts specific to this topic (NO comment-bait lines)",
+    "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
+    "tags": ["topic tag 1", "topic tag 2", "science mystery", "horizon archive", "space anomaly"]
   }},
   "facebook_metadata": {{
-    "caption": "Short shocking hook + debate question to spark comments + 3 hashtags (DO NOT mention YouTube)"
+    "caption": "Short shocking hook + unsolved mystery teaser + 3 topic-specific hashtags (DO NOT mention YouTube or comments)"
   }},
   "tiktok_metadata": {{
-    "caption": "Scroll-stopping 1-liner + 4 niche hashtags (DO NOT mention YouTube)"
+    "caption": "Scroll-stopping 1-liner + 4 topic hashtags (DO NOT mention YouTube)"
   }},
   "scenes": [
     {{
       "scene_number": 1,
-      "narration": "Punchy 8-10 word narration for this scene.",
+      "narration": "Punchy 8-10 word hook narration for Scene 1.",
       "visual_keywords": "2-3 word clean query",
-      "flux_prompt": "cinematic 8k wide anamorphic film still, dramatic lighting, pure borderless scene, no text, no logos, no humans, no animals",
+      "flux_prompt": "authentic 35mm observatory photograph, dramatic scale contrast, bright clear focal glow, no text, no logos, no humans, no animals",
       "sfx_theme": "space"
     }}
   ]
@@ -253,7 +299,7 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
         if not scenes or not isinstance(scenes, list) or len(scenes) < 6:
             if _retry < 3:
                 print(f"[WARN] Incomplete Shorts script generated (attempt {_retry + 1}/3). Retrying...")
-                return self.generate_shorts_script(custom_topic, _retry=_retry + 1)
+                return self.generate_shorts_script(custom_topic, _retry=_retry + 1, series_info=series_info, linked_long_video=linked_long_video, lang=lang)
             print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
             result = self._call_cloudflare_llm(prompt, max_tokens=4096)
             scenes = result.get("scenes", [])
@@ -265,20 +311,27 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
         topic_slug = result.get("topic_slug", f"horizon-mystery-{int(time.time())}")
         title = result.get("title", "")
         core_subject = result.get("core_subject", "")
+        yt_meta = result.get("youtube_metadata") or {}
+        desc = yt_meta.get("description", "")
+        htags = yt_meta.get("hashtags", [])
 
-        if db.is_topic_or_script_duplicate(topic_slug, script_hash, title, core_subject) and _retry < 3:
-            print(f"[RETRY] Duplicate topic '{topic_slug}' detected! Regenerating fresh topic...")
-            return self.generate_shorts_script(custom_topic, _retry=_retry + 1)
+        if not custom_topic and not linked_long_video:
+            if db.is_topic_or_script_duplicate(topic_slug, script_hash, title, core_subject, description=desc, hashtags=htags, lang=lang) and _retry < 3:
+                print(f"[RETRY] Similarity >65% or duplicate topic '{topic_slug}' detected! Regenerating fresh topic...")
+                return self.generate_shorts_script(custom_topic, _retry=_retry + 1, series_info=series_info, linked_long_video=linked_long_video, lang=lang)
 
         result["script_hash"] = script_hash
         result["video_type"] = "short"
         result["full_narration"] = full_narration
+        result["series_part"] = part_num
+        result["series_total"] = total_parts
+        result["series_badge"] = format_series_badge("en", part_num, total_parts)
         return result
 
-    def generate_long_script(self, custom_topic: Optional[str] = None, _retry: int = 0) -> Dict[str, Any]:
+    def generate_long_script(self, custom_topic: Optional[str] = None, _retry: int = 0, lang: str = "en") -> Dict[str, Any]:
         """Generates a 16:9 8-12 minute Medium-Long Documentary script (1300-1500 words across 14-16 scenes)."""
         used_topics = db.get_used_topics()
-        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics]
+        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics[-120:]]
         forbidden_str = "\n".join(forbidden_list) if forbidden_list else "None yet."
 
         settings = db.get_dashboard_settings()
@@ -294,13 +347,13 @@ RULES:
 1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals (no birds, no fish, no turtles), ZERO instruments.
 2. SCRIPT PACING: Strictly 1300 to 1500 words TOTAL across 14 to 16 rich scenes (~85-100 words per scene).
 3. 20-SECOND COLD OPEN HOOK: Drop straight into an eerie physical paradox or scale shock in Scene 1.
-4. 4-ACT CURIOUSITY ARC: Open loops in Acts 1-3, resolve mind-bending reality in Act 4 with philosophical awe.
+4. 4-ACT CURIOSITY ARC & RE-HOOKS: Open fresh unresolved questions at the start of every 4-minute segment; resolve mind-bending reality in Act 4 with philosophical awe.
 5. BRAND-FREE VISUALS: STRICTLY NEVER include "National Geographic", "NatGeo", "BBC", or any brand/logo inside `flux_prompt` or `thumbnail_flux_prompt`.
 6. THUMBNAIL HOOK: `thumbnail_title` MUST be 2 to 4 ultra-punchy mystery words max (e.g. "NOTHING ESCAPES HERE", "IT SHOULDN'T EXIST", "330 MILLION LIGHT-YEARS").
-7. TITLE ({chosen_style}, under 56 chars): Ultra-clickable curiosity hook.
-8. PINNED COMMENT: Topic-specific intriguing question to trigger comments.
+7. HIGH-CTR TITLE ({chosen_style}, under 56 chars): Ultra-clickable curiosity-gap hook.
+8. DYNAMIC TOPIC HASHTAGS: Generate 4 unique hashtags specific to this exact topic — NEVER copy generic boilerplate hashtags or comment-bait lines!
 9. BANNED CLICHES: Never use {BANNED_WORDS}.
-10. FORBIDDEN TOPICS:
+10. FORBIDDEN TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
 {"CUSTOM TOPIC: " + custom_topic if custom_topic else "Pick an extraordinary evergreen scientific mystery."}
@@ -312,18 +365,17 @@ Return valid JSON:
   "title_style": "{chosen_style}",
   "title": "High-CTR Title under 56 chars",
   "thumbnail_title": "2 to 4 punchy words",
-  "thumbnail_flux_prompt": "stark dramatic 8k space or deep ocean photography background, open dark void at top for headline, intense golden glow center, zero text, zero logos, no humans",
-  "pinned_comment": "Engaging discussion question specifically about this mystery",
+  "thumbnail_flux_prompt": "authentic 8k observatory documentary photography background, bright contrasting cosmic focal glow, clean dark empty sky at top for headline, zero CGI, zero text, zero logos, no humans",
   "youtube_metadata": {{
-    "description": "3 gripping paragraphs + 5 verified key discoveries + SEO terms (STRICTLY NEVER INCLUDE TIMESTAMPS OR CHAPTERS)",
-    "hashtags": ["#documentary", "#space", "#science", "#astronomy", "#horizonarchive"],
+    "description": "3 gripping paragraphs + 5 verified key discoveries + SEO terms (STRICTLY NEVER INCLUDE TIMESTAMPS OR CHAPTERS; NO comment bait)",
+    "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
     "tags": ["space documentary", "universe", "astrophysics", "science documentary", "horizon archive"]
   }},
   "facebook_metadata": {{
-    "caption": "Intriguing story hook + discussion question + 3 hashtags (DO NOT mention YouTube)"
+    "caption": "Intriguing story hook + unsolved mystery cliffhanger + 3 topic-specific hashtags (DO NOT mention YouTube or comments)"
   }},
   "tiktok_metadata": {{
-    "caption": "Preview teaser + 4 niche hashtags (DO NOT mention YouTube)"
+    "caption": "Preview teaser + 4 topic hashtags (DO NOT mention YouTube)"
   }},
   "scenes": [
     {{
@@ -331,7 +383,7 @@ Return valid JSON:
       "chapter_title": "Act I - Chapter",
       "narration": "85-100 words of dignified documentary storytelling.",
       "visual_keywords": "2-3 clean Pixabay words",
-      "flux_prompt": "8k anamorphic film photography of deep cosmos nebula, volumetric lighting, borderless frame, zero text, zero logos",
+      "flux_prompt": "authentic 35mm documentary observatory photograph, dramatic contrast, borderless frame, zero CGI, zero text, zero logos",
       "sfx_theme": "space"
     }}
   ]
@@ -342,7 +394,7 @@ Return valid JSON:
         if not scenes or not isinstance(scenes, list) or len(scenes) < 10:
             if _retry < 2:
                 print(f"[WARN] Incomplete Medium documentary script generated (attempt {_retry + 1}/2). Retrying...")
-                return self.generate_long_script(custom_topic, _retry=_retry + 1)
+                return self.generate_long_script(custom_topic, _retry=_retry + 1, lang=lang)
             print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
             result = self._call_cloudflare_llm(prompt, max_tokens=8192)
             scenes = result.get("scenes", [])
@@ -354,23 +406,27 @@ Return valid JSON:
         topic_slug = result.get("topic_slug", f"deep-doc-{int(time.time())}")
         title = result.get("title", "")
         core_subject = result.get("core_subject", "")
+        yt_meta = result.get("youtube_metadata") or {}
 
-        if db.is_topic_or_script_duplicate(topic_slug, script_hash, title, core_subject) and _retry < 2:
-            print(f"[RETRY] Duplicate medium doc '{topic_slug}' detected! Regenerating...")
-            return self.generate_long_script(custom_topic, _retry=_retry + 1)
+        if not custom_topic and db.is_topic_or_script_duplicate(
+            topic_slug, script_hash, title, core_subject,
+            description=yt_meta.get("description", ""), hashtags=yt_meta.get("hashtags", []), lang=lang
+        ) and _retry < 2:
+            print(f"[RETRY] Duplicate/similar medium doc '{topic_slug}' detected! Regenerating...")
+            return self.generate_long_script(custom_topic, _retry=_retry + 1, lang=lang)
 
         result["script_hash"] = script_hash
         result["video_type"] = "long"
         result["full_narration"] = full_narration
         return result
 
-    def generate_deep_dive_script(self, custom_topic: Optional[str] = None, _retry: int = 0) -> Dict[str, Any]:
+    def generate_deep_dive_script(self, custom_topic: Optional[str] = None, _retry: int = 0, lang: str = "en") -> Dict[str, Any]:
         """
         Generates a 16:9 30-40 minute Deep-Dive Documentary script (4,500-5,000 words across 30 scenes).
-        Uses Multi-Act Sequential Generation (6 distinct Acts, 5 scenes per Act) to guarantee full duration.
+        Uses Multi-Act Sequential Generation (6 distinct Acts ~5 mins each, with explicit 4-5 minute curiosity re-hooks).
         """
         used_topics = db.get_used_topics()
-        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics]
+        forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics[-120:]]
         forbidden_str = "\n".join(forbidden_list) if forbidden_list else "None yet."
 
         settings = db.get_dashboard_settings()
@@ -384,18 +440,18 @@ You are the executive showrunner for "{BRAND_NAME}" architecting a monumental 35
 NICHE: Exhaustive exploration of an awe-inspiring, mind-bending Deep Space phenomenon.
 RULES:
 1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals, ZERO musical instruments.
-2. TITLE ({chosen_style}, under 56 chars): Ultra-high-CTR curiosity gap hook.
+2. HIGH-CTR TITLE ({chosen_style}, under 56 chars): Ultra-high-CTR curiosity gap hook.
 3. THUMBNAIL HOOK: `thumbnail_title` must be 2 to 4 bold mystery words max.
-4. PINNED COMMENT: Intriguing discussion question specifically about this anomaly.
+4. DYNAMIC TOPIC HASHTAGS: Generate 4 unique hashtags specific to THIS anomaly (never copy generic templates, and strictly no comment-baiting).
 5. STRICTLY NO TIMESTAMPS OR CHAPTERS in `youtube_metadata.description`.
-6. DEFINE 6 GRAND ACTS:
+6. DEFINE 6 GRAND ACTS (~5 minutes each, every Act containing an explicit curiosity re-hook every 4-5 minutes):
    Act 1: The Initial Cosmic Anomaly & The First Detection
    Act 2: The Breaking of Known Physics & Models
    Act 3: Observational Data & Telescopic Breakthroughs
    Act 4: Competing Hypotheses & Astrophysical Clashes
    Act 5: Quantum & Relativistic Underpinnings
    Act 6: The Ultimate Cosmic Fate & Philosophical Horizon
-7. FORBIDDEN TOPICS:
+7. FORBIDDEN TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
 {"CUSTOM TOPIC: " + custom_topic if custom_topic else "Pick an extraordinary deep-dive cosmic mystery."}
@@ -407,18 +463,17 @@ Return valid JSON:
   "title_style": "{chosen_style}",
   "title": "Deep Dive Title under 56 chars",
   "thumbnail_title": "2 to 4 bold words",
-  "thumbnail_flux_prompt": "cinematic 8k cosmic space photography, dark void at top, intense volumetric glow, zero logos, zero text, no humans",
-  "pinned_comment": "Engaging discussion question for viewers",
+  "thumbnail_flux_prompt": "authentic 8k observatory photography, bright glowing focal center, dark void sky at top, zero CGI, zero logos, zero text, no humans",
   "youtube_metadata": {{
-    "description": "4-paragraph detailed scientific overview + 8 key discoveries + SEO keywords (STRICTLY NO TIMESTAMPS OR CHAPTERS)",
-    "hashtags": ["#documentary", "#space", "#science", "#cosmology", "#horizonarchive"],
+    "description": "4-paragraph detailed scientific overview + 8 key discoveries + SEO keywords (STRICTLY NO TIMESTAMPS, CHAPTERS, OR COMMENT BAIT)",
+    "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
     "tags": ["space documentary", "universe", "astrophysics", "deep dive documentary", "horizon archive"]
   }},
   "facebook_metadata": {{
-    "caption": "Epic documentary teaser + open debate question + 3 hashtags (DO NOT mention YouTube)"
+    "caption": "Epic documentary teaser + open mystery hook + 3 topic-specific hashtags (DO NOT mention YouTube or comments)"
   }},
   "tiktok_metadata": {{
-    "caption": "Preview teaser + 4 niche hashtags (DO NOT mention YouTube)"
+    "caption": "Preview teaser + 4 topic hashtags (DO NOT mention YouTube)"
   }},
   "acts": [
     {{"act_number": 1, "title": "Act I - The Unseen Anomaly", "focus": "initial mystery and detection"}},
@@ -434,10 +489,17 @@ Return valid JSON:
         blueprint = self._call_gemini(blueprint_prompt, max_tokens=4096)
         if not blueprint or "acts" not in blueprint or len(blueprint.get("acts", [])) < 6:
             if _retry < 1:
-                return self.generate_deep_dive_script(custom_topic, _retry=_retry + 1)
+                return self.generate_deep_dive_script(custom_topic, _retry=_retry + 1, lang=lang)
 
         core_subject = blueprint.get("core_subject", "Cosmic Phenomenon")
         master_title = blueprint.get("title", "The Cosmic Mystery")
+        yt_meta = blueprint.get("youtube_metadata") or {}
+        if not custom_topic and db.is_topic_or_script_duplicate(
+            blueprint.get("topic_slug", ""), "", master_title, core_subject,
+            description=yt_meta.get("description", ""), hashtags=yt_meta.get("hashtags", []), lang=lang
+        ) and _retry < 2:
+            print(f"[RETRY] Duplicate/similar Deep-Dive blueprint '{blueprint.get('topic_slug')}' detected! Regenerating...")
+            return self.generate_deep_dive_script(custom_topic, _retry=_retry + 1, lang=lang)
         acts = blueprint.get("acts", [])
 
         # Step 2: Generate 5 deep scenes for each Act (total 30 scenes)
@@ -457,12 +519,12 @@ SECTION: {act_title} — Focus: {act_focus}
 DOCUMENTARY SUBJECT: {core_subject} ({master_title})
 
 CRITICAL MANDATORY RULES:
-1. HOOK & INTENSITY: If this is Act I (Scene 1), open with an electrifying, jaw-dropping existential cosmic mystery that instantly hypnotizes the audience in the first 15 seconds. Use grand, cinematic prose that raises astronomical stakes.
+1. HOOK & 4-5 MINUTE CURIOSITY RE-HOOKS: If Act I (Scene 1), open immediately with an electrifying, jaw-dropping existential mystery in the first 15 seconds. For Acts II-VI, open scene {scene_counter} with a surprising 4-5 minute curiosity re-hook (an unsolved contradiction or escalating stakes) and end scene {scene_counter + 4} with a gripping forward tension transition.
 2. WORD COUNT: Every single scene's `narration` MUST be 160 to 185 words minimum of rich, evocative, dignified documentary storytelling. Do NOT truncate or abbreviate! Total for this act must exceed 800 words.
-3. CINEMATIC VISUAL KEYWORDS: `visual_keywords` must be 2 to 3 vivid, ultra-specific search terms for real 4K space video footage (e.g. 'galaxy collision space', 'black hole accretion', 'spinning neutron star', 'deep space nebula 4k', 'cosmic web universe').
+3. CINEMATIC VISUAL KEYWORDS: `visual_keywords` must be 2 to 3 vivid, ultra-specific search terms for real 4K space photography (e.g. 'galaxy collision space', 'black hole accretion', 'spinning neutron star', 'deep space nebula').
 4. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals, ZERO musical instruments.
 5. BRAND-FREE: NEVER include brand logos, BBC, or NatGeo in `flux_prompt`.
-6. NO TIMESTAMPS: Strictly zero timestamps.
+6. NO TIMESTAMPS & NO COMMENT BAIT: Strictly zero timestamps and never mention comments or subscribing.
 
 Return valid JSON:
 {{
@@ -570,22 +632,28 @@ Return ONLY valid JSON:
         chan_profile = get_channel_profile(target_lang)
         lang_name = chan_profile.get("native_name", chan_profile.get("name", target_lang))
         brand = chan_profile.get("name", "Horizon Archive")
+        series_part = master_script.get("series_part")
+        series_total = master_script.get("series_total", 5)
+        native_badge = format_series_badge(target_lang, int(series_part), int(series_total)) if series_part else ""
+        badge_rule = (
+            f"Include the native series indicator '{native_badge}' naturally in the title."
+            if native_badge else ""
+        )
 
         meta_prompt = f"""
 You are a top viral YouTube strategist and native copywriter for "{brand}" ({lang_name}, code `{target_lang}`).
-Adapt all titles, thumbnail headline, pinned comment, descriptions, and tags into natural, high-CTR native {lang_name}.
+Adapt all titles, thumbnail headline, descriptions, and topic-specific hashtags into natural, high-CTR native {lang_name}.
 STRICT RULES:
 1. Everything MUST be 100% written in natural idiomatic {lang_name} — NO clunky machine typos, NO leftover English sentences!
 2. `thumbnail_title`: strictly 2 to 4 ultra-bold curiosity words in {lang_name}.
-3. `title`: engaging viral curiosity-gap title in {lang_name} (under 55 chars).
-4. `pinned_comment`: natural, curiosity-sparking open question in {lang_name} to boost comment replies.
-5. `facebook_metadata.caption`: native hook + question + 3 native hashtags (DO NOT mention YouTube in Facebook caption!).
-6. Adapt YouTube hashtags & tags into terms people in that country actually search in {lang_name}.
+3. `title`: engaging viral curiosity-gap title in {lang_name} (under 58 chars). {badge_rule}
+4. `facebook_metadata.caption`: native hook + unsolved mystery cliffhanger + 3 UNIQUE topic-specific native hashtags (DO NOT mention YouTube, DO NOT ask for comments, DO NOT use generic #reelsfb spam!).
+5. Generate 4 UNIQUE, topic-specific YouTube hashtags in {lang_name} tailored strictly to this subject (not generic static tags).
+6. Do NOT generate comment-bait lines ("comment below", "pinned comment", "like and subscribe").
 
 INPUT:
 Title: {master_script.get('title')}
 Thumbnail Hook: {master_script.get('thumbnail_title', '')}
-Pinned Comment: {master_script.get('pinned_comment', '')}
 Core Subject: {master_script.get('core_subject')}
 YouTube Description: {master_script.get('youtube_metadata', {}).get('description', '')}
 Facebook Caption: {master_script.get('facebook_metadata', {}).get('caption', '')}
@@ -595,10 +663,9 @@ Return ONLY valid JSON:
 {{
   "title": "Native Viral Title in {lang_name}",
   "thumbnail_title": "2-4 BOLD WORDS",
-  "pinned_comment": "Native comment question in {lang_name}",
   "youtube_metadata": {{
     "description": "Adapted YouTube description in {lang_name}",
-    "hashtags": ["#tag1", "#tag2", "#tag3"],
+    "hashtags": ["#TopicTag1", "#TopicTag2", "#TopicTag3", "#TopicTag4"],
     "tags": ["native tag 1", "native tag 2", "native tag 3"]
   }},
   "facebook_metadata": {{
@@ -631,7 +698,8 @@ Return ONLY valid JSON:
         translated_pkg["language"] = target_lang
         translated_pkg["title"] = translated_meta.get("title") or master_script.get("title")
         translated_pkg["thumbnail_title"] = translated_meta.get("thumbnail_title") or master_script.get("thumbnail_title")
-        translated_pkg["pinned_comment"] = translated_meta.get("pinned_comment") or master_script.get("pinned_comment")
+        if native_badge:
+            translated_pkg["series_badge"] = native_badge
 
         if "youtube_metadata" in translated_meta:
             translated_pkg["youtube_metadata"] = translated_meta["youtube_metadata"]

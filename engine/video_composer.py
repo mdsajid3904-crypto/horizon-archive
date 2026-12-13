@@ -8,7 +8,8 @@ burns millisecond WordBoundary ASS subtitles, and muxes broadcast audio.
 import os
 import subprocess
 from pathlib import Path
-from typing import List
+from typing import List, Optional
+from PIL import Image, ImageEnhance, ImageStat
 
 from engine.config import (
     FFMPEG_EXE,
@@ -25,6 +26,46 @@ from engine.config import (
     get_channel_profile,
     resolve_font_for_language,
 )
+
+
+def _ensure_bright_opening_image(media_path: str) -> str:
+    """Prevents near-black opening frames at t=0.0s by applying gamma + exposure lift cleanly."""
+    try:
+        with Image.open(media_path) as im:
+            gray = im.convert("L")
+            mean_luma = ImageStat.Stat(gray).mean[0]
+            if mean_luma < 48.0:
+                rgb = im.convert("RGB")
+                # Gamma + floor lift guarantees even pure-dark areas reveal stars/nebula detail cleanly
+                lift = max(24, int(48.0 - mean_luma))
+                gamma = 0.58 if mean_luma < 25.0 else 0.75
+                lut = [min(255, int(lift + (255 - lift) * ((i / 255.0) ** gamma))) for i in range(256)]
+                rgb = rgb.point(lut * 3)
+                rgb = ImageEnhance.Contrast(rgb).enhance(1.12)
+                lifted_path = str(TEMP_DIR / f"lifted_{Path(media_path).stem}.png")
+                rgb.save(lifted_path)
+                new_luma = ImageStat.Stat(rgb.convert("L")).mean[0]
+                print(f"[*] Scene 1 luminance lifted cleanly ({mean_luma:.1f} -> {new_luma:.1f}) to prevent black frame 0!")
+                return lifted_path
+    except Exception as e:
+        print(f"[WARN] Could not inspect opening frame luma: {e}")
+    return media_path
+
+
+def _fit_drawtext_fontsize(text: str, font_path: str, max_px_width: int, start_size: int = 34, min_size: int = 20) -> int:
+    """Computes safe font size so FFmpeg drawtext stays inside 80% frame width without edge clipping."""
+    try:
+        from PIL import ImageFont
+        sz = start_size
+        while sz >= min_size:
+            f = ImageFont.truetype(font_path, sz)
+            w = f.getbbox(text)[2] - f.getbbox(text)[0]
+            if w <= max_px_width:
+                return sz
+            sz -= 2
+        return min_size
+    except Exception:
+        return min(start_size, 26)
 
 
 def escape_ffmpeg_path(path_str: str) -> str:
@@ -70,6 +111,9 @@ class VideoComposer:
         out_segment = str(TEMP_DIR / f"rendered_scene_{mode_tag}_{scene_idx}.mp4")
 
         if media_type == "image":
+            # Prevent dark/black opening frame at 0.0s on Scene 1
+            if scene_idx == 1:
+                media_path = _ensure_bright_opening_image(media_path)
             # Pre-scale image large enough for silky smooth zoompan without edge artifacts
             # Scene 1 gets a punchier kinetic zoom-in hook to lock viewers in the first 3 seconds!
             motion = 0 if scene_idx == 1 else (scene_idx % 4)
@@ -150,10 +194,12 @@ class VideoComposer:
         output_filename: str,
         is_shorts: bool = True,
         lang: str = "en",
+        series_badge: Optional[str] = None,
     ) -> str:
         """
         Composes final MP4 with unique visual variation, native-script watermark,
-        CTA banner, and mandatory WordBoundary ASS subtitles.
+        safe-zone opening series badge, CTA banner, and bounded WordBoundary ASS subtitles.
+        Never introduces any fade-from-black at t=0.0s.
         """
         chan_profile = get_channel_profile(lang)
         _, font_file_path = resolve_font_for_language(lang)
@@ -166,7 +212,8 @@ class VideoComposer:
                 clean_clip = clip.replace("\\", "/")
                 f.write(f"file '{clean_clip}'\n")
 
-        escaped_font = escape_ffmpeg_path(os.path.abspath(font_file_path))
+        abs_font = os.path.abspath(font_file_path)
+        escaped_font = escape_ffmpeg_path(abs_font)
         rel_ass = escape_ffmpeg_path(os.path.relpath(str(ass_subtitle_path)))
         rel_fonts_dir = escape_ffmpeg_path(os.path.relpath(str(FONTS_DIR)))
 
@@ -175,6 +222,7 @@ class VideoComposer:
         # Language-specific anti-duplicate zoom & exact even-dimension crop variation
         target_w = SHORTS_WIDTH if is_shorts else LONG_WIDTH
         target_h = SHORTS_HEIGHT if is_shorts else LONG_HEIGHT
+        max_safe_w = int(target_w * 0.80)
         zoom = chan_profile.get("zoom_variation", 1.0)
         color_adj = chan_profile.get("color_adjust")
         if zoom and zoom != 1.0:
@@ -194,14 +242,27 @@ class VideoComposer:
             f"shadowcolor=black@0.5:shadowx=2:shadowy=2"
         )
 
-        # 2. Shorts: Final 3.5s YouTube Traffic Funnel Banner (Native font)
+        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..4.5s inside strict 80% width safe zone)
+        if is_shorts and series_badge:
+            badge_esc = escape_drawtext(series_badge)
+            badge_sz = _fit_drawtext_fontsize(series_badge, abs_font, max_safe_w, start_size=34, min_size=22)
+            filters.append(
+                f"drawtext=text='{badge_esc}':"
+                f"fontfile='{escaped_font}':fontsize={badge_sz}:fontcolor=#FFE600:"
+                f"box=1:boxcolor=black@0.78:boxborderw=14:x=(w-text_w)/2:y=155:"
+                f"enable='between(t,0,4.5)'"
+            )
+
+        # 2. Shorts: Final 2.5s Curiosity Funnel Banner strictly constrained inside 80% frame width
         if is_shorts:
-            banner_start = max(0.0, total_duration - 3.5)
-            funnel_msg = escape_drawtext(chan_profile.get("funnel_text", f"Search {WATERMARK_TEXT} on YouTube"))
+            banner_start = max(0.0, total_duration - 2.5)
+            raw_funnel = chan_profile.get("funnel_text", f"Search {WATERMARK_TEXT} on YouTube")
+            funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=32, min_size=20)
+            funnel_msg = escape_drawtext(raw_funnel)
             filters.append(
                 f"drawtext=text='{funnel_msg}':"
-                f"fontfile='{escaped_font}':fontsize=34:fontcolor=white:"
-                f"box=1:boxcolor=black@0.82:boxborderw=18:x=(w-text_w)/2:y=h-430:"
+                f"fontfile='{escaped_font}':fontsize={funnel_sz}:fontcolor=white:"
+                f"box=1:boxcolor=black@0.82:boxborderw=16:x=(w-text_w)/2:y=h-430:"
                 f"enable='gte(t,{banner_start:.2f})'"
             )
 
@@ -259,6 +320,44 @@ class VideoComposer:
         size_mb = os.path.getsize(final_mp4) / (1024 * 1024) if os.path.exists(final_mp4) else 0.0
         print(f"[✓] Final Video Generated [{lang.upper()}]: {final_mp4} (Size: {size_mb:.2f} MB)")
         return final_mp4
+
+    def render_horizontal_as_reels_layout(
+        self,
+        horizontal_video_path: str,
+        top_hook_text: str,
+        bottom_hook_text: str,
+        output_filename: str,
+        lang: str = "en",
+    ) -> str:
+        """
+        Converts a 16:9 video cleanly into a 9:16 (1080x1920) Reels canvas WITHOUT raw cropping:
+        blurred zoomed backdrop + sharp centered 16:9 frame + safe-zone top/bottom hook text.
+        """
+        _, font_file_path = resolve_font_for_language(lang)
+        abs_font = os.path.abspath(font_file_path)
+        esc_font = escape_ffmpeg_path(abs_font)
+        max_safe_w = int(SHORTS_WIDTH * 0.80)
+        top_sz = _fit_drawtext_fontsize(top_hook_text, abs_font, max_safe_w, start_size=46, min_size=26)
+        bot_sz = _fit_drawtext_fontsize(bottom_hook_text, abs_font, max_safe_w, start_size=38, min_size=22)
+        out_path = str(OUTPUT_DIR / output_filename)
+
+        vf = (
+            f"split=2[bg][fg];"
+            f"[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:12[blur];"
+            f"[fg]scale=1080:-2[main];"
+            f"[blur][main]overlay=(W-w)/2:(H-h)/2,"
+            f"drawtext=text='{escape_drawtext(top_hook_text)}':fontfile='{esc_font}':"
+            f"fontsize={top_sz}:fontcolor=#FFE600:box=1:boxcolor=black@0.75:boxborderw=14:x=(w-text_w)/2:y=220,"
+            f"drawtext=text='{escape_drawtext(bottom_hook_text)}':fontfile='{esc_font}':"
+            f"fontsize={bot_sz}:fontcolor=white:box=1:boxcolor=black@0.75:boxborderw=14:x=(w-text_w)/2:y=h-300"
+        )
+        cmd = [
+            self.ffmpeg, "-y", "-i", horizontal_video_path,
+            "-filter_complex", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+            "-pix_fmt", "yuv420p", "-c:a", "copy", out_path,
+        ]
+        subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return out_path
 
 
 # Singleton instance

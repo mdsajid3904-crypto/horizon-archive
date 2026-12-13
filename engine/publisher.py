@@ -1,14 +1,16 @@
 """
-Horizon Archive - Social Publishing & Engagement Module
+Horizon Archive - Social Publishing Module
 Publishes localized videos across 7 YouTube channels & 7 Facebook Pages with:
 - Language-specific defaultLanguage & defaultAudioLanguage YouTube seeding
-- 5-minute staggered release inside regional golden prime windows
-- Scheduled-safe YouTube first-comment insertion (unlisted -> comment -> scheduled private)
-- Clean Facebook Reels & Watch publishing using native Facebook captions & strict error checks
+- Quota-resilient YouTube error handling (never blocks Facebook publishing on quotaExceeded)
+- Randomized 3-12 minute API jitter during 6h pre-scheduled runs
+- Dynamic topic-specific hashtags (no static tag spam) and ZERO automated comment posting
+- Long-video top description CTA & Facebook caption CTA for 3rd daily Shorts
 """
 
 import os
 import re
+import random
 import time
 from datetime import datetime, timedelta
 import requests
@@ -36,6 +38,27 @@ YT_LANG_CODES = {
     "ja": "ja",
     "ko": "ko",
 }
+
+LONG_CTA_PREFIX = {
+    "en": "Watch the full investigation here:",
+    "es": "Mira la investigación completa aquí:",
+    "de": "Die vollständige Dokumentation hier ansehen:",
+    "fr": "Regardez l'enquête complète ici :",
+    "pt": "Assista à investigação completa aqui:",
+    "ja": "本編の完全解説はこちら：",
+    "ko": "전체 다큐멘터리 본편 보기:",
+}
+
+
+def _apply_api_jitter(schedule_time_utc: Optional[datetime], context: str = ""):
+    """Sleeps randomized 3-12 minutes between API calls when running >=30 mins ahead of schedule."""
+    if os.getenv("DISABLE_JITTER") == "1" or not schedule_time_utc:
+        return
+    remaining_sec = schedule_time_utc.timestamp() - time.time()
+    if remaining_sec > 1800:
+        jitter_sec = random.randint(180, 720)
+        print(f"[*] Applying {jitter_sec}s ({jitter_sec / 60:.1f}m) anti-burst jitter {context}...")
+        time.sleep(jitter_sec)
 
 
 class SocialPublisher:
@@ -76,12 +99,13 @@ class SocialPublisher:
         schedule_time_utc: Optional[datetime] = None,
         lang: str = "en",
         hashtags: Optional[list] = None,
+        linked_long_url: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Uploads video to YouTube with native language seeding, scheduling, and thumbnail."""
+        """Uploads video to YouTube with quotaExceeded isolation, scheduling, and top CTA link."""
         token = self.get_youtube_access_token(lang)
         if not token:
             print(f"[INFO] YouTube credentials missing for '{lang}'. Skipping YouTube.")
-            return {"status": "skipped", "reason": f"No YouTube token for '{lang}'"}
+            return {"status": "skipped", "platform": "youtube", "reason": f"No YouTube token for '{lang}'"}
 
         chan_name = get_channel_profile(lang).get("name", f"Horizon Archive ({lang.upper()})")
         print(f"[*] Initiating YouTube upload for [{chan_name}]: {title}...")
@@ -108,19 +132,22 @@ class SocialPublisher:
         clean_desc = re.sub(r'(?m)^\s*(?:\(?\d{1,2}:\d{2}(?::\d{2})?\)?|\d{1,2}:\d{2})\s*[-–—:]?.*$', '', description)
         clean_desc = re.sub(r'\n{3,}', '\n\n', clean_desc).strip()
 
-        # Guarantee high-volume Shorts shelf indexing: #shorts in title and native hashtags in description
+        if is_shorts and linked_long_url:
+            cta_hdr = LONG_CTA_PREFIX.get(lang.lower(), LONG_CTA_PREFIX["en"])
+            clean_desc = f"{cta_hdr} {linked_long_url}\n\n{clean_desc}".strip()
+
+        # Guarantee clean title + dynamic topic-specific hashtags (no repeated static template blocks)
         final_title = title.strip()
-        if is_shorts:
-            if "#shorts" not in final_title.lower():
-                final_title = f"{final_title[:91].rstrip()} #shorts"
-            if "#shorts" not in clean_desc.lower():
-                clean_desc = f"{clean_desc}\n\n#shorts"
+        if is_shorts and "#shorts" not in final_title.lower():
+            final_title = f"{final_title[:91].rstrip()} #shorts"
 
         if hashtags:
             clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags]
+            if is_shorts and "#shorts" not in [t.lower() for t in clean_tags]:
+                clean_tags = clean_tags[:3] + ["#shorts"]
             tag_block = " ".join(clean_tags)
             if tag_block not in clean_desc:
-                clean_desc = f"{clean_desc}\n{tag_block}".strip()
+                clean_desc = f"{clean_desc}\n\n{tag_block}".strip()
 
         body = {
             "snippet": {
@@ -137,11 +164,16 @@ class SocialPublisher:
         try:
             init_resp = requests.post(init_url, headers=headers, json=body, timeout=20)
             if init_resp.status_code != 200:
-                return {"status": "failed", "error": init_resp.text}
+                err_txt = init_resp.text or ""
+                if "quotaExceeded" in err_txt or "uploadLimitExceeded" in err_txt or init_resp.status_code == 403:
+                    print(f"[WARN] YouTube quota/limit hit for [{lang.upper()}]: {err_txt[:180]}. Continuing cleanly to Facebook...")
+                    return {"status": "quota_exceeded", "platform": "youtube", "error": err_txt[:300]}
+                print(f"[WARN] YouTube init failed [{lang.upper()}] ({init_resp.status_code}): {err_txt[:180]}")
+                return {"status": "failed", "platform": "youtube", "error": err_txt[:300]}
 
             upload_url = init_resp.headers.get("Location")
             if not upload_url:
-                return {"status": "failed", "error": "No upload URL returned by YouTube"}
+                return {"status": "failed", "platform": "youtube", "error": "No upload URL returned by YouTube"}
 
             with open(video_path, "rb") as f:
                 upload_resp = requests.put(
@@ -189,10 +221,19 @@ class SocialPublisher:
                     "scheduled": should_schedule,
                 }
             else:
-                return {"status": "failed", "error": upload_resp.text}
+                err_txt = upload_resp.text or ""
+                if "quotaExceeded" in err_txt or "uploadLimitExceeded" in err_txt or upload_resp.status_code == 403:
+                    print(f"[WARN] YouTube upload quota hit for [{lang.upper()}]: {err_txt[:180]}. Continuing cleanly to Facebook...")
+                    return {"status": "quota_exceeded", "platform": "youtube", "error": err_txt[:300]}
+                return {"status": "failed", "platform": "youtube", "error": err_txt[:300]}
 
         except Exception as e:
-            return {"status": "failed", "error": str(e)}
+            err_s = str(e)
+            if "quotaExceeded" in err_s:
+                print(f"[WARN] YouTube quotaExceeded exception for [{lang.upper()}]: {err_s[:180]}. Continuing...")
+                return {"status": "quota_exceeded", "platform": "youtube", "error": err_s[:300]}
+            print(f"[WARN] YouTube exception [{lang.upper()}]: {err_s[:180]}")
+            return {"status": "failed", "platform": "youtube", "error": err_s[:300]}
 
     def publish_to_facebook(
         self,
@@ -203,50 +244,32 @@ class SocialPublisher:
         schedule_time_utc: Optional[datetime] = None,
         lang: str = "en",
         thumbnail_path: Optional[str] = None,
+        hashtags: Optional[list] = None,
+        linked_long_url: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Publishes Reel or Video to Facebook Page with strict error validation."""
+        """Publishes Reel (9:16) or Horizontal Video (16:9) to Facebook Page cleanly without comment spam."""
         page_id, page_token = get_facebook_credentials(lang)
         if not (page_id and page_token):
             print(f"[INFO] Facebook credentials missing for '{lang}'. Skipping Facebook.")
-            return {"status": "skipped", "reason": f"Missing FB credentials for '{lang}'"}
+            return {"status": "skipped", "platform": "facebook", "reason": f"Missing FB credentials for '{lang}'"}
 
         chan_name = get_channel_profile(lang).get("name", f"Horizon Archive ({lang.upper()})")
-        print(f"[*] Publishing to Facebook [{chan_name}] ({'Reel' if is_shorts else 'Video'})...")
+        print(f"[*] Publishing to Facebook [{chan_name}] ({'Reel 9:16' if is_shorts else 'Video 16:9'})...")
         try:
             scheduled_ts = None
             if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 720:
                 scheduled_ts = int(schedule_time_utc.timestamp())
 
-            # Keep Gemini's unique topic hashtags intact; only add 2 concise native shelf tags if caption lacks them
-            fb_viral_tags = {
-                "en": "#reels #space",
-                "es": "#reels #espacio",
-                "de": "#reels #weltraum",
-                "fr": "#reels #espace",
-                "pt": "#reels #espaco",
-                "ja": "#宇宙 #科学",
-                "ko": "#우주 #과학",
-            }
-            fb_long_tags = {
-                "en": "#documentary #science",
-                "es": "#documental #ciencia",
-                "de": "#dokumentation #wissenschaft",
-                "fr": "#documentaire #science",
-                "pt": "#documentario #ciencia",
-                "ja": "#ドキュメンタリー #宇宙",
-                "ko": "#다큐멘터리 #우주",
-            }
-
             clean_desc = (description or "").strip()
-            existing_tag_count = clean_desc.count("#")
-            if is_shorts:
-                if existing_tag_count < 3 and "#reels" not in clean_desc.lower():
-                    tags = fb_viral_tags.get(lang.lower(), fb_viral_tags["en"])
-                    clean_desc = f"{clean_desc}\n\n{tags}".strip()
-            else:
-                if existing_tag_count < 3 and "#doc" not in clean_desc.lower() and "#science" not in clean_desc.lower():
-                    tags = fb_long_tags.get(lang.lower(), fb_long_tags["en"])
-                    clean_desc = f"{clean_desc}\n\n{tags}".strip()
+            if is_shorts and linked_long_url:
+                cta_hdr = LONG_CTA_PREFIX.get(lang.lower(), LONG_CTA_PREFIX["en"])
+                clean_desc = f"{cta_hdr} {linked_long_url}\n\n{clean_desc}".strip()
+
+            # Ensure topic-specific dynamic hashtags only (never copy-pasted boilerplate!)
+            if hashtags and "#" not in clean_desc:
+                clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:4]]
+                if clean_tags:
+                    clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
 
             if is_shorts:
                 init_url = f"https://graph.facebook.com/v19.0/{page_id}/video_reels"
@@ -544,8 +567,10 @@ class SocialPublisher:
         lang: str = "en",
         fb_caption: Optional[str] = None,
         hashtags: Optional[list] = None,
+        linked_long_yt_url: Optional[str] = None,
+        linked_long_fb_url: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Publishes to YouTube, Facebook (with native FB caption), and optional TikTok."""
+        """Publishes to YouTube (with quota isolation), Facebook (with jitter & caption CTA), and optional TikTok."""
         results = {}
         target_platform = (os.getenv("TARGET_PLATFORM") or "all").strip().lower()
 
@@ -563,7 +588,10 @@ class SocialPublisher:
                 schedule_time_utc=schedule_time_utc,
                 lang=lang,
                 hashtags=hashtags,
+                linked_long_url=linked_long_yt_url,
             )
+            if target_platform == "all":
+                _apply_api_jitter(schedule_time_utc, context=f"between YouTube & Facebook [{lang.upper()}]")
         else:
             results["youtube"] = {"status": "skipped", "reason": f"TARGET_PLATFORM={target_platform}"}
 
@@ -579,6 +607,8 @@ class SocialPublisher:
                 schedule_time_utc=schedule_time_utc,
                 lang=lang,
                 thumbnail_path=thumbnail_path,
+                hashtags=hashtags,
+                linked_long_url=linked_long_fb_url,
             )
         else:
             results["facebook"] = {"status": "skipped", "reason": f"TARGET_PLATFORM={target_platform}"}
@@ -593,11 +623,12 @@ class SocialPublisher:
         packages_by_lang: Dict[str, Dict[str, Any]],
         is_shorts: bool = True,
         base_schedule_time_utc: Optional[datetime] = None,
-        stagger_interval_min: int = 5,
+        stagger_interval_min: int = 0,
+        linked_long_by_lang: Optional[Dict[str, Dict[str, Any]]] = None,
     ) -> Dict[str, Dict[str, Any]]:
         """
-        Publishes localized packages across target channels with crisp 5-minute staggering
-        so all channels hit right inside their golden hour peak cleanly.
+        Publishes localized packages (+0 min base offset when staggered=0 for single-country slots)
+        with randomized 3-12 minute API jitter when pre-scheduled ahead of time.
         """
         all_results = {}
         print("\n" + "=" * 60)
@@ -611,6 +642,7 @@ class SocialPublisher:
                 lang_sched = base_schedule_time_utc + timedelta(minutes=idx * stagger_interval_min)
                 print(f"[*] ⏰ Channel '{lang.upper()}' target release: UTC {lang_sched.strftime('%H:%M:%S')}")
 
+            linked = (linked_long_by_lang or {}).get(lang) or pkg.get("linked_long_video") or {}
             yt_meta = pkg.get("youtube_metadata") or {}
             fb_meta = pkg.get("facebook_metadata") or {}
             res = self.publish_all(
@@ -624,12 +656,17 @@ class SocialPublisher:
                 lang=lang,
                 fb_caption=fb_meta.get("caption"),
                 hashtags=yt_meta.get("hashtags", []),
+                linked_long_yt_url=linked.get("yt_link"),
+                linked_long_fb_url=linked.get("fb_link"),
             )
             all_results[lang] = res
 
-            if not base_schedule_time_utc and idx < len(packages_by_lang) - 1:
-                delay_sec = int(os.getenv("STAGGER_DELAY_SECONDS", "8"))
-                time.sleep(delay_sec)
+            if idx < len(packages_by_lang) - 1:
+                if base_schedule_time_utc:
+                    _apply_api_jitter(base_schedule_time_utc, context=f"before next language")
+                else:
+                    delay_sec = int(os.getenv("STAGGER_DELAY_SECONDS", "8"))
+                    time.sleep(delay_sec)
 
         return all_results
 

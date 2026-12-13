@@ -225,13 +225,15 @@ class VoiceSynthesizer:
         font_family = font_family.split(",")[0].strip()
 
         if is_shorts:
-            font_size = 76 if lang_lower in ["ja", "ko"] else 82
-            margin_v = 760
-            outline = 8
+            font_size = 64 if lang_lower in ["ja", "ko"] else 70
+            margin_v = 740
+            margin_lr = int(width * 0.10)  # Strict 80% max safe frame width (10% margin each side)
+            outline = 7
             shadow = 3
         else:
-            font_size = 48 if lang_lower in ["ja", "ko"] else 54
+            font_size = 44 if lang_lower in ["ja", "ko"] else 50
             margin_v = 85
+            margin_lr = int(width * 0.10)  # Strict 80% max safe frame width
             outline = 5
             shadow = 2
 
@@ -245,7 +247,7 @@ PlayResY: {height}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_family},{font_size},&H00FFFFFF,&H0000EAFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,{outline},{shadow},2,50,50,{margin_v},1
+Style: Default,{font_family},{font_size},&H00FFFFFF,&H0000EAFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,{outline},{shadow},2,{margin_lr},{margin_lr},{margin_v},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

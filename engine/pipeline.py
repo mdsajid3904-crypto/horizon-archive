@@ -53,16 +53,49 @@ def send_telegram_notification(message: str):
         print(f"[WARN] Failed sending Telegram alert: {e}")
 
 
+COUNTRY_PRIME_SCHEDULE_BDT = {
+    "ja": {"short1": (9, 0), "short2": (15, 0), "long": (17, 0), "short3": (19, 0)},
+    "ko": {"short1": (9, 30), "short2": (15, 30), "long": (17, 30), "short3": (19, 30)},
+    "de": {"short1": (18, 0), "short2": (23, 0), "long": (1, 0), "short3": (3, 0)},
+    "fr": {"short1": (18, 15), "short2": (23, 15), "long": (1, 15), "short3": (3, 15)},
+    "es": {"short1": (18, 30), "short2": (1, 0), "long": (3, 0), "short3": (6, 0)},
+    "pt": {"short1": (21, 0), "short2": (3, 0), "long": (5, 0), "short3": (7, 0)},
+    "en": {"short1": (23, 0), "short2": (4, 0), "long": (6, 30), "short3": (8, 30)},
+}
+
+
+def get_target_publish_utc(lang: str, slot: str, now_utc: Optional[datetime] = None) -> Optional[datetime]:
+    """Resolves the exact target UTC publish datetime (+0 min base offset) from BDT (UTC+6) prime slot."""
+    sched = COUNTRY_PRIME_SCHEDULE_BDT.get((lang or "").lower(), {}).get((slot or "").lower())
+    if not sched:
+        return None
+    now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    now_bdt = now + timedelta(hours=6)
+    pub_h, pub_m = sched
+    cand_bdt = now_bdt.replace(hour=pub_h, minute=pub_m, second=0, microsecond=0)
+    if (cand_bdt - now_bdt).total_seconds() < 1800:
+        cand_bdt += timedelta(days=1)
+    return (cand_bdt - timedelta(hours=6)).replace(tzinfo=timezone.utc)
+
+
+def get_long_mode_for_publish_utc(target_publish_utc: datetime) -> str:
+    """
+    Alternates Long-Video format by Target Publish Day in BDT (UTC+6):
+    - Sat, Mon, Wed, Fri -> 'medium' (8-12 min)
+    - Sun, Tue, Thu -> 'deep_dive' (30-40 min)
+    """
+    pub_bdt = target_publish_utc.astimezone(timezone.utc) + timedelta(hours=6)
+    pub_day = pub_bdt.strftime("%a")
+    if pub_day in ("Sat", "Mon", "Wed", "Fri"):
+        return "medium"
+    return "deep_dive"
+
+
 def get_schedule_plan(now_utc: Optional[datetime] = None) -> Tuple[str, str, Optional[datetime]]:
     """
-    Determines exact (mode, region, target_publish_utc) for 5-6h advance pre-generation windows:
-    - 01:00-07:30 UTC (Starts 03:07 UTC / 09:07 AM BST) -> Target 09:00 UTC (03:00 PM BST / 18:00 JST&KST): Asia Shorts ('ja', 'ko')
-    - 07:30-14:30 UTC (Starts 11:07 UTC / 05:07 PM BST) -> Target 16:00 UTC (10:00 PM BST / 17:00 CET / 11:00 EST): West Shorts ('en','es','de','fr','pt')
-    - 14:30-24:00 UTC (Starts 17:07 UTC / 11:07 PM BST) -> Target 22:00 UTC (04:00 AM BST / 17:00 EST): All 7 channels:
-        Mon & Wed = 'medium' (8-12m), Fri = 'deep_dive' (30-40m), Tue/Thu/Sat/Sun = 'short'
+    Legacy multi-region fallback helper; single-country prime slots should use get_target_publish_utc(lang, slot).
     """
     now = now_utc or datetime.now(timezone.utc)
-    utc_day = now.strftime("%a")
     hour_float = now.hour + (now.minute / 60.0)
 
     settings = db.get_dashboard_settings()
@@ -84,12 +117,7 @@ def get_schedule_plan(now_utc: Optional[datetime] = None) -> Tuple[str, str, Opt
         target = now.replace(hour=22, minute=0, second=0, microsecond=0)
         region = "all"
         if long_enabled:
-            if utc_day in ["Mon", "Wed"]:
-                mode = "medium"
-            elif utc_day == "Fri":
-                mode = "deep_dive"
-            else:
-                mode = "short"
+            mode = get_long_mode_for_publish_utc(target)
 
     if target and (target - now).total_seconds() < 780:
         target = None
@@ -176,21 +204,38 @@ def _cleanup_workspace_artifacts():
         print(f"[✓] Post-upload cleanup removed {removed} temporary & rendered media files.")
 
 
-def _generate_unique_script(generator_fn, custom_topic: Optional[str], attempts: int = 2) -> Dict[str, Any]:
-    """Generates script and re-rolls if it collides with db.is_topic_or_script_duplicate."""
-    data = generator_fn(custom_topic)
-    if custom_topic:
+def _generate_unique_script(
+    generator_fn,
+    custom_topic: Optional[str],
+    attempts: int = 2,
+    lang: str = "en",
+    series_info: Optional[Dict[str, Any]] = None,
+    linked_long_video: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Generates script and re-rolls if it collides (>65% similarity) with db history."""
+    kwargs: Dict[str, Any] = {"lang": lang}
+    if series_info is not None:
+        kwargs["series_info"] = series_info
+    if linked_long_video is not None:
+        kwargs["linked_long_video"] = linked_long_video
+
+    data = generator_fn(custom_topic, **kwargs)
+    if custom_topic or linked_long_video:
         return data
     for _ in range(attempts):
+        yt_m = data.get("youtube_metadata") or {}
         if not db.is_topic_or_script_duplicate(
             data.get("topic_slug", ""),
             data.get("script_hash", ""),
             data.get("title", ""),
             data.get("core_subject", ""),
+            description=yt_m.get("description", ""),
+            hashtags=yt_m.get("hashtags", []),
+            lang=lang,
         ):
             return data
-        print(f"[WARN] Duplicate topic '{data.get('topic_slug')}' detected — regenerating fresh topic...")
-        data = generator_fn(None)
+        print(f"[WARN] Duplicate/similar topic '{data.get('topic_slug')}' detected — regenerating fresh topic...")
+        data = generator_fn(None, **kwargs)
     return data
 
 
@@ -203,21 +248,42 @@ class VideoPipeline:
         custom_topic: Optional[str] = None,
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
+        target_lang: Optional[str] = None,
+        slot: str = "short1",
     ) -> Dict[str, Any]:
-        """Creates localized 9:16 Shorts/Reels strictly 46-56s with exact WordBoundary captions."""
+        """Creates localized 9:16 Shorts/Reels with 5-part series structure, 80% safe-zone captions, and long-video CTA."""
+        active_langs = [target_lang.lower()] if target_lang else get_active_languages(region=region)
+        primary_lang = active_langs[0] if active_langs else "en"
+        pub_dt = target_schedule_utc or datetime.now(timezone.utc)
+        publish_date_bdt = (pub_dt.astimezone(timezone.utc) + timedelta(hours=6)).strftime("%Y-%m-%d")
+
         print("\n" + "=" * 60)
-        print(f"🎬 STARTING HORIZON ARCHIVE SHORTS PIPELINE (Region: {region.upper()})")
+        print(f"🎬 STARTING HORIZON ARCHIVE SHORTS PIPELINE (Slot: {slot} | Langs: {', '.join(l.upper() for l in active_langs)})")
         print("=" * 60)
 
-        if not db.acquire_lock("video_generation", "shorts_pipeline"):
-            print("[WARN] Another generation job lock active. Continuing carefully...")
+        if target_lang and not custom_topic and db.has_slot_published(primary_lang, slot, publish_date_bdt):
+            print(f"[SKIP] Slot ({primary_lang.upper()}, {slot}, {publish_date_bdt}) already published! Blocking duplicate.")
+            return {"status": "skipped_duplicate", "lang": primary_lang, "slot": slot, "date": publish_date_bdt}
+
+        lock_key = f"video_generation_{primary_lang}_{slot}" if target_lang else "video_generation"
+        if not db.acquire_lock(lock_key, f"shorts_{slot}"):
+            print(f"[WARN] Lock '{lock_key}' active. Continuing carefully...")
 
         try:
-            active_langs = get_active_languages(region=region)
-            print(f"[*] Target Languages ({region.upper()}): {', '.join(l.upper() for l in active_langs)}")
+            print(f"[*] Target Languages: {', '.join(l.upper() for l in active_langs)}")
+            series_info = db.get_next_series_info(primary_lang)
+            linked_long = db.get_daily_long_video(primary_lang, publish_date_bdt) if slot == "short3" else None
+            if slot == "short3" and linked_long:
+                print(f"[*] Linking Short #3 as teaser for today's Long Video: {linked_long.get('title')} ({linked_long.get('yt_link')})")
 
             print("[1/6] Generating viral Halal Shorts script...")
-            script_data = _generate_unique_script(script_gen.generate_shorts_script, custom_topic)
+            script_data = _generate_unique_script(
+                script_gen.generate_shorts_script,
+                custom_topic,
+                lang=primary_lang,
+                series_info=series_info,
+                linked_long_video=linked_long,
+            )
             title = script_data.get("title", "Horizon Mystery")
             topic_slug = script_data.get("topic_slug", f"horizon-{int(time.time())}")
             core_subject = script_data.get("core_subject", "Science Mystery")
@@ -233,7 +299,7 @@ class VideoPipeline:
             en_boundaries, en_dur = _calibrate_voice(
                 full_en, en_voice, get_channel_profile("en").get("voice"), SHORTS_MIN_DUR, SHORTS_MAX_DUR
             )
-            scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=2.8)
+            scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=2.6)
             print(f"  [✓] Master Duration Baseline: {en_dur:.2f}s")
 
             print("[3/6] Fetching 9:16 Halal visuals & rendering shared base clips (+4s tail cushion)...")
@@ -244,7 +310,7 @@ class VideoPipeline:
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
                     i + 1,
                     scene.get("visual_keywords", "deep space nebula"),
-                    scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
+                    scene.get("flux_prompt", "authentic 35mm documentary observatory photo"),
                     is_shorts=True,
                 )
                 clip_path = video_composer.render_scene_clip(
@@ -273,7 +339,7 @@ class VideoPipeline:
                         chan_prof.get("voice"),
                         SHORTS_MIN_DUR,
                         min(SHORTS_MAX_DUR, en_dur + 3.0),
-                        target_match_dur=min(en_dur, 52.0),
+                        target_match_dur=min(en_dur, 40.0),
                     )
 
                 l_scenes = pkg_script.get("scenes", scenes)
@@ -282,12 +348,14 @@ class VideoPipeline:
                 l_out = f"HorizonArchive_Short_{topic_slug}_{lang}.mp4" if lang != "en" else f"HorizonArchive_Short_{topic_slug}.mp4"
 
                 voice_engine.generate_ass_subtitles(l_bounds, l_ass, is_shorts=True, lang=lang)
-                l_scene_durs = _compute_scene_durations(l_scenes, l_dur, min_scene_sec=2.5)
+                l_scene_durs = _compute_scene_durations(l_scenes, l_dur, min_scene_sec=2.4)
                 audio_mixer.mix_scene_audio(l_voice, l_scenes, l_scene_durs, l_mixed, lang=lang)
 
+                badge = pkg_script.get("series_badge") if slot != "short3" else None
                 l_mp4 = video_composer.compose_final_video(
-                    rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=True, lang=lang
+                    rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=True, lang=lang, series_badge=badge
                 )
+                l_linked = db.get_daily_long_video(lang, publish_date_bdt) if slot == "short3" else None
                 return lang, {
                     "video_path": l_mp4,
                     "title": pkg_script.get("title", title),
@@ -295,10 +363,9 @@ class VideoPipeline:
                     "youtube_metadata": pkg_script.get("youtube_metadata"),
                     "facebook_metadata": pkg_script.get("facebook_metadata"),
                     "tiktok_metadata": pkg_script.get("tiktok_metadata"),
+                    "linked_long_video": l_linked,
                 }
 
-            # Translate LLM scripts sequentially (respecting API limits), compose FFmpeg in 2 workers
-            # Better yet: translate & synthesize first, compose parallel 2 workers
             with ThreadPoolExecutor(max_workers=2) as pool:
                 futures = {pool.submit(_build_lang_short, l): l for l in active_langs}
                 for fut in as_completed(futures):
@@ -309,21 +376,26 @@ class VideoPipeline:
                     except Exception as le:
                         print(f"[ERROR] Failed generating Short for '{lang_key}': {le}")
 
-            # Preserve deterministic language ordering
             ordered_pkgs = {l: packages_by_lang[l] for l in active_langs if l in packages_by_lang}
 
-            print("[5/6] Recording topic in Anti-Duplicate Shield...")
-            db.record_used_topic(topic_slug, core_subject, title, script_hash, "short")
+            print("[5/6] Recording topic & per-language uniqueness history...")
+            for l_code, pkg in ordered_pkgs.items():
+                yt_m = pkg.get("youtube_metadata") or {}
+                db.record_used_topic(
+                    topic_slug, core_subject, pkg.get("title", title), script_hash, "short",
+                    lang=l_code, description=yt_m.get("description", ""), hashtags=yt_m.get("hashtags", []),
+                )
             primary_pkg = next(iter(ordered_pkgs.values()), {})
             video_id = db.create_video_record({
                 "topic_slug": topic_slug,
-                "title": title,
+                "title": primary_pkg.get("title", title),
                 "script_hash": script_hash,
                 "video_type": "short",
                 "storage_path": primary_pkg.get("video_path", ""),
                 "review_status": "pending_review",
                 "metadata": {
                     "region": region,
+                    "slot": slot,
                     "duration": en_dur,
                     "languages": list(ordered_pkgs.keys()),
                     "youtube": script_data.get("youtube_metadata"),
@@ -331,7 +403,7 @@ class VideoPipeline:
                 },
             })
 
-            print("[6/6] Multi-Channel Publishing & Engagement...")
+            print("[6/6] Multi-Channel Publishing...")
             settings = db.get_dashboard_settings()
             master_mode = os.getenv("MASTER_MODE") or settings.get("master_mode", "full_auto")
 
@@ -342,12 +414,35 @@ class VideoPipeline:
                     sched = None
 
                 from engine.publisher import publisher
+                stagger = 0 if target_lang else 5
                 pub_results = publisher.publish_all_languages(
                     packages_by_lang=ordered_pkgs,
                     is_shorts=True,
                     base_schedule_time_utc=sched,
-                    stagger_interval_min=5,
+                    stagger_interval_min=stagger,
                 )
+
+                for l_code, res in pub_results.items():
+                    yt_r = res.get("youtube", {})
+                    fb_r = res.get("facebook", {})
+                    if yt_r.get("video_id") or fb_r.get("video_id"):
+                        db.record_slot_publish(l_code, slot, publish_date_bdt, {
+                            "title": ordered_pkgs[l_code].get("title", title),
+                            "core_subject": core_subject,
+                            "video_type": "short",
+                            "yt_video_id": yt_r.get("video_id"),
+                            "yt_link": yt_r.get("link"),
+                            "fb_video_id": fb_r.get("video_id"),
+                            "fb_link": fb_r.get("link"),
+                            "scheduled": bool(sched),
+                        })
+                        if slot != "short3":
+                            db.advance_series_state(
+                                l_code,
+                                int(series_info.get("series_number", 1)),
+                                int(series_info.get("part", 1)),
+                                series_info.get("series_theme", ""),
+                            )
 
                 first_res = next(iter(pub_results.values()), {})
                 db.update_video_status(video_id, {
@@ -357,28 +452,29 @@ class VideoPipeline:
                     "tt_status": "posted" if first_res.get("tiktok", {}).get("status") == "success" else "failed",
                 })
 
+                lbl = f"{primary_lang.upper()} {slot.upper()}" if target_lang else region.upper()
                 if sched:
                     bst_str = (sched + timedelta(hours=6)).strftime("%I:%M %p")
                     header = (
-                        f"⏰ PRE-SCHEDULED ({region.upper()}) READY!\n"
+                        f"⏰ PRE-SCHEDULED ({lbl}) READY!\n"
                         f"🎯 Launch: {bst_str} BST ({sched.strftime('%H:%M')} UTC)\n"
                         f"✨ {len(pub_results)} Channels Locked & Subtitled!"
                     )
                 else:
-                    header = f"🚀 PUBLISHED LIVE ({len(pub_results)} CHANNELS - {region.upper()})!"
+                    header = f"🚀 PUBLISHED LIVE ({len(pub_results)} CHANNELS - {lbl})!"
 
                 send_telegram_notification(_format_telegram_report(
-                    header, title, f"{en_dur:.1f}s", core_subject, pub_results
+                    header, primary_pkg.get("title", title), f"{en_dur:.1f}s", core_subject, pub_results
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "packages": ordered_pkgs}
         except Exception as e:
-            err_msg = f"⚠️ HORIZON PIPELINE ERROR (Shorts - {region.upper()}):\n\n❌ {str(e)[:300]}\n\nServer will automatically retry on next schedule."
+            err_msg = f"⚠️ HORIZON PIPELINE ERROR (Shorts - {primary_lang.upper()} {slot}):\n\n❌ {str(e)[:300]}\n\nServer will automatically retry on next schedule."
             print(f"[FATAL] Pipeline error: {e}")
             send_telegram_notification(err_msg)
             raise e
         finally:
-            db.release_lock("video_generation")
+            db.release_lock(lock_key)
             _cleanup_workspace_artifacts()
 
     def run_long_video_pipeline(
@@ -387,23 +483,33 @@ class VideoPipeline:
         is_deep_dive: bool = False,
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
+        target_lang: Optional[str] = None,
     ) -> Dict[str, Any]:
         """Creates localized 16:9 Documentaries (8-12m Medium or 30-40m Deep-Dive) across target channels."""
         doc_label = "30-40M DEEP-DIVE DOCUMENTARY" if is_deep_dive else "8-12M MEDIUM DOCUMENTARY"
+        active_langs = [target_lang.lower()] if target_lang else get_active_languages(region=region)
+        primary_lang = active_langs[0] if active_langs else "en"
+        pub_dt = target_schedule_utc or datetime.now(timezone.utc)
+        publish_date_bdt = (pub_dt.astimezone(timezone.utc) + timedelta(hours=6)).strftime("%Y-%m-%d")
+
         print("\n" + "=" * 60)
-        print(f"🎥 STARTING {doc_label} (Region: {region.upper()})")
+        print(f"🎥 STARTING {doc_label} (Langs: {', '.join(l.upper() for l in active_langs)})")
         print("=" * 60)
 
-        if not db.acquire_lock("video_generation", "long_pipeline"):
-            print("[WARN] Another generation job lock active. Continuing carefully...")
+        if target_lang and not custom_topic and db.has_slot_published(primary_lang, "long", publish_date_bdt):
+            print(f"[SKIP] Long slot ({primary_lang.upper()}, {publish_date_bdt}) already published! Blocking duplicate.")
+            return {"status": "skipped_duplicate", "lang": primary_lang, "slot": "long", "date": publish_date_bdt}
+
+        lock_key = f"video_generation_{primary_lang}_long" if target_lang else "video_generation"
+        if not db.acquire_lock(lock_key, "long_pipeline"):
+            print(f"[WARN] Lock '{lock_key}' active. Continuing carefully...")
 
         try:
-            active_langs = get_active_languages(region=region)
-            print(f"[*] Target Languages ({region.upper()}): {', '.join(l.upper() for l in active_langs)}")
+            print(f"[*] Target Languages: {', '.join(l.upper() for l in active_langs)}")
 
             print(f"[1/7] Generating {doc_label} script...")
             gen_fn = script_gen.generate_deep_dive_script if is_deep_dive else script_gen.generate_long_script
-            script_data = _generate_unique_script(gen_fn, custom_topic)
+            script_data = _generate_unique_script(gen_fn, custom_topic, lang=primary_lang)
             title = script_data["title"]
             thumb_title = script_data.get("thumbnail_title", title[:24])
             thumb_flux_p = script_data.get("thumbnail_flux_prompt", "cosmic horizon light against deep void")
@@ -514,12 +620,17 @@ class VideoPipeline:
 
             ordered_pkgs = {l: packages_by_lang[l] for l in active_langs if l in packages_by_lang}
 
-            print("[6/7] Recording in Database (constraint-compliant 'long')...")
-            db.record_used_topic(topic_slug, core_subject, title, script_hash, "long")
+            print("[6/7] Recording in Database & per-language uniqueness history...")
+            for l_code, pkg in ordered_pkgs.items():
+                yt_m = pkg.get("youtube_metadata") or {}
+                db.record_used_topic(
+                    topic_slug, core_subject, pkg.get("title", title), script_hash, "long",
+                    lang=l_code, description=yt_m.get("description", ""), hashtags=yt_m.get("hashtags", []),
+                )
             primary_pkg = next(iter(ordered_pkgs.values()), {})
             video_id = db.create_video_record({
                 "topic_slug": topic_slug,
-                "title": title,
+                "title": primary_pkg.get("title", title),
                 "script_hash": script_hash,
                 "video_type": "long",
                 "storage_path": primary_pkg.get("video_path", ""),
@@ -535,7 +646,7 @@ class VideoPipeline:
                 },
             })
 
-            print("[7/7] Multi-Channel Publishing & Engagement...")
+            print("[7/7] Multi-Channel Publishing...")
             settings = db.get_dashboard_settings()
             master_mode = os.getenv("MASTER_MODE") or settings.get("master_mode", "full_auto")
 
@@ -546,12 +657,28 @@ class VideoPipeline:
                     sched = None
 
                 from engine.publisher import publisher
+                stagger = 0 if target_lang else 5
                 pub_results = publisher.publish_all_languages(
                     packages_by_lang=ordered_pkgs,
                     is_shorts=False,
                     base_schedule_time_utc=sched,
-                    stagger_interval_min=5,
+                    stagger_interval_min=stagger,
                 )
+
+                for l_code, res in pub_results.items():
+                    yt_r = res.get("youtube", {})
+                    fb_r = res.get("facebook", {})
+                    if yt_r.get("video_id") or fb_r.get("video_id"):
+                        db.record_slot_publish(l_code, "long", publish_date_bdt, {
+                            "title": ordered_pkgs[l_code].get("title", title),
+                            "core_subject": core_subject,
+                            "video_type": "deep_dive" if is_deep_dive else "medium",
+                            "yt_video_id": yt_r.get("video_id"),
+                            "yt_link": yt_r.get("link"),
+                            "fb_video_id": fb_r.get("video_id"),
+                            "fb_link": fb_r.get("link"),
+                            "scheduled": bool(sched),
+                        })
 
                 db.update_video_status(video_id, {
                     "review_status": "published",
@@ -560,28 +687,29 @@ class VideoPipeline:
                     "tt_status": "disabled",
                 })
 
+                lbl = primary_lang.upper() if target_lang else f"{len(pub_results)} CHANNELS"
                 if sched:
                     bst_str = (sched + timedelta(hours=6)).strftime("%I:%M %p")
                     header = (
-                        f"⏰ {doc_label} PRE-SCHEDULED!\n"
+                        f"⏰ {doc_label} PRE-SCHEDULED ({lbl})!\n"
                         f"🎯 Launch: {bst_str} BST ({sched.strftime('%H:%M')} UTC)\n"
                         f"✨ {len(pub_results)} Channels Ready!"
                     )
                 else:
-                    header = f"🚀 {doc_label} PUBLISHED ({len(pub_results)} CHANNELS)!"
+                    header = f"🚀 {doc_label} PUBLISHED ({lbl})!"
 
                 send_telegram_notification(_format_telegram_report(
-                    header, title, f"{en_dur / 60:.1f} min", core_subject, pub_results
+                    header, primary_pkg.get("title", title), f"{en_dur / 60:.1f} min", core_subject, pub_results
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "thumbnail_path": primary_pkg.get("thumbnail_path"), "packages": ordered_pkgs}
         except Exception as e:
-            err_msg = f"⚠️ HORIZON PIPELINE ERROR ({doc_label} - {region.upper()}):\n\n❌ {str(e)[:300]}\n\nServer will automatically retry on next schedule."
+            err_msg = f"⚠️ HORIZON PIPELINE ERROR ({doc_label} - {primary_lang.upper()}):\n\n❌ {str(e)[:300]}\n\nServer will automatically retry on next schedule."
             print(f"[FATAL] Pipeline error: {e}")
             send_telegram_notification(err_msg)
             raise e
         finally:
-            db.release_lock("video_generation")
+            db.release_lock(lock_key)
             _cleanup_workspace_artifacts()
 
     def run_medium_video_pipeline(
@@ -589,9 +717,10 @@ class VideoPipeline:
         custom_topic: Optional[str] = None,
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
+        target_lang: Optional[str] = None,
     ) -> Dict[str, Any]:
         return self.run_long_video_pipeline(
-            custom_topic=custom_topic, is_deep_dive=False, region=region, target_schedule_utc=target_schedule_utc
+            custom_topic=custom_topic, is_deep_dive=False, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang
         )
 
     def run_deep_dive_video_pipeline(
@@ -599,9 +728,10 @@ class VideoPipeline:
         custom_topic: Optional[str] = None,
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
+        target_lang: Optional[str] = None,
     ) -> Dict[str, Any]:
         return self.run_long_video_pipeline(
-            custom_topic=custom_topic, is_deep_dive=True, region=region, target_schedule_utc=target_schedule_utc
+            custom_topic=custom_topic, is_deep_dive=True, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang
         )
 
 

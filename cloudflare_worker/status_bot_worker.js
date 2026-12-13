@@ -106,10 +106,14 @@ async function handleStatusCheck(chatId, env) {
 
       let subs = 0;
       let watchHrs = 0;
-      let cpStatus = "✅ No Copyright";
+      let cpStatus = "✅ OK";
+      let slotSummary = "S:0L/0S | L:Wait";
+      const bdtNow = new Date(Date.now() + 6 * 3600 * 1000);
+      const todayBdt = bdtNow.toISOString().split("T")[0];
+      const bdtDay = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][bdtNow.getUTCDay()];
+      const longTypeLbl = ["Sat", "Mon", "Wed", "Fri"].includes(bdtDay) ? "8-12m" : "30-40m";
 
       try {
-        // Channel stats & uploads playlist
         const chRes = await fetch("https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true", {
           headers: { Authorization: `Bearer ${accessToken}` },
         }).then((r) => r.json());
@@ -118,22 +122,38 @@ async function handleStatusCheck(chatId, env) {
           subs = parseInt(chRes.items[0].statistics.subscriberCount || "0", 10);
           const uploadsId = chRes.items[0].contentDetails?.relatedPlaylists?.uploads;
           if (uploadsId) {
-            const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${uploadsId}&maxResults=5`, {
+            const plRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${uploadsId}&maxResults=12`, {
               headers: { Authorization: `Bearer ${accessToken}` },
             }).then((r) => r.json());
 
             const vids = (plRes.items || []).map((it) => it.contentDetails.videoId);
             if (vids.length > 0) {
-              const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status,contentDetails&id=${vids.join(",")}`, {
+              const vRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=${vids.join(",")}`, {
                 headers: { Authorization: `Bearer ${accessToken}` },
               }).then((r) => r.json());
 
+              let sLive = 0, sSched = 0, lLive = 0, lSched = 0;
               for (const v of vRes.items || []) {
                 if (v.status?.uploadStatus === "rejected" || v.status?.rejectionReason) {
                   cpStatus = "⚠️ Restricted";
-                  break;
+                }
+                const durStr = v.contentDetails?.duration || "";
+                const m = durStr.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+                const durSec = m ? (parseInt(m[1] || "0", 10) * 3600 + parseInt(m[2] || "0", 10) * 60 + parseInt(m[3] || "0", 10)) : 0;
+                const pubAt = v.status?.publishAt || v.snippet?.publishedAt || "";
+                const pubBdt = pubAt ? new Date(new Date(pubAt).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0] : "";
+                if (pubBdt === todayBdt) {
+                  const isLong = durSec > 90;
+                  const isSched = v.status?.privacyStatus === "private" && Boolean(v.status?.publishAt);
+                  if (isLong) {
+                    if (isSched) lSched++; else if (v.status?.privacyStatus === "public") lLive++;
+                  } else {
+                    if (isSched) sSched++; else if (v.status?.privacyStatus === "public") sLive++;
+                  }
                 }
               }
+              const lState = lLive > 0 ? "Live" : (lSched > 0 ? "Sched" : "Wait");
+              slotSummary = `S:${sLive}L/${sSched}S | ${longTypeLbl}:${lState}`;
             }
           }
         }
@@ -175,10 +195,21 @@ async function handleStatusCheck(chatId, env) {
         // Silently preserve 0 hrs fallback if analytics is disabled
       }
 
-      return { num, line: `${num}. ${flag} ${name}: ${subs} Subs | ${watchHrs} hrs | ${cpStatus}` };
+      return { num, line: `${num}. ${flag} ${name}: ${subs} Subs | ${watchHrs}h | ${cpStatus} | ${slotSummary}` };
     });
 
     // 2. Fetch Facebook Pages in parallel
+    const bdtNowFb = new Date(Date.now() + 6 * 3600 * 1000);
+    const todayBdtFb = bdtNowFb.toISOString().split("T")[0];
+    const bdtDayFb = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][bdtNowFb.getUTCDay()];
+    const longTypeLblFb = ["Sat", "Mon", "Wed", "Fri"].includes(bdtDayFb) ? "8-12m" : "30-40m";
+    let slotRegistryToday = {};
+    try {
+      const ghRepo = env.GITHUB_REPO || "mdsajid3904-crypto/horizon-archive";
+      const dbRes = await fetch(`https://raw.githubusercontent.com/${ghRepo}/main/data/local_db.json`).then((r) => r.json());
+      slotRegistryToday = dbRes.slot_registry?.[todayBdtFb] || {};
+    } catch (e) {}
+
     const fbPromises = LANG_ORDER.map(async (lang, idx) => {
       const num = idx + 1;
       const flag = FLAGS[lang];
@@ -189,30 +220,37 @@ async function handleStatusCheck(chatId, env) {
       const pageToken = env[ptokKey];
 
       if (!pageId || !pageToken) {
-        return { num, line: `${num}. ${flag} ${name}: 0 Followers | ⚠️ Creds Missing` };
+        return { num, line: `${num}. ${flag} ${name}: 0 Flw | ⚠️ Creds Missing` };
       }
 
       let followers = 0;
-      let cpStatus = "✅ No Copyright";
+      let cpStatus = "✅ OK";
+      let sLive = 0, lLive = 0;
 
       try {
-        // Page followers
-        const pageRes = await fetch(`https://graph.facebook.com/v19.0/${pageId}?fields=id,name,followers_count&access_token=${pageToken}`).then((r) => r.json());
+        const pageRes = await fetch(`https://graph.facebook.com/v21.0/${pageId}?fields=id,name,followers_count&access_token=${pageToken}`).then((r) => r.json());
         followers = parseInt(pageRes.followers_count || 0, 10);
 
-        // Video status
-        const vidRes = await fetch(`https://graph.facebook.com/v19.0/${pageId}/videos?fields=id,status&access_token=${pageToken}&limit=5`).then((r) => r.json());
+        const vidRes = await fetch(`https://graph.facebook.com/v21.0/${pageId}/videos?fields=id,length,created_time,status&access_token=${pageToken}&limit=10`).then((r) => r.json());
         for (const v of vidRes.data || []) {
           if (v.status?.copyright_check_status?.matches_found === true) {
-            cpStatus = "⚠️ Claim Found";
-            break;
+            cpStatus = "⚠️ Claim";
+          }
+          if (v.created_time) {
+            const dStr = new Date(new Date(v.created_time).getTime() + 6 * 3600 * 1000).toISOString().split("T")[0];
+            if (dStr === todayBdtFb) {
+              if (parseFloat(v.length || "0") > 90) lLive++; else sLive++;
+            }
           }
         }
-      } catch (e) {
-        // fallback
-      }
+      } catch (e) {}
 
-      return { num, line: `${num}. ${flag} ${name}: ${followers} Followers | ${cpStatus}` };
+      const lReg = slotRegistryToday[lang] || {};
+      const sSched = ["short1", "short2", "short3"].filter((k) => lReg[k]?.fb_video_id && lReg[k]?.scheduled).length;
+      const lSched = Boolean(lReg.long?.fb_video_id && lReg.long?.scheduled);
+      const lState = lLive > 0 ? "Live" : (lSched ? "Sched" : "Wait");
+
+      return { num, line: `${num}. ${flag} ${name}: ${followers} Flw | ${cpStatus} | S:${sLive}L/${sSched}S | ${longTypeLblFb}:${lState}` };
     });
 
     const [ytResults, fbResults] = await Promise.all([
@@ -224,7 +262,8 @@ async function handleStatusCheck(chatId, env) {
     fbResults.sort((a, b) => a.num - b.num);
 
     const report =
-      "📊 HORIZON ARCHIVE — LIVE STATUS\n\n" +
+      `📊 HORIZON ARCHIVE — LIVE STATUS (Long: ${longTypeLblFb})\n` +
+      "Legend: S=Shorts (Live/Sched) | Long (Live/Sched/Wait)\n\n" +
       "🎬 YOUTUBE (7 CHANNELS)\n" +
       ytResults.map((r) => r.line).join("\n") +
       "\n\n" +

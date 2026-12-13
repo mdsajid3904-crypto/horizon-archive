@@ -47,14 +47,7 @@ on:
           - youtube
   repository_dispatch:
     types: [generate-video]
-  schedule:
-    # 1. Asia Slot (Target 03:00 PM BST / 09:00 UTC): Starts 09:07 AM BST (03:07 UTC) -> 5h53m safety buffer
-    - cron: '7 3 * * *'
-    # 2. West Slot (Target 10:00 PM BST / 16:00 UTC): Starts 05:07 PM BST (11:07 UTC) -> 4h53m safety buffer
-    - cron: '7 11 * * *'
-    # 3. Night Mega Slot (Target 04:00 AM BST / 22:00 UTC): Starts 11:07 PM BST (17:07 UTC) -> 4h53m safety buffer
-    # Mon & Wed = 8-12m Docs | Fri = 30-40m Mega Doc | Tue/Thu/Sat/Sun = 2nd Daily Shorts
-    - cron: '7 17 * * *'
+  # Automated schedules now run independently in shorts_factory.yml & long_video_factory.yml
 
 jobs:
   generate:

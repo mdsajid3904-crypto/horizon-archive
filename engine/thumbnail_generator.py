@@ -34,7 +34,7 @@ def _split_headline_lines(title_text: str, lang: str) -> List[str]:
     if lang_lower == "ja" and " " not in clean:
         if len(clean) > 16:
             clean = clean[:16]
-        if len(clean) <= 8:
+        if len(clean) <= 7:
             return [clean]
         mid = len(clean) // 2
         best_split = mid
@@ -49,15 +49,60 @@ def _split_headline_lines(title_text: str, lang: str) -> List[str]:
         return [clean[:best_split], clean[best_split:]]
 
     words = clean.split()
-    if len(words) > 5:
-        words = words[:5]
+    if len(words) > 6:
+        words = words[:6]
     if len(words) >= 4:
         mid = len(words) // 2
         return [" ".join(words[:mid]), " ".join(words[mid:])]
-    elif len(words) >= 2 and sum(len(w) for w in words) > 14:
+    if len(words) >= 2 and sum(len(w) for w in words) > 12:
         mid = len(words) // 2
         return [" ".join(words[:mid]), " ".join(words[mid:])]
     return [" ".join(words)]
+
+
+def _wrap_headline_to_safe_box(draw: ImageDraw.ImageDraw, title_text: str, lang: str, font_file: str, max_width: int) -> tuple:
+    """Finds the largest font size & wrapped lines that fit strictly inside max_width without edge clipping."""
+    initial_lines = _split_headline_lines(title_text, lang)
+    clean = (title_text or "THE UNKNOWN").strip()
+    if (lang or "en").lower() not in ["ja", "ko"]:
+        clean = clean.upper()
+    words = clean.split()
+
+    font_size = 144 if len(initial_lines) == 1 else 130
+    best_font = ImageFont.truetype(font_file, font_size)
+    best_lines = initial_lines
+
+    while font_size >= 56:
+        font = ImageFont.truetype(font_file, font_size)
+        # First try preset split lines
+        cand_lines = initial_lines
+        max_w = max(draw.textbbox((0, 0), ln, font=font)[2] - draw.textbbox((0, 0), ln, font=font)[0] for ln in cand_lines)
+        if max_w <= max_width:
+            best_font, best_lines = font, cand_lines
+            break
+
+        # If spaces exist, try greedy word-wrapping into <= 3 balanced lines
+        if len(words) > 1:
+            wrapped: List[str] = []
+            cur = ""
+            for w in words:
+                test = f"{cur} {w}".strip()
+                tw = draw.textbbox((0, 0), test, font=font)[2] - draw.textbbox((0, 0), test, font=font)[0]
+                if tw <= max_width or not cur:
+                    cur = test
+                else:
+                    wrapped.append(cur)
+                    cur = w
+            if cur:
+                wrapped.append(cur)
+            if len(wrapped) <= 3:
+                w_max = max(draw.textbbox((0, 0), ln, font=font)[2] - draw.textbbox((0, 0), ln, font=font)[0] for ln in wrapped)
+                if w_max <= max_width:
+                    best_font, best_lines = font, wrapped
+                    break
+
+        font_size -= 6
+    return best_font, best_lines
 
 
 class ThumbnailGenerator:
@@ -120,22 +165,15 @@ class ThumbnailGenerator:
             draw_ov.line([(0, y), (1920, y)], fill=(5, 8, 15, alpha))
         img = Image.alpha_composite(img, overlay)
 
-        # 3. Render giant high-CTR headline in upper third (never touches YouTube duration badge!)
+        # 3. Render giant high-CTR headline in center 72% safe bounding box
+        # (prevents left/right cropping even when Facebook crops 16:9 covers into feed/grid cards)
         draw = ImageDraw.Draw(img)
-        lines = _split_headline_lines(title_text, lang)
         _, font_file = resolve_font_for_language(lang)
         if not os.path.exists(font_file):
             font_file = str(FONT_BLACK_PATH)
 
-        # Dynamic width-fit so long German/Spanish/Japanese words NEVER clip horizontally
-        font_size = 158 if len(lines) == 1 else 142
-        font = ImageFont.truetype(font_file, font_size)
-        while font_size > 68:
-            max_line_w = max(draw.textbbox((0, 0), line, font=font)[2] - draw.textbbox((0, 0), line, font=font)[0] for line in lines)
-            if max_line_w <= int(1920 * 0.86):
-                break
-            font_size -= 6
-            font = ImageFont.truetype(font_file, font_size)
+        safe_max_w = int(1920 * 0.72)
+        font, lines = _wrap_headline_to_safe_box(draw, title_text, lang, font_file, safe_max_w)
 
         line_heights = []
         for line in lines:

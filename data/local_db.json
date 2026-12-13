@@ -421,6 +421,14 @@
       "script_hash": "f30f52263035445367f9cbb4fcd2aaeba8191a7e1247932a031054d0c169af81",
       "video_type": "short",
       "created_at": "2026-12-13T16:18:51.588810+00:00"
+    },
+    {
+      "topic_slug": "the-kordylewski-clouds",
+      "core_subject": "Kordylewski Dust Clouds",
+      "title": "Earth's Two Hidden Ghost Moons (Part 1/5)",
+      "script_hash": "138b68299734e0e887a86e8f5564f1e08a8824696f3ac8b429398fcbd43ff179",
+      "video_type": "short",
+      "created_at": "2026-12-13T17:05:09.688692+00:00"
     }
   ],
   "used_media_ids": [
@@ -2578,6 +2586,66 @@
       "clip_id": "5433325",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T16:18:02.030056+00:00"
+    },
+    {
+      "clip_id": "11084",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:03:21.874843+00:00"
+    },
+    {
+      "clip_id": "7428926",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:03:30.195420+00:00"
+    },
+    {
+      "clip_id": "2523250",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:03:38.459527+00:00"
+    },
+    {
+      "clip_id": "8312902",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:03:46.575888+00:00"
+    },
+    {
+      "clip_id": "6714872",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:03:54.882032+00:00"
+    },
+    {
+      "clip_id": "2635412",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:02.951605+00:00"
+    },
+    {
+      "clip_id": "9442958",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:10.959861+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:19.130365+00:00"
+    },
+    {
+      "clip_id": "195834",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:27.269586+00:00"
+    },
+    {
+      "clip_id": "6067139",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:35.528813+00:00"
+    },
+    {
+      "clip_id": "11127",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:43.759233+00:00"
+    },
+    {
+      "clip_id": "376926",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T17:04:52.014742+00:00"
     }
   ],
   "videos": [
@@ -4695,6 +4763,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-kordylewski-clouds",
+      "title": "Earth's Two Hidden Ghost Moons (Part 1/5)",
+      "script_hash": "138b68299734e0e887a86e8f5564f1e08a8824696f3ac8b429398fcbd43ff179",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-kordylewski-clouds.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 42.89,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Earth possesses two massive, invisible lunar companions trapped in stable gravity wells. These dust clouds have baffled astronomers for decades, defying standard orbital mechanics.",
+          "hashtags": [
+            "#KordylewskiClouds",
+            "#LagrangePoints",
+            "#LunarDust",
+            "#CosmicAnomalies"
+          ],
+          "tags": [
+            "astronomy",
+            "orbital mechanics",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Earth has two hidden moons made entirely of dust, and they have been watching us for millions of years. How did they get here? #KordylewskiClouds #LagrangePoints #SpaceMystery"
+        }
+      },
+      "id": "c355f79291647616823d9fba740d0241",
+      "created_at": "2026-12-13T17:05:09.724620+00:00",
+      "updated_at": "2026-12-13T17:10:02.612331+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -4723,6 +4832,11 @@
       "is_locked": false,
       "locked_at": 1797178494.1067555,
       "locked_by": "shorts_short3"
+    },
+    "video_generation_en_short2": {
+      "is_locked": false,
+      "locked_at": 1797181274.3677967,
+      "locked_by": "shorts_short2"
     }
   },
   "language_history": {
@@ -4795,6 +4909,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T16:18:51.588810+00:00"
       }
+    ],
+    "en": [
+      {
+        "topic_slug": "the-kordylewski-clouds",
+        "core_subject": "Kordylewski Dust Clouds",
+        "script_hash": "138b68299734e0e887a86e8f5564f1e08a8824696f3ac8b429398fcbd43ff179",
+        "normalized_title": "earth s two hidden ghost moons",
+        "description_signature": "ab2531fffd421487f648f547e1bf3a96f083c3a91138ed3ab831cba7c522646b",
+        "description_preview": "Earth possesses two massive, invisible lunar companions trapped in stable gravity wells. These dust clouds have baffled astronomers for decades, defying standard orbital mechanics.",
+        "hashtag_set": [
+          "#KordylewskiClouds",
+          "#LagrangePoints",
+          "#LunarDust",
+          "#CosmicAnomalies"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T17:05:09.688692+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -4852,6 +4984,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-13T16:27:26.281175+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "Earth's Two Hidden Ghost Moons (Part 1/5)",
+          "core_subject": "Kordylewski Dust Clouds",
+          "video_type": "short",
+          "yt_video_id": "x-ZqNL0zXEY",
+          "yt_link": "https://www.youtube.com/shorts/x-ZqNL0zXEY",
+          "fb_video_id": "1800204731089820",
+          "fb_link": "https://www.facebook.com/reel/1800204731089820",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T17:10:02.605925+00:00"
+        }
       }
     }
   },
@@ -4867,6 +5012,12 @@
       "next_part": 2,
       "series_theme": "",
       "updated_at": "2026-12-13T14:38:17.452228+00:00"
+    },
+    "en": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-13T17:10:02.609627+00:00"
     }
   }
 }

@@ -413,6 +413,14 @@
       "script_hash": "c67467f95070774c57ad4d25240e09a2f5d4d851903f519bd1613eaa8d6b54e8",
       "video_type": "short",
       "created_at": "2026-12-13T15:58:01.933175+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-mystery",
+      "core_subject": "BPM 37093",
+      "title": "L'\u00e9toile de pur diamant (Partie 1/5)",
+      "script_hash": "f30f52263035445367f9cbb4fcd2aaeba8191a7e1247932a031054d0c169af81",
+      "video_type": "short",
+      "created_at": "2026-12-13T16:18:51.588810+00:00"
     }
   ],
   "used_media_ids": [
@@ -2515,6 +2523,61 @@
       "clip_id": "4441991",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T15:57:02.634075+00:00"
+    },
+    {
+      "clip_id": "7955720",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:16:39.466329+00:00"
+    },
+    {
+      "clip_id": "2926",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:16:47.735876+00:00"
+    },
+    {
+      "clip_id": "1868634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:16:55.989386+00:00"
+    },
+    {
+      "clip_id": "389798",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:04.232922+00:00"
+    },
+    {
+      "clip_id": "11152",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:12.464075+00:00"
+    },
+    {
+      "clip_id": "8424565",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:20.704139+00:00"
+    },
+    {
+      "clip_id": "1744574",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:28.880826+00:00"
+    },
+    {
+      "clip_id": "6834164",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:37.221282+00:00"
+    },
+    {
+      "clip_id": "4818859",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:45.441060+00:00"
+    },
+    {
+      "clip_id": "4252410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:17:53.721711+00:00"
+    },
+    {
+      "clip_id": "5433325",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T16:18:02.030056+00:00"
     }
   ],
   "videos": [
@@ -4591,6 +4654,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "diamond-star-mystery",
+      "title": "L'\u00e9toile de pur diamant (Partie 1/5)",
+      "script_hash": "f30f52263035445367f9cbb4fcd2aaeba8191a7e1247932a031054d0c169af81",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_diamond-star-mystery_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 37.3,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep in space lies a white dwarf star that has crystallized into a massive diamond. This cosmic anomaly challenges our understanding of how stars cool and evolve over billions of years.",
+          "hashtags": [
+            "#BPM37093",
+            "#CrystallizedStar",
+            "#CosmicDiamond",
+            "#StellarEvolution"
+          ],
+          "tags": [
+            "BPM 37093",
+            "white dwarf",
+            "diamond star",
+            "space mystery",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A diamond larger than Earth is floating 50 light-years away. This crystallized star defies the laws of cooling. #BPM37093 #SpaceMystery #CosmicDiamond"
+        }
+      },
+      "id": "b9d99b279b1500b23ba5e52ca784ed61",
+      "created_at": "2026-12-13T16:18:51.607612+00:00",
+      "updated_at": "2026-12-13T16:27:26.284792+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -4613,6 +4717,11 @@
     "video_generation_de_short3": {
       "is_locked": false,
       "locked_at": 1797177271.799696,
+      "locked_by": "shorts_short3"
+    },
+    "video_generation_fr_short3": {
+      "is_locked": false,
+      "locked_at": 1797178494.1067555,
       "locked_by": "shorts_short3"
     }
   },
@@ -4668,6 +4777,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T14:29:34.637311+00:00"
       }
+    ],
+    "fr": [
+      {
+        "topic_slug": "diamond-star-mystery",
+        "core_subject": "BPM 37093",
+        "script_hash": "f30f52263035445367f9cbb4fcd2aaeba8191a7e1247932a031054d0c169af81",
+        "normalized_title": "l \u00e9toile de pur diamant",
+        "description_signature": "2d0352f06823b893f3968d6d54f6222290b2c9380a157bbb5f97077c0ce85f64",
+        "description_preview": "Au c\u0153ur de l'espace se cache une naine blanche qui s'est transform\u00e9e en un diamant colossal. Cette anomalie cosmique bouleverse nos connaissances sur l'\u00e9volution et le refroidissement des \u00e9toiles sur des milliards d'ann\u00e9es.",
+        "hashtag_set": [
+          "#BPM37093",
+          "#Astronomie",
+          "#DiamantCosmique",
+          "#NaineBlanche"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T16:18:51.588810+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -4711,6 +4838,19 @@
           "fb_link": "https://www.facebook.com/reel/3821920124612838",
           "scheduled": true,
           "recorded_at": "2026-12-13T16:03:58.012911+00:00"
+        }
+      },
+      "fr": {
+        "short3": {
+          "title": "L'\u00e9toile de pur diamant (Partie 1/5)",
+          "core_subject": "BPM 37093",
+          "video_type": "short",
+          "yt_video_id": "AEt0M_vLD2k",
+          "yt_link": "https://www.youtube.com/shorts/AEt0M_vLD2k",
+          "fb_video_id": "1643287030908705",
+          "fb_link": "https://www.facebook.com/reel/1643287030908705",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T16:27:26.281175+00:00"
         }
       }
     }

@@ -469,6 +469,14 @@
       "script_hash": "afa837387952e93df38a291a035b2008e4e4e2bdf01c4a503cb501a680681240",
       "video_type": "short",
       "created_at": "2026-12-13T21:35:23.030911+00:00"
+    },
+    {
+      "topic_slug": "the-v838-monocerotis-echo",
+      "core_subject": "V838 Monocerotis Light Echo",
+      "title": "\u5149\u901f\u3092\u8d85\u3048\u3066\u81a8\u5f35\u3059\u308b\u661f\uff1f\u3044\u307e\u3060\u89e3\u660e\u3055\u308c\u306a\u3044V838\u306e\u8b0e \u7b2c1/5\u8a71",
+      "script_hash": "e1cae8101c82412754e510f1dc042c75a4a24fadc00a074d71ce9b7167031501",
+      "video_type": "short",
+      "created_at": "2026-12-13T21:58:02.880095+00:00"
     }
   ],
   "used_media_ids": [
@@ -3016,6 +3024,66 @@
       "clip_id": "558122",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T21:35:08.346169+00:00"
+    },
+    {
+      "clip_id": "8433579",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:55:35.214091+00:00"
+    },
+    {
+      "clip_id": "11146",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:55:43.958233+00:00"
+    },
+    {
+      "clip_id": "8995443",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:55:52.558813+00:00"
+    },
+    {
+      "clip_id": "3005844",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:02.127685+00:00"
+    },
+    {
+      "clip_id": "2619216",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:10.530316+00:00"
+    },
+    {
+      "clip_id": "2571416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:18.752604+00:00"
+    },
+    {
+      "clip_id": "1537162",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:27.421393+00:00"
+    },
+    {
+      "clip_id": "7915031",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:36.007368+00:00"
+    },
+    {
+      "clip_id": "8725530",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:44.449528+00:00"
+    },
+    {
+      "clip_id": "284688",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:56:52.798989+00:00"
+    },
+    {
+      "clip_id": "171156",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:57:00.980549+00:00"
+    },
+    {
+      "clip_id": "5884606",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:57:09.317255+00:00"
     }
   ],
   "videos": [
@@ -5385,6 +5453,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-v838-monocerotis-echo",
+      "title": "\u5149\u901f\u3092\u8d85\u3048\u3066\u81a8\u5f35\u3059\u308b\u661f\uff1f\u3044\u307e\u3060\u89e3\u660e\u3055\u308c\u306a\u3044V838\u306e\u8b0e \u7b2c1/5\u8a71",
+      "script_hash": "e1cae8101c82412754e510f1dc042c75a4a24fadc00a074d71ce9b7167031501",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-v838-monocerotis-echo_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short1",
+        "duration": 43.87,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "An impossible stellar expansion is defying the laws of physics in the Monoceros constellation. This light echo remains one of the most baffling visual anomalies ever recorded by modern telescopes. \n- The star expanded to 600,000 times the Sun's size. \n- It created a light echo illuminating surrounding interstellar dust. \n- The expansion velocity appears to exceed the speed of light.",
+          "hashtags": [
+            "#V838Monocerotis",
+            "#LightEcho",
+            "#StellarAnomaly",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "V838 Monocerotis",
+            "space mystery",
+            "horizon archive",
+            "astronomy",
+            "stellar expansion"
+          ]
+        },
+        "facebook": {
+          "caption": "A star suddenly ballooned into a red giant, but the physics of its growth are completely impossible. What caused this sudden, blinding expansion? #V838Monocerotis #LightEcho #CosmicMystery"
+        }
+      },
+      "id": "2cdf5fc6f78742733cd7a5ab933e3023",
+      "created_at": "2026-12-13T21:58:02.904026+00:00",
+      "updated_at": "2026-12-13T22:05:45.073205+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -5443,6 +5552,11 @@
       "is_locked": false,
       "locked_at": 1797197558.174192,
       "locked_by": "shorts_short3"
+    },
+    "video_generation_ja_short1": {
+      "is_locked": false,
+      "locked_at": 1797198794.6638384,
+      "locked_by": "shorts_short1"
     }
   },
   "language_history": {
@@ -5615,6 +5729,24 @@
         "video_type": "short",
         "created_at": "2026-12-13T20:18:17.187870+00:00"
       }
+    ],
+    "ja": [
+      {
+        "topic_slug": "the-v838-monocerotis-echo",
+        "core_subject": "V838 Monocerotis Light Echo",
+        "script_hash": "e1cae8101c82412754e510f1dc042c75a4a24fadc00a074d71ce9b7167031501",
+        "normalized_title": "\u5149\u901f\u3092\u8d85\u3048\u3066\u81a8\u5f35\u3059\u308b\u661f \u3044\u307e\u3060\u89e3\u660e\u3055\u308c\u306a\u3044v838\u306e\u8b0e \u7b2c1 5\u8a71",
+        "description_signature": "73123d2ce4753c6538ea311e6d2682bcf7599256c7b8d5588081a3262e73ddba",
+        "description_preview": "\u3044\u3063\u304b\u304f\u3058\u3085\u3046\u5ea7\u306e\u5f7c\u65b9\u3067\u3001\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3057\u305f\u300c\u3042\u308a\u3048\u306a\u3044\u81a8\u5f35\u300d\u304c\u89b3\u6e2c\u3055\u308c\u307e\u3057\u305f\u3002\u73fe\u4ee3\u306e\u5929\u6587\u5b66\u3092\u56f0\u60d1\u3055\u305b\u308b\u3001V838\u30e2\u30ce\u30bb\u30ed\u30c6\u30a3\u30b9\u306e\u5149\u30a8\u30b3\u30fc\u73fe\u8c61\u306b\u8feb\u308a\u307e\u3059\u3002\n\n\u30fb\u592a\u967d\u306e60\u4e07\u500d\u306b\u307e\u3067\u81a8\u308c\u4e0a\u304c\u3063\u305f\u5de8\u5927\u661f\n\u30fb\u5468\u56f2\u306e\u5875\u3092\u7167\u3089\u3057\u51fa\u3059\u5e7b\u60f3\u7684\u306a\u5149\u30a8\u30b3\u30fc\n\u30fb\u5149\u901f\u3092\u8d85\u3048\u3066\u5e83\u304c\u3063\u3066\u3044\u308b\u3088\u3046\u306b\u898b\u3048\u308b\u7570\u5e38\u306a\u81a8\u5f35\u901f\u5ea6\n\n\u306a\u305c\u3053\u306e\u661f\u306f\u3001\u3053\u308c\u307b\u3069\u306e\u901f\u3055\u3067\u59ff\u3092\u5909\u3048\u305f\u306e\u304b\u3002\u305d\u306e\u6b63\u4f53\u306b\u8feb\u308b\u30b7\u30ea\u30fc\u30ba\u7b2c1\u8a71\u3002",
+        "hashtag_set": [
+          "#V838\u30e2\u30ce\u30bb\u30ed\u30c6\u30a3\u30b9",
+          "#\u5149\u30a8\u30b3\u30fc",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u5929\u4f53\u7269\u7406\u5b66"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T21:58:02.880095+00:00"
+      }
     ]
   },
   "slot_registry": {
@@ -5742,6 +5874,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-13T20:30:00.037446+00:00"
         }
+      },
+      "ja": {
+        "short1": {
+          "title": "\u5149\u901f\u3092\u8d85\u3048\u3066\u81a8\u5f35\u3059\u308b\u661f\uff1f\u3044\u307e\u3060\u89e3\u660e\u3055\u308c\u306a\u3044V838\u306e\u8b0e \u7b2c1/5\u8a71",
+          "core_subject": "V838 Monocerotis Light Echo",
+          "video_type": "short",
+          "yt_video_id": "r4KDPy6VLLU",
+          "yt_link": "https://www.youtube.com/shorts/r4KDPy6VLLU",
+          "fb_video_id": "29242392092109370",
+          "fb_link": "https://www.facebook.com/reel/29242392092109370",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T22:05:45.063985+00:00"
+        }
       }
     }
   },
@@ -5763,6 +5908,12 @@
       "next_part": 2,
       "series_theme": "",
       "updated_at": "2026-12-13T17:10:02.609627+00:00"
+    },
+    "ja": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-13T22:05:45.069248+00:00"
     }
   }
 }

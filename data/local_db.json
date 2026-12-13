@@ -461,6 +461,14 @@
       "script_hash": "246f8f488aef6372821efbb512608b87819758a98a07a4de115de771d1d16ebb",
       "video_type": "short",
       "created_at": "2026-12-13T20:18:17.187870+00:00"
+    },
+    {
+      "topic_slug": "pulsar-j0030-surface-anomaly",
+      "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+      "title": "A Star Without A North Pole? (Part 2/5)",
+      "script_hash": "afa837387952e93df38a291a035b2008e4e4e2bdf01c4a503cb501a680681240",
+      "video_type": "short",
+      "created_at": "2026-12-13T21:35:23.030911+00:00"
     }
   ],
   "used_media_ids": [
@@ -2948,6 +2956,66 @@
       "clip_id": "10412513",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T20:17:27.216643+00:00"
+    },
+    {
+      "clip_id": "1179528",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:33:33.182836+00:00"
+    },
+    {
+      "clip_id": "10606632",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:33:41.878475+00:00"
+    },
+    {
+      "clip_id": "7251204",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:33:50.543417+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:33:59.044113+00:00"
+    },
+    {
+      "clip_id": "1659054",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:07.474714+00:00"
+    },
+    {
+      "clip_id": "3983898",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:15.890232+00:00"
+    },
+    {
+      "clip_id": "7509394",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:24.186585+00:00"
+    },
+    {
+      "clip_id": "6820867",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:32.669053+00:00"
+    },
+    {
+      "clip_id": "453783",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:41.212080+00:00"
+    },
+    {
+      "clip_id": "5480855",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:50.430934+00:00"
+    },
+    {
+      "clip_id": "11000",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:34:59.264000+00:00"
+    },
+    {
+      "clip_id": "558122",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-13T21:35:08.346169+00:00"
     }
   ],
   "videos": [
@@ -5276,6 +5344,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "pulsar-j0030-surface-anomaly",
+      "title": "A Star Without A North Pole? (Part 2/5)",
+      "script_hash": "afa837387952e93df38a291a035b2008e4e4e2bdf01c4a503cb501a680681240",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_pulsar-j0030-surface-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 39.19,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Astronomers have mapped a pulsar that defies the fundamental laws of stellar magnetism. This surface map reveals a geometry that shouldn't exist in nature.\n- Pulsar J0030+0451 exhibits multiple hot spots instead of two poles.\n- Magnetic field lines do not emerge from the center.\n- The surface configuration contradicts standard neutron star models.",
+          "hashtags": [
+            "#Pulsar",
+            "#NeutronStar",
+            "#StellarPhysics",
+            "#CosmicAnomaly"
+          ],
+          "tags": [
+            "Pulsar J0030+0451",
+            "Neutron Star",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a star that rejects the very concept of a North Pole. We found a pulsar with a surface geometry that defies everything we know about gravity and magnetism. #Pulsar #NeutronStar #CosmicAnomaly"
+        }
+      },
+      "id": "3d3ec2e48c2c3310a26d8c351b2b1a5e",
+      "created_at": "2026-12-13T21:35:23.072691+00:00",
+      "updated_at": "2026-12-13T21:40:53.500550+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -5328,6 +5437,11 @@
     "video_generation_pt_short3": {
       "is_locked": false,
       "locked_at": 1797192903.4797704,
+      "locked_by": "shorts_short3"
+    },
+    "video_generation_en_short3": {
+      "is_locked": false,
+      "locked_at": 1797197558.174192,
       "locked_by": "shorts_short3"
     }
   },
@@ -5450,6 +5564,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-13T19:53:33.983445+00:00"
+      },
+      {
+        "topic_slug": "pulsar-j0030-surface-anomaly",
+        "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+        "script_hash": "afa837387952e93df38a291a035b2008e4e4e2bdf01c4a503cb501a680681240",
+        "normalized_title": "a star without a north pole",
+        "description_signature": "a64c9f3da43a70ee2fcf6fed9360778d76a09dfa5ee4b0066b67f4e50fbe6c5d",
+        "description_preview": "Astronomers have mapped a pulsar that defies the fundamental laws of stellar magnetism. This surface map reveals a geometry that shouldn't exist in nature.\n- Pulsar J0030+0451 exhibits multiple hot spots instead of two poles.\n- Magnetic field lines do not emerge from the center.\n- The surface config",
+        "hashtag_set": [
+          "#Pulsar",
+          "#NeutronStar",
+          "#StellarPhysics",
+          "#CosmicAnomaly"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-13T21:35:23.030911+00:00"
       }
     ],
     "pt": [
@@ -5576,6 +5706,17 @@
           "fb_link": "https://www.facebook.com/1461566567041140/videos/1395219249240324/",
           "scheduled": true,
           "recorded_at": "2026-12-13T20:03:46.897241+00:00"
+        },
+        "short3": {
+          "title": "A Star Without A North Pole? (Part 2/5)",
+          "core_subject": "Pulsar J0030+0451 Surface Anomaly",
+          "video_type": "short",
+          "yt_video_id": "BJgQHGiAMJ0",
+          "yt_link": "https://www.youtube.com/shorts/BJgQHGiAMJ0",
+          "fb_video_id": "1695468732121450",
+          "fb_link": "https://www.facebook.com/reel/1695468732121450",
+          "scheduled": true,
+          "recorded_at": "2026-12-13T21:40:53.497194+00:00"
         }
       },
       "pt": {

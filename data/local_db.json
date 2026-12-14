@@ -637,6 +637,14 @@
       "script_hash": "35fd3494d780aaf05729e207918f82feeeedef75e035f2b1ce803f9a9d97935b",
       "video_type": "short",
       "created_at": "2026-12-14T21:38:19.484938+00:00"
+    },
+    {
+      "topic_slug": "tharsis-bulge-volcanism",
+      "core_subject": "Tharsis Rise Volcanic Plateau",
+      "title": "\u30a8\u30d9\u30ec\u30b9\u30c8\u306e3\u500d\uff01\u706b\u661f\u306b\u7720\u308b\u5de8\u5927\u706b\u5c71\u306e\u8b0e\u3010\u7b2c3/5\u8a71\u3011",
+      "script_hash": "838dc7776337e37b895c1eb48574136990c39216f32de6712c7b8200e82a7583",
+      "video_type": "short",
+      "created_at": "2026-12-14T21:55:15.124637+00:00"
     }
   ],
   "used_media_ids": [
@@ -4504,6 +4512,66 @@
       "clip_id": "7664960",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T21:37:57.826377+00:00"
+    },
+    {
+      "clip_id": "7866362",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:52:48.141372+00:00"
+    },
+    {
+      "clip_id": "112386",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:52:56.501591+00:00"
+    },
+    {
+      "clip_id": "7924558",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:04.814704+00:00"
+    },
+    {
+      "clip_id": "3824494",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:13.250657+00:00"
+    },
+    {
+      "clip_id": "11589",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:22.081966+00:00"
+    },
+    {
+      "clip_id": "74073",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:30.589077+00:00"
+    },
+    {
+      "clip_id": "1850646",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:38.859921+00:00"
+    },
+    {
+      "clip_id": "4397970",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:47.236948+00:00"
+    },
+    {
+      "clip_id": "2388170",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:53:55.640364+00:00"
+    },
+    {
+      "clip_id": "4848066",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:54:04.050819+00:00"
+    },
+    {
+      "clip_id": "2659398",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:54:13.040200+00:00"
+    },
+    {
+      "clip_id": "4535320",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:54:21.474348+00:00"
     }
   ],
   "videos": [
@@ -7786,6 +7854,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "tharsis-bulge-volcanism",
+      "title": "\u30a8\u30d9\u30ec\u30b9\u30c8\u306e3\u500d\uff01\u706b\u661f\u306b\u7720\u308b\u5de8\u5927\u706b\u5c71\u306e\u8b0e\u3010\u7b2c3/5\u8a71\u3011",
+      "script_hash": "838dc7776337e37b895c1eb48574136990c39216f32de6712c7b8200e82a7583",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_tharsis-bulge-volcanism_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short1",
+        "duration": 41.3,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "The Tharsis region hosts a volcanic anomaly that defies planetary formation models. Massive shield volcanoes dominate the landscape, dwarf anything on Earth, and remain a geological enigma.",
+          "hashtags": [
+            "#TharsisRise",
+            "#MartianGeology",
+            "#PlanetaryScience",
+            "#VolcanicAnomaly"
+          ],
+          "tags": [
+            "mars geology",
+            "tharsis rise",
+            "olympus mons",
+            "space mystery",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A mountain so massive it forces the planet to tilt. Why does this volcanic plateau exist on a dead world? #TharsisRise #MartianGeology #PlanetaryScience"
+        }
+      },
+      "id": "11ed9b918d9de3183f5929ead1a0ca9b",
+      "created_at": "2026-12-14T21:55:15.154257+00:00",
+      "updated_at": "2026-12-14T22:01:59.372359+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7847,7 +7956,7 @@
     },
     "video_generation_ja_short1": {
       "is_locked": false,
-      "locked_at": 1797198794.6638384,
+      "locked_at": 1797285108.2611654,
       "locked_by": "shorts_short1"
     },
     "video_generation_ko_short1": {
@@ -8364,6 +8473,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T09:27:24.898258+00:00"
+      },
+      {
+        "topic_slug": "tharsis-bulge-volcanism",
+        "core_subject": "Tharsis Rise Volcanic Plateau",
+        "script_hash": "838dc7776337e37b895c1eb48574136990c39216f32de6712c7b8200e82a7583",
+        "normalized_title": "\u30a8\u30d9\u30ec\u30b9\u30c8\u306e3\u500d \u706b\u661f\u306b\u7720\u308b\u5de8\u5927\u706b\u5c71\u306e\u8b0e \u7b2c3 5\u8a71",
+        "description_signature": "3aab70086538a70ab1d453ac78af782608bdf9eb4bc4ae1404ee5d1d95f1bcd8",
+        "description_preview": "\u706b\u661f\u306e\u30bf\u30eb\u30b7\u30b9\u53f0\u5730\u306b\u5b58\u5728\u3059\u308b\u3001\u60d1\u661f\u5f62\u6210\u306e\u5e38\u8b58\u3092\u8986\u3059\u5de8\u5927\u306a\u706b\u5c71\u7fa4\u3002\u5730\u7403\u306e\u5c71\u3005\u3092\u9065\u304b\u306b\u51cc\u99d5\u3059\u308b\u305d\u306e\u5727\u5012\u7684\u306a\u30b9\u30b1\u30fc\u30eb\u3068\u3001\u306a\u305c\u6b7b\u306e\u60d1\u661f\u306b\u3053\u308c\u307b\u3069\u306e\u706b\u5c71\u304c\u8a95\u751f\u3057\u305f\u306e\u304b\u3002\u5730\u8cea\u5b66\u8005\u304c\u4eca\u3082\u89e3\u660e\u3067\u304d\u306a\u3044\u8b0e\u306b\u8feb\u308b\u3002",
+        "hashtag_set": [
+          "#\u706b\u661f\u63a2\u67fb",
+          "#\u30bf\u30eb\u30b7\u30b9\u53f0\u5730",
+          "#\u60d1\u661f\u5730\u8cea\u5b66",
+          "#\u5b87\u5b99\u306e\u795e\u79d8"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T21:55:15.124637+00:00"
       }
     ],
     "ko": [
@@ -8803,6 +8928,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-14T21:41:45.051357+00:00"
         }
+      },
+      "ja": {
+        "short1": {
+          "title": "\u30a8\u30d9\u30ec\u30b9\u30c8\u306e3\u500d\uff01\u706b\u661f\u306b\u7720\u308b\u5de8\u5927\u706b\u5c71\u306e\u8b0e\u3010\u7b2c3/5\u8a71\u3011",
+          "core_subject": "Tharsis Rise Volcanic Plateau",
+          "video_type": "short",
+          "yt_video_id": "Z32MotzjHk4",
+          "yt_link": "https://www.youtube.com/shorts/Z32MotzjHk4",
+          "fb_video_id": "1161805669915093",
+          "fb_link": "https://www.facebook.com/reel/1161805669915093",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T22:01:59.359301+00:00"
+        }
       }
     }
   },
@@ -8827,9 +8965,9 @@
     },
     "ja": {
       "series_number": 1,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-14T05:03:58.234342+00:00"
+      "updated_at": "2026-12-14T22:01:59.366344+00:00"
     },
     "ko": {
       "series_number": 1,

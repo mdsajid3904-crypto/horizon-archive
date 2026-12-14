@@ -613,6 +613,14 @@
       "script_hash": "5c814bcbb6be7027745a783c93b59d9bcc18dce66ead598442f1c7351aa239b2",
       "video_type": "long",
       "created_at": "2026-12-14T18:56:27.022154+00:00"
+    },
+    {
+      "topic_slug": "the-bo\u00f6tes-void-anomalous-galaxies",
+      "core_subject": "Bo\u00f6tes Void Galaxy Distribution",
+      "title": "Galaxias prohibidas en el Vac\u00edo: Parte 4/5",
+      "script_hash": "42a1fbc8e1f8927a83a3767c676af4e0d01ee92bba0086ca26db75bd136af9d1",
+      "video_type": "short",
+      "created_at": "2026-12-14T19:14:59.738673+00:00"
     }
   ],
   "used_media_ids": [
@@ -4235,6 +4243,61 @@
       "clip_id": "4514575",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T18:32:35.820406+00:00"
+    },
+    {
+      "clip_id": "5550764",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:12:30.288617+00:00"
+    },
+    {
+      "clip_id": "4498253",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:12:39.265751+00:00"
+    },
+    {
+      "clip_id": "8577681",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:12:47.512999+00:00"
+    },
+    {
+      "clip_id": "1845852",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:12:55.901857+00:00"
+    },
+    {
+      "clip_id": "67787",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:04.556152+00:00"
+    },
+    {
+      "clip_id": "5377255",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:13.028099+00:00"
+    },
+    {
+      "clip_id": "4830922",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:21.567207+00:00"
+    },
+    {
+      "clip_id": "10129199",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:29.758577+00:00"
+    },
+    {
+      "clip_id": "539134",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:38.125253+00:00"
+    },
+    {
+      "clip_id": "7957849",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:46.083404+00:00"
+    },
+    {
+      "clip_id": "4960440",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:13:54.467364+00:00"
     }
   ],
   "videos": [
@@ -7390,6 +7453,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-bo\u00f6tes-void-anomalous-galaxies",
+      "title": "Galaxias prohibidas en el Vac\u00edo: Parte 4/5",
+      "script_hash": "42a1fbc8e1f8927a83a3767c676af4e0d01ee92bba0086ca26db75bd136af9d1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-bo\u00f6tes-void-anomalous-galaxies_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short3",
+        "duration": 37.22,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Deep within the Bo\u00f6tes Void, a handful of galaxies exist where physics dictates there should be nothing but emptiness. This anomaly challenges our fundamental understanding of cosmic structure and matter distribution. \n\n* The Bo\u00f6tes Void spans 330 million light-years in diameter. \n* Current models predict it should contain zero galaxies. \n* We have discovered 60 isolated, abnormal galaxies inside.",
+          "hashtags": [
+            "#BootesVoid",
+            "#CosmicAnomaly",
+            "#DeepSpaceMystery",
+            "#GalaxyFormation"
+          ],
+          "tags": [
+            "space mystery",
+            "horizon archive",
+            "astronomy",
+            "void anomaly",
+            "cosmic science"
+          ]
+        },
+        "facebook": {
+          "caption": "A 330 million light-year wide void that should be empty, yet contains galaxies that defy all known cosmic laws. What are they doing here? #BootesVoid #CosmicAnomaly #DeepSpaceMystery"
+        }
+      },
+      "id": "60fd1f0347ff0cbea12e7a5855181cb2",
+      "created_at": "2026-12-14T19:14:59.759350+00:00",
+      "updated_at": "2026-12-14T19:21:09.166774+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7431,7 +7535,7 @@
     },
     "video_generation_es_short3": {
       "is_locked": false,
-      "locked_at": 1797188183.21126,
+      "locked_at": 1797275487.874977,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_long": {
@@ -7640,6 +7744,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T14:55:00.107657+00:00"
+      },
+      {
+        "topic_slug": "the-bo\u00f6tes-void-anomalous-galaxies",
+        "core_subject": "Bo\u00f6tes Void Galaxy Distribution",
+        "script_hash": "42a1fbc8e1f8927a83a3767c676af4e0d01ee92bba0086ca26db75bd136af9d1",
+        "normalized_title": "galaxias prohibidas en el vac\u00edo",
+        "description_signature": "fd3e416403192d02640a80c6df0a87ad9813af2ca5af96817ff2b8b69060db46",
+        "description_preview": "En lo profundo del Vac\u00edo de Bo\u00f6tes, existen galaxias donde la f\u00edsica dicta que solo deber\u00eda haber una nada absoluta. Esta anomal\u00eda desaf\u00eda nuestra comprensi\u00f3n fundamental sobre la estructura c\u00f3smica y la distribuci\u00f3n de la materia.\n\n* El Vac\u00edo de Bo\u00f6tes abarca 330 millones de a\u00f1os luz de di\u00e1metro.\n*",
+        "hashtag_set": [
+          "#VacioDeBootes",
+          "#MisteriosCosmicos",
+          "#AnomaliaEspacial",
+          "#HorizonteGalactico"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T19:14:59.738673+00:00"
       }
     ],
     "fr": [
@@ -8275,6 +8395,17 @@
           "fb_link": "https://www.facebook.com/reel/1485679519612169",
           "scheduled": true,
           "recorded_at": "2026-12-14T15:06:37.789609+00:00"
+        },
+        "short3": {
+          "title": "Galaxias prohibidas en el Vac\u00edo: Parte 4/5",
+          "core_subject": "Bo\u00f6tes Void Galaxy Distribution",
+          "video_type": "short",
+          "yt_video_id": "h0zxwiEFpYs",
+          "yt_link": "https://www.youtube.com/shorts/h0zxwiEFpYs",
+          "fb_video_id": "2263176514540430",
+          "fb_link": "https://www.facebook.com/reel/2263176514540430",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T19:21:09.159628+00:00"
         }
       },
       "fr": {

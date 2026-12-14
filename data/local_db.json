@@ -509,6 +509,14 @@
       "script_hash": "8335f8f345ec094795bfaf5cda848db94cb9ad29d8cef2ad5fcdb13277d0acad",
       "video_type": "long",
       "created_at": "2026-12-14T07:14:43.612598+00:00"
+    },
+    {
+      "topic_slug": "the-g-object-anomaly",
+      "core_subject": "G-Objects of the Galactic Center",
+      "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ubc1c\uaca8\ub3c4 \uc0b4\uc544\ub0a8\ub294, \uc740\ud558 \uc911\uc2ec\uc758 '\uc815\uccb4\ubd88\uba85' \ubb3c\uccb4\ub4e4",
+      "script_hash": "adf1c1911c08f25caf855968026e157742c0d36c1a7162a73c932c7da9a4a7c5",
+      "video_type": "long",
+      "created_at": "2026-12-14T07:42:49.309607+00:00"
     }
   ],
   "used_media_ids": [
@@ -3306,6 +3314,86 @@
       "clip_id": "3183482",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T07:10:01.953459+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:32:47.942812+00:00"
+    },
+    {
+      "clip_id": "6245292",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:34:04.270062+00:00"
+    },
+    {
+      "clip_id": "6985233",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:34:17.220006+00:00"
+    },
+    {
+      "clip_id": "7441110",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:34:30.583124+00:00"
+    },
+    {
+      "clip_id": "7305574",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:34:44.158128+00:00"
+    },
+    {
+      "clip_id": "7752782",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:34:56.305462+00:00"
+    },
+    {
+      "clip_id": "439046",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:35:09.526811+00:00"
+    },
+    {
+      "clip_id": "7169151",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:35:22.105088+00:00"
+    },
+    {
+      "clip_id": "11188",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:35:34.766078+00:00"
+    },
+    {
+      "clip_id": "1048722",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:35:46.683473+00:00"
+    },
+    {
+      "clip_id": "11582",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:35:59.164382+00:00"
+    },
+    {
+      "clip_id": "5364491",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:36:11.954163+00:00"
+    },
+    {
+      "clip_id": "4818824",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:36:24.867379+00:00"
+    },
+    {
+      "clip_id": "887443",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:36:37.158813+00:00"
+    },
+    {
+      "clip_id": "4765547",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:36:49.669146+00:00"
+    },
+    {
+      "clip_id": "3265854",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T07:37:02.144556+00:00"
     }
   ],
   "videos": [
@@ -5882,6 +5970,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-g-object-anomaly",
+      "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ubc1c\uaca8\ub3c4 \uc0b4\uc544\ub0a8\ub294, \uc740\ud558 \uc911\uc2ec\uc758 '\uc815\uccb4\ubd88\uba85' \ubb3c\uccb4\ub4e4",
+      "script_hash": "adf1c1911c08f25caf855968026e157742c0d36c1a7162a73c932c7da9a4a7c5",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-g-object-anomaly_ko.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-g-object-anomaly_ko.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ko",
+        "duration": 521.6875,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "At the very center of our galaxy, orbiting the supermassive black hole Sagittarius A*, exists a class of celestial entities that defy standard classification. Known as G-objects, these mysterious structures appear as bloated clouds of gas and dust, yet they behave with the gravitational momentum of solid stars. When they swing past the event horizon, they stretch into impossibly long ribbons of matter, only to miraculously snap back into compact spheres once they move away.\n\nAstronomers have identified at least six of these anomalies, each presenting a physical paradox that challenges our understanding of stellar evolution. Traditional physics suggests that the immense tidal forces near a black hole should shred any gas cloud into an accretion disk. The survival of the G-objects suggests a hidden, massive core tucked inside their hazy exteriors, potentially the result of violent binary star mergers triggered by the black hole's influence.\n\nThis investigation explores the high-velocity environment of the Galactic Center, the thermal signatures of these shapeshifting entities, and what their existence reveals about the chaotic life cycles of stars in the most extreme gravitational well in the Milky Way.",
+          "hashtags": [
+            "#GObjects",
+            "#GalacticCenter",
+            "#Astrophysics",
+            "#SagittariusA"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "milky way center",
+            "black hole anomalies"
+          ]
+        },
+        "facebook": {
+          "caption": "They look like clouds, but they act like stars. These shapeshifting 'G-objects' are surviving the most violent gravitational forces in the galaxy, stretching and snapping back in ways that physics cannot easily explain. Discover the mystery at the heart of the Milky Way. #GObjects #SpaceMystery #Astrophysics"
+        }
+      },
+      "id": "916323a46957143b8d882115528e95bb",
+      "created_at": "2026-12-14T07:42:49.326539+00:00",
+      "updated_at": "2026-12-14T07:54:51.561346+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -5964,6 +6096,11 @@
     "video_generation_ja_long": {
       "is_locked": false,
       "locked_at": 1797231627.4138498,
+      "locked_by": "long_pipeline"
+    },
+    "video_generation_ko_long": {
+      "is_locked": false,
+      "locked_at": 1797233496.0346153,
       "locked_by": "long_pipeline"
     }
   },
@@ -6220,6 +6357,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T05:26:03.405020+00:00"
+      },
+      {
+        "topic_slug": "the-g-object-anomaly",
+        "core_subject": "G-Objects of the Galactic Center",
+        "script_hash": "adf1c1911c08f25caf855968026e157742c0d36c1a7162a73c932c7da9a4a7c5",
+        "normalized_title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ubc1c\uaca8\ub3c4 \uc0b4\uc544\ub0a8\ub294 \uc740\ud558 \uc911\uc2ec\uc758 \uc815\uccb4\ubd88\uba85 \ubb3c\uccb4\ub4e4",
+        "description_signature": "2103f91499028c46b1f7aad3d2d5e3c02671ec5a9c16e90b6e32aac98910f20e",
+        "description_preview": "\uc6b0\ub9ac \uc740\ud558\uc758 \uc2ec\uc7a5\ubd80, \ucd08\uac70\ub300 \ube14\ub799\ud640 \uad81\uc218\uc790\ub9ac A* \uc8fc\ubcc0\uc5d0\ub294 \ud604\ub300 \ucc9c\ubb38\ud559\uc758 \uc0c1\uc2dd\uc744 \ub4a4\uc5ce\ub294 \uae30\ubb18\ud55c \uc874\uc7ac\ub4e4\uc774 \uc788\uc2b5\ub2c8\ub2e4. \ubc14\ub85c \u2018G-\uac1d\uccb4(G-objects)\u2019\ub77c \ubd88\ub9ac\ub294 \uc774 \ubbf8\uc2a4\ud130\ub9ac\ud55c \ucc9c\uccb4\ub4e4\uc785\ub2c8\ub2e4. \uac89\ubcf4\uae30\uc5d0\ub294 \uac70\ub300\ud55c \uac00\uc2a4\uc640 \uba3c\uc9c0 \uad6c\ub984\ucc98\ub7fc \ubcf4\uc774\uc9c0\ub9cc, \uc6c0\uc9c1\uc784\uc740 \ub9c8\uce58 \ub2e8\ub2e8\ud55c \ud56d\uc131\ucc98\ub7fc \uc911\ub825\uc758 \ubc95\uce59\uc744 \ub530\ub985\ub2c8\ub2e4. \ube14\ub799\ud640\uc758 \uc0ac\uac74\uc758 \uc9c0\ud3c9\uc120 \uadfc\ucc98\ub97c \uc9c0\ub0a0 \ub54c\uba74 \uad6d\uc218 \uac00\ub77d\ucc98\ub7fc \uae38\uac8c \ub298\uc5b4\ub0ac\ub2e4\uac00, \uba40\uc5b4\uc9c0\uba74 \ub2e4\uc2dc \uae30\uc801\ucc98\ub7fc \uc6d0\ub798\uc758 \ub465\uadfc \ud615\ud0dc\ub85c \ub3cc\uc544\uc635\ub2c8\ub2e4.\n\n\ucc9c\ubb38\ud559\uc790\ub4e4\uc740 \uc9c0\uae08\uae4c\uc9c0 \ucd5c\uc18c 6\uac1c\uc758 \uc774\ub7ec\ud55c \uc774\uc0c1 \ud604\uc0c1\uc744 \ubc1c\uacac\ud588\uc2b5\ub2c8\ub2e4. \uc77c\ubc18\uc801\uc778 \ubb3c\ub9ac \ubc95\uce59\uc5d0 \ub530\ub974\uba74 \ube14\ub799\ud640\uc758 \uac15\ub825\ud55c",
+        "hashtag_set": [
+          "#G\uac1d\uccb4",
+          "#\ube14\ub799\ud640",
+          "#\uc740\ud558\uc911\uc2ec",
+          "#\ucc9c\ubb38\ud559\ubbf8\uc2a4\ud130\ub9ac"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-14T07:42:49.309607+00:00"
       }
     ]
   },
@@ -6406,6 +6559,17 @@
           "fb_link": null,
           "scheduled": true,
           "recorded_at": "2026-12-14T05:35:57.484821+00:00"
+        },
+        "long": {
+          "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ubc1c\uaca8\ub3c4 \uc0b4\uc544\ub0a8\ub294, \uc740\ud558 \uc911\uc2ec\uc758 '\uc815\uccb4\ubd88\uba85' \ubb3c\uccb4\ub4e4",
+          "core_subject": "G-Objects of the Galactic Center",
+          "video_type": "medium",
+          "yt_video_id": "SG0v-VUbWEM",
+          "yt_link": "https://www.youtube.com/watch?v=SG0v-VUbWEM",
+          "fb_video_id": "3546852092160461",
+          "fb_link": "https://www.facebook.com/1445828488619849/videos/3546852092160461/",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T07:54:51.557431+00:00"
         }
       }
     }

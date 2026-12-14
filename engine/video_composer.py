@@ -274,6 +274,7 @@ class VideoComposer:
         # High-efficiency encoding tuned for maximum rendering speed and crystal-clear mobile fidelity
         preset = "ultrafast" if total_duration > 600 else "veryfast"
         crf = "23" if total_duration > 600 else "21"
+        acodec_args = ["-c:a", "copy"] if str(audio_path).lower().endswith(".aac") else ["-c:a", "aac", "-b:a", "192k"]
 
         cmd = [
             self.ffmpeg, "-y",
@@ -287,7 +288,8 @@ class VideoComposer:
             "-crf", crf,
             "-pix_fmt", "yuv420p",
             "-threads", "0",
-            "-c:a", "copy",
+            *acodec_args,
+            "-movflags", "+faststart",
             "-shortest",
             final_mp4,
         ]
@@ -309,7 +311,8 @@ class VideoComposer:
                 "-preset", preset,
                 "-crf", crf,
                 "-pix_fmt", "yuv420p",
-                "-c:a", "copy",
+                *acodec_args,
+                "-movflags", "+faststart",
                 "-shortest",
                 final_mp4,
             ]
@@ -354,7 +357,7 @@ class VideoComposer:
         cmd = [
             self.ffmpeg, "-y", "-i", horizontal_video_path,
             "-filter_complex", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
-            "-pix_fmt", "yuv420p", "-c:a", "copy", out_path,
+            "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out_path,
         ]
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         return out_path

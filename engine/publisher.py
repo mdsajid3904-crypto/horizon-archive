@@ -256,10 +256,6 @@ class SocialPublisher:
         chan_name = get_channel_profile(lang).get("name", f"Horizon Archive ({lang.upper()})")
         print(f"[*] Publishing to Facebook [{chan_name}] ({'Reel 9:16' if is_shorts else 'Video 16:9'})...")
         try:
-            scheduled_ts = None
-            if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 720:
-                scheduled_ts = int(schedule_time_utc.timestamp())
-
             clean_desc = (description or "").strip()
             if is_shorts and linked_long_url:
                 cta_hdr = LONG_CTA_PREFIX.get(lang.lower(), LONG_CTA_PREFIX["en"])
@@ -272,108 +268,274 @@ class SocialPublisher:
                     clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
 
             if is_shorts:
-                init_url = f"https://graph.facebook.com/v19.0/{page_id}/video_reels"
-                init_res = requests.post(
-                    init_url,
-                    data={"upload_phase": "start", "access_token": page_token},
-                    timeout=20,
-                ).json()
-                video_id = init_res.get("video_id")
-                upload_url = init_res.get("upload_url")
+                return self._publish_fb_reel(
+                    page_id=page_id,
+                    page_token=page_token,
+                    video_path=video_path,
+                    title=title,
+                    clean_desc=clean_desc,
+                    lang=lang,
+                    schedule_time_utc=schedule_time_utc,
+                )
+            return self._publish_fb_chunked_video(
+                page_id=page_id,
+                page_token=page_token,
+                video_path=video_path,
+                title=title,
+                clean_desc=clean_desc,
+                lang=lang,
+                schedule_time_utc=schedule_time_utc,
+                thumbnail_path=thumbnail_path,
+            )
 
-                if not (video_id and upload_url):
-                    return {"status": "failed", "error": str(init_res)}
+        except Exception as e:
+            print(f"[ERROR] Facebook publish exception [{lang.upper()}]: {e}")
+            return {"status": "failed", "platform": "facebook", "error": str(e)}
 
-                headers = {
-                    "Authorization": f"OAuth {page_token}",
-                    "offset": "0",
-                    "file_size": str(os.path.getsize(video_path)),
-                }
-                with open(video_path, "rb") as vf:
-                    up_res = requests.post(upload_url, headers=headers, data=vf, timeout=300)
-                if up_res.status_code not in (200, 201):
-                    return {"status": "failed", "error": f"Upload HTTP {up_res.status_code}: {up_res.text[:250]}"}
+    def _remux_mp4_for_meta(self, video_path: str, lang: str) -> Optional[str]:
+        """Creates a clean faststart MP4 with re-encoded AAC audio for Meta rupload recovery."""
+        import subprocess
+        from engine.config import FFMPEG_EXE, TEMP_DIR
 
-                pub_payload = {
-                    "upload_phase": "finish",
-                    "access_token": page_token,
-                    "video_id": video_id,
-                    "video_state": "SCHEDULED" if scheduled_ts else "PUBLISHED",
-                    "description": clean_desc[:2000],
-                    "defaultLanguage": lang.lower(),
-                    "defaultAudioLanguage": lang.lower(),
-                }
-                if scheduled_ts:
-                    pub_payload["scheduled_publish_time"] = scheduled_ts
-                    print(f"[*] ⏰ Facebook Reel ({lang}) scheduled at timestamp {scheduled_ts}")
+        remux_path = str(TEMP_DIR / f"meta_heal_{lang}_{int(time.time())}.mp4")
+        cmd = [
+            FFMPEG_EXE, "-y", "-i", video_path,
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+            "-movflags", "+faststart", remux_path,
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True)
+        if proc.returncode == 0 and os.path.exists(remux_path) and os.path.getsize(remux_path) > 10000:
+            return remux_path
+        if os.path.exists(remux_path):
+            try:
+                os.remove(remux_path)
+            except OSError:
+                pass
+        return None
 
-                pub_res = requests.post(init_url, data=pub_payload, timeout=30).json()
+    def _publish_fb_reel(
+        self,
+        page_id: str,
+        page_token: str,
+        video_path: str,
+        title: str,
+        clean_desc: str,
+        lang: str,
+        schedule_time_utc: Optional[datetime],
+    ) -> Dict[str, Any]:
+        """Uploads a 9:16 Facebook Reel with fresh-session retries, MP4 self-healing, and chunked fallback."""
+        init_url = f"https://graph.facebook.com/v21.0/{page_id}/video_reels"
+        backoff_secs = [0, 10, 22, 40]
+        upload_path = video_path
+        healed_path: Optional[str] = None
+        last_error = "Unknown Facebook Reel upload failure"
 
-                if "error" in pub_res and scheduled_ts:
-                    print(f"[WARN] FB Reel schedule rejected ({pub_res['error'].get('message')}), publishing live...")
-                    pub_payload["video_state"] = "PUBLISHED"
-                    pub_payload.pop("scheduled_publish_time", None)
-                    pub_res = requests.post(init_url, data=pub_payload, timeout=30).json()
+        try:
+            for attempt, delay in enumerate(backoff_secs, start=1):
+                if delay > 0:
+                    print(f"[*] Retrying Facebook Reel [{lang.upper()}] in {delay}s (attempt {attempt}/{len(backoff_secs)})...")
+                    time.sleep(delay)
 
-                if "error" in pub_res:
-                    return {"status": "failed", "platform": "facebook", "error": str(pub_res)}
+                if attempt == 3 and healed_path is None:
+                    healed = self._remux_mp4_for_meta(video_path, lang)
+                    if healed:
+                        healed_path = healed
+                        upload_path = healed_path
+                        print(f"[*] Prepared faststart+AAC healed MP4 for Facebook Reel [{lang.upper()}] retry...")
 
+                video_id = None
                 try:
-                    requests.post(
-                        f"https://graph.facebook.com/v21.0/{video_id}",
-                        data={
-                            "access_token": page_token,
-                            "content_category": "SCIENCE",
-                            "default_language": lang.lower(),
-                            "defaultLanguage": lang.lower(),
-                            "defaultAudioLanguage": lang.lower(),
-                        },
-                        timeout=15,
+                    init_resp = requests.post(
+                        init_url,
+                        data={"upload_phase": "start", "access_token": page_token},
+                        timeout=25,
                     )
-                except Exception:
+                    init_res = init_resp.json()
+                    video_id = init_res.get("video_id")
+                    upload_url = init_res.get("upload_url")
+                    if not (video_id and upload_url):
+                        last_error = f"Start HTTP {init_resp.status_code}: {init_res}"
+                        print(f"[WARN] FB Reel start failed [{lang.upper()}] (attempt {attempt}): {last_error}")
+                        continue
+
+                    file_size = os.path.getsize(upload_path)
+                    headers = {
+                        "Authorization": f"OAuth {page_token}",
+                        "offset": "0",
+                        "file_size": str(file_size),
+                        "Content-Length": str(file_size),
+                        "Content-Type": "application/octet-stream",
+                    }
+                    with open(upload_path, "rb") as vf:
+                        up_res = requests.post(upload_url, headers=headers, data=vf, timeout=300)
+
+                    if up_res.status_code not in (200, 201):
+                        last_error = f"Upload HTTP {up_res.status_code}: {up_res.text[:300]}"
+                        print(f"[WARN] FB Reel rupload failed [{lang.upper()}] (attempt {attempt}): {last_error}")
+                        self._cleanup_failed_fb_video(video_id, page_token)
+                        continue
+
+                    try:
+                        up_json = up_res.json()
+                        if up_json.get("success") is False or "error" in up_json:
+                            last_error = f"Upload JSON error: {up_json}"
+                            print(f"[WARN] FB Reel rupload JSON error [{lang.upper()}] (attempt {attempt}): {last_error}")
+                            self._cleanup_failed_fb_video(video_id, page_token)
+                            continue
+                    except Exception:
+                        pass
+
+                    scheduled_ts = None
+                    if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 720:
+                        scheduled_ts = int(schedule_time_utc.timestamp())
+
+                    pub_payload: Dict[str, Any] = {
+                        "upload_phase": "finish",
+                        "access_token": page_token,
+                        "video_id": video_id,
+                        "video_state": "SCHEDULED" if scheduled_ts else "PUBLISHED",
+                        "description": clean_desc[:2000],
+                        "defaultLanguage": lang.lower(),
+                        "defaultAudioLanguage": lang.lower(),
+                    }
+                    if scheduled_ts:
+                        pub_payload["scheduled_publish_time"] = scheduled_ts
+                        print(f"[*] ⏰ Facebook Reel ({lang}) scheduled at timestamp {scheduled_ts}")
+
+                    pub_res = requests.post(init_url, data=pub_payload, timeout=35).json()
+                    if "error" in pub_res and scheduled_ts:
+                        print(f"[WARN] FB Reel schedule rejected ({pub_res['error'].get('message')}), publishing live...")
+                        pub_payload["video_state"] = "PUBLISHED"
+                        pub_payload.pop("scheduled_publish_time", None)
+                        pub_res = requests.post(init_url, data=pub_payload, timeout=35).json()
+
+                    if "error" in pub_res:
+                        last_error = f"Finish failed: {pub_res}"
+                        print(f"[WARN] FB Reel finish failed [{lang.upper()}] (attempt {attempt}): {last_error}")
+                        self._cleanup_failed_fb_video(video_id, page_token)
+                        continue
+
+                    try:
+                        requests.post(
+                            f"https://graph.facebook.com/v21.0/{video_id}",
+                            data={
+                                "access_token": page_token,
+                                "content_category": "SCIENCE",
+                                "default_language": lang.lower(),
+                                "defaultLanguage": lang.lower(),
+                                "defaultAudioLanguage": lang.lower(),
+                            },
+                            timeout=15,
+                        )
+                    except Exception:
+                        pass
+
+                    is_sched = (pub_payload.get("video_state") == "SCHEDULED")
+                    fb_link = f"https://www.facebook.com/reel/{video_id}"
+                    print(f"[✓] Facebook Reel Published/Scheduled [{lang.upper()}]: {pub_res}")
+                    return {
+                        "status": "success",
+                        "platform": "facebook",
+                        "video_id": video_id,
+                        "post_id": pub_res.get("post_id"),
+                        "link": fb_link,
+                        "scheduled": is_sched,
+                    }
+
+                except Exception as exc:
+                    last_error = str(exc)
+                    print(f"[WARN] FB Reel exception [{lang.upper()}] (attempt {attempt}): {last_error}")
+                    if video_id:
+                        self._cleanup_failed_fb_video(video_id, page_token)
+
+            print(
+                f"[WARN] FB Reel endpoint failed after {len(backoff_secs)} attempts [{lang.upper()}]: {last_error}. "
+                f"Falling back to graph-video chunked upload..."
+            )
+            fallback_res = self._publish_fb_chunked_video(
+                page_id=page_id,
+                page_token=page_token,
+                video_path=upload_path,
+                title=title,
+                clean_desc=clean_desc,
+                lang=lang,
+                schedule_time_utc=schedule_time_utc,
+                thumbnail_path=None,
+            )
+            if fallback_res.get("status") == "success":
+                return fallback_res
+            return {
+                "status": "failed",
+                "platform": "facebook",
+                "error": f"{last_error} | Chunked fallback: {fallback_res.get('error', '')}",
+            }
+        finally:
+            if healed_path and os.path.exists(healed_path):
+                try:
+                    os.remove(healed_path)
+                except OSError:
                     pass
 
-                is_sched = (pub_payload.get("video_state") == "SCHEDULED")
-                fb_link = f"https://www.facebook.com/reel/{video_id}"
-                print(f"[✓] Facebook Reel Published/Scheduled [{lang.upper()}]: {pub_res}")
-                return {
-                    "status": "success",
-                    "platform": "facebook",
-                    "video_id": video_id,
-                    "post_id": pub_res.get("post_id"),
-                    "link": fb_link,
-                    "scheduled": is_sched,
-                }
-            else:
-                # Long Video: Resumable chunked upload via graph-video.facebook.com (supports up to 10GB without proxy timeouts)
-                base_url = f"https://graph-video.facebook.com/v21.0/{page_id}/videos"
-                file_size = os.path.getsize(video_path)
-                chunk_size = 10 * 1024 * 1024  # 10MB chunks
+    @staticmethod
+    def _cleanup_failed_fb_video(video_id: str, page_token: str) -> None:
+        """Best-effort cleanup of an aborted Facebook Reel draft before starting a fresh session."""
+        try:
+            requests.delete(
+                f"https://graph.facebook.com/v21.0/{video_id}",
+                params={"access_token": page_token},
+                timeout=10,
+            )
+        except Exception:
+            pass
 
-                # Phase 1: Start upload session
-                start_res = requests.post(
-                    base_url,
-                    data={
-                        "upload_phase": "start",
-                        "file_size": str(file_size),
-                        "access_token": page_token,
-                    },
-                    timeout=30,
-                ).json()
+    def _publish_fb_chunked_video(
+        self,
+        page_id: str,
+        page_token: str,
+        video_path: str,
+        title: str,
+        clean_desc: str,
+        lang: str,
+        schedule_time_utc: Optional[datetime],
+        thumbnail_path: Optional[str] = None,
+    ) -> Dict[str, Any]:
+        """Resumable chunked upload via graph-video.facebook.com with session retry protection."""
+        base_url = f"https://graph-video.facebook.com/v21.0/{page_id}/videos"
+        file_size = os.path.getsize(video_path)
+        chunk_size = 10 * 1024 * 1024  # 10MB chunks
 
-                if "upload_session_id" not in start_res:
-                    return {"status": "failed", "platform": "facebook", "error": f"Init failed: {start_res}"}
+        start_res: Dict[str, Any] = {}
+        for attempt in range(1, 4):
+            start_res = requests.post(
+                base_url,
+                data={
+                    "upload_phase": "start",
+                    "file_size": str(file_size),
+                    "access_token": page_token,
+                },
+                timeout=30,
+            ).json()
+            if "upload_session_id" in start_res:
+                break
+            print(f"[WARN] FB chunked init attempt {attempt}/3 failed [{lang.upper()}]: {start_res}")
+            if attempt < 3:
+                time.sleep(attempt * 8)
 
-                session_id = start_res["upload_session_id"]
-                video_id = start_res.get("video_id")
+        if "upload_session_id" not in start_res:
+            return {"status": "failed", "platform": "facebook", "error": f"Init failed: {start_res}"}
 
-                # Phase 2: Transfer chunks
-                with open(video_path, "rb") as vf:
-                    start_offset = 0
-                    while start_offset < file_size:
-                        chunk = vf.read(chunk_size)
-                        if not chunk:
-                            break
+        session_id = start_res["upload_session_id"]
+        video_id = start_res.get("video_id")
+
+        with open(video_path, "rb") as vf:
+            start_offset = 0
+            while start_offset < file_size:
+                chunk = vf.read(chunk_size)
+                if not chunk:
+                    break
+                transfer_res: Dict[str, Any] = {}
+                for chunk_try in range(1, 4):
+                    try:
                         transfer_res = requests.post(
                             base_url,
                             data={
@@ -385,91 +547,93 @@ class SocialPublisher:
                             files={"video_file_chunk": ("chunk.mp4", chunk, "application/octet-stream")},
                             timeout=120,
                         ).json()
-                        if "error" in transfer_res:
-                            return {"status": "failed", "platform": "facebook", "error": f"Transfer failed: {transfer_res}"}
-                        start_offset = int(transfer_res.get("start_offset", start_offset + len(chunk)))
+                        if "error" not in transfer_res:
+                            break
+                    except Exception as ce:
+                        transfer_res = {"error": {"message": str(ce)}}
+                    print(f"[WARN] FB chunk transfer retry {chunk_try}/3 at offset {start_offset}: {transfer_res}")
+                    time.sleep(chunk_try * 5)
 
-                # Re-verify scheduled timestamp right before finish (chunked transfer of 1GB+ docs can take 10-15m)
-                effective_sched_ts = None
-                if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 900:
-                    effective_sched_ts = int(schedule_time_utc.timestamp())
+                if "error" in transfer_res:
+                    return {"status": "failed", "platform": "facebook", "error": f"Transfer failed: {transfer_res}"}
+                start_offset = int(transfer_res.get("start_offset", start_offset + len(chunk)))
 
-                # Phase 3: Finish upload session
-                finish_payload: Dict[str, Any] = {
-                    "upload_phase": "finish",
-                    "upload_session_id": session_id,
-                    "title": title[:100],
-                    "description": clean_desc[:2000],
+        effective_sched_ts = None
+        if schedule_time_utc and (schedule_time_utc.timestamp() - time.time()) > 900:
+            effective_sched_ts = int(schedule_time_utc.timestamp())
+
+        finish_payload: Dict[str, Any] = {
+            "upload_phase": "finish",
+            "upload_session_id": session_id,
+            "title": title[:100],
+            "description": clean_desc[:2000],
+            "content_category": "SCIENCE",
+            "default_language": lang.lower(),
+            "defaultLanguage": lang.lower(),
+            "defaultAudioLanguage": lang.lower(),
+            "access_token": page_token,
+        }
+        if effective_sched_ts:
+            finish_payload["published"] = "false"
+            finish_payload["scheduled_publish_time"] = effective_sched_ts
+            print(f"[*] ⏰ Facebook Video ({lang}) scheduled at timestamp {effective_sched_ts}")
+        else:
+            finish_payload["published"] = "true"
+
+        finish_res = requests.post(base_url, data=finish_payload, timeout=60).json()
+        if "error" in finish_res and effective_sched_ts:
+            print(f"[WARN] FB Video schedule rejected ({finish_res['error'].get('message')}), publishing live...")
+            finish_payload.pop("scheduled_publish_time", None)
+            finish_payload["published"] = "true"
+            finish_res = requests.post(base_url, data=finish_payload, timeout=60).json()
+
+        if "error" in finish_res:
+            return {"status": "failed", "platform": "facebook", "error": f"Finish failed: {finish_res}"}
+
+        target_vid = video_id or finish_res.get("id")
+
+        try:
+            requests.post(
+                f"https://graph.facebook.com/v21.0/{target_vid}",
+                data={
+                    "access_token": page_token,
                     "content_category": "SCIENCE",
                     "default_language": lang.lower(),
                     "defaultLanguage": lang.lower(),
                     "defaultAudioLanguage": lang.lower(),
-                    "access_token": page_token,
-                }
-                if effective_sched_ts:
-                    finish_payload["published"] = "false"
-                    finish_payload["scheduled_publish_time"] = effective_sched_ts
-                    print(f"[*] ⏰ Facebook Long Video ({lang}) scheduled at timestamp {effective_sched_ts}")
-                else:
-                    finish_payload["published"] = "true"
+                },
+                timeout=15,
+            )
+        except Exception:
+            pass
 
-                finish_res = requests.post(base_url, data=finish_payload, timeout=60).json()
-                if "error" in finish_res and effective_sched_ts:
-                    print(f"[WARN] FB Long Video schedule rejected ({finish_res['error'].get('message')}), publishing live...")
-                    finish_payload.pop("scheduled_publish_time", None)
-                    finish_payload["published"] = "true"
-                    finish_res = requests.post(base_url, data=finish_payload, timeout=60).json()
-
-                if "error" in finish_res:
-                    return {"status": "failed", "platform": "facebook", "error": f"Finish failed: {finish_res}"}
-
-                target_vid = video_id or finish_res.get("id")
-
-                try:
-                    requests.post(
-                        f"https://graph.facebook.com/v21.0/{target_vid}",
-                        data={
-                            "access_token": page_token,
-                            "content_category": "SCIENCE",
-                            "default_language": lang.lower(),
-                            "defaultLanguage": lang.lower(),
-                            "defaultAudioLanguage": lang.lower(),
-                        },
-                        timeout=15,
+        if thumbnail_path and os.path.exists(thumbnail_path):
+            try:
+                thumb_url = f"https://graph.facebook.com/v21.0/{target_vid}/thumbnails"
+                with open(thumbnail_path, "rb") as tf:
+                    t_resp = requests.post(
+                        thumb_url,
+                        data={"access_token": page_token, "is_preferred": "true"},
+                        files={"source": tf},
+                        timeout=30,
                     )
-                except Exception:
-                    pass
+                if t_resp.status_code in (200, 201):
+                    print(f"[✓] Custom Thumbnail uploaded to Facebook [{lang.upper()}]!")
+                else:
+                    print(f"[WARN] FB Thumbnail upload returned {t_resp.status_code}: {t_resp.text[:200]}")
+            except Exception as te:
+                print(f"[WARN] FB Thumbnail upload failed: {te}")
 
-                if not is_shorts and thumbnail_path and os.path.exists(thumbnail_path):
-                    try:
-                        thumb_url = f"https://graph.facebook.com/v21.0/{target_vid}/thumbnails"
-                        with open(thumbnail_path, "rb") as tf:
-                            t_resp = requests.post(
-                                thumb_url,
-                                data={"access_token": page_token, "is_preferred": "true"},
-                                files={"source": tf},
-                                timeout=30,
-                            )
-                        if t_resp.status_code in (200, 201):
-                            print(f"[✓] Custom Thumbnail uploaded to Facebook [{lang.upper()}]!")
-                        else:
-                            print(f"[WARN] FB Thumbnail upload returned {t_resp.status_code}: {t_resp.text[:200]}")
-                    except Exception as te:
-                        print(f"[WARN] FB Thumbnail upload failed: {te}")
-
-                is_sched = bool(effective_sched_ts and finish_payload.get("published") != "true")
-                fb_link = f"https://www.facebook.com/{page_id}/videos/{target_vid}/"
-                print(f"[✓] Facebook Long Video Published/Scheduled [{lang.upper()}]: {finish_res}")
-                return {
-                    "status": "success",
-                    "platform": "facebook",
-                    "video_id": target_vid,
-                    "link": fb_link,
-                    "scheduled": is_sched,
-                }
-
-        except Exception as e:
-            return {"status": "failed", "platform": "facebook", "error": str(e)}
+        is_sched = bool(effective_sched_ts and finish_payload.get("published") != "true")
+        fb_link = f"https://www.facebook.com/{page_id}/videos/{target_vid}/"
+        print(f"[✓] Facebook Video Published/Scheduled [{lang.upper()}]: {finish_res}")
+        return {
+            "status": "success",
+            "platform": "facebook",
+            "video_id": target_vid,
+            "link": fb_link,
+            "scheduled": is_sched,
+        }
 
     def get_tiktok_access_token(self) -> Optional[str]:
         if TIKTOK_CLIENT_KEY and TIKTOK_CLIENT_SECRET and TIKTOK_REFRESH_TOKEN:

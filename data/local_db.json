@@ -517,6 +517,14 @@
       "script_hash": "adf1c1911c08f25caf855968026e157742c0d36c1a7162a73c932c7da9a4a7c5",
       "video_type": "long",
       "created_at": "2026-12-14T07:42:49.309607+00:00"
+    },
+    {
+      "topic_slug": "lyman-alpha-blob-anomaly",
+      "core_subject": "Lyman-Alpha Blob 1 (LAB-1)",
+      "title": "Der leuchtende Geist im All (Teil 2/5)",
+      "script_hash": "c1c779e151fc1145e881739055afad81891c9526c7f4b4747f4911545215d6cd",
+      "video_type": "short",
+      "created_at": "2026-12-14T08:09:55.262344+00:00"
     }
   ],
   "used_media_ids": [
@@ -3394,6 +3402,66 @@
       "clip_id": "3265854",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T07:37:02.144556+00:00"
+    },
+    {
+      "clip_id": "11165",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:07:24.293196+00:00"
+    },
+    {
+      "clip_id": "4167939",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:07:33.311336+00:00"
+    },
+    {
+      "clip_id": "6729004",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:07:41.661728+00:00"
+    },
+    {
+      "clip_id": "9059825",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:07:49.861469+00:00"
+    },
+    {
+      "clip_id": "6099842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:07:58.252643+00:00"
+    },
+    {
+      "clip_id": "8899206",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:06.536395+00:00"
+    },
+    {
+      "clip_id": "10550182",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:15.181419+00:00"
+    },
+    {
+      "clip_id": "427233",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:23.830949+00:00"
+    },
+    {
+      "clip_id": "8124036",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:32.266479+00:00"
+    },
+    {
+      "clip_id": "1868353",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:40.513451+00:00"
+    },
+    {
+      "clip_id": "7539264",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:49.075110+00:00"
+    },
+    {
+      "clip_id": "1656071",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T08:08:57.470621+00:00"
     }
   ],
   "videos": [
@@ -6014,6 +6082,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "lyman-alpha-blob-anomaly",
+      "title": "Der leuchtende Geist im All (Teil 2/5)",
+      "script_hash": "c1c779e151fc1145e881739055afad81891c9526c7f4b4747f4911545215d6cd",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_lyman-alpha-blob-anomaly_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short1",
+        "duration": 37.37,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Discover LAB-1, a massive glowing structure from the early universe that spans 300,000 light-years. Scientists are baffled by its intense luminosity which lacks a visible power source.\n\n- LAB-1 is three times larger than the Milky Way.\n- It emits light from the dawn of time, 11 billion years ago.\n- No central black hole or star cluster explains its glow.",
+          "hashtags": [
+            "#LymanAlphaBlob",
+            "#CosmicAnomaly",
+            "#DeepSpace",
+            "#SpaceDiscovery"
+          ],
+          "tags": [
+            "space mystery",
+            "nebula",
+            "astronomy",
+            "horizon archive",
+            "cosmic ghost"
+          ]
+        },
+        "facebook": {
+          "caption": "A gas cloud three times larger than our galaxy is glowing with the power of trillions of suns, but nothing is inside it. Scientists call it a cosmic ghost. #LymanAlphaBlob #DeepSpace #Astronomy"
+        }
+      },
+      "id": "e05a1c5e14203610aa9edd8ced5eb510",
+      "created_at": "2026-12-14T08:09:55.294440+00:00",
+      "updated_at": "2026-12-14T08:15:31.152219+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6102,6 +6211,11 @@
       "is_locked": false,
       "locked_at": 1797233496.0346153,
       "locked_by": "long_pipeline"
+    },
+    "video_generation_de_short1": {
+      "is_locked": false,
+      "locked_at": 1797235538.3041258,
+      "locked_by": "shorts_short1"
     }
   },
   "language_history": {
@@ -6137,6 +6251,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T15:58:01.933175+00:00"
+      },
+      {
+        "topic_slug": "lyman-alpha-blob-anomaly",
+        "core_subject": "Lyman-Alpha Blob 1 (LAB-1)",
+        "script_hash": "c1c779e151fc1145e881739055afad81891c9526c7f4b4747f4911545215d6cd",
+        "normalized_title": "der leuchtende geist im all",
+        "description_signature": "ea82a8118feaa07a49b1ab260c992bdb807da40026b9c749e5737fa57117b6a4",
+        "description_preview": "Entdecke LAB-1, eine gigantische leuchtende Struktur aus dem fr\u00fchen Universum, die sich \u00fcber 300.000 Lichtjahre erstreckt. Forscher stehen vor einem R\u00e4tsel: Diese Struktur ist dreimal so gro\u00df wie die Milchstra\u00dfe und strahlt seit 11 Milliarden Jahren \u2013 doch es gibt keine sichtbare Energiequelle, die ",
+        "hashtag_set": [
+          "#LymanAlphaBlob",
+          "#Weltraumr\u00e4tsel",
+          "#Astronomie",
+          "#Urknall"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T08:09:55.262344+00:00"
       }
     ],
     "es": [
@@ -6428,6 +6558,17 @@
           "fb_link": "https://www.facebook.com/reel/3821920124612838",
           "scheduled": true,
           "recorded_at": "2026-12-13T16:03:58.012911+00:00"
+        },
+        "short1": {
+          "title": "Der leuchtende Geist im All (Teil 2/5)",
+          "core_subject": "Lyman-Alpha Blob 1 (LAB-1)",
+          "video_type": "short",
+          "yt_video_id": "U7X8x7Vv9m4",
+          "yt_link": "https://www.youtube.com/shorts/U7X8x7Vv9m4",
+          "fb_video_id": "3724519791046651",
+          "fb_link": "https://www.facebook.com/reel/3724519791046651",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T08:15:31.142378+00:00"
         }
       },
       "fr": {
@@ -6577,9 +6718,9 @@
   "series_state": {
     "de": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-13T12:14:54.347518+00:00"
+      "updated_at": "2026-12-14T08:15:31.147752+00:00"
     },
     "es": {
       "series_number": 1,

@@ -597,6 +597,14 @@
       "script_hash": "c4f4d2e45b85150054c47603e632fc76113c1830329d73a27d64a918475dadbd",
       "video_type": "short",
       "created_at": "2026-12-14T16:32:22.338137+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-b1508-55",
+      "core_subject": "Runaway Pulsar B1508+55",
+      "title": "Why Is This Star Fleeing Our Galaxy? (Part 3/5)",
+      "script_hash": "ff8f7dfd067688057b8308e36d5964c7f5429e6ec53d05be4276f559da8c2c0a",
+      "video_type": "short",
+      "created_at": "2026-12-14T17:38:41.957210+00:00"
     }
   ],
   "used_media_ids": [
@@ -4004,6 +4012,66 @@
       "clip_id": "1584711",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T16:48:21.033825+00:00"
+    },
+    {
+      "clip_id": "8561171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:36:53.772932+00:00"
+    },
+    {
+      "clip_id": "8504392",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:02.021959+00:00"
+    },
+    {
+      "clip_id": "6803696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:10.406247+00:00"
+    },
+    {
+      "clip_id": "5148964",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:18.751572+00:00"
+    },
+    {
+      "clip_id": "3607558",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:26.887923+00:00"
+    },
+    {
+      "clip_id": "5718301",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:35.275694+00:00"
+    },
+    {
+      "clip_id": "4248008",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:43.638663+00:00"
+    },
+    {
+      "clip_id": "2793428",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:37:52.038204+00:00"
+    },
+    {
+      "clip_id": "62411",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:38:00.395728+00:00"
+    },
+    {
+      "clip_id": "180279",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:38:08.474919+00:00"
+    },
+    {
+      "clip_id": "3681409",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:38:16.739538+00:00"
+    },
+    {
+      "clip_id": "81495",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T17:38:24.988248+00:00"
     }
   ],
   "videos": [
@@ -7074,6 +7142,47 @@
       "yt_status": "pending",
       "fb_status": "pending",
       "tt_status": "pending"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-b1508-55",
+      "title": "Why Is This Star Fleeing Our Galaxy? (Part 3/5)",
+      "script_hash": "ff8f7dfd067688057b8308e36d5964c7f5429e6ec53d05be4276f559da8c2c0a",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-pulsar-b1508-55.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 40.58,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A neutron star is streaking across the Milky Way at an impossible velocity of 1,100 kilometers per second. This runaway object defies standard stellar evolution models and challenges our understanding of supernova kicks.",
+          "hashtags": [
+            "#RunawayPulsar",
+            "#StellarKinematics",
+            "#NeutronStar",
+            "#GalacticEscape"
+          ],
+          "tags": [
+            "pulsar",
+            "astronomy",
+            "space mystery",
+            "horizon archive",
+            "stellar dynamics"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is currently fleeing our galaxy at millions of miles per hour, leaving a trail that shouldn't exist. What force could possibly accelerate a dead core to such extreme speeds? #RunawayPulsar #StellarKinematics #NeutronStar"
+        }
+      },
+      "id": "069250f59e43a5f6038497f6f6c3c964",
+      "created_at": "2026-12-14T17:38:41.995026+00:00",
+      "updated_at": "2026-12-14T17:43:53.011969+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7105,7 +7214,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797181274.3677967,
+      "locked_at": 1797269629.1498265,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -7440,6 +7549,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T12:39:50.256213+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-pulsar-b1508-55",
+        "core_subject": "Runaway Pulsar B1508+55",
+        "script_hash": "ff8f7dfd067688057b8308e36d5964c7f5429e6ec53d05be4276f559da8c2c0a",
+        "normalized_title": "why is this star fleeing our galaxy",
+        "description_signature": "b5216d0727fef4a4acdd4ca81651836238449621ef193d978d3c9cbf3a765029",
+        "description_preview": "A neutron star is streaking across the Milky Way at an impossible velocity of 1,100 kilometers per second. This runaway object defies standard stellar evolution models and challenges our understanding of supernova kicks.",
+        "hashtag_set": [
+          "#RunawayPulsar",
+          "#StellarKinematics",
+          "#NeutronStar",
+          "#GalacticEscape"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T17:38:41.957210+00:00"
       }
     ],
     "pt": [
@@ -7954,6 +8079,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-14T16:40:39.831106+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "Why Is This Star Fleeing Our Galaxy? (Part 3/5)",
+          "core_subject": "Runaway Pulsar B1508+55",
+          "video_type": "short",
+          "yt_video_id": "VwrqxWCa6l0",
+          "yt_link": "https://www.youtube.com/shorts/VwrqxWCa6l0",
+          "fb_video_id": "1430176645582534",
+          "fb_link": "https://www.facebook.com/reel/1430176645582534",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T17:43:53.000106+00:00"
+        }
       }
     }
   },
@@ -7972,9 +8110,9 @@
     },
     "en": {
       "series_number": 1,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-14T12:44:09.871967+00:00"
+      "updated_at": "2026-12-14T17:43:53.006580+00:00"
     },
     "ja": {
       "series_number": 1,

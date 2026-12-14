@@ -133,6 +133,7 @@ jobs:
       - name: Install System Dependencies (CJK & Global Fonts)
         run: |
           if ! fc-list | grep -qi "Noto Sans CJK"; then
+            sudo find /etc/apt/sources.list.d/ -maxdepth 1 -type f ! -name 'ubuntu*' -delete || true
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends fonts-montserrat fonts-noto-cjk libfontconfig1
             sudo fc-cache -f

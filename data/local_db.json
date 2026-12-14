@@ -541,6 +541,14 @@
       "script_hash": "6bc83c0ea3f9045c2b97f0382de67ec3c7404682bccb9a43d48069f7561ab243",
       "video_type": "short",
       "created_at": "2026-12-14T09:27:24.898258+00:00"
+    },
+    {
+      "topic_slug": "g-objects-galactic-center",
+      "core_subject": "G-Objects of the Galactic Center",
+      "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ub3c4 \uc0b4\uc544\ub0a8\ub294 \uc740\ud558 \uc911\uc2ec\uc758 \uad34\ubb3c\uccb4 (\ud30c\ud2b8 3/5)",
+      "script_hash": "f440947c4e19ba9e6882a8deb01fda23a677d67315420a5ec32f877a913d5a55",
+      "video_type": "short",
+      "created_at": "2026-12-14T09:58:31.496642+00:00"
     }
   ],
   "used_media_ids": [
@@ -3583,6 +3591,61 @@
       "clip_id": "5985710",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T09:26:34.178938+00:00"
+    },
+    {
+      "clip_id": "5179968",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:55:59.377375+00:00"
+    },
+    {
+      "clip_id": "6579703",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:07.966648+00:00"
+    },
+    {
+      "clip_id": "77710",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:16.427530+00:00"
+    },
+    {
+      "clip_id": "6544516",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:25.035375+00:00"
+    },
+    {
+      "clip_id": "1557110",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:33.395119+00:00"
+    },
+    {
+      "clip_id": "4928266",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:41.601676+00:00"
+    },
+    {
+      "clip_id": "1979951",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:49.858109+00:00"
+    },
+    {
+      "clip_id": "10392196",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:56:58.322371+00:00"
+    },
+    {
+      "clip_id": "10491670",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:57:06.773674+00:00"
+    },
+    {
+      "clip_id": "514932",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:57:15.123144+00:00"
+    },
+    {
+      "clip_id": "1281534",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:57:23.269673+00:00"
     }
   ],
   "videos": [
@@ -6326,6 +6389,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "g-objects-galactic-center",
+      "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ub3c4 \uc0b4\uc544\ub0a8\ub294 \uc740\ud558 \uc911\uc2ec\uc758 \uad34\ubb3c\uccb4 (\ud30c\ud2b8 3/5)",
+      "script_hash": "f440947c4e19ba9e6882a8deb01fda23a677d67315420a5ec32f877a913d5a55",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_g-objects-galactic-center_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short3",
+        "duration": 37.34,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within our galaxy's center, objects are being stretched by a supermassive black hole but refuse to be consumed. These G-objects defy standard orbital physics and remain a persistent mystery for modern astrophysics.\n\n- G-objects exhibit dual properties of both stars and gas clouds.\n- They survive extreme tidal forces that should shred any known matter.\n- Their orbital paths remain inexplicably stable despite the surrounding gravitational chaos.",
+          "hashtags": [
+            "#GObjects",
+            "#GalacticCenter",
+            "#SpaceAnomaly",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "G-objects",
+            "galactic center",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A supermassive black hole is tearing through the galactic center, yet these strange objects remain perfectly intact. How can matter survive the most violent gravitational pull in our galaxy? #GObjects #GalacticCenter #SpaceAnomaly"
+        }
+      },
+      "id": "1b1f40d0a95ae28705135a8edc4f772c",
+      "created_at": "2026-12-14T09:58:31.537720+00:00",
+      "updated_at": "2026-12-14T10:10:07.386858+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6428,6 +6532,11 @@
     "video_generation_ja_short3": {
       "is_locked": false,
       "locked_at": 1797240247.553971,
+      "locked_by": "shorts_short3"
+    },
+    "video_generation_ko_short3": {
+      "is_locked": false,
+      "locked_at": 1797242112.1439419,
       "locked_by": "shorts_short3"
     }
   },
@@ -6748,6 +6857,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-14T07:42:49.309607+00:00"
+      },
+      {
+        "topic_slug": "g-objects-galactic-center",
+        "core_subject": "G-Objects of the Galactic Center",
+        "script_hash": "f440947c4e19ba9e6882a8deb01fda23a677d67315420a5ec32f877a913d5a55",
+        "normalized_title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ub3c4 \uc0b4\uc544\ub0a8\ub294 \uc740\ud558 \uc911\uc2ec\uc758 \uad34\ubb3c\uccb4 \ud30c\ud2b8 3 5",
+        "description_signature": "cce35950e37fbd89f26be15c8d2a6908f77c7534703e9ff7318db642a4b68aa6",
+        "description_preview": "\uc6b0\ub9ac \uc740\ud558 \uc911\uc2ec\ubd80 \uae4a\uc219\ud55c \uacf3, \uac70\ub300 \uc9c8\ub7c9 \ube14\ub799\ud640\uc758 \uac15\ub825\ud55c \uc911\ub825\uc5d0 \ub04c\ub824\uac00\uba74\uc11c\ub3c4 \ub05d\ub0b4 \uc7a1\uc544\uba39\ud788\uc9c0 \uc54a\ub294 \uae30\ubb18\ud55c \uc874\uc7ac\ub4e4\uc774 \ubc1c\uacac\ub418\uc5c8\uc2b5\ub2c8\ub2e4. 'G-\uac1d\uccb4(G-objects)'\ub77c \ubd88\ub9ac\ub294 \uc774\ub4e4\uc740 \uae30\uc874\uc758 \ubb3c\ub9ac\ud559 \uc0c1\uc2dd\uc744 \uc644\uc804\ud788 \ub4a4\uc5ce\uc73c\uba70 \ud604\ub300 \ucc9c\ubb38\ud559\uacc4\uc758 \uac00\uc7a5 \uac70\ub300\ud55c \uc218\uc218\uaed8\ub07c\ub85c \ub5a0\uc62c\ub790\uc2b5\ub2c8\ub2e4.\n\n- \uac00\uc2a4 \uad6c\ub984\ucc98\ub7fc \ub298\uc5b4\ub098\uba74\uc11c\ub3c4 \ubcc4\ucc98\ub7fc \ub2e8\ub2e8\ud558\uac8c \ubb49\uccd0 \uc788\ub294 \uae30\uc774\ud55c \uc774\uc911\uc131\n- \ubaa8\ub4e0 \uac83\uc744 \uc870\uac01\ub0b4\ub294 \uc870\uc11d\ub825\uc744 \uacac\ub38c\ub0b4\uba70 \uc0b4\uc544\ub0a8\ub294 \ub180\ub77c\uc6b4 \uc0dd\uc874\ub825\n- \uc911\ub825\uc758 \ud63c\ub3c8 \uc18d\uc5d0\uc11c\ub3c4 \uc644\ubcbd\ud558\uac8c \uc720\uc9c0\ub418\ub294 \uc758\ubb38\uc758 \uada4\ub3c4\n\n\uacfc\uc5f0 \uc774\ub4e4\uc740 \ube14\ub799\ud640\uc758 \uc785\uad6c\uc5d0\uc11c \uc5b4\ub5bb\uac8c \ud615\uccb4\ub97c \uc720\uc9c0\ud558\uba70 \uc0b4\uc544\ub0a8\uc740 \uac83\uc77c\uae4c\uc694?",
+        "hashtag_set": [
+          "#G\uac1d\uccb4",
+          "#\uc740\ud558\uc911\uc2ec",
+          "#\ube14\ub799\ud640",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T09:58:31.496642+00:00"
       }
     ]
   },
@@ -6978,6 +7103,17 @@
           "fb_link": "https://www.facebook.com/1445828488619849/videos/3546852092160461/",
           "scheduled": true,
           "recorded_at": "2026-12-14T07:54:51.557431+00:00"
+        },
+        "short3": {
+          "title": "\ube14\ub799\ud640\uc774 \ucc22\uc5b4\ub3c4 \uc0b4\uc544\ub0a8\ub294 \uc740\ud558 \uc911\uc2ec\uc758 \uad34\ubb3c\uccb4 (\ud30c\ud2b8 3/5)",
+          "core_subject": "G-Objects of the Galactic Center",
+          "video_type": "short",
+          "yt_video_id": "bBiGOTANKY4",
+          "yt_link": "https://www.youtube.com/shorts/bBiGOTANKY4",
+          "fb_video_id": "1543467220932321",
+          "fb_link": "https://www.facebook.com/reel/1543467220932321",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T10:10:07.381892+00:00"
         }
       }
     }

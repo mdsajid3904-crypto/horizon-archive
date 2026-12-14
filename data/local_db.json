@@ -605,6 +605,14 @@
       "script_hash": "ff8f7dfd067688057b8308e36d5964c7f5429e6ec53d05be4276f559da8c2c0a",
       "video_type": "short",
       "created_at": "2026-12-14T17:38:41.957210+00:00"
+    },
+    {
+      "topic_slug": "the-cewe-pulsing-void-anomaly",
+      "core_subject": "The Clowes-Campusano LQG (CCLQG) Spacetime Torsion",
+      "title": "A Estrutura Imposs\u00edvel que Desafia o Universo",
+      "script_hash": "5c814bcbb6be7027745a783c93b59d9bcc18dce66ead598442f1c7351aa239b2",
+      "video_type": "long",
+      "created_at": "2026-12-14T18:56:27.022154+00:00"
     }
   ],
   "used_media_ids": [
@@ -4072,6 +4080,161 @@
       "clip_id": "81495",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T17:38:24.988248+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:17:27.454272+00:00"
+    },
+    {
+      "clip_id": "6630377",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:22:27.836515+00:00"
+    },
+    {
+      "clip_id": "10433971",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:22:48.737533+00:00"
+    },
+    {
+      "clip_id": "7111799",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:23:07.149508+00:00"
+    },
+    {
+      "clip_id": "9060879",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:23:29.061368+00:00"
+    },
+    {
+      "clip_id": "10412381",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:23:50.679151+00:00"
+    },
+    {
+      "clip_id": "6262547",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:24:09.754739+00:00"
+    },
+    {
+      "clip_id": "3506846",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:24:29.909535+00:00"
+    },
+    {
+      "clip_id": "9660343",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:24:48.596137+00:00"
+    },
+    {
+      "clip_id": "1048981",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:25:08.276084+00:00"
+    },
+    {
+      "clip_id": "10442505",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:25:27.674486+00:00"
+    },
+    {
+      "clip_id": "2609647",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:25:47.089142+00:00"
+    },
+    {
+      "clip_id": "6174502",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:26:09.539080+00:00"
+    },
+    {
+      "clip_id": "1868352",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:26:33.017359+00:00"
+    },
+    {
+      "clip_id": "3625405",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:26:54.457475+00:00"
+    },
+    {
+      "clip_id": "1837306",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:27:14.973523+00:00"
+    },
+    {
+      "clip_id": "3489395",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:27:36.370486+00:00"
+    },
+    {
+      "clip_id": "1765027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:27:59.680407+00:00"
+    },
+    {
+      "clip_id": "67504",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:28:22.570372+00:00"
+    },
+    {
+      "clip_id": "7890204",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:28:42.942834+00:00"
+    },
+    {
+      "clip_id": "8994066",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:29:04.755022+00:00"
+    },
+    {
+      "clip_id": "11137",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:29:26.291225+00:00"
+    },
+    {
+      "clip_id": "384385",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:29:47.469827+00:00"
+    },
+    {
+      "clip_id": "2315559",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:30:08.117988+00:00"
+    },
+    {
+      "clip_id": "1353916",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:30:28.336013+00:00"
+    },
+    {
+      "clip_id": "2539245",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:30:51.758165+00:00"
+    },
+    {
+      "clip_id": "4564418",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:31:11.319708+00:00"
+    },
+    {
+      "clip_id": "2638122",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:31:32.913075+00:00"
+    },
+    {
+      "clip_id": "4416038",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:31:53.450082+00:00"
+    },
+    {
+      "clip_id": "10551941",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:32:15.299667+00:00"
+    },
+    {
+      "clip_id": "4514575",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T18:32:35.820406+00:00"
     }
   ],
   "videos": [
@@ -7183,6 +7346,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-cewe-pulsing-void-anomaly",
+      "title": "A Estrutura Imposs\u00edvel que Desafia o Universo",
+      "script_hash": "5c814bcbb6be7027745a783c93b59d9bcc18dce66ead598442f1c7351aa239b2",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-cewe-pulsing-void-anomaly_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-cewe-pulsing-void-anomaly_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "pt",
+        "duration": 1872.6525000000001,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "The Clowes-Campusano Large Quasar Group represents a localized disruption in the expected homogeneity of the early universe. Stretching across an unprecedented volume, this structure challenges the Cosmological Principle, which posits that the universe should appear uniform at sufficiently large scales. The gravitational influence of such a massive, coherent arrangement of quasars suggests hidden mechanisms in the distribution of dark matter that current standard models fail to account for.\n\nResearchers are now investigating the possibility that this structure is not merely a chance alignment of matter, but a definitive indicator of primordial fluctuations that persisted long after the inflationary epoch. By mapping the spectral shifts of the constituent quasars, astronomers have identified peculiar velocity patterns that defy simple gravitational collapse simulations. This divergence forces a re-evaluation of how large-scale structures emerged from the initial conditions of the Big Bang.\n\nAs we analyze the light echoes and gravitational lensing signatures emanating from the periphery of this structure, we encounter anomalies in the isotropy of the cosmic microwave background. These findings suggest that the CCLQG may act as a cosmic anchor, influencing the flow of surrounding matter in ways that suggest a non-trivial topology of spacetime. The implications reach into the very architecture of the vacuum itself, questioning the stability of the cosmic web.\n\nUltimately, the study of this structure provides a unique laboratory for testing the limits of General Relativity. Whether it represents a relic of a previous phase transition in the vacuum or a fundamental oversight in our understanding of gravitational dark energy, it remains a pillar of mystery in modern cosmology. Discoveries here serve as the primary evidence for questioning the established limits of structural growth in the high-redshift universe.\n\nKey Discoveries: 1. Violation of the Cosmological Principle at Giga-parsec scales. 2. Anomalous spectral alignment of high-redshift quasars. 3. Identification of coherent gravitational structures exceeding 2 billion light-years. 4. Detection of non-isotropic expansion vectors within the cluster. 5. Evidence of primordial density fluctuations inconsistent with standard CDM models. 6. Mapping of dark matter filaments linking disparate quasar nodes. 7. Discovery of unique light-echo signatures suggesting complex baryonic interaction. 8. Correlation between localized spacetime curvature and high-energy emission zones.\n\nSpace, astrophysics, cosmology, deep space, universe, quantum physics, gravity, cosmic structure.",
+          "hashtags": [
+            "#CCLQG",
+            "#CosmologicalPrinciple",
+            "#SpacetimeGeometry",
+            "#QuasarClusters"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "cosmology",
+            "quasars"
+          ]
+        },
+        "facebook": {
+          "caption": "A structure so vast it defies the foundational rules of our universe. Why does this region of space refuse to follow the laws of uniformity? The answer challenges everything we know about the cosmic web. #CCLQG #Cosmology #DeepSpace"
+        }
+      },
+      "id": "a86ecfb20000cb277dd989e933793b44",
+      "created_at": "2026-12-14T18:56:27.085135+00:00",
+      "updated_at": "2026-12-14T19:03:19.623188+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -7219,7 +7426,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797184773.3152962,
+      "locked_at": 1797272139.8151402,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -7631,6 +7838,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T16:32:22.338137+00:00"
+      },
+      {
+        "topic_slug": "the-cewe-pulsing-void-anomaly",
+        "core_subject": "The Clowes-Campusano LQG (CCLQG) Spacetime Torsion",
+        "script_hash": "5c814bcbb6be7027745a783c93b59d9bcc18dce66ead598442f1c7351aa239b2",
+        "normalized_title": "a estrutura imposs\u00edvel que desafia o universo",
+        "description_signature": "79d05703512185eb53c9d5353f5d4b426375a5600f31cceade7b28e6611fd78f",
+        "description_preview": "O Grande Grupo de Quasares Clowes-Campusano (CCLQG) representa uma ruptura localizada na homogeneidade esperada do universo primitivo. Estendendo-se por um volume sem precedentes, esta estrutura desafia o Princ\u00edpio Cosmol\u00f3gico, que postula que o universo deveria parecer uniforme em grandes escalas. ",
+        "hashtag_set": [
+          "#CCLQG",
+          "#Cosmologia",
+          "#Espa\u00e7oTempo",
+          "#Quasares"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-14T18:56:27.022154+00:00"
       }
     ],
     "ja": [
@@ -8078,6 +8301,17 @@
           "fb_link": "https://www.facebook.com/reel/1354853043381411",
           "scheduled": true,
           "recorded_at": "2026-12-14T16:40:39.831106+00:00"
+        },
+        "long": {
+          "title": "A Estrutura Imposs\u00edvel que Desafia o Universo",
+          "core_subject": "The Clowes-Campusano LQG (CCLQG) Spacetime Torsion",
+          "video_type": "deep_dive",
+          "yt_video_id": "KMIfH24x1EQ",
+          "yt_link": "https://www.youtube.com/watch?v=KMIfH24x1EQ",
+          "fb_video_id": "1929917295027875",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/1929917295027875/",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T19:03:19.618552+00:00"
         }
       },
       "en": {

@@ -645,6 +645,14 @@
       "script_hash": "838dc7776337e37b895c1eb48574136990c39216f32de6712c7b8200e82a7583",
       "video_type": "short",
       "created_at": "2026-12-14T21:55:15.124637+00:00"
+    },
+    {
+      "topic_slug": "boojum-superfluid-anomaly",
+      "core_subject": "Helium-3 Superfluid Topology",
+      "title": "\ud604\uc2e4\uc758 \ud2c8\uc744 \ucc3e\ub2e4: \ud5ec\ub968-3\uc758 \uae30\ubb18\ud55c \ubc18\uc804 (\ud30c\ud2b8 3/5)",
+      "script_hash": "e70bd83cd3d895947db4cbf941576db4287814037d7d43e22e0d8449d40c8376",
+      "video_type": "short",
+      "created_at": "2026-12-14T22:50:21.702729+00:00"
     }
   ],
   "used_media_ids": [
@@ -4572,6 +4580,66 @@
       "clip_id": "4535320",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T21:54:21.474348+00:00"
+    },
+    {
+      "clip_id": "7543677",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:47:42.278866+00:00"
+    },
+    {
+      "clip_id": "67709",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:47:50.368337+00:00"
+    },
+    {
+      "clip_id": "4575510",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:47:58.585524+00:00"
+    },
+    {
+      "clip_id": "1634630",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:06.925717+00:00"
+    },
+    {
+      "clip_id": "5084284",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:15.138898+00:00"
+    },
+    {
+      "clip_id": "7846052",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:23.463171+00:00"
+    },
+    {
+      "clip_id": "3062906",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:31.579052+00:00"
+    },
+    {
+      "clip_id": "4984912",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:39.679116+00:00"
+    },
+    {
+      "clip_id": "5963028",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:47.968068+00:00"
+    },
+    {
+      "clip_id": "5106327",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:48:56.111447+00:00"
+    },
+    {
+      "clip_id": "5096502",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:49:04.198261+00:00"
+    },
+    {
+      "clip_id": "7395161",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T22:49:12.357700+00:00"
     }
   ],
   "videos": [
@@ -7895,6 +7963,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "boojum-superfluid-anomaly",
+      "title": "\ud604\uc2e4\uc758 \ud2c8\uc744 \ucc3e\ub2e4: \ud5ec\ub968-3\uc758 \uae30\ubb18\ud55c \ubc18\uc804 (\ud30c\ud2b8 3/5)",
+      "script_hash": "e70bd83cd3d895947db4cbf941576db4287814037d7d43e22e0d8449d40c8376",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_boojum-superfluid-anomaly_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short1",
+        "duration": 39.05,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within cooled Helium-3, scientists observe topological defects that defy standard atomic behavior. These microscopic anomalies mirror the theorized structure of the early universe's fabric.",
+          "hashtags": [
+            "#QuantumPhysics",
+            "#Superfluidity",
+            "#TopologicalDefect",
+            "#CosmicFabric"
+          ],
+          "tags": [
+            "quantum physics",
+            "superfluid",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A substance that flows with zero friction reveals tears in the fabric of space. How does a liquid mirror the birth of the cosmos? #QuantumPhysics #Superfluidity #TopologicalDefect"
+        }
+      },
+      "id": "3b449d36058587dbc5a57b93d284b96d",
+      "created_at": "2026-12-14T22:50:21.728696+00:00",
+      "updated_at": "2026-12-14T22:56:54.391264+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7961,7 +8070,7 @@
     },
     "video_generation_ko_short1": {
       "is_locked": false,
-      "locked_at": 1797201329.4895976,
+      "locked_at": 1797288389.1045113,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short2": {
@@ -8555,6 +8664,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T09:58:31.496642+00:00"
+      },
+      {
+        "topic_slug": "boojum-superfluid-anomaly",
+        "core_subject": "Helium-3 Superfluid Topology",
+        "script_hash": "e70bd83cd3d895947db4cbf941576db4287814037d7d43e22e0d8449d40c8376",
+        "normalized_title": "\ud604\uc2e4\uc758 \ud2c8\uc744 \ucc3e\ub2e4 \ud5ec\ub968 3\uc758 \uae30\ubb18\ud55c \ubc18\uc804 \ud30c\ud2b8 3 5",
+        "description_signature": "a57e04af01dd8676d6fb2140e0bb4d203225c2b627fc89ab075eeeb2eba0cbec",
+        "description_preview": "\uadf9\uc800\uc628 \ud5ec\ub968-3 \ub0b4\ubd80\uc5d0\uc11c \ubc1c\uacac\ub41c \uc704\uc0c1\ud559\uc801 \uacb0\ud568\uc740 \uae30\uc874 \uc6d0\uc790 \ubb3c\ub9ac \ubc95\uce59\uc744 \uc644\uc804\ud788 \ub4a4\ud754\ub4e4\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774 \ubbf8\uc138\ud55c \ubcc0\uce59 \ud604\uc0c1\uc740 \ucd08\uae30 \uc6b0\uc8fc\uc758 \ud0c4\uc0dd \uc6d0\ub9ac\ub97c \uc124\uba85\ud558\ub294 \uad6c\uc870\uc640 \ub180\ub77c\uc6b8 \uc815\ub3c4\ub85c \ud761\uc0ac\ud569\ub2c8\ub2e4. \uc6b0\ub9ac\uac00 \uc54c\uace0 \uc788\ub358 \ud604\uc2e4\uc758 \uac00\uc7a5 \ubc11\ubc14\ub2e5\uc5d0\uc11c \ubc1c\uacac\ub41c \uc6b0\uc8fc \uae30\uc6d0\uc758 \ud754\uc801\uc744 \ucd94\uc801\ud569\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\ud5ec\ub9683",
+          "#\uc704\uc0c1\ud559\uc801\uacb0\ud568",
+          "#\uc591\uc790\ubb3c\ub9ac\ud559",
+          "#\uc6b0\uc8fc\uae30\uc6d0"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T22:50:21.702729+00:00"
       }
     ]
   },
@@ -8941,6 +9066,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-14T22:01:59.359301+00:00"
         }
+      },
+      "ko": {
+        "short1": {
+          "title": "\ud604\uc2e4\uc758 \ud2c8\uc744 \ucc3e\ub2e4: \ud5ec\ub968-3\uc758 \uae30\ubb18\ud55c \ubc18\uc804 (\ud30c\ud2b8 3/5)",
+          "core_subject": "Helium-3 Superfluid Topology",
+          "video_type": "short",
+          "yt_video_id": "uKgGgW_VQOw",
+          "yt_link": "https://www.youtube.com/shorts/uKgGgW_VQOw",
+          "fb_video_id": "1723467489215654",
+          "fb_link": "https://www.facebook.com/reel/1723467489215654",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T22:56:54.378167+00:00"
+        }
       }
     }
   },
@@ -8971,9 +9109,9 @@
     },
     "ko": {
       "series_number": 1,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-14T05:35:57.491009+00:00"
+      "updated_at": "2026-12-14T22:56:54.385346+00:00"
     },
     "pt": {
       "series_number": 1,

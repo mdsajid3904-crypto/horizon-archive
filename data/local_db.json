@@ -557,6 +557,14 @@
       "script_hash": "6e9a793b7eb44092690cc3aed5a593c487ce847997352b386c325f8aa6dc1fe3",
       "video_type": "short",
       "created_at": "2026-12-14T10:53:28.742588+00:00"
+    },
+    {
+      "topic_slug": "cosmic-horseshoe-einstein-ring",
+      "core_subject": "LRG 3-757 Gravitational Lensing",
+      "title": "The Cosmic Horseshoe Paradox (Part 2/5)",
+      "script_hash": "c8bff3d4346873e33042b2b25193bf57c38c310acb1c5002c91a5e76c53e81da",
+      "video_type": "short",
+      "created_at": "2026-12-14T12:39:50.256213+00:00"
     }
   ],
   "used_media_ids": [
@@ -6534,6 +6542,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "cosmic-horseshoe-einstein-ring",
+      "title": "The Cosmic Horseshoe Paradox (Part 2/5)",
+      "script_hash": "c8bff3d4346873e33042b2b25193bf57c38c310acb1c5002c91a5e76c53e81da",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_cosmic-horseshoe-einstein-ring.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short1",
+        "duration": 36.67,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A massive galaxy five billion light-years away is acting as a natural telescope, bending space-time itself. This phenomenon, known as an Einstein Ring, reveals a hidden universe otherwise invisible to human eyes.\n\n- The ring is a perfect 300-degree arc of light.\n- It is caused by a massive Luminous Red Galaxy.\n- The background source is magnified by a factor of 10.",
+          "hashtags": [
+            "#CosmicHorseshoe",
+            "#GravitationalLensing",
+            "#EinsteinRing",
+            "#SpaceAnomalies"
+          ],
+          "tags": [
+            "LRG 3-757",
+            "gravitational lensing",
+            "Einstein ring",
+            "deep space mystery",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A five billion light-year wide ring of light is haunting deep space. Gravity is bending the stars into a perfect circle. #CosmicHorseshoe #SpaceMystery #EinsteinRing"
+        }
+      },
+      "id": "980070d9c9f67c1328a34d695f2b6870",
+      "created_at": "2026-12-14T12:39:50.287699+00:00",
+      "updated_at": "2026-12-14T12:44:09.877988+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6646,6 +6695,11 @@
     "video_generation_pt_short1": {
       "is_locked": false,
       "locked_at": 1797245338.7343287,
+      "locked_by": "shorts_short1"
+    },
+    "video_generation_en_short1": {
+      "is_locked": false,
+      "locked_at": 1797251760.2461445,
       "locked_by": "shorts_short1"
     }
   },
@@ -6816,6 +6870,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T21:35:23.030911+00:00"
+      },
+      {
+        "topic_slug": "cosmic-horseshoe-einstein-ring",
+        "core_subject": "LRG 3-757 Gravitational Lensing",
+        "script_hash": "c8bff3d4346873e33042b2b25193bf57c38c310acb1c5002c91a5e76c53e81da",
+        "normalized_title": "the cosmic horseshoe paradox",
+        "description_signature": "6da8d4a82c459e61289e691d9beee643ff65dca7764953137d136c98fd7e277d",
+        "description_preview": "A massive galaxy five billion light-years away is acting as a natural telescope, bending space-time itself. This phenomenon, known as an Einstein Ring, reveals a hidden universe otherwise invisible to human eyes.\n\n- The ring is a perfect 300-degree arc of light.\n- It is caused by a massive Luminous ",
+        "hashtag_set": [
+          "#CosmicHorseshoe",
+          "#GravitationalLensing",
+          "#EinsteinRing",
+          "#SpaceAnomalies"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T12:39:50.256213+00:00"
       }
     ],
     "pt": [
@@ -7123,6 +7193,17 @@
           "fb_link": "https://www.facebook.com/reel/1695468732121450",
           "scheduled": true,
           "recorded_at": "2026-12-13T21:40:53.497194+00:00"
+        },
+        "short1": {
+          "title": "The Cosmic Horseshoe Paradox (Part 2/5)",
+          "core_subject": "LRG 3-757 Gravitational Lensing",
+          "video_type": "short",
+          "yt_video_id": "b13WQjfxpSA",
+          "yt_link": "https://www.youtube.com/shorts/b13WQjfxpSA",
+          "fb_video_id": "1490812112442098",
+          "fb_link": "https://www.facebook.com/reel/1490812112442098",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T12:44:09.863811+00:00"
         }
       },
       "pt": {
@@ -7269,9 +7350,9 @@
     },
     "en": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-13T17:10:02.609627+00:00"
+      "updated_at": "2026-12-14T12:44:09.871967+00:00"
     },
     "ja": {
       "series_number": 1,

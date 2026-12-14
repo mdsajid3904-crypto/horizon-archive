@@ -573,6 +573,14 @@
       "script_hash": "623dbb694d768ac710ae5504510c261b55219b8733466e022d17f1493dd4b6d1",
       "video_type": "short",
       "created_at": "2026-12-14T12:54:48.274272+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-j1906",
+      "core_subject": "Pulsar J1906+0746 Geodetic Precession",
+      "title": "El P\u00falsar que se desvaneci\u00f3: Caso #03 (Parte 3/5)",
+      "script_hash": "d846f27d2844ce38202c8dfdb3f9bacb15dbd1415928ebd0faa88f5a9be65b4b",
+      "video_type": "short",
+      "created_at": "2026-12-14T14:55:00.107657+00:00"
     }
   ],
   "used_media_ids": [
@@ -6632,6 +6640,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-pulsar-j1906",
+      "title": "El P\u00falsar que se desvaneci\u00f3: Caso #03 (Parte 3/5)",
+      "script_hash": "d846f27d2844ce38202c8dfdb3f9bacb15dbd1415928ebd0faa88f5a9be65b4b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-pulsar-j1906_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 41.47,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "A rapidly spinning neutron star has physically twisted its own space-time geometry, causing it to disappear from our view. Astronomers are tracking the invisible wobble of a dead star as it completes its cosmic dance. \u2022 J1906+0746 orbits a companion neutron star. \u2022 Relativistic geodetic precession causes the beam to tilt. \u2022 The star will reappear only after decades of orbital drift.",
+          "hashtags": [
+            "#PulsarMystery",
+            "#GeodeticPrecession",
+            "#NeutronStar",
+            "#SpacetimeWobble"
+          ],
+          "tags": [
+            "pulsar",
+            "neutron star",
+            "astronomy",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star has physically tilted out of existence. How does a pulsar simply vanish from our sky? #PulsarMystery #NeutronStar #SpacetimeWobble"
+        }
+      },
+      "id": "7c55b4431c2a995e34a204a051d000fc",
+      "created_at": "2026-12-14T14:55:00.134003+00:00",
+      "updated_at": "2026-12-14T15:06:37.803122+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6648,7 +6697,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797171874.0574322,
+      "locked_at": 1797259838.0263243,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -6856,6 +6905,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T09:09:30.357778+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-pulsar-j1906",
+        "core_subject": "Pulsar J1906+0746 Geodetic Precession",
+        "script_hash": "d846f27d2844ce38202c8dfdb3f9bacb15dbd1415928ebd0faa88f5a9be65b4b",
+        "normalized_title": "el p\u00falsar que se desvaneci\u00f3 caso",
+        "description_signature": "35600e46b5d949c195ee415817cf3e1b9736f6f4da40ef0c132337bec00fb7ee",
+        "description_preview": "Una estrella de neutrones que gira a velocidades extremas ha retorcido su propia geometr\u00eda espaciotemporal, provocando que desaparezca de nuestra vista. Los astr\u00f3nomos rastrean el bamboleo invisible de este astro muerto mientras completa su danza c\u00f3smica. \u2022 J1906+0746 orbita junto a otra estrella de",
+        "hashtag_set": [
+          "#PulsarJ1906",
+          "#PrecesionGeodesica",
+          "#MisteriosEspaciales",
+          "#RelatividadGeneral"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T14:55:00.107657+00:00"
       }
     ],
     "fr": [
@@ -7414,6 +7479,21 @@
           "recorded_at": "2026-12-14T10:10:07.381892+00:00"
         }
       }
+    },
+    "2026-12-15": {
+      "es": {
+        "short2": {
+          "title": "El P\u00falsar que se desvaneci\u00f3: Caso #03 (Parte 3/5)",
+          "core_subject": "Pulsar J1906+0746 Geodetic Precession",
+          "video_type": "short",
+          "yt_video_id": "rajVbgB8NlY",
+          "yt_link": "https://www.youtube.com/shorts/rajVbgB8NlY",
+          "fb_video_id": "1485679519612169",
+          "fb_link": "https://www.facebook.com/reel/1485679519612169",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T15:06:37.789609+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -7425,9 +7505,9 @@
     },
     "es": {
       "series_number": 1,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-14T09:15:09.071596+00:00"
+      "updated_at": "2026-12-14T15:06:37.796973+00:00"
     },
     "en": {
       "series_number": 1,

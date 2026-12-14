@@ -621,6 +621,14 @@
       "script_hash": "42a1fbc8e1f8927a83a3767c676af4e0d01ee92bba0086ca26db75bd136af9d1",
       "video_type": "short",
       "created_at": "2026-12-14T19:14:59.738673+00:00"
+    },
+    {
+      "topic_slug": "the-kbc-void-cosmic-anomaly",
+      "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+      "title": "Why Is Our Galaxy In The Center Of A Cosmic Nothingness?",
+      "script_hash": "bacf072a4fc2bcfd0fc3c4e8ff43002995852f59b627a596de2a9e7aae670971",
+      "video_type": "long",
+      "created_at": "2026-12-14T20:10:48.402493+00:00"
     }
   ],
   "used_media_ids": [
@@ -4298,6 +4306,146 @@
       "clip_id": "4960440",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T19:13:54.467364+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:54:28.376724+00:00"
+    },
+    {
+      "clip_id": "4984262",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:59:05.381548+00:00"
+    },
+    {
+      "clip_id": "1867616",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T19:59:21.384748+00:00"
+    },
+    {
+      "clip_id": "10428198",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:00:09.605460+00:00"
+    },
+    {
+      "clip_id": "3605547",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:00:42.683730+00:00"
+    },
+    {
+      "clip_id": "6281869",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:00:59.344835+00:00"
+    },
+    {
+      "clip_id": "3064834",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:01:14.976823+00:00"
+    },
+    {
+      "clip_id": "4844790",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:01:32.009309+00:00"
+    },
+    {
+      "clip_id": "5665770",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:01:48.574167+00:00"
+    },
+    {
+      "clip_id": "7297671",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:02:06.840238+00:00"
+    },
+    {
+      "clip_id": "5905903",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:02:23.216785+00:00"
+    },
+    {
+      "clip_id": "11099",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:02:40.434680+00:00"
+    },
+    {
+      "clip_id": "6785763",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:02:56.838236+00:00"
+    },
+    {
+      "clip_id": "959578",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:03:13.734544+00:00"
+    },
+    {
+      "clip_id": "4203677",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:03:30.177785+00:00"
+    },
+    {
+      "clip_id": "7494189",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:03:47.472680+00:00"
+    },
+    {
+      "clip_id": "2750627",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:04:04.467861+00:00"
+    },
+    {
+      "clip_id": "7413448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:04:22.496672+00:00"
+    },
+    {
+      "clip_id": "1875384",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:04:37.807338+00:00"
+    },
+    {
+      "clip_id": "6154681",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:04:55.191009+00:00"
+    },
+    {
+      "clip_id": "10506842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:05:11.924481+00:00"
+    },
+    {
+      "clip_id": "3609281",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:05:28.548155+00:00"
+    },
+    {
+      "clip_id": "4420629",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:05:44.112308+00:00"
+    },
+    {
+      "clip_id": "3686195",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:06:00.307679+00:00"
+    },
+    {
+      "clip_id": "1757807",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:06:16.907166+00:00"
+    },
+    {
+      "clip_id": "1845140",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:06:33.167266+00:00"
+    },
+    {
+      "clip_id": "11643",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:06:48.325772+00:00"
+    },
+    {
+      "clip_id": "6672282",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T20:07:04.907545+00:00"
     }
   ],
   "videos": [
@@ -7494,6 +7642,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-kbc-void-cosmic-anomaly",
+      "title": "Why Is Our Galaxy In The Center Of A Cosmic Nothingness?",
+      "script_hash": "bacf072a4fc2bcfd0fc3c4e8ff43002995852f59b627a596de2a9e7aae670971",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-kbc-void-cosmic-anomaly.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-kbc-void-cosmic-anomaly_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "en",
+        "duration": 1827.995,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "The Keenan-Barger-Cowie (KBC) Void presents one of the most profound challenges to modern cosmology. Spanning roughly one billion light-years in diameter, this vast under-density appears to position our own galaxy within a massive, low-density region of the universe. This anomaly forces a re-examination of the Cosmological Principle, which suggests the universe should look identical in all directions on a large scale. If the local structure of space is fundamentally different from the rest of the cosmos, our measurements of the Hubble constant and the age of the universe may require significant recalibration.\n\nAstronomers have utilized deep-field surveys to map the distribution of galaxies within this region, revealing a stark scarcity of matter compared to surrounding filaments. This discovery creates a significant tension between observed expansion rates and theoretical models of dark energy. The existence of such a massive void suggests that our local neighborhood is an outlier, potentially explaining discrepancies in measurements derived from the Cosmic Microwave Background versus those from local supernovae. This documentary explores the implications of living inside a cosmic bubble that defies standard distribution theories.\n\nKey discoveries include the mapping of galaxy density gradients, the identification of local expansion velocity variances, and the potential impact on the Hubble tension. Investigations into the role of dark matter distribution within the KBC void continue to challenge current simulations of structure formation. By analyzing the light from distant supernovas and the movement of local galaxy clusters, researchers aim to determine if this void is a statistical fluctuation or a fundamental piece of the cosmological puzzle. The implications reach into the very fabric of space-time geometry and the evolution of the early universe.\n\nUltimately, the KBC Void forces scientists to ask whether our position is privileged or simply a rare occurrence in a vast, inhomogeneous cosmos. Understanding this structure is essential for refining the standard model of cosmology and bridging the gap between theoretical predictions and observational reality. As we peer deeper into the cosmic web, the void remains a silent witness to the complexities of the universe's expansion history.",
+          "hashtags": [
+            "#KBCVoid",
+            "#CosmologicalPrinciple",
+            "#HubbleTension",
+            "#LargeScaleStructure"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "cosmology",
+            "KBC Void",
+            "galaxy distribution"
+          ]
+        },
+        "facebook": {
+          "caption": "A massive, billion-light-year hole exists in the fabric of space, and the Milky Way sits right at its center. This anomaly is currently forcing astronomers to rewrite the laws governing the expansion of the universe. What if our local reality is not a reflection of the rest of the cosmos? #KBCVoid #Cosmology #DeepSpace"
+        }
+      },
+      "id": "897d9203c4956755306f8c4cf82f7be4",
+      "created_at": "2026-12-14T20:10:48.429677+00:00",
+      "updated_at": "2026-12-14T20:21:12.894413+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -7540,7 +7733,7 @@
     },
     "video_generation_en_long": {
       "is_locked": false,
-      "locked_at": 1797191097.674677,
+      "locked_at": 1797277969.5692213,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short3": {
@@ -7892,6 +8085,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T17:38:41.957210+00:00"
+      },
+      {
+        "topic_slug": "the-kbc-void-cosmic-anomaly",
+        "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+        "script_hash": "bacf072a4fc2bcfd0fc3c4e8ff43002995852f59b627a596de2a9e7aae670971",
+        "normalized_title": "why is our galaxy in the center of a cosmic nothingness",
+        "description_signature": "d3ddebf807999e87e03edc8cbc2598e7cf9547c90123f211c00f4215366c6eca",
+        "description_preview": "The Keenan-Barger-Cowie (KBC) Void presents one of the most profound challenges to modern cosmology. Spanning roughly one billion light-years in diameter, this vast under-density appears to position our own galaxy within a massive, low-density region of the universe. This anomaly forces a re-examina",
+        "hashtag_set": [
+          "#KBCVoid",
+          "#CosmologicalPrinciple",
+          "#HubbleTension",
+          "#LargeScaleStructure"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-14T20:10:48.402493+00:00"
       }
     ],
     "pt": [
@@ -8456,6 +8665,17 @@
           "fb_link": "https://www.facebook.com/reel/1430176645582534",
           "scheduled": true,
           "recorded_at": "2026-12-14T17:43:53.000106+00:00"
+        },
+        "long": {
+          "title": "Why Is Our Galaxy In The Center Of A Cosmic Nothingness?",
+          "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+          "video_type": "deep_dive",
+          "yt_video_id": "ihEbhKdeAG4",
+          "yt_link": "https://www.youtube.com/watch?v=ihEbhKdeAG4",
+          "fb_video_id": "1022597844243005",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/1022597844243005/",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T20:21:12.890024+00:00"
         }
       }
     }

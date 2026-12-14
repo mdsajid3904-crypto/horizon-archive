@@ -565,6 +565,14 @@
       "script_hash": "c8bff3d4346873e33042b2b25193bf57c38c310acb1c5002c91a5e76c53e81da",
       "video_type": "short",
       "created_at": "2026-12-14T12:39:50.256213+00:00"
+    },
+    {
+      "topic_slug": "naica-crystal-cavern",
+      "core_subject": "Naica Giant Crystal Cave",
+      "title": "La for\u00eat de cristaux g\u00e9ants (Partie 1/5)",
+      "script_hash": "623dbb694d768ac710ae5504510c261b55219b8733466e022d17f1493dd4b6d1",
+      "video_type": "short",
+      "created_at": "2026-12-14T12:54:48.274272+00:00"
     }
   ],
   "used_media_ids": [
@@ -6583,6 +6591,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "naica-crystal-cavern",
+      "title": "La for\u00eat de cristaux g\u00e9ants (Partie 1/5)",
+      "script_hash": "623dbb694d768ac710ae5504510c261b55219b8733466e022d17f1493dd4b6d1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_naica-crystal-cavern_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short2",
+        "duration": 38.14,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep beneath the Mexican desert lies a lethal cavern filled with the largest crystals ever discovered. Growing in temperatures exceeding 120 degrees, these selenite beams defy standard geological growth patterns.",
+          "hashtags": [
+            "#NaicaCrystals",
+            "#DeepEarthMystery",
+            "#GiantCrystals",
+            "#GeologicalAnomaly"
+          ],
+          "tags": [
+            "Naica cave",
+            "giant crystals",
+            "geology mystery",
+            "horizon archive",
+            "earth science"
+          ]
+        },
+        "facebook": {
+          "caption": "Thirty-foot crystals growing in a lethal volcanic furnace. Discover the impossible geometry of the Naica Cavern. #NaicaCrystals #DeepEarth #Geology"
+        }
+      },
+      "id": "98c4f10bfedef84ebfb8d520a908f691",
+      "created_at": "2026-12-14T12:54:48.297678+00:00",
+      "updated_at": "2026-12-14T13:02:41.228352+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6701,6 +6750,11 @@
       "is_locked": false,
       "locked_at": 1797251760.2461445,
       "locked_by": "shorts_short1"
+    },
+    "video_generation_fr_short2": {
+      "is_locked": false,
+      "locked_at": 1797252619.4330564,
+      "locked_by": "shorts_short2"
     }
   },
   "language_history": {
@@ -6820,6 +6874,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T16:18:51.588810+00:00"
+      },
+      {
+        "topic_slug": "naica-crystal-cavern",
+        "core_subject": "Naica Giant Crystal Cave",
+        "script_hash": "623dbb694d768ac710ae5504510c261b55219b8733466e022d17f1493dd4b6d1",
+        "normalized_title": "la for\u00eat de cristaux g\u00e9ants",
+        "description_signature": "1af60a351133405d58f26f1b4b1741a85f0c37a4d8425aec50ca0abd2b28891b",
+        "description_preview": "Sous le d\u00e9sert mexicain se cache une caverne mortelle abritant les plus grands cristaux jamais d\u00e9couverts. Dans une chaleur d\u00e9passant les 50\u00b0C, ces colonnes de s\u00e9l\u00e9nite d\u00e9fient toutes les lois de la g\u00e9ologie.",
+        "hashtag_set": [
+          "#GrotteDeNaica",
+          "#GeologieMysterieuse",
+          "#CristauxGeants",
+          "#ExplorationSouterraine"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T12:54:48.274272+00:00"
       }
     ],
     "en": [
@@ -7158,6 +7228,17 @@
           "fb_link": "https://www.facebook.com/reel/1643287030908705",
           "scheduled": true,
           "recorded_at": "2026-12-13T16:27:26.281175+00:00"
+        },
+        "short2": {
+          "title": "La for\u00eat de cristaux g\u00e9ants (Partie 1/5)",
+          "core_subject": "Naica Giant Crystal Cave",
+          "video_type": "short",
+          "yt_video_id": "NEasGuY4rx4",
+          "yt_link": "https://www.youtube.com/shorts/NEasGuY4rx4",
+          "fb_video_id": "2234127374182169",
+          "fb_link": "https://www.facebook.com/reel/2234127374182169",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T13:02:41.217567+00:00"
         }
       },
       "en": {
@@ -7371,6 +7452,12 @@
       "next_part": 2,
       "series_theme": "",
       "updated_at": "2026-12-14T10:59:39.955283+00:00"
+    },
+    "fr": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-14T13:02:41.223471+00:00"
     }
   }
 }

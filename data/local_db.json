@@ -3954,6 +3954,56 @@
       "clip_id": "376930",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T16:31:06.353473+00:00"
+    },
+    {
+      "clip_id": "3802391",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:08.340401+00:00"
+    },
+    {
+      "clip_id": "7605414",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:16.397692+00:00"
+    },
+    {
+      "clip_id": "9569430",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:24.405948+00:00"
+    },
+    {
+      "clip_id": "8204368",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:32.405366+00:00"
+    },
+    {
+      "clip_id": "7607954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:40.625797+00:00"
+    },
+    {
+      "clip_id": "7494361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:48.581520+00:00"
+    },
+    {
+      "clip_id": "4467436",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:47:56.722098+00:00"
+    },
+    {
+      "clip_id": "298115",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:48:04.730491+00:00"
+    },
+    {
+      "clip_id": "4059473",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:48:12.863404+00:00"
+    },
+    {
+      "clip_id": "1584711",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:48:21.033825+00:00"
     }
   ],
   "videos": [
@@ -6985,6 +7035,45 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "phoenix-cluster-anomaly",
+      "title": "What Happens If A Galaxy Cluster Refuses To Die? (2/5)",
+      "script_hash": "436042b1d4659ea180f1d175af9dc9dffff1cf91b36c6b7e5d89a8d90c03f4bb",
+      "video_type": "short",
+      "storage_path": "",
+      "review_status": "pending_review",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 36.82,
+        "languages": [],
+        "youtube": {
+          "description": "Deep within the Phoenix Cluster, a massive galaxy is defying the laws of cosmic evolution by birthing stars at an impossible rate. This cooling flow paradox challenges everything we understand about galaxy cluster maturity and black hole regulation.",
+          "hashtags": [
+            "#PhoenixCluster",
+            "#GalaxyEvolution",
+            "#CosmicParadox",
+            "#DeepSpaceMystery"
+          ],
+          "tags": [
+            "Phoenix Cluster",
+            "astronomy",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A galaxy cluster that should be dead is burning brighter than any ever recorded. Why is the Phoenix Cluster defying the fundamental laws of galactic aging? #PhoenixCluster #CosmicParadox #DeepSpaceMystery"
+        }
+      },
+      "id": "908d964c6e0316bc8d2cf05fdd3cb184",
+      "created_at": "2026-12-14T16:50:05.183734+00:00",
+      "updated_at": "2026-12-14T16:50:05.183755+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
     }
   ],
   "activity_logs": [],
@@ -7011,7 +7100,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797178494.1067555,
+      "locked_at": 1797266781.32512,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {

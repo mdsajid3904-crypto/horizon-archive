@@ -485,6 +485,14 @@
       "script_hash": "17d2ddeaf0463089c902bbae540b7d56b64efad47c9a3acec4a64f270f696d46",
       "video_type": "short",
       "created_at": "2026-12-13T22:38:59.666384+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-hypervelocity-star-he-0437-5439",
+      "core_subject": "Hypervelocity Star HE 0437-5439",
+      "title": "\u9280\u6cb3\u3092\u8131\u51fa\u3059\u308b\u8b0e\u306e\u66b4\u8d70\u661f\uff1aHE 0437-5439\u3010\u7b2c2/5\u8a71\u3011",
+      "script_hash": "b59929ef6158fdff8cac2c9ac757623b16e37e7833ec4efe841f9add7f8ae042",
+      "video_type": "short",
+      "created_at": "2026-12-14T04:52:46.096034+00:00"
     }
   ],
   "used_media_ids": [
@@ -3147,6 +3155,66 @@
       "clip_id": "4375672",
       "provider": "pixabay_photo",
       "used_at": "2026-12-13T22:38:06.835196+00:00"
+    },
+    {
+      "clip_id": "67640",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:50:30.668392+00:00"
+    },
+    {
+      "clip_id": "298243",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:50:38.620702+00:00"
+    },
+    {
+      "clip_id": "4050182",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:50:46.670284+00:00"
+    },
+    {
+      "clip_id": "540830",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:50:54.449489+00:00"
+    },
+    {
+      "clip_id": "250354",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:02.444882+00:00"
+    },
+    {
+      "clip_id": "599486",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:10.313959+00:00"
+    },
+    {
+      "clip_id": "11145",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:18.264522+00:00"
+    },
+    {
+      "clip_id": "8474135",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:26.350618+00:00"
+    },
+    {
+      "clip_id": "8258264",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:34.489841+00:00"
+    },
+    {
+      "clip_id": "5276147",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:42.515684+00:00"
+    },
+    {
+      "clip_id": "2061709",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:50.501343+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T04:51:58.367354+00:00"
     }
   ],
   "videos": [
@@ -5598,6 +5666,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-hypervelocity-star-he-0437-5439",
+      "title": "\u9280\u6cb3\u3092\u8131\u51fa\u3059\u308b\u8b0e\u306e\u66b4\u8d70\u661f\uff1aHE 0437-5439\u3010\u7b2c2/5\u8a71\u3011",
+      "script_hash": "b59929ef6158fdff8cac2c9ac757623b16e37e7833ec4efe841f9add7f8ae042",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-hypervelocity-star-he-0437-5439_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short2",
+        "duration": 39.46,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "A star is fleeing the Milky Way at a speed that defies known gravitational physics. This runaway object travels at over two million miles per hour, leaving astronomers baffled by its origin.",
+          "hashtags": [
+            "#HypervelocityStar",
+            "#CosmicRunaway",
+            "#GalacticEjection",
+            "#StellarVelocity"
+          ],
+          "tags": [
+            "space anomaly",
+            "astronomy",
+            "horizon archive",
+            "hypervelocity star",
+            "science mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is fleeing our galaxy at two million miles per hour. Where is it going? #HypervelocityStar #CosmicRunaway #GalacticEjection"
+        }
+      },
+      "id": "d921de4487ff4cf95d92f6aa7c33efb7",
+      "created_at": "2026-12-14T04:52:46.107343+00:00",
+      "updated_at": "2026-12-14T05:03:58.237776+00:00",
+      "yt_status": "posted",
+      "fb_status": "failed",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -5666,6 +5775,11 @@
       "is_locked": false,
       "locked_at": 1797201329.4895976,
       "locked_by": "shorts_short1"
+    },
+    "video_generation_ja_short2": {
+      "is_locked": false,
+      "locked_at": 1797223775.964207,
+      "locked_by": "shorts_short2"
     }
   },
   "language_history": {
@@ -5855,6 +5969,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T21:58:02.880095+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-hypervelocity-star-he-0437-5439",
+        "core_subject": "Hypervelocity Star HE 0437-5439",
+        "script_hash": "b59929ef6158fdff8cac2c9ac757623b16e37e7833ec4efe841f9add7f8ae042",
+        "normalized_title": "\u9280\u6cb3\u3092\u8131\u51fa\u3059\u308b\u8b0e\u306e\u66b4\u8d70\u661f he 0437 5439 \u7b2c2 5\u8a71",
+        "description_signature": "01f645ae229545e214bef04252a03b928f38c30de952f845a7b9c33e798adc41",
+        "description_preview": "\u5929\u306e\u5ddd\u9280\u6cb3\u3092\u6642\u901f300\u4e07\u30ad\u30ed\u3092\u8d85\u3048\u308b\u7570\u5e38\u306a\u901f\u5ea6\u3067\u7a81\u304d\u9032\u3080\u3001\u6b63\u4f53\u4e0d\u660e\u306e\u300c\u8d85\u9ad8\u901f\u5ea6\u661f\u300dHE 0437-5439\u3002\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3057\u305f\u304b\u306e\u3088\u3046\u306a\u305d\u306e\u8ecc\u9053\u3068\u3001\u3053\u306e\u661f\u304c\u751f\u307e\u308c\u305f\u5834\u6240\u3092\u5de1\u308b\u9a5a\u6115\u306e\u8aac\u306b\u8feb\u308a\u307e\u3059\u3002\u9280\u6cb3\u306e\u679c\u3066\u3078\u3068\u5411\u304b\u3046\u3053\u306e\u661f\u306e\u904b\u547d\u3068\u306f\u3002",
+        "hashtag_set": [
+          "#\u8d85\u9ad8\u901f\u5ea6\u661f",
+          "#\u9280\u6cb3\u306e\u8b0e",
+          "#\u5929\u4f53\u89b3\u6e2c",
+          "#\u5b87\u5b99\u306e\u795e\u79d8"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T04:52:46.096034+00:00"
       }
     ],
     "ko": [
@@ -6013,6 +6143,17 @@
           "fb_link": "https://www.facebook.com/reel/29242392092109370",
           "scheduled": true,
           "recorded_at": "2026-12-13T22:05:45.063985+00:00"
+        },
+        "short2": {
+          "title": "\u9280\u6cb3\u3092\u8131\u51fa\u3059\u308b\u8b0e\u306e\u66b4\u8d70\u661f\uff1aHE 0437-5439\u3010\u7b2c2/5\u8a71\u3011",
+          "core_subject": "Hypervelocity Star HE 0437-5439",
+          "video_type": "short",
+          "yt_video_id": "yM6m3MqL9ac",
+          "yt_link": "https://www.youtube.com/shorts/yM6m3MqL9ac",
+          "fb_video_id": null,
+          "fb_link": null,
+          "scheduled": true,
+          "recorded_at": "2026-12-14T05:03:58.230038+00:00"
         }
       },
       "ko": {
@@ -6051,9 +6192,9 @@
     },
     "ja": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-13T22:05:45.069248+00:00"
+      "updated_at": "2026-12-14T05:03:58.234342+00:00"
     },
     "ko": {
       "series_number": 1,

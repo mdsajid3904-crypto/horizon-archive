@@ -51,10 +51,88 @@ TITLE_STYLES = [
 ]
 
 
+def _coerce_dict(val: Any) -> Dict[str, Any]:
+    """Safely coerces dict or single-item dict-list from LLM JSON into a dict."""
+    if isinstance(val, dict):
+        return val
+    if isinstance(val, list) and val and isinstance(val[0], dict):
+        return val[0]
+    return {}
+
+
+def _flatten_sequence(items: Any, depth: int = 0) -> List[Any]:
+    """Flattens accidentally nested JSON arrays returned by LLMs (e.g. [[{...}]])."""
+    if not isinstance(items, (list, tuple)) or depth > 3:
+        return [items] if items is not None else []
+    flat: List[Any] = []
+    for item in items:
+        if isinstance(item, (list, tuple)):
+            flat.extend(_flatten_sequence(item, depth + 1))
+        else:
+            flat.append(item)
+    return flat
+
+
+def _normalize_scenes(
+    raw_scenes: Any, start_num: int = 1, default_chapter: Optional[str] = None
+) -> List[Dict[str, Any]]:
+    """Normalizes LLM `scenes` payloads into clean, uniform Dict[str, Any] entries."""
+    if isinstance(raw_scenes, dict):
+        if any(k in raw_scenes for k in ("narration", "text", "voiceover")):
+            candidates = [raw_scenes]
+        else:
+            candidates = list(raw_scenes.values())
+    elif isinstance(raw_scenes, (list, tuple)):
+        candidates = _flatten_sequence(raw_scenes)
+    else:
+        return []
+
+    allowed_sfx = {"ocean", "space", "wind", "rain"}
+    clean: List[Dict[str, Any]] = []
+    for item in candidates:
+        if isinstance(item, str):
+            text = item.strip()
+            if len(text) < 10:
+                continue
+            item = {"narration": text}
+        elif not isinstance(item, dict):
+            continue
+
+        narr = str(item.get("narration") or item.get("text") or item.get("voiceover") or "").strip()
+        if not narr:
+            continue
+
+        sfx = str(item.get("sfx_theme") or "space").strip().lower()
+        if sfx not in allowed_sfx:
+            sfx = "space"
+
+        scene_obj: Dict[str, Any] = {
+            "scene_number": start_num + len(clean),
+            "narration": narr,
+            "visual_keywords": str(item.get("visual_keywords") or "deep space nebula").strip(),
+            "flux_prompt": str(
+                item.get("flux_prompt")
+                or "authentic 35mm observatory photograph, dramatic contrast, borderless frame, zero text, zero logos, no humans"
+            ).strip(),
+            "sfx_theme": sfx,
+        }
+        chapter = item.get("chapter_title") or default_chapter
+        if chapter:
+            scene_obj["chapter_title"] = str(chapter).strip()
+        clean.append(scene_obj)
+    return clean
+
+
 def clean_and_parse_json(text: Any) -> Dict[str, Any]:
-    """Robustly cleans and repairs LLM JSON output using json_repair."""
+    """Robustly cleans and repairs LLM JSON output using json_repair, always returning a dict."""
     if isinstance(text, dict):
         return text
+    if isinstance(text, list):
+        if text and all(isinstance(x, dict) and ("narration" in x or "scene_number" in x) for x in text):
+            return {"scenes": text}
+        if len(text) == 1 and isinstance(text[0], dict):
+            return text[0]
+        return {}
     if not isinstance(text, str):
         text = str(text)
 
@@ -63,6 +141,11 @@ def clean_and_parse_json(text: Any) -> Dict[str, Any]:
         parsed = json_repair.loads(text)
         if isinstance(parsed, dict):
             return parsed
+        if isinstance(parsed, list):
+            if parsed and all(isinstance(x, dict) and ("narration" in x or "scene_number" in x) for x in parsed):
+                return {"scenes": parsed}
+            if len(parsed) == 1 and isinstance(parsed[0], dict):
+                return parsed[0]
     except Exception:
         pass
 
@@ -75,12 +158,17 @@ def clean_and_parse_json(text: Any) -> Dict[str, Any]:
     clean = re.sub(r",\s*([\]}])", r"\1", clean)
 
     try:
-        return json.loads(clean, strict=False)
+        res = json.loads(clean, strict=False)
+        return res if isinstance(res, dict) else {}
     except Exception:
-        def repl_newlines(match):
-            return match.group(0).replace("\n", "\\n").replace("\r", "\\r")
-        repaired = re.sub(r'"(?:[^"\\]|\\.)*"', repl_newlines, clean)
-        return json.loads(repaired, strict=False)
+        try:
+            def repl_newlines(match):
+                return match.group(0).replace("\n", "\\n").replace("\r", "\\r")
+            repaired = re.sub(r'"(?:[^"\\]|\\.)*"', repl_newlines, clean)
+            res = json.loads(repaired, strict=False)
+            return res if isinstance(res, dict) else {}
+        except Exception:
+            return {}
 
 
 def _validate_localized_text(text: str, lang: str, english_ref: str = "") -> bool:
@@ -188,7 +276,7 @@ class ScriptGenerator:
                     else:
                         text = res_obj.get("response", "")
                     parsed = clean_and_parse_json(text)
-                    if parsed:
+                    if isinstance(parsed, dict) and parsed:
                         return parsed
             except Exception as e:
                 last_err = e
@@ -295,23 +383,30 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
 """
         result = self._call_gemini(prompt, max_tokens=4096)
 
-        scenes = result.get("scenes", [])
-        if not scenes or not isinstance(scenes, list) or len(scenes) < 6:
+        scenes = _normalize_scenes(result.get("scenes"))
+        if len(scenes) < 6:
             if _retry < 3:
-                print(f"[WARN] Incomplete Shorts script generated (attempt {_retry + 1}/3). Retrying...")
+                print(f"[WARN] Incomplete/malformed Shorts script generated ({len(scenes)} valid scenes, attempt {_retry + 1}/3). Retrying...")
                 return self.generate_shorts_script(custom_topic, _retry=_retry + 1, series_info=series_info, linked_long_video=linked_long_video, lang=lang)
             print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
             result = self._call_cloudflare_llm(prompt, max_tokens=4096)
-            scenes = result.get("scenes", [])
-            if not scenes or not isinstance(scenes, list) or len(scenes) < 6:
-                raise RuntimeError("Failed to generate valid Shorts script with scenes from both Gemini and Cloudflare")
+            scenes = _normalize_scenes(result.get("scenes"))
+            if len(scenes) < 6:
+                raise RuntimeError(f"Failed to generate valid Shorts script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
-        full_narration = " ".join([s["narration"] for s in scenes if isinstance(s, dict) and "narration" in s])
+        result["scenes"] = scenes
+        yt_meta = _coerce_dict(result.get("youtube_metadata"))
+        fb_meta = _coerce_dict(result.get("facebook_metadata"))
+        tt_meta = _coerce_dict(result.get("tiktok_metadata"))
+        result["youtube_metadata"] = yt_meta
+        result["facebook_metadata"] = fb_meta
+        result["tiktok_metadata"] = tt_meta
+
+        full_narration = " ".join([s["narration"] for s in scenes])
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
         topic_slug = result.get("topic_slug", f"horizon-mystery-{int(time.time())}")
         title = result.get("title", "")
         core_subject = result.get("core_subject", "")
-        yt_meta = result.get("youtube_metadata") or {}
         desc = yt_meta.get("description", "")
         htags = yt_meta.get("hashtags", [])
 
@@ -390,23 +485,28 @@ Return valid JSON:
 }}
 """
         result = self._call_gemini(prompt, max_tokens=8192)
-        scenes = result.get("scenes", [])
-        if not scenes or not isinstance(scenes, list) or len(scenes) < 10:
+        scenes = _normalize_scenes(result.get("scenes"))
+        if len(scenes) < 10:
             if _retry < 2:
-                print(f"[WARN] Incomplete Medium documentary script generated (attempt {_retry + 1}/2). Retrying...")
+                print(f"[WARN] Incomplete/malformed Medium documentary script ({len(scenes)} valid scenes, attempt {_retry + 1}/2). Retrying...")
                 return self.generate_long_script(custom_topic, _retry=_retry + 1, lang=lang)
             print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
             result = self._call_cloudflare_llm(prompt, max_tokens=8192)
-            scenes = result.get("scenes", [])
-            if not scenes or not isinstance(scenes, list) or len(scenes) < 10:
-                raise RuntimeError("Failed to generate valid Medium script with scenes from both Gemini and Cloudflare")
+            scenes = _normalize_scenes(result.get("scenes"))
+            if len(scenes) < 10:
+                raise RuntimeError(f"Failed to generate valid Medium script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
-        full_narration = " ".join([s["narration"] for s in scenes if isinstance(s, dict) and "narration" in s])
+        result["scenes"] = scenes
+        yt_meta = _coerce_dict(result.get("youtube_metadata"))
+        result["youtube_metadata"] = yt_meta
+        result["facebook_metadata"] = _coerce_dict(result.get("facebook_metadata"))
+        result["tiktok_metadata"] = _coerce_dict(result.get("tiktok_metadata"))
+
+        full_narration = " ".join([s["narration"] for s in scenes])
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
         topic_slug = result.get("topic_slug", f"deep-doc-{int(time.time())}")
         title = result.get("title", "")
         core_subject = result.get("core_subject", "")
-        yt_meta = result.get("youtube_metadata") or {}
 
         if not custom_topic and db.is_topic_or_script_duplicate(
             topic_slug, script_hash, title, core_subject,
@@ -487,20 +587,24 @@ Return valid JSON:
 """
         print("[*] Generating Deep-Dive Documentary Master Blueprint...")
         blueprint = self._call_gemini(blueprint_prompt, max_tokens=4096)
-        if not blueprint or "acts" not in blueprint or len(blueprint.get("acts", [])) < 6:
+        raw_acts = _flatten_sequence(blueprint.get("acts")) if isinstance(blueprint, dict) else []
+        acts = [a for a in raw_acts if isinstance(a, dict)]
+        if not blueprint or len(acts) < 6:
             if _retry < 1:
                 return self.generate_deep_dive_script(custom_topic, _retry=_retry + 1, lang=lang)
 
         core_subject = blueprint.get("core_subject", "Cosmic Phenomenon")
         master_title = blueprint.get("title", "The Cosmic Mystery")
-        yt_meta = blueprint.get("youtube_metadata") or {}
+        yt_meta = _coerce_dict(blueprint.get("youtube_metadata"))
+        blueprint["youtube_metadata"] = yt_meta
+        blueprint["facebook_metadata"] = _coerce_dict(blueprint.get("facebook_metadata"))
+        blueprint["tiktok_metadata"] = _coerce_dict(blueprint.get("tiktok_metadata"))
         if not custom_topic and db.is_topic_or_script_duplicate(
             blueprint.get("topic_slug", ""), "", master_title, core_subject,
             description=yt_meta.get("description", ""), hashtags=yt_meta.get("hashtags", []), lang=lang
         ) and _retry < 2:
             print(f"[RETRY] Duplicate/similar Deep-Dive blueprint '{blueprint.get('topic_slug')}' detected! Regenerating...")
             return self.generate_deep_dive_script(custom_topic, _retry=_retry + 1, lang=lang)
-        acts = blueprint.get("acts", [])
 
         # Step 2: Generate 5 deep scenes for each Act (total 30 scenes)
         all_scenes: List[Dict[str, Any]] = []
@@ -541,17 +645,13 @@ Return valid JSON:
 }}
 """
             act_res = self._call_gemini(act_prompt, max_tokens=8192)
-            act_scenes = act_res.get("scenes", [])
-            if not act_scenes or not isinstance(act_scenes, list):
+            act_scenes = _normalize_scenes(act_res.get("scenes"), start_num=scene_counter, default_chapter=act_title)
+            if not act_scenes:
                 act_res = self._call_gemini(act_prompt, max_tokens=8192)
-                act_scenes = act_res.get("scenes", [])
+                act_scenes = _normalize_scenes(act_res.get("scenes"), start_num=scene_counter, default_chapter=act_title)
 
-            for s_idx, s in enumerate(act_scenes):
-                if isinstance(s, dict):
-                    s["scene_number"] = scene_counter
-                    s["chapter_title"] = act_title
-                    all_scenes.append(s)
-                    scene_counter += 1
+            all_scenes.extend(act_scenes)
+            scene_counter += len(act_scenes)
 
         # Step 3: Verify scene count and total word count
         full_narration = " ".join([s.get("narration", "") for s in all_scenes if isinstance(s, dict)])
@@ -593,20 +693,24 @@ Return ONLY valid JSON:
 }}
 """
         data = self._call_gemini(prompt, max_tokens=8192)
-        out_scenes = data.get("scenes", [])
+        out_scenes = _flatten_sequence(data.get("scenes")) if isinstance(data, dict) else []
         mapped: Dict[int, str] = {}
 
-        if isinstance(out_scenes, list):
-            for idx, item in enumerate(out_scenes):
-                if not isinstance(item, dict):
-                    continue
-                txt = item.get("narration", "").strip()
-                s_num = item.get("scene_number")
-                # Support exact scene_number or positional alignment
-                if s_num is not None:
+        for idx, item in enumerate(out_scenes):
+            if not isinstance(item, dict):
+                continue
+            txt = str(item.get("narration") or "").strip()
+            if not txt:
+                continue
+            s_num = item.get("scene_number")
+            if s_num is not None:
+                try:
                     mapped[int(s_num)] = txt
-                elif idx < len(batch_scenes):
-                    mapped[int(batch_scenes[idx]["scene_number"])] = txt
+                    continue
+                except (TypeError, ValueError):
+                    pass
+            if idx < len(batch_scenes):
+                mapped[int(batch_scenes[idx]["scene_number"])] = txt
 
         # Verify all scenes present and genuinely localized
         combined = " ".join(mapped.values())
@@ -683,7 +787,7 @@ Return ONLY valid JSON:
                 break
             print(f"[WARN] Metadata translation check failed for '{target_lang}', retrying...")
 
-        scenes = master_script.get("scenes", [])
+        scenes = _normalize_scenes(master_script.get("scenes"))
         indexed_scenes = [{"scene_number": s.get("scene_number", i + 1), "narration": s.get("narration", "")} for i, s in enumerate(scenes)]
 
         # Translate scenes in safe 8-scene batches so even 28-scene Deep-Dive docs never truncate
@@ -701,18 +805,18 @@ Return ONLY valid JSON:
         if native_badge:
             translated_pkg["series_badge"] = native_badge
 
-        if "youtube_metadata" in translated_meta:
+        if isinstance(translated_meta.get("youtube_metadata"), dict):
             translated_pkg["youtube_metadata"] = translated_meta["youtube_metadata"]
-        if "facebook_metadata" in translated_meta:
+        if isinstance(translated_meta.get("facebook_metadata"), dict):
             translated_pkg["facebook_metadata"] = translated_meta["facebook_metadata"]
-        if "tiktok_metadata" in translated_meta:
+        if isinstance(translated_meta.get("tiktok_metadata"), dict):
             translated_pkg["tiktok_metadata"] = translated_meta["tiktok_metadata"]
 
         new_scenes = []
         for i, original_scene in enumerate(scenes):
             scene_copy = dict(original_scene)
             s_num = int(original_scene.get("scene_number", i + 1))
-            scene_copy["narration"] = trans_map[s_num]
+            scene_copy["narration"] = trans_map.get(s_num) or scene_copy.get("narration", "")
             new_scenes.append(scene_copy)
 
         translated_pkg["scenes"] = new_scenes

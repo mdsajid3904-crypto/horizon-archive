@@ -288,13 +288,13 @@ class VideoPipeline:
             topic_slug = script_data.get("topic_slug", f"horizon-{int(time.time())}")
             core_subject = script_data.get("core_subject", "Science Mystery")
             script_hash = script_data.get("script_hash", "hash")
-            scenes = script_data.get("scenes", [])
+            scenes = [s for s in (script_data.get("scenes") or []) if isinstance(s, dict) and s.get("narration")]
             if not scenes:
-                raise RuntimeError("Script generator returned no scenes.")
+                raise RuntimeError("Script generator returned no valid scene dicts.")
             print(f"  [✓] Master Title: {title} ({len(scenes)} scenes)")
 
             print("[2/6] Computing master voice pacing & subtitles...")
-            full_en = " ".join([s["narration"] for s in scenes])
+            full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_voice.mp3")
             en_boundaries, en_dur = _calibrate_voice(
                 full_en, en_voice, get_channel_profile("en").get("voice"), SHORTS_MIN_DUR, SHORTS_MAX_DUR
@@ -513,10 +513,12 @@ class VideoPipeline:
             title = script_data["title"]
             thumb_title = script_data.get("thumbnail_title", title[:24])
             thumb_flux_p = script_data.get("thumbnail_flux_prompt", "cosmic horizon light against deep void")
-            topic_slug = script_data["topic_slug"]
-            core_subject = script_data["core_subject"]
-            script_hash = script_data["script_hash"]
-            scenes = script_data["scenes"]
+            topic_slug = script_data.get("topic_slug", f"horizon-doc-{int(time.time())}")
+            core_subject = script_data.get("core_subject", title)
+            script_hash = script_data.get("script_hash", "")
+            scenes = [s for s in (script_data.get("scenes") or []) if isinstance(s, dict) and s.get("narration")]
+            if not scenes:
+                raise RuntimeError("Script generator returned no valid scene dicts for Long Documentary.")
             print(f"  [✓] Master Title: {title} ({len(scenes)} scenes)")
 
             min_dur = DEEP_DIVE_MIN_DUR if is_deep_dive else MEDIUM_MIN_DUR
@@ -532,7 +534,7 @@ class VideoPipeline:
                     l_bg.write_bytes(master_bg.read_bytes())
 
             print("[3/7] Synthesizing English baseline narration...")
-            full_en = " ".join([s["narration"] for s in scenes])
+            full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_long_voice.mp3")
             en_bounds, en_dur = _calibrate_voice(
                 full_en, en_voice, get_channel_profile("en").get("voice"), min_dur, max_dur

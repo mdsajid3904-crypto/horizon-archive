@@ -589,6 +589,14 @@
       "script_hash": "d0e9017dfc3a61da496664cb3acc7c4e1097e7e8688e12643894ca1002f7bce6",
       "video_type": "long",
       "created_at": "2026-12-14T15:55:27.609790+00:00"
+    },
+    {
+      "topic_slug": "the-zodiacal-dust-anomaly",
+      "core_subject": "Zodiacal Dust Cloud Symmetry",
+      "title": "O Mist\u00e9rio do Halo Solar Gigante (Parte 2/5)",
+      "script_hash": "c4f4d2e45b85150054c47603e632fc76113c1830329d73a27d64a918475dadbd",
+      "video_type": "short",
+      "created_at": "2026-12-14T16:32:22.338137+00:00"
     }
   ],
   "used_media_ids": [
@@ -3891,6 +3899,61 @@
       "clip_id": "3183747",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T15:33:58.704575+00:00"
+    },
+    {
+      "clip_id": "6881859",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:29:41.313967+00:00"
+    },
+    {
+      "clip_id": "9223041",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:29:49.734628+00:00"
+    },
+    {
+      "clip_id": "8906909",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:29:58.542020+00:00"
+    },
+    {
+      "clip_id": "11613",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:06.913260+00:00"
+    },
+    {
+      "clip_id": "6218882",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:15.295938+00:00"
+    },
+    {
+      "clip_id": "168132",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:23.906039+00:00"
+    },
+    {
+      "clip_id": "8445565",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:32.502561+00:00"
+    },
+    {
+      "clip_id": "2383996",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:40.832499+00:00"
+    },
+    {
+      "clip_id": "4500761",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:49.374449+00:00"
+    },
+    {
+      "clip_id": "5644601",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:30:57.891559+00:00"
+    },
+    {
+      "clip_id": "376930",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T16:31:06.353473+00:00"
     }
   ],
   "videos": [
@@ -6881,6 +6944,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-zodiacal-dust-anomaly",
+      "title": "O Mist\u00e9rio do Halo Solar Gigante (Parte 2/5)",
+      "script_hash": "c4f4d2e45b85150054c47603e632fc76113c1830329d73a27d64a918475dadbd",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-zodiacal-dust-anomaly_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short2",
+        "duration": 41.04,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "A massive, perfectly symmetrical cloud of dust encircles our sun, yet its origin remains a total mystery. We investigate why this structure defies gravitational expectations.\n- The cloud spans over 200 million miles in diameter.\n- It reflects sunlight to create the mysterious 'zodiacal light'.\n- Current models fail to explain its uniform distribution.",
+          "hashtags": [
+            "#ZodiacalLight",
+            "#SolarSystemMystery",
+            "#CosmicDust",
+            "#SpaceAnomaly"
+          ],
+          "tags": [
+            "astronomy",
+            "solar system",
+            "space mystery",
+            "horizon archive",
+            "science"
+          ]
+        },
+        "facebook": {
+          "caption": "A massive, invisible halo surrounds our sun, defying every law of planetary formation. What is holding this dust together? #ZodiacalLight #SolarSystemMystery #CosmicDust"
+        }
+      },
+      "id": "ca7ae968f17cd070ceac4e6b65e18c2b",
+      "created_at": "2026-12-14T16:32:22.373134+00:00",
+      "updated_at": "2026-12-14T16:40:39.845935+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7009,6 +7113,11 @@
       "is_locked": false,
       "locked_at": 1797261206.5568671,
       "locked_by": "long_pipeline"
+    },
+    "video_generation_pt_short2": {
+      "is_locked": false,
+      "locked_at": 1797265684.8819063,
+      "locked_by": "shorts_short2"
     }
   },
   "language_history": {
@@ -7292,6 +7401,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T10:53:28.742588+00:00"
+      },
+      {
+        "topic_slug": "the-zodiacal-dust-anomaly",
+        "core_subject": "Zodiacal Dust Cloud Symmetry",
+        "script_hash": "c4f4d2e45b85150054c47603e632fc76113c1830329d73a27d64a918475dadbd",
+        "normalized_title": "o mist\u00e9rio do halo solar gigante",
+        "description_signature": "c88ed7bb744be7b91488bf8b53a1ffee00b8fb139652e573676385c5da6eaf8c",
+        "description_preview": "Uma nuvem de poeira massiva e perfeitamente sim\u00e9trica envolve o nosso Sol, mas sua origem permanece um mist\u00e9rio absoluto. Investigamos por que essa estrutura desafia as expectativas gravitacionais.\n\n- A nuvem se estende por mais de 320 milh\u00f5es de quil\u00f4metros de di\u00e2metro.\n- Ela reflete a luz solar, c",
+        "hashtag_set": [
+          "#LuzZodiacal",
+          "#Mist\u00e9rioEspacial",
+          "#PoeiraC\u00f3smica",
+          "#SistemaSolar"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T16:32:22.338137+00:00"
       }
     ],
     "ja": [
@@ -7727,6 +7852,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-14T16:08:04.627335+00:00"
         }
+      },
+      "pt": {
+        "short2": {
+          "title": "O Mist\u00e9rio do Halo Solar Gigante (Parte 2/5)",
+          "core_subject": "Zodiacal Dust Cloud Symmetry",
+          "video_type": "short",
+          "yt_video_id": "O0K-1VvDvf4",
+          "yt_link": "https://www.youtube.com/shorts/O0K-1VvDvf4",
+          "fb_video_id": "1354853043381411",
+          "fb_link": "https://www.facebook.com/reel/1354853043381411",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T16:40:39.831106+00:00"
+        }
       }
     }
   },
@@ -7763,9 +7901,9 @@
     },
     "pt": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-14T10:59:39.955283+00:00"
+      "updated_at": "2026-12-14T16:40:39.839103+00:00"
     },
     "fr": {
       "series_number": 1,

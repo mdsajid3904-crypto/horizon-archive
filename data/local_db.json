@@ -549,6 +549,14 @@
       "script_hash": "f440947c4e19ba9e6882a8deb01fda23a677d67315420a5ec32f877a913d5a55",
       "video_type": "short",
       "created_at": "2026-12-14T09:58:31.496642+00:00"
+    },
+    {
+      "topic_slug": "richat-structure-anomaly",
+      "core_subject": "The Richat Structure (Eye of the Sahara)",
+      "title": "O Olho do Saara \u00e9 real? (Parte 1/5)",
+      "script_hash": "6e9a793b7eb44092690cc3aed5a593c487ce847997352b386c325f8aa6dc1fe3",
+      "video_type": "short",
+      "created_at": "2026-12-14T10:53:28.742588+00:00"
     }
   ],
   "used_media_ids": [
@@ -3646,6 +3654,61 @@
       "clip_id": "1281534",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T09:57:23.269673+00:00"
+    },
+    {
+      "clip_id": "8208110",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:16.685503+00:00"
+    },
+    {
+      "clip_id": "9215914",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:25.270831+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:34.129255+00:00"
+    },
+    {
+      "clip_id": "3286649",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:42.699676+00:00"
+    },
+    {
+      "clip_id": "10469379",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:51.138774+00:00"
+    },
+    {
+      "clip_id": "9960302",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:51:59.955363+00:00"
+    },
+    {
+      "clip_id": "8443155",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:52:08.515011+00:00"
+    },
+    {
+      "clip_id": "3057768",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:52:16.938320+00:00"
+    },
+    {
+      "clip_id": "3352806",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:52:26.129765+00:00"
+    },
+    {
+      "clip_id": "4607230",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:52:34.482861+00:00"
+    },
+    {
+      "clip_id": "184468",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T10:52:43.521430+00:00"
     }
   ],
   "videos": [
@@ -6430,6 +6493,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "richat-structure-anomaly",
+      "title": "O Olho do Saara \u00e9 real? (Parte 1/5)",
+      "script_hash": "6e9a793b7eb44092690cc3aed5a593c487ce847997352b386c325f8aa6dc1fe3",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_richat-structure-anomaly_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short1",
+        "duration": 37.85,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep in the Mauritanian desert lies a 40-kilometer wide geological anomaly visible from orbit. This series investigates why the Richat Structure defies every standard model of planetary formation.",
+          "hashtags": [
+            "#RichatStructure",
+            "#GeologyMystery",
+            "#SaharaEye",
+            "#EarthAnomalies"
+          ],
+          "tags": [
+            "Richat Structure",
+            "Eye of the Sahara",
+            "geology",
+            "horizon archive",
+            "earth science"
+          ]
+        },
+        "facebook": {
+          "caption": "A 40-kilometer bullseye stares into space from the Sahara. It isn't an impact crater, so what created it? #RichatStructure #SaharaEye #EarthMystery"
+        }
+      },
+      "id": "6edb6f11230b28a3a6c1c1543e62ef33",
+      "created_at": "2026-12-14T10:53:28.771121+00:00",
+      "updated_at": "2026-12-14T10:59:39.960086+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6538,6 +6642,11 @@
       "is_locked": false,
       "locked_at": 1797242112.1439419,
       "locked_by": "shorts_short3"
+    },
+    "video_generation_pt_short1": {
+      "is_locked": false,
+      "locked_at": 1797245338.7343287,
+      "locked_by": "shorts_short1"
     }
   },
   "language_history": {
@@ -6741,6 +6850,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T20:18:17.187870+00:00"
+      },
+      {
+        "topic_slug": "richat-structure-anomaly",
+        "core_subject": "The Richat Structure (Eye of the Sahara)",
+        "script_hash": "6e9a793b7eb44092690cc3aed5a593c487ce847997352b386c325f8aa6dc1fe3",
+        "normalized_title": "o olho do saara \u00e9 real",
+        "description_signature": "084074873f2f9e17207cdf8083b133fcbc4bb2ad7bd62f455a6a5aa1b10d7be5",
+        "description_preview": "No cora\u00e7\u00e3o do deserto da Maurit\u00e2nia, existe uma anomalia geol\u00f3gica de 40 quil\u00f4metros vis\u00edvel do espa\u00e7o. Esta s\u00e9rie investiga por que a Estrutura de Richat desafia todos os modelos convencionais de forma\u00e7\u00e3o planet\u00e1ria.",
+        "hashtag_set": [
+          "#EstruturaDeRichat",
+          "#Mist\u00e9riosDoSaara",
+          "#GeologiaInexplic\u00e1vel",
+          "#OlhoDoSaara"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T10:53:28.742588+00:00"
       }
     ],
     "ja": [
@@ -7022,6 +7147,17 @@
           "fb_link": "https://www.facebook.com/reel/2659370554534995",
           "scheduled": true,
           "recorded_at": "2026-12-13T20:30:00.037446+00:00"
+        },
+        "short1": {
+          "title": "O Olho do Saara \u00e9 real? (Parte 1/5)",
+          "core_subject": "The Richat Structure (Eye of the Sahara)",
+          "video_type": "short",
+          "yt_video_id": "utAeoh2GQo8",
+          "yt_link": "https://www.youtube.com/shorts/utAeoh2GQo8",
+          "fb_video_id": "1036291915498419",
+          "fb_link": "https://www.facebook.com/reel/1036291915498419",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T10:59:39.949364+00:00"
         }
       },
       "ja": {
@@ -7148,6 +7284,12 @@
       "next_part": 3,
       "series_theme": "",
       "updated_at": "2026-12-14T05:35:57.491009+00:00"
+    },
+    "pt": {
+      "series_number": 1,
+      "next_part": 2,
+      "series_theme": "",
+      "updated_at": "2026-12-14T10:59:39.955283+00:00"
     }
   }
 }

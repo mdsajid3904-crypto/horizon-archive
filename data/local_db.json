@@ -525,6 +525,14 @@
       "script_hash": "c1c779e151fc1145e881739055afad81891c9526c7f4b4747f4911545215d6cd",
       "video_type": "short",
       "created_at": "2026-12-14T08:09:55.262344+00:00"
+    },
+    {
+      "topic_slug": "dragonfly-44-dark-matter-galaxy",
+      "core_subject": "Dragonfly 44 Dark Galaxy",
+      "title": "\u00bfUna galaxia sin estrellas? (Parte 2/5)",
+      "script_hash": "9fae7a64fd66369e37ea39856a68d152f6c391353feefa9ff01248d6c7fc6091",
+      "video_type": "short",
+      "created_at": "2026-12-14T09:09:30.357778+00:00"
     }
   ],
   "used_media_ids": [
@@ -3462,6 +3470,56 @@
       "clip_id": "1656071",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T08:08:57.470621+00:00"
+    },
+    {
+      "clip_id": "4319223",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:12.963558+00:00"
+    },
+    {
+      "clip_id": "5905904",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:21.646307+00:00"
+    },
+    {
+      "clip_id": "1806470",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:30.029217+00:00"
+    },
+    {
+      "clip_id": "2600954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:38.230790+00:00"
+    },
+    {
+      "clip_id": "3860421",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:46.514308+00:00"
+    },
+    {
+      "clip_id": "924166",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:07:54.925450+00:00"
+    },
+    {
+      "clip_id": "377796",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:08:03.116725+00:00"
+    },
+    {
+      "clip_id": "5971599",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:08:11.802554+00:00"
+    },
+    {
+      "clip_id": "11027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:08:20.086884+00:00"
+    },
+    {
+      "clip_id": "3409219",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T09:08:28.627504+00:00"
     }
   ],
   "videos": [
@@ -6123,6 +6181,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "dragonfly-44-dark-matter-galaxy",
+      "title": "\u00bfUna galaxia sin estrellas? (Parte 2/5)",
+      "script_hash": "9fae7a64fd66369e37ea39856a68d152f6c391353feefa9ff01248d6c7fc6091",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_dragonfly-44-dark-matter-galaxy_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 36.22,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Dragonfly 44 is a massive 'dark galaxy' located 330 million light-years away in the Coma Cluster. It possesses the mass of the Milky Way but contains almost zero visible stars.\n\n- Composed of 99.9% dark matter.\n- Challenges the standard Lambda-CDM model of galaxy formation.\n- It is essentially a galactic-sized ghost drifting through the void.",
+          "hashtags": [
+            "#Dragonfly44",
+            "#DarkMatter",
+            "#DarkGalaxy",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "dark matter",
+            "dragonfly 44",
+            "space anomaly",
+            "horizon archive",
+            "astronomy mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A galaxy as heavy as the Milky Way, but completely invisible? Dragonfly 44 is a ghost in the machine of our universe. #DarkMatter #SpaceMystery #Cosmos"
+        }
+      },
+      "id": "ae290be6467a36fe76c003b024a5b071",
+      "created_at": "2026-12-14T09:09:30.380508+00:00",
+      "updated_at": "2026-12-14T09:15:09.077290+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -6216,6 +6315,11 @@
       "is_locked": false,
       "locked_at": 1797235538.3041258,
       "locked_by": "shorts_short1"
+    },
+    "video_generation_es_short1": {
+      "is_locked": false,
+      "locked_at": 1797239106.2457554,
+      "locked_by": "shorts_short1"
     }
   },
   "language_history": {
@@ -6301,6 +6405,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-13T19:01:23.888169+00:00"
+      },
+      {
+        "topic_slug": "dragonfly-44-dark-matter-galaxy",
+        "core_subject": "Dragonfly 44 Dark Galaxy",
+        "script_hash": "9fae7a64fd66369e37ea39856a68d152f6c391353feefa9ff01248d6c7fc6091",
+        "normalized_title": "una galaxia sin estrellas",
+        "description_signature": "885d8fd8ac81bc9702e88d171e0d495165b76390f66e509429540471b4ab2efb",
+        "description_preview": "Dragonfly 44 es una gigantesca \"galaxia oscura\" ubicada a 330 millones de a\u00f1os luz en el C\u00famulo de Coma. Aunque posee la masa de la V\u00eda L\u00e1ctea, no contiene casi ninguna estrella visible.\n\n- Est\u00e1 compuesta en un 99.9% por materia oscura.\n- Desaf\u00eda por completo el modelo est\u00e1ndar de formaci\u00f3n gal\u00e1ctic",
+        "hashtag_set": [
+          "#MateriaOscura",
+          "#Dragonfly44",
+          "#MisteriosDelEspacio",
+          "#Astrof\u00edsica"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T09:09:30.357778+00:00"
       }
     ],
     "fr": [
@@ -6545,6 +6665,17 @@
           "fb_link": "https://www.facebook.com/reel/1640277157857200",
           "scheduled": true,
           "recorded_at": "2026-12-13T19:09:45.153659+00:00"
+        },
+        "short1": {
+          "title": "\u00bfUna galaxia sin estrellas? (Parte 2/5)",
+          "core_subject": "Dragonfly 44 Dark Galaxy",
+          "video_type": "short",
+          "yt_video_id": "51wMefVEyDY",
+          "yt_link": "https://www.youtube.com/shorts/51wMefVEyDY",
+          "fb_video_id": "1662674454752795",
+          "fb_link": "https://www.facebook.com/reel/1662674454752795",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T09:15:09.064800+00:00"
         }
       },
       "de": {
@@ -6724,9 +6855,9 @@
     },
     "es": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-13T14:38:17.452228+00:00"
+      "updated_at": "2026-12-14T09:15:09.071596+00:00"
     },
     "en": {
       "series_number": 1,

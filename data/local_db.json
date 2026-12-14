@@ -629,6 +629,14 @@
       "script_hash": "bacf072a4fc2bcfd0fc3c4e8ff43002995852f59b627a596de2a9e7aae670971",
       "video_type": "long",
       "created_at": "2026-12-14T20:10:48.402493+00:00"
+    },
+    {
+      "topic_slug": "kbc-void-cosmic-nothingness",
+      "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+      "title": "Trapped In A Cosmic Nothingness? (Part 4/5)",
+      "script_hash": "35fd3494d780aaf05729e207918f82feeeedef75e035f2b1ce803f9a9d97935b",
+      "video_type": "short",
+      "created_at": "2026-12-14T21:38:19.484938+00:00"
     }
   ],
   "used_media_ids": [
@@ -4446,6 +4454,56 @@
       "clip_id": "6672282",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T20:07:04.907545+00:00"
+    },
+    {
+      "clip_id": "3807667",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:36:42.173795+00:00"
+    },
+    {
+      "clip_id": "7980556",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:36:50.461479+00:00"
+    },
+    {
+      "clip_id": "5583532",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:36:58.928371+00:00"
+    },
+    {
+      "clip_id": "271388",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:07.414767+00:00"
+    },
+    {
+      "clip_id": "10324870",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:15.830034+00:00"
+    },
+    {
+      "clip_id": "4445324",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:24.265156+00:00"
+    },
+    {
+      "clip_id": "1914130",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:32.922815+00:00"
+    },
+    {
+      "clip_id": "3058430",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:41.526887+00:00"
+    },
+    {
+      "clip_id": "3023131",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:49.817807+00:00"
+    },
+    {
+      "clip_id": "7664960",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T21:37:57.826377+00:00"
     }
   ],
   "videos": [
@@ -7687,6 +7745,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "kbc-void-cosmic-nothingness",
+      "title": "Trapped In A Cosmic Nothingness? (Part 4/5)",
+      "script_hash": "35fd3494d780aaf05729e207918f82feeeedef75e035f2b1ce803f9a9d97935b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_kbc-void-cosmic-nothingness.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 40.08,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Our galaxy resides in the center of a massive, empty void of space that defies standard cosmological models. We investigate the Keenan-Barger-Cowie anomaly and its implications for the universe. \n- The KBC Void spans roughly one billion light-years in diameter. \n- It suggests our local region of the universe is significantly under-dense. \n- This void challenges the 'Cosmological Principle' which states matter should be evenly distributed.",
+          "hashtags": [
+            "#KBCVoid",
+            "#CosmicAnomaly",
+            "#DeepSpaceMystery",
+            "#GalacticVoid"
+          ],
+          "tags": [
+            "KBC Void",
+            "cosmic mystery",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "We are sitting in the middle of a massive, empty bubble of nothingness. Why does our galaxy exist at the center of this impossible void? #KBCVoid #CosmicAnomaly #DeepSpaceMystery"
+        }
+      },
+      "id": "386f3c04f24d705c1a4d89cbc4c92c17",
+      "created_at": "2026-12-14T21:38:19.517022+00:00",
+      "updated_at": "2026-12-14T21:41:45.058790+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -7743,7 +7842,7 @@
     },
     "video_generation_en_short3": {
       "is_locked": false,
-      "locked_at": 1797197558.174192,
+      "locked_at": 1797284133.0100803,
       "locked_by": "shorts_short3"
     },
     "video_generation_ja_short1": {
@@ -8101,6 +8200,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-14T20:10:48.402493+00:00"
+      },
+      {
+        "topic_slug": "kbc-void-cosmic-nothingness",
+        "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+        "script_hash": "35fd3494d780aaf05729e207918f82feeeedef75e035f2b1ce803f9a9d97935b",
+        "normalized_title": "trapped in a cosmic nothingness",
+        "description_signature": "34ff5cfb13e16efa14c9d2c11689ec8fa05ef1ad22754441dc14885fca4c13e2",
+        "description_preview": "Our galaxy resides in the center of a massive, empty void of space that defies standard cosmological models. We investigate the Keenan-Barger-Cowie anomaly and its implications for the universe. \n- The KBC Void spans roughly one billion light-years in diameter. \n- It suggests our local region of the",
+        "hashtag_set": [
+          "#KBCVoid",
+          "#CosmicAnomaly",
+          "#DeepSpaceMystery",
+          "#GalacticVoid"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-14T21:38:19.484938+00:00"
       }
     ],
     "pt": [
@@ -8676,6 +8791,17 @@
           "fb_link": "https://www.facebook.com/1461566567041140/videos/1022597844243005/",
           "scheduled": true,
           "recorded_at": "2026-12-14T20:21:12.890024+00:00"
+        },
+        "short3": {
+          "title": "Trapped In A Cosmic Nothingness? (Part 4/5)",
+          "core_subject": "The Keenan-Barger-Cowie (KBC) Void",
+          "video_type": "short",
+          "yt_video_id": "XL-q8hPAvwQ",
+          "yt_link": "https://www.youtube.com/shorts/XL-q8hPAvwQ",
+          "fb_video_id": "1398708692190256",
+          "fb_link": "https://www.facebook.com/reel/1398708692190256",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T21:41:45.051357+00:00"
         }
       }
     }

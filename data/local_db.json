@@ -581,6 +581,14 @@
       "script_hash": "d846f27d2844ce38202c8dfdb3f9bacb15dbd1415928ebd0faa88f5a9be65b4b",
       "video_type": "short",
       "created_at": "2026-12-14T14:55:00.107657+00:00"
+    },
+    {
+      "topic_slug": "phoenix-cluster-starburst-mystery",
+      "core_subject": "The Phoenix Cluster (SPT-CL J2344-4243)",
+      "title": "L\u2019amas du Ph\u00e9nix : L\u2019anomalie qui d\u00e9fie tout le cosmos",
+      "script_hash": "d0e9017dfc3a61da496664cb3acc7c4e1097e7e8688e12643894ca1002f7bce6",
+      "video_type": "long",
+      "created_at": "2026-12-14T15:55:27.609790+00:00"
     }
   ],
   "used_media_ids": [
@@ -3733,6 +3741,156 @@
       "clip_id": "184468",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T10:52:43.521430+00:00"
+    },
+    {
+      "clip_id": "3033448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:17:40.401926+00:00"
+    },
+    {
+      "clip_id": "5045141",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:24:03.416016+00:00"
+    },
+    {
+      "clip_id": "2660914",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:24:24.237836+00:00"
+    },
+    {
+      "clip_id": "11178",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:24:47.233961+00:00"
+    },
+    {
+      "clip_id": "5395518",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:25:08.511251+00:00"
+    },
+    {
+      "clip_id": "9250868",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:25:27.319583+00:00"
+    },
+    {
+      "clip_id": "4717740",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:25:46.981316+00:00"
+    },
+    {
+      "clip_id": "9009262",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:26:08.869325+00:00"
+    },
+    {
+      "clip_id": "74005",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:26:29.842607+00:00"
+    },
+    {
+      "clip_id": "6876539",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:26:48.561327+00:00"
+    },
+    {
+      "clip_id": "4356017",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:27:08.946170+00:00"
+    },
+    {
+      "clip_id": "5273316",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:27:27.557516+00:00"
+    },
+    {
+      "clip_id": "258786",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:27:50.632428+00:00"
+    },
+    {
+      "clip_id": "503881",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:28:09.664223+00:00"
+    },
+    {
+      "clip_id": "6275164",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:28:30.123583+00:00"
+    },
+    {
+      "clip_id": "6275339",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:28:51.433006+00:00"
+    },
+    {
+      "clip_id": "1639683",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:29:11.916427+00:00"
+    },
+    {
+      "clip_id": "6274731",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:29:31.873238+00:00"
+    },
+    {
+      "clip_id": "4504374",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:29:53.302646+00:00"
+    },
+    {
+      "clip_id": "3535435",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:30:15.906244+00:00"
+    },
+    {
+      "clip_id": "2282449",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:30:58.217571+00:00"
+    },
+    {
+      "clip_id": "5258341",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:31:18.483694+00:00"
+    },
+    {
+      "clip_id": "11143",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:31:37.734319+00:00"
+    },
+    {
+      "clip_id": "9092408",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:31:59.496005+00:00"
+    },
+    {
+      "clip_id": "7813335",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:32:18.208293+00:00"
+    },
+    {
+      "clip_id": "2236129",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:32:37.693766+00:00"
+    },
+    {
+      "clip_id": "7011298",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:32:59.925935+00:00"
+    },
+    {
+      "clip_id": "6787782",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:33:19.206863+00:00"
+    },
+    {
+      "clip_id": "11107",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:33:38.093401+00:00"
+    },
+    {
+      "clip_id": "3183747",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-14T15:33:58.704575+00:00"
     }
   ],
   "videos": [
@@ -6681,6 +6839,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "phoenix-cluster-starburst-mystery",
+      "title": "L\u2019amas du Ph\u00e9nix : L\u2019anomalie qui d\u00e9fie tout le cosmos",
+      "script_hash": "d0e9017dfc3a61da496664cb3acc7c4e1097e7e8688e12643894ca1002f7bce6",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_phoenix-cluster-starburst-mystery_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_phoenix-cluster-starburst-mystery_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "fr",
+        "duration": 1886.2874999999997,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the southern constellation of Phoenix lies a structure that defies every established model of galactic evolution. For decades, astrophysicists believed that the massive black holes at the center of galaxy clusters acted as cosmic thermostats, pumping out energy to prevent gas from cooling and forming stars. The Phoenix Cluster breaks this rule entirely, exhibiting a 'cooling flow' that creates stars at a rate hundreds of times faster than our own Milky Way. This exhaustive deep-dive explores how a single galaxy can sustain such a violent rate of creation without exhausting its fuel.\n\nWe examine the data from the Chandra X-ray Observatory and the Hubble Space Telescope to visualize the massive filaments of condensed gas falling into the galactic core. Unlike other clusters where central activity is stagnant or 'dead,' the Phoenix Cluster is a raging furnace of stellar birth. This phenomenon challenges our understanding of Active Galactic Nuclei feedback and the thermodynamic balance of the intergalactic medium. If the central black hole cannot stop this cooling, the resulting galaxy could become one of the most massive objects ever conceived in the history of the universe.\n\nThe documentary analyzes the fluid dynamics of the intra-cluster medium and the gravitational scaffolding provided by dark matter that allows this anomaly to exist. We look at the spectral signatures that revealed the sheer scale of this starburst, which produces nearly 800 new suns every year. This is not just a study of a distant object, but an investigation into the fundamental physics of heat, gravity, and the lifecycle of the largest structures in the cosmos.\n\nKey discoveries explored in this episode: The failure of the AGN feedback loop in SPT-CL J2344-4243; The detection of massive blue star-forming filaments; High-resolution X-ray mapping of the cooling flow; The 740 solar-mass-per-year star formation rate; Thermodynamic paradoxes in the intergalactic medium; The role of dark matter in cluster stability; Spectral analysis of the central quasar\u2019s energy output; The projected terminal mass of the Phoenix central galaxy.\n\nSEO Keywords: Phoenix Cluster, astrophysics, galaxy formation, starburst galaxy, cosmic cooling flow, Chandra X-ray Observatory, deep space mystery, horizon archive, galactic evolution, thermodynamics of space.",
+          "hashtags": [
+            "#PhoenixCluster",
+            "#CoolingFlowParadox",
+            "#StellarBirth",
+            "#DeepSpacePhysics"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "In the heart of the Phoenix Cluster, stars are being born at a rate that should be physically impossible. While most giant galaxies are 'red and dead,' this cosmic titan is creating hundreds of suns every year. What broke the cosmic thermostat? Explore the mystery of the universe's most active star cradle. #PhoenixCluster #Astrophysics #CosmicMystery"
+        }
+      },
+      "id": "cce4c677007fc2060d1b4eb04b378730",
+      "created_at": "2026-12-14T15:55:27.636765+00:00",
+      "updated_at": "2026-12-14T16:08:04.634178+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -6804,6 +7004,11 @@
       "is_locked": false,
       "locked_at": 1797252619.4330564,
       "locked_by": "shorts_short2"
+    },
+    "video_generation_fr_long": {
+      "is_locked": false,
+      "locked_at": 1797261206.5568671,
+      "locked_by": "long_pipeline"
     }
   },
   "language_history": {
@@ -6955,6 +7160,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T12:54:48.274272+00:00"
+      },
+      {
+        "topic_slug": "phoenix-cluster-starburst-mystery",
+        "core_subject": "The Phoenix Cluster (SPT-CL J2344-4243)",
+        "script_hash": "d0e9017dfc3a61da496664cb3acc7c4e1097e7e8688e12643894ca1002f7bce6",
+        "normalized_title": "l amas du ph\u00e9nix l anomalie qui d\u00e9fie tout le cosmos",
+        "description_signature": "a2b87c5bcdb71fd6f380dd34685aee26ff89573ab7be4d37d6d8002d84d57d2b",
+        "description_preview": "Au c\u0153ur de la constellation australe du Ph\u00e9nix se cache une structure qui d\u00e9fie tous les mod\u00e8les \u00e9tablis de l'\u00e9volution galactique. Pendant des d\u00e9cennies, les astrophysiciens ont pens\u00e9 que les trous noirs massifs au centre des amas de galaxies agissaient comme des thermostats cosmiques, r\u00e9gulant la ",
+        "hashtag_set": [
+          "#AmasDuPh\u00e9nix",
+          "#Astrophysique",
+          "#Myst\u00e8reCosmique",
+          "#\u00c9volutionGalactique"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-14T15:55:27.609790+00:00"
       }
     ],
     "en": [
@@ -7492,6 +7713,19 @@
           "fb_link": "https://www.facebook.com/reel/1485679519612169",
           "scheduled": true,
           "recorded_at": "2026-12-14T15:06:37.789609+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "L\u2019amas du Ph\u00e9nix : L\u2019anomalie qui d\u00e9fie tout le cosmos",
+          "core_subject": "The Phoenix Cluster (SPT-CL J2344-4243)",
+          "video_type": "deep_dive",
+          "yt_video_id": "9m3qZVVVoII",
+          "yt_link": "https://www.youtube.com/watch?v=9m3qZVVVoII",
+          "fb_video_id": "2049278772387197",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/2049278772387197/",
+          "scheduled": true,
+          "recorded_at": "2026-12-14T16:08:04.627335+00:00"
         }
       }
     }

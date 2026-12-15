@@ -701,6 +701,14 @@
       "script_hash": "db97d221b2d76e3923173a466cce414614d67cbf501640fd46d2ca4cea5614ba",
       "video_type": "short",
       "created_at": "2026-12-15T08:38:57.276880+00:00"
+    },
+    {
+      "topic_slug": "j1407b-impossible-rings",
+      "core_subject": "J1407b Ring System",
+      "title": "\u571f\u661f\u306e200\u500d\uff1f\u5b58\u5728\u304c\u4e0d\u53ef\u80fd\u306a\u5de8\u5927\u60d1\u661fJ1407b\u306e\u8b0e \u7b2c5/5\u8a71",
+      "script_hash": "843bbb4c90b8a9aaf847326ada7e8a765d5b4766be9eb4c0ebd210c9093ec36e",
+      "video_type": "short",
+      "created_at": "2026-12-15T08:55:34.643295+00:00"
     }
   ],
   "used_media_ids": [
@@ -5118,6 +5126,56 @@
       "clip_id": "8199764",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T08:38:00.513510+00:00"
+    },
+    {
+      "clip_id": "2571416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:53:34.258385+00:00"
+    },
+    {
+      "clip_id": "11152",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:53:42.585412+00:00"
+    },
+    {
+      "clip_id": "5507863",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:53:50.892339+00:00"
+    },
+    {
+      "clip_id": "7058736",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:53:59.108245+00:00"
+    },
+    {
+      "clip_id": "2571416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:07.182986+00:00"
+    },
+    {
+      "clip_id": "5440390",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:15.572648+00:00"
+    },
+    {
+      "clip_id": "5991532",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:23.739282+00:00"
+    },
+    {
+      "clip_id": "4114740",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:32.029819+00:00"
+    },
+    {
+      "clip_id": "3046365",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:40.310149+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:54:48.456796+00:00"
     }
   ],
   "videos": [
@@ -8733,6 +8791,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "j1407b-impossible-rings",
+      "title": "\u571f\u661f\u306e200\u500d\uff1f\u5b58\u5728\u304c\u4e0d\u53ef\u80fd\u306a\u5de8\u5927\u60d1\u661fJ1407b\u306e\u8b0e \u7b2c5/5\u8a71",
+      "script_hash": "843bbb4c90b8a9aaf847326ada7e8a765d5b4766be9eb4c0ebd210c9093ec36e",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_j1407b-impossible-rings_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short3",
+        "duration": 35.57,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Discover the planet J1407b, a celestial anomaly with a ring system so massive it defies our understanding of planetary evolution. This cosmic giant challenges every model of gravity and time we have established.",
+          "hashtags": [
+            "#J1407b",
+            "#SuperSaturn",
+            "#ExoplanetMystery",
+            "#CosmicAnomaly"
+          ],
+          "tags": [
+            "J1407b",
+            "space mystery",
+            "astronomy",
+            "exoplanet",
+            "horizon archive",
+            "Saturn rings"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a planet with rings 200 times wider than Saturn's. J1407b shouldn't exist, yet it dominates the deep void. #SuperSaturn #SpaceMystery #CosmicParadox"
+        }
+      },
+      "id": "694ba08141300ba61ead3a4fae6f101b",
+      "created_at": "2026-12-15T08:55:34.681375+00:00",
+      "updated_at": "2026-12-15T09:03:42.883596+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -8834,7 +8934,7 @@
     },
     "video_generation_ja_short3": {
       "is_locked": false,
-      "locked_at": 1797240247.553971,
+      "locked_at": 1797324763.4950178,
       "locked_by": "shorts_short3"
     },
     "video_generation_ko_short3": {
@@ -9412,6 +9512,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-15T06:54:42.847618+00:00"
+      },
+      {
+        "topic_slug": "j1407b-impossible-rings",
+        "core_subject": "J1407b Ring System",
+        "script_hash": "843bbb4c90b8a9aaf847326ada7e8a765d5b4766be9eb4c0ebd210c9093ec36e",
+        "normalized_title": "\u571f\u661f\u306e200\u500d \u5b58\u5728\u304c\u4e0d\u53ef\u80fd\u306a\u5de8\u5927\u60d1\u661fj1407b\u306e\u8b0e \u7b2c5 5\u8a71",
+        "description_signature": "9c8e1e2660dbd63b868b7c6fd09fa572f80d7daeab271f966db58902be05fd60",
+        "description_preview": "\u571f\u661f\u306e200\u500d\u3068\u3044\u3046\u3001\u5e38\u8b58\u3092\u8986\u3059\u307b\u3069\u5de8\u5927\u306a\u74b0\u3092\u6301\u3064\u60d1\u661fJ1407b\u3002\u3053\u306e\u5929\u4f53\u306f\u3001\u6211\u3005\u304c\u7bc9\u304d\u4e0a\u3052\u3066\u304d\u305f\u60d1\u661f\u9032\u5316\u306e\u7406\u8ad6\u3092\u6839\u672c\u304b\u3089\u63fa\u308b\u304c\u3059\u5b58\u5728\u3067\u3059\u3002\u65e2\u5b58\u306e\u91cd\u529b\u30e2\u30c7\u30eb\u3084\u6642\u9593\u306e\u6982\u5ff5\u3059\u3089\u901a\u7528\u3057\u306a\u3044\u3001\u5b87\u5b99\u306e\u5de8\u5927\u306a\u7570\u7aef\u5150\u304c\u96a0\u3057\u6301\u3064\u771f\u5b9f\u3068\u306f\uff1f",
+        "hashtag_set": [
+          "#J1407b",
+          "#\u5de8\u5927\u74b0",
+          "#\u5b87\u5b99\u306e\u795e\u79d8",
+          "#\u5929\u6587\u5b66"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T08:55:34.643295+00:00"
       }
     ],
     "ko": [
@@ -9939,6 +10055,17 @@
           "fb_link": "https://www.facebook.com/1480340638496773/videos/1934071370757987/",
           "scheduled": true,
           "recorded_at": "2026-12-15T07:08:32.333817+00:00"
+        },
+        "short3": {
+          "title": "\u571f\u661f\u306e200\u500d\uff1f\u5b58\u5728\u304c\u4e0d\u53ef\u80fd\u306a\u5de8\u5927\u60d1\u661fJ1407b\u306e\u8b0e \u7b2c5/5\u8a71",
+          "core_subject": "J1407b Ring System",
+          "video_type": "short",
+          "yt_video_id": "-oxpxPZVLuE",
+          "yt_link": "https://www.youtube.com/shorts/-oxpxPZVLuE",
+          "fb_video_id": "1078455147976028",
+          "fb_link": "https://www.facebook.com/reel/1078455147976028",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T09:03:42.878346+00:00"
         }
       },
       "ko": {

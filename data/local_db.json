@@ -773,6 +773,14 @@
       "script_hash": "b5f30f10047a7220151c0c4d05e547c0dc21a4c557f24145d1c2b24ef364462d",
       "video_type": "short",
       "created_at": "2026-12-15T17:24:21.878673+00:00"
+    },
+    {
+      "topic_slug": "the-lithium-desert-paradox",
+      "core_subject": "Stellar Nucleosynthesis and Cosmic Lithium Depletion",
+      "title": "O Elemento Que Desapareceu do Universo: O Mist\u00e9rio do L\u00edtio",
+      "script_hash": "5157c0a5a29484c5eb9775384c93ba4090f92a8964cf163661003764e3990c66",
+      "video_type": "long",
+      "created_at": "2026-12-15T18:29:25.470115+00:00"
     }
   ],
   "used_media_ids": [
@@ -5550,6 +5558,81 @@
       "clip_id": "4055838",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T17:23:55.162137+00:00"
+    },
+    {
+      "clip_id": "3033448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:17:26.702691+00:00"
+    },
+    {
+      "clip_id": "8077948",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:20:10.000869+00:00"
+    },
+    {
+      "clip_id": "6999664",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:20:25.630999+00:00"
+    },
+    {
+      "clip_id": "10521175",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:20:40.673040+00:00"
+    },
+    {
+      "clip_id": "5295160",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:20:56.124193+00:00"
+    },
+    {
+      "clip_id": "2675322",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:21:11.399736+00:00"
+    },
+    {
+      "clip_id": "5396769",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:21:27.369902+00:00"
+    },
+    {
+      "clip_id": "1772985",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:21:43.318430+00:00"
+    },
+    {
+      "clip_id": "6811874",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:21:58.588370+00:00"
+    },
+    {
+      "clip_id": "10151313",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:22:12.948561+00:00"
+    },
+    {
+      "clip_id": "8244680",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:22:27.315535+00:00"
+    },
+    {
+      "clip_id": "1836990",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:22:41.931369+00:00"
+    },
+    {
+      "clip_id": "664000",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:22:56.360085+00:00"
+    },
+    {
+      "clip_id": "574275",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:23:09.577905+00:00"
+    },
+    {
+      "clip_id": "5858656",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T18:23:24.470924+00:00"
     }
   ],
   "videos": [
@@ -9539,6 +9622,49 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-lithium-desert-paradox",
+      "title": "O Elemento Que Desapareceu do Universo: O Mist\u00e9rio do L\u00edtio",
+      "script_hash": "5157c0a5a29484c5eb9775384c93ba4090f92a8964cf163661003764e3990c66",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-lithium-desert-paradox_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-lithium-desert-paradox_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "pt",
+        "duration": 564.322333,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the fabric of the early universe, a fundamental puzzle remains unsolved. While the Big Bang Theory predicts the abundance of lithium, observations of ancient stars reveal a startling deficiency. This elemental mismatch challenges our understanding of stellar evolution and the very origins of matter in the cosmos.\n\nFrom the ancient, metal-poor stars on the fringes of the Milky Way to the complex chemical processes occurring deep within stellar cores, scientists are tracing the path of this elusive light element. The search for the 'Missing Lithium' leads to the limits of current nuclear physics models.\n\nExplore the mechanisms of element destruction and the mysterious forces that dictate the chemical evolution of galaxies. This investigation examines how the oldest stars in existence continue to defy the standard model of cosmology.",
+          "hashtags": [
+            "#Cosmology",
+            "#Astrophysics",
+            "#StellarEvolution",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "lithium problem"
+          ]
+        },
+        "facebook": {
+          "caption": "A fundamental element is missing from the oldest stars in the universe. Scientists have calculated exactly how much lithium should have been forged in the Big Bang, yet the amount observed in ancient stars is significantly lower than predicted. Is our model of the early universe incomplete, or is there a hidden mechanism destroying this light element? The mystery of the missing lithium continues to challenge the foundations of modern physics. #Cosmology #Astrophysics #ScienceMystery"
+        }
+      },
+      "id": "ea9438b24c23ac87a2a89b23e184df39",
+      "created_at": "2026-12-15T18:29:25.519893+00:00",
+      "updated_at": "2026-12-15T18:33:05.035648+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -9575,7 +9701,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797272139.8151402,
+      "locked_at": 1797358570.3913631,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -10216,6 +10342,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T10:41:58.630156+00:00"
+      },
+      {
+        "topic_slug": "the-lithium-desert-paradox",
+        "core_subject": "Stellar Nucleosynthesis and Cosmic Lithium Depletion",
+        "script_hash": "5157c0a5a29484c5eb9775384c93ba4090f92a8964cf163661003764e3990c66",
+        "normalized_title": "o elemento que desapareceu do universo o mist\u00e9rio do l\u00edtio",
+        "description_signature": "80e46da2c5761c99f259d33967fee2af8a7ebb77ed5b37c090857e7580ccbf8a",
+        "description_preview": "Nas profundezas do universo primordial, um enigma fundamental permanece sem solu\u00e7\u00e3o. Embora a teoria do Big Bang preveja a abund\u00e2ncia de l\u00edtio, a observa\u00e7\u00e3o de estrelas antigas revela uma defici\u00eancia alarmante. Esse desencontro elemental desafia nossa compreens\u00e3o sobre a evolu\u00e7\u00e3o estelar e a pr\u00f3pria",
+        "hashtag_set": [
+          "#NucleossinteseEstelar",
+          "#Cosmologia",
+          "#MisteriosDoEspaco",
+          "#Astrofisica"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-15T18:29:25.470115+00:00"
       }
     ],
     "ja": [
@@ -11035,6 +11177,19 @@
           "fb_link": "https://www.facebook.com/reel/2002893464018916",
           "scheduled": true,
           "recorded_at": "2026-12-15T17:34:38.730554+00:00"
+        }
+      },
+      "pt": {
+        "long": {
+          "title": "O Elemento Que Desapareceu do Universo: O Mist\u00e9rio do L\u00edtio",
+          "core_subject": "Stellar Nucleosynthesis and Cosmic Lithium Depletion",
+          "video_type": "medium",
+          "yt_video_id": "t6zwQMx42mI",
+          "yt_link": "https://www.youtube.com/watch?v=t6zwQMx42mI",
+          "fb_video_id": "1714249616761178",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/1714249616761178/",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T18:33:05.029392+00:00"
         }
       }
     }

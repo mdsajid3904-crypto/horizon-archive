@@ -685,6 +685,14 @@
       "script_hash": "d46bba61400c17941549957a3b583d096e95106b71f1a96c73677f0ca8b4c0b6",
       "video_type": "short",
       "created_at": "2026-12-15T07:47:03.763934+00:00"
+    },
+    {
+      "topic_slug": "shapley-supercluster-anomaly",
+      "core_subject": "Shapley Supercluster",
+      "title": "Menace sur la Voie lact\u00e9e : Le Pi\u00e8ge (Partie 2/5)",
+      "script_hash": "708dd05acd6b9ba5bd0e023fdade8c2a64915d6dac45bbe7fb22224a6b042e84",
+      "video_type": "short",
+      "created_at": "2026-12-15T08:17:58.638779+00:00"
     }
   ],
   "used_media_ids": [
@@ -4997,6 +5005,61 @@
       "clip_id": "1251715",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T07:46:09.841132+00:00"
+    },
+    {
+      "clip_id": "6613380",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:15:29.708150+00:00"
+    },
+    {
+      "clip_id": "166739",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:15:38.411687+00:00"
+    },
+    {
+      "clip_id": "10596109",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:15:46.800576+00:00"
+    },
+    {
+      "clip_id": "3623694",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:15:54.819708+00:00"
+    },
+    {
+      "clip_id": "804886",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:03.038126+00:00"
+    },
+    {
+      "clip_id": "2542155",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:11.479516+00:00"
+    },
+    {
+      "clip_id": "6324434",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:19.632764+00:00"
+    },
+    {
+      "clip_id": "9937087",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:27.993753+00:00"
+    },
+    {
+      "clip_id": "5781233",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:36.238746+00:00"
+    },
+    {
+      "clip_id": "10134653",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:44.692224+00:00"
+    },
+    {
+      "clip_id": "7532889",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:16:52.742798+00:00"
     }
   ],
   "videos": [
@@ -8529,6 +8592,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "shapley-supercluster-anomaly",
+      "title": "Menace sur la Voie lact\u00e9e : Le Pi\u00e8ge (Partie 2/5)",
+      "script_hash": "708dd05acd6b9ba5bd0e023fdade8c2a64915d6dac45bbe7fb22224a6b042e84",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_shapley-supercluster-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short1",
+        "duration": 35.26,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "The Shapley Supercluster is the most massive gravitationally bound object in our local universe. It is so powerful that it is pulling the Great Attractor and our own galaxy toward it at millions of miles per hour.\n\n- Contains over 8,000 galaxies in one region.\n- Located 650 million light-years away from Earth.\n- Total mass equivalent to ten thousand Milky Way galaxies.",
+          "hashtags": [
+            "#ShapleySupercluster",
+            "#CosmicGravity",
+            "#DeepSpaceMystery",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "space anomaly",
+            "supercluster",
+            "milky way",
+            "great attractor",
+            "horizon archive",
+            "cosmology"
+          ]
+        },
+        "facebook": {
+          "caption": "Something is pulling ten thousand galaxies through the void. Discover the titan of gravity in Case #02. #ShapleySupercluster #CosmicMystery #DeepSpace"
+        }
+      },
+      "id": "9b4cc4fe2a2fa9ede0f854419bc4ba9e",
+      "created_at": "2026-12-15T08:17:58.655497+00:00",
+      "updated_at": "2026-12-15T08:29:04.333224+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -8662,6 +8767,11 @@
       "is_locked": false,
       "locked_at": 1797265684.8819063,
       "locked_by": "shorts_short2"
+    },
+    "video_generation_fr_short1": {
+      "is_locked": false,
+      "locked_at": 1797322464.3549473,
+      "locked_by": "shorts_short1"
     }
   },
   "language_history": {
@@ -8861,6 +8971,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-14T15:55:27.609790+00:00"
+      },
+      {
+        "topic_slug": "shapley-supercluster-anomaly",
+        "core_subject": "Shapley Supercluster",
+        "script_hash": "708dd05acd6b9ba5bd0e023fdade8c2a64915d6dac45bbe7fb22224a6b042e84",
+        "normalized_title": "menace sur la voie lact\u00e9e le pi\u00e8ge",
+        "description_signature": "34db64ea691f1d6c88399f64ba1eda325ee0b405af9f49d609a3c94f9018d8d3",
+        "description_preview": "Le Superamas de Shapley est l'objet le plus massif li\u00e9 par la gravit\u00e9 dans notre univers local. Sa puissance est telle qu'il attire le Grand Attracteur et notre propre galaxie \u00e0 des millions de kilom\u00e8tres par heure.\n\n- Regroupe plus de 8 000 galaxies en une seule r\u00e9gion.\n- Situ\u00e9 \u00e0 650 millions d'ann",
+        "hashtag_set": [
+          "#SuperamasDeShapley",
+          "#AstronomieExtr\u00eame",
+          "#AbysseCosmique",
+          "#Myst\u00e8reGalactique"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T08:17:58.638779+00:00"
       }
     ],
     "en": [
@@ -9582,6 +9708,17 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/2049278772387197/",
           "scheduled": true,
           "recorded_at": "2026-12-14T16:08:04.627335+00:00"
+        },
+        "short1": {
+          "title": "Menace sur la Voie lact\u00e9e : Le Pi\u00e8ge (Partie 2/5)",
+          "core_subject": "Shapley Supercluster",
+          "video_type": "short",
+          "yt_video_id": "ZQDLi4NAydw",
+          "yt_link": "https://www.youtube.com/shorts/ZQDLi4NAydw",
+          "fb_video_id": "2586057705216299",
+          "fb_link": "https://www.facebook.com/reel/2586057705216299",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T08:29:04.321072+00:00"
         }
       },
       "pt": {
@@ -9756,9 +9893,9 @@
     },
     "fr": {
       "series_number": 1,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-14T13:02:41.223471+00:00"
+      "updated_at": "2026-12-15T08:29:04.327811+00:00"
     }
   }
 }

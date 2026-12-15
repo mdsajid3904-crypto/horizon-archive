@@ -781,6 +781,14 @@
       "script_hash": "5157c0a5a29484c5eb9775384c93ba4090f92a8964cf163661003764e3990c66",
       "video_type": "long",
       "created_at": "2026-12-15T18:29:25.470115+00:00"
+    },
+    {
+      "topic_slug": "bizarre-tektite-glass-origins",
+      "core_subject": "Australasian Tektite Strewn Field",
+      "title": "The Glass That Fell From Nowhere: Earth\u2019s Silent Anomaly",
+      "script_hash": "aa0a74452e94e1872bb6739ac268de47493e781396c3d75d23f2d7e158ae6a9d",
+      "video_type": "long",
+      "created_at": "2026-12-15T20:04:04.862582+00:00"
     }
   ],
   "used_media_ids": [
@@ -5633,6 +5641,81 @@
       "clip_id": "5858656",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T18:23:24.470924+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:56:11.872040+00:00"
+    },
+    {
+      "clip_id": "6580",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:58:39.486518+00:00"
+    },
+    {
+      "clip_id": "2141259",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:58:54.086235+00:00"
+    },
+    {
+      "clip_id": "4788749",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:59:10.060706+00:00"
+    },
+    {
+      "clip_id": "423551",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:59:25.120696+00:00"
+    },
+    {
+      "clip_id": "10460078",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:59:38.961699+00:00"
+    },
+    {
+      "clip_id": "9983510",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T19:59:53.505129+00:00"
+    },
+    {
+      "clip_id": "1197753",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:00:08.308966+00:00"
+    },
+    {
+      "clip_id": "1835009",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:00:24.332801+00:00"
+    },
+    {
+      "clip_id": "6674441",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:00:38.107536+00:00"
+    },
+    {
+      "clip_id": "1068953",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:00:52.460566+00:00"
+    },
+    {
+      "clip_id": "5248231",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:01:08.260986+00:00"
+    },
+    {
+      "clip_id": "1867215",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:01:21.843653+00:00"
+    },
+    {
+      "clip_id": "10543299",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:01:35.956222+00:00"
+    },
+    {
+      "clip_id": "6826298",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T20:01:49.965105+00:00"
     }
   ],
   "videos": [
@@ -9665,6 +9748,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "bizarre-tektite-glass-origins",
+      "title": "The Glass That Fell From Nowhere: Earth\u2019s Silent Anomaly",
+      "script_hash": "aa0a74452e94e1872bb6739ac268de47493e781396c3d75d23f2d7e158ae6a9d",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_bizarre-tektite-glass-origins.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_bizarre-tektite-glass-origins_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "en",
+        "duration": 565.245624,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Scattered across a continent-sized radius, millions of glass shards defy standard geological explanation. These tektites are not volcanic, nor are they typical meteorites. Their chemical composition and uniform distribution suggest a catastrophic atmospheric event of immense power, yet the source crater remains entirely absent from the fossil record. \n\nWe examine the physical properties of these enigmatic silica spheres, analyzing their aerodynamic shapes and the extreme heat signatures trapped within their structure. The lack of a primary impact site forces us to reconsider the mechanics of planetary-scale debris fields and the silent, violent histories written into the earth beneath our feet.\n\nThis investigation explores the intersection of geochemistry and planetary defense. Discover the evidence of a hidden impact, the thermal paradox of tektite formation, the missing crater mystery, the global distribution patterns, and the implications of high-energy atmospheric vapor plumes.",
+          "hashtags": [
+            "#TektiteMystery",
+            "#GeologicalAnomaly",
+            "#CosmicImpact",
+            "#EarthScience"
+          ],
+          "tags": [
+            "tektites",
+            "geology",
+            "mystery",
+            "science",
+            "horizon archive",
+            "impact crater",
+            "earth history"
+          ]
+        },
+        "facebook": {
+          "caption": "Millions of glass shards cover a third of the globe, yet the impact crater that birthed them is nowhere to be found. How did this molten rain occur without a trace? The answer lies in a silent, violent history. #Geology #TektiteMystery #EarthScience"
+        }
+      },
+      "id": "5141e13a5452544144660a22a7609262",
+      "created_at": "2026-12-15T20:04:04.899111+00:00",
+      "updated_at": "2026-12-15T20:10:24.988072+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -9711,7 +9838,7 @@
     },
     "video_generation_en_long": {
       "is_locked": false,
-      "locked_at": 1797277969.5692213,
+      "locked_at": 1797364528.48129,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short3": {
@@ -10244,6 +10371,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T17:24:21.878673+00:00"
+      },
+      {
+        "topic_slug": "bizarre-tektite-glass-origins",
+        "core_subject": "Australasian Tektite Strewn Field",
+        "script_hash": "aa0a74452e94e1872bb6739ac268de47493e781396c3d75d23f2d7e158ae6a9d",
+        "normalized_title": "the glass that fell from nowhere earth s silent anomaly",
+        "description_signature": "b695ac85c2d2d68310188ca366497553a25e8f9645cc426cafe5d6af78175164",
+        "description_preview": "Scattered across a continent-sized radius, millions of glass shards defy standard geological explanation. These tektites are not volcanic, nor are they typical meteorites. Their chemical composition and uniform distribution suggest a catastrophic atmospheric event of immense power, yet the source cr",
+        "hashtag_set": [
+          "#TektiteMystery",
+          "#GeologicalAnomaly",
+          "#CosmicImpact",
+          "#EarthScience"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-15T20:04:04.862582+00:00"
       }
     ],
     "pt": [
@@ -11177,6 +11320,17 @@
           "fb_link": "https://www.facebook.com/reel/2002893464018916",
           "scheduled": true,
           "recorded_at": "2026-12-15T17:34:38.730554+00:00"
+        },
+        "long": {
+          "title": "The Glass That Fell From Nowhere: Earth\u2019s Silent Anomaly",
+          "core_subject": "Australasian Tektite Strewn Field",
+          "video_type": "medium",
+          "yt_video_id": "0k4eq1MeRqw",
+          "yt_link": "https://www.youtube.com/watch?v=0k4eq1MeRqw",
+          "fb_video_id": "1218117684219335",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/1218117684219335/",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T20:10:24.980642+00:00"
         }
       },
       "pt": {

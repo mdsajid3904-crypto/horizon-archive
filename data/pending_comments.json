@@ -44,6 +44,24 @@
       "publish_at_utc": "2026-12-15T23:00:00Z",
       "comment_text": "Você acha que a ciência vai explicar completamente Stellar Nucleosynthesis and Cosmic Lithium Depletion? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0
+    },
+    {
+      "id": "youtube_en_0k4eq1MeRqw",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "0k4eq1MeRqw",
+      "publish_at_utc": "2026-12-16T00:30:00Z",
+      "comment_text": "What fascinates you most about Australasian Tektite Strewn Field? Share your theory below!\n\nExplore the full documentary series here: https://www.youtube.com/playlist?list=PLZD0J4LFUuDI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1218117684219335",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1218117684219335",
+      "publish_at_utc": "2026-12-16T00:30:00Z",
+      "comment_text": "Do you think science will ever fully explain Australasian Tektite Strewn Field? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0
     }
   ]
 }

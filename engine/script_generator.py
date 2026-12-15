@@ -10,6 +10,7 @@ import re
 import time
 import hashlib
 import random
+import threading
 import urllib.request
 import urllib.error
 from typing import Dict, Any, List, Optional
@@ -228,17 +229,32 @@ def _validate_localized_text(text: str, lang: str, english_ref: str = "") -> boo
 class ScriptGenerator:
     def __init__(self):
         self.api_key = GEMINI_API_KEY
+        # Live-verified active Flash / Lite models prioritized by reliability & latency
         self.candidate_models = [
-            "gemini-3-flash-preview",
             "gemini-3.1-flash-lite-preview",
-            "gemini-flash-latest",
+            "gemini-3.1-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-3-flash-preview",
             "gemini-3.5-flash",
         ]
+        self._rr_lock = threading.Lock()
+        self._rr_index = 0
         self.cf_account = CLOUDFLARE_ACCOUNT_ID
         self.cf_token = CLOUDFLARE_API_TOKEN
 
+    def _next_round_robin_models(self) -> List[str]:
+        """Returns candidate models rotated via thread-safe round-robin index."""
+        models = list(self.candidate_models)
+        if not models:
+            return []
+        with self._rr_lock:
+            start = self._rr_index % len(models)
+            self._rr_index = (start + 1) % len(models)
+        return models[start:] + models[:start]
+
     def _call_gemini(self, prompt: str, max_tokens: int = 4096) -> Dict[str, Any]:
-        """Calls Gemini API with strict JSON mime type, transient backoff, and 70B Cloudflare fallback."""
+        """Calls Gemini API with thread-safe round-robin failover (2s switch on 503/429) and 70B Cloudflare emergency backup."""
         headers = {"Content-Type": "application/json"}
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
@@ -250,32 +266,32 @@ class ScriptGenerator:
         }
 
         if self.api_key:
-            for model in self.candidate_models:
+            ordered_models = self._next_round_robin_models()
+            for model in ordered_models:
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.api_key}"
-                for attempt in range(2):
-                    try:
-                        req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
-                        with urllib.request.urlopen(req, timeout=60) as resp:
-                            data = json.loads(resp.read().decode("utf-8"))
-                            text = data["candidates"][0]["content"]["parts"][0]["text"]
-                            parsed = clean_and_parse_json(text)
-                            if parsed and isinstance(parsed, dict):
-                                # Reject meta-schema definitions (which contain $schema or properties without actual scenes)
-                                if "$schema" in parsed or ("properties" in parsed and "scenes" not in parsed):
-                                    print(f"[WARN] Gemini model {model} returned JSON Schema metadata instead of data. Trying next...")
-                                    continue
-                                return parsed
-                    except urllib.error.HTTPError as he:
-                        print(f"[WARN] Gemini model {model} HTTP {he.code} (attempt {attempt + 1})")
-                        if he.code in (429, 503) and attempt == 0:
-                            time.sleep(3)
-                            continue
-                        break
-                    except Exception as e:
-                        print(f"[WARN] Gemini model {model} failed ({e}). Trying next...")
-                        break
+                try:
+                    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
+                    with urllib.request.urlopen(req, timeout=60) as resp:
+                        data = json.loads(resp.read().decode("utf-8"))
+                        text = data["candidates"][0]["content"]["parts"][0]["text"]
+                        parsed = clean_and_parse_json(text)
+                        if parsed and isinstance(parsed, dict):
+                            # Reject meta-schema definitions (which contain $schema or properties without actual scenes)
+                            if "$schema" in parsed or ("properties" in parsed and "scenes" not in parsed):
+                                print(f"[WARN] Gemini model {model} returned JSON Schema metadata instead of data. Switching...")
+                                continue
+                            return parsed
+                        print(f"[WARN] Gemini model {model} returned empty/unparseable JSON. Switching...")
+                except urllib.error.HTTPError as he:
+                    if he.code in (429, 503):
+                        print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model in 2s...")
+                        time.sleep(2)
+                    else:
+                        print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model...")
+                except Exception as e:
+                    print(f"[WARN] Gemini model {model} failed ({e}). Switching to next model...")
 
-        print("[+] Engaging Cloudflare Workers AI 70B Fallback...")
+        print("[+] All Gemini models busy/unavailable — engaging Cloudflare Workers AI 70B emergency backup...")
         return self._call_cloudflare_llm(prompt, max_tokens=max_tokens)
 
     def _call_cloudflare_llm(self, prompt: str, max_tokens: int = 4096) -> Dict[str, Any]:

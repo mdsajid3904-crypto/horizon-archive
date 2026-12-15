@@ -789,6 +789,14 @@
       "script_hash": "aa0a74452e94e1872bb6739ac268de47493e781396c3d75d23f2d7e158ae6a9d",
       "video_type": "long",
       "created_at": "2026-12-15T20:04:04.862582+00:00"
+    },
+    {
+      "topic_slug": "australasian-tektite-field-anomaly",
+      "core_subject": "Australasian Tektite Strewn Field",
+      "title": "Why Did Millions of Glass Rocks Fall at Once? (5/5)",
+      "script_hash": "ac13c51bd8dbfc021a0493842c6387eb388241e55a207837e019bf09ee18a7b9",
+      "video_type": "short",
+      "created_at": "2026-12-15T21:45:57.588093+00:00"
     }
   ],
   "used_media_ids": [
@@ -5716,6 +5724,56 @@
       "clip_id": "6826298",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T20:01:49.965105+00:00"
+    },
+    {
+      "clip_id": "3832301",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:44:23.103309+00:00"
+    },
+    {
+      "clip_id": "5517490",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:44:31.829354+00:00"
+    },
+    {
+      "clip_id": "5312344",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:44:40.833588+00:00"
+    },
+    {
+      "clip_id": "175489",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:44:49.716992+00:00"
+    },
+    {
+      "clip_id": "6929852",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:44:58.868721+00:00"
+    },
+    {
+      "clip_id": "8208108",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:45:07.742877+00:00"
+    },
+    {
+      "clip_id": "5051779",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:45:16.593186+00:00"
+    },
+    {
+      "clip_id": "11021",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:45:25.575529+00:00"
+    },
+    {
+      "clip_id": "2991478",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:45:34.678117+00:00"
+    },
+    {
+      "clip_id": "2525249",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T21:45:43.447032+00:00"
     }
   ],
   "videos": [
@@ -9792,6 +9850,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "australasian-tektite-field-anomaly",
+      "title": "Why Did Millions of Glass Rocks Fall at Once? (5/5)",
+      "script_hash": "ac13c51bd8dbfc021a0493842c6387eb388241e55a207837e019bf09ee18a7b9",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_australasian-tektite-field-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 36.14,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "An entire continent is blanketed in mysterious glass fragments that defy standard geological explanation. Discover the silent anomaly hidden across ten percent of Earth's surface.\n\n- Tektites are found across 50 million square kilometers.\n- No impact crater matches the massive debris field size.\n- Chemical composition suggests an origin beyond terrestrial volcanic activity.",
+          "hashtags": [
+            "#TektiteMystery",
+            "#GeologicalAnomaly",
+            "#AustralasianStrewnField",
+            "#GlassFromNowhere"
+          ],
+          "tags": [
+            "geology",
+            "tektites",
+            "science mystery",
+            "horizon archive",
+            "earth anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Millions of glass fragments suddenly appeared across Earth, yet the source remains completely invisible.\nCould this be the aftermath of an unknown cosmic collision?"
+        }
+      },
+      "id": "8478759b3f1e2a09d314c241fea807d2",
+      "created_at": "2026-12-15T21:45:57.626322+00:00",
+      "updated_at": "2026-12-15T21:54:04.699297+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9848,7 +9947,7 @@
     },
     "video_generation_en_short3": {
       "is_locked": false,
-      "locked_at": 1797284133.0100803,
+      "locked_at": 1797371026.534818,
       "locked_by": "shorts_short3"
     },
     "video_generation_ja_short1": {
@@ -10387,6 +10486,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-15T20:04:04.862582+00:00"
+      },
+      {
+        "topic_slug": "australasian-tektite-field-anomaly",
+        "core_subject": "Australasian Tektite Strewn Field",
+        "script_hash": "ac13c51bd8dbfc021a0493842c6387eb388241e55a207837e019bf09ee18a7b9",
+        "normalized_title": "why did millions of glass rocks fall at once 5 5",
+        "description_signature": "844f47ee70aa61cbe546d48b5cdd90dc166a14ea8612a91c5198ac7caaa8c747",
+        "description_preview": "An entire continent is blanketed in mysterious glass fragments that defy standard geological explanation. Discover the silent anomaly hidden across ten percent of Earth's surface.\n\n- Tektites are found across 50 million square kilometers.\n- No impact crater matches the massive debris field size.\n- C",
+        "hashtag_set": [
+          "#TektiteMystery",
+          "#GeologicalAnomaly",
+          "#AustralasianStrewnField",
+          "#GlassFromNowhere"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T21:45:57.588093+00:00"
       }
     ],
     "pt": [
@@ -11331,6 +11446,17 @@
           "fb_link": "https://www.facebook.com/1461566567041140/videos/1218117684219335/",
           "scheduled": true,
           "recorded_at": "2026-12-15T20:10:24.980642+00:00"
+        },
+        "short3": {
+          "title": "Why Did Millions of Glass Rocks Fall at Once? (5/5)",
+          "core_subject": "Australasian Tektite Strewn Field",
+          "video_type": "short",
+          "yt_video_id": "KlFy13hmSMc",
+          "yt_link": "https://www.youtube.com/shorts/KlFy13hmSMc",
+          "fb_video_id": "3588204324673639",
+          "fb_link": "https://www.facebook.com/reel/3588204324673639",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T21:54:04.692806+00:00"
         }
       },
       "pt": {

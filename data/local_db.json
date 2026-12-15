@@ -733,6 +733,14 @@
       "script_hash": "26639f20494b48f535c5d938f216a62d0faed1b526c0a0689dbcca6e95b76926",
       "video_type": "short",
       "created_at": "2026-12-15T12:29:06.734142+00:00"
+    },
+    {
+      "topic_slug": "bootes-void-baryon-echo",
+      "core_subject": "The Eridanus Supervoid Baryon Echo",
+      "title": "El eco fantasma del vac\u00edo c\u00f3smico (Parte 5/5)",
+      "script_hash": "2028b9ff819b18060c4a95bc71912081391d6b64f09d70b530340decb5310654",
+      "video_type": "short",
+      "created_at": "2026-12-15T14:51:32.203790+00:00"
     }
   ],
   "used_media_ids": [
@@ -9145,6 +9153,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "bootes-void-baryon-echo",
+      "title": "El eco fantasma del vac\u00edo c\u00f3smico (Parte 5/5)",
+      "script_hash": "2028b9ff819b18060c4a95bc71912081391d6b64f09d70b530340decb5310654",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bootes-void-baryon-echo_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 36.74,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Evidence suggests the cosmic void hides a residual acoustic imprint from the birth of reality. This final investigation reveals the impossible geometry of the Eridanus signature.\n\n* The Eridanus void spans 1.8 billion light-years of emptiness.\n* CMB temperature fluctuations suggest an external collision.\n* The signal matches mathematical models of bubble-universe interactions.",
+          "hashtags": [
+            "#EridanusVoid",
+            "#CosmicEcho",
+            "#BaryonAcoustic",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "cosmology",
+            "space mystery",
+            "horizon archive",
+            "deep space anomaly",
+            "science"
+          ]
+        },
+        "facebook": {
+          "caption": "A 1.8 billion light-year hole in space is hiding a signal from another universe.\nWhat happens when the void finally echoes back?"
+        }
+      },
+      "id": "aa522b0e890559fa57500c51145f167c",
+      "created_at": "2026-12-15T14:51:32.232846+00:00",
+      "updated_at": "2026-12-15T15:01:17.496360+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9161,7 +9210,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797259838.0263243,
+      "locked_at": 1797346047.0510144,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -9464,6 +9513,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T08:38:57.276880+00:00"
+      },
+      {
+        "topic_slug": "bootes-void-baryon-echo",
+        "core_subject": "The Eridanus Supervoid Baryon Echo",
+        "script_hash": "2028b9ff819b18060c4a95bc71912081391d6b64f09d70b530340decb5310654",
+        "normalized_title": "el eco fantasma del vac\u00edo c\u00f3smico",
+        "description_signature": "4f80b916e8ca48f2178c0daa4781040f1caa33a31ffd34924f1fffc17e48ad8b",
+        "description_preview": "Existe evidencia de que el vac\u00edo c\u00f3smico oculta un rastro ac\u00fastico residual del origen de la realidad. En esta investigaci\u00f3n final, revelamos la geometr\u00eda imposible de la firma en Eridanus. El vac\u00edo de Eridanus abarca 1.800 millones de a\u00f1os luz de absoluta nada. Las fluctuaciones en el CMB sugieren ",
+        "hashtag_set": [
+          "#Vac\u00edoDeEridanus",
+          "#EcoC\u00f3smico",
+          "#MisteriosDelUniverso",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T14:51:32.203790+00:00"
       }
     ],
     "fr": [
@@ -10498,6 +10563,21 @@
           "recorded_at": "2026-12-15T12:40:09.094690+00:00"
         }
       }
+    },
+    "2026-12-16": {
+      "es": {
+        "short2": {
+          "title": "El eco fantasma del vac\u00edo c\u00f3smico (Parte 5/5)",
+          "core_subject": "The Eridanus Supervoid Baryon Echo",
+          "video_type": "short",
+          "yt_video_id": "74wg3oZvd_4",
+          "yt_link": "https://www.youtube.com/shorts/74wg3oZvd_4",
+          "fb_video_id": "1752075076568769",
+          "fb_link": "https://www.facebook.com/reel/1752075076568769",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T15:01:17.371581+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -10508,10 +10588,10 @@
       "updated_at": "2026-12-15T12:40:09.105691+00:00"
     },
     "es": {
-      "series_number": 1,
-      "next_part": 5,
+      "series_number": 2,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-15T08:47:18.674430+00:00"
+      "updated_at": "2026-12-15T15:01:17.380595+00:00"
     },
     "en": {
       "series_number": 1,

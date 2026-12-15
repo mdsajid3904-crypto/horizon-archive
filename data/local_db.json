@@ -669,6 +669,14 @@
       "script_hash": "c577bc8a8c4d853d112be0b79bd7a7fe846de4ddd41d3d8901547c888e2d01cf",
       "video_type": "short",
       "created_at": "2026-12-15T05:17:06.522381+00:00"
+    },
+    {
+      "topic_slug": "the-shadow-of-j1407b",
+      "core_subject": "J1407b Ring System",
+      "title": "\u5b58\u5728\u3057\u3066\u306f\u3044\u3051\u306a\u3044\u60d1\u661f\uff1f\u571f\u661f\u306e200\u500d\u306e\u5de8\u5927\u74b0\u3092\u6301\u3064J1407b\u306e\u8b0e",
+      "script_hash": "ecf0081430c1547d86457d99a92e7680d73457614430d38d39a803068a152d27",
+      "video_type": "long",
+      "created_at": "2026-12-15T06:54:42.847618+00:00"
     }
   ],
   "used_media_ids": [
@@ -4771,6 +4779,161 @@
       "clip_id": "2290189",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T05:16:08.994797+00:00"
+    },
+    {
+      "clip_id": "4806599",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:33:26.779630+00:00"
+    },
+    {
+      "clip_id": "2301040",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:37:43.396386+00:00"
+    },
+    {
+      "clip_id": "5255043",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:38:00.268036+00:00"
+    },
+    {
+      "clip_id": "3312216",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:38:17.107750+00:00"
+    },
+    {
+      "clip_id": "67537",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:38:34.487294+00:00"
+    },
+    {
+      "clip_id": "1905556",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:38:50.531648+00:00"
+    },
+    {
+      "clip_id": "3050615",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:39:06.779086+00:00"
+    },
+    {
+      "clip_id": "2119287",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:39:24.721721+00:00"
+    },
+    {
+      "clip_id": "1930667",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:39:42.851105+00:00"
+    },
+    {
+      "clip_id": "3331451",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:39:58.944697+00:00"
+    },
+    {
+      "clip_id": "6963243",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:40:15.599829+00:00"
+    },
+    {
+      "clip_id": "8338929",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:40:32.388994+00:00"
+    },
+    {
+      "clip_id": "2697951",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:40:50.185408+00:00"
+    },
+    {
+      "clip_id": "4319675",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:41:06.256109+00:00"
+    },
+    {
+      "clip_id": "11622",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:41:23.318387+00:00"
+    },
+    {
+      "clip_id": "4159500",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:41:40.211346+00:00"
+    },
+    {
+      "clip_id": "1843350",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:41:56.394441+00:00"
+    },
+    {
+      "clip_id": "993127",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:42:13.072115+00:00"
+    },
+    {
+      "clip_id": "5928036",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:42:30.544666+00:00"
+    },
+    {
+      "clip_id": "1004250",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:42:47.511911+00:00"
+    },
+    {
+      "clip_id": "1853491",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:43:04.230685+00:00"
+    },
+    {
+      "clip_id": "4018835",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:43:21.214660+00:00"
+    },
+    {
+      "clip_id": "84678",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:43:38.463642+00:00"
+    },
+    {
+      "clip_id": "11185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:43:55.940782+00:00"
+    },
+    {
+      "clip_id": "3572336",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:44:12.907684+00:00"
+    },
+    {
+      "clip_id": "2234343",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:44:27.710370+00:00"
+    },
+    {
+      "clip_id": "6392523",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:44:44.233220+00:00"
+    },
+    {
+      "clip_id": "824194",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:45:00.766952+00:00"
+    },
+    {
+      "clip_id": "7242341",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:45:17.846886+00:00"
+    },
+    {
+      "clip_id": "7134709",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:45:34.185168+00:00"
+    },
+    {
+      "clip_id": "1845068",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T06:45:50.461404+00:00"
     }
   ],
   "videos": [
@@ -8217,6 +8380,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-shadow-of-j1407b",
+      "title": "\u5b58\u5728\u3057\u3066\u306f\u3044\u3051\u306a\u3044\u60d1\u661f\uff1f\u571f\u661f\u306e200\u500d\u306e\u5de8\u5927\u74b0\u3092\u6301\u3064J1407b\u306e\u8b0e",
+      "script_hash": "ecf0081430c1547d86457d99a92e7680d73457614430d38d39a803068a152d27",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-shadow-of-j1407b_ja.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-shadow-of-j1407b_ja.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "ja",
+        "duration": 1923.5024999999996,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Deep within the Centaurus constellation, astronomers identified an object that defies standard planetary formation models. J1407b features a ring system spanning nearly 120 million kilometers, dwarfing Saturn's rings by a factor of 200. This massive structure consists of dozens of distinct rings, each composed of dust, rock, and icy debris, casting deep, irregular shadows that suggest the presence of massive exomoons currently carving out gaps within the orbital plane.\n\nThe discovery challenges our fundamental understanding of how gas giants evolve. Unlike the thin, stable rings of our own solar system, this system is dynamic and colossal, suggesting a high-energy environment where massive ring gaps are created by orbiting companions. The sheer scale of these rings implies a gravitational architecture that remains largely theoretical, pushing the limits of current orbital mechanics and protoplanetary disk simulations.\n\nResearchers are now analyzing the light curves captured during long-duration occultation events to map the density and composition of this alien ring structure. The data indicates that the rings are not merely remnants of formation but active, evolving features that may persist for millions of years. This anomaly acts as a laboratory for studying the early stages of satellite formation and the chaotic processes governing large-scale orbital debris in deep space.\n\nAs we look further into the data, the implications for exoplanetary science are profound. If such gargantuan systems are common, the way we categorize planets and their potential for hosting moons must be entirely re-evaluated. This deep dive explores the mechanics behind the shadows, the gravitational influence of hidden exomoons, and what this massive structure reveals about the architecture of the cosmos.",
+          "hashtags": [
+            "#J1407b",
+            "#ExoplanetRings",
+            "#OrbitalDynamics",
+            "#CosmicStructures"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "J1407b",
+            "exoplanets",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "A ring system 200 times larger than Saturn's, hiding in the darkness of the Centaurus constellation. It defies everything we know about planetary evolution. Explore the silent, massive architecture of J1407b. #J1407b #DeepSpace #Astronomy"
+        }
+      },
+      "id": "1f4e3a423c0d1310aa717431c6271395",
+      "created_at": "2026-12-15T06:54:42.865715+00:00",
+      "updated_at": "2026-12-15T07:08:32.339404+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -8298,7 +8506,7 @@
     },
     "video_generation_ja_long": {
       "is_locked": false,
-      "locked_at": 1797231627.4138498,
+      "locked_at": 1797316295.8003166,
       "locked_by": "long_pipeline"
     },
     "video_generation_ko_long": {
@@ -8827,6 +9035,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T04:38:48.117291+00:00"
+      },
+      {
+        "topic_slug": "the-shadow-of-j1407b",
+        "core_subject": "J1407b Ring System",
+        "script_hash": "ecf0081430c1547d86457d99a92e7680d73457614430d38d39a803068a152d27",
+        "normalized_title": "\u5b58\u5728\u3057\u3066\u306f\u3044\u3051\u306a\u3044\u60d1\u661f \u571f\u661f\u306e200\u500d\u306e\u5de8\u5927\u74b0\u3092\u6301\u3064j1407b\u306e\u8b0e",
+        "description_signature": "b4737043d0df81fd6c7c329b9b8322976d60682da79d3fd63e4a6414e0647cf4",
+        "description_preview": "\u30b1\u30f3\u30bf\u30a6\u30eb\u30b9\u5ea7\u306e\u6df1\u6df5\u306b\u3001\u60d1\u661f\u5f62\u6210\u306e\u5e38\u8b58\u3092\u8986\u3059\u8b0e\u306e\u5929\u4f53\u300cJ1407b\u300d\u304c\u5b58\u5728\u3057\u307e\u3059\u3002\u305d\u306e\u74b0\u306e\u30b7\u30b9\u30c6\u30e0\u306f\u571f\u661f\u306e200\u500d\u3068\u3044\u3046\u6841\u5916\u308c\u306e\u898f\u6a21\u3092\u8a87\u308a\u3001\u76f4\u5f84\u306f\u7d041\u51042000\u4e07\u30ad\u30ed\u30e1\u30fc\u30c8\u30eb\u306b\u3082\u53ca\u3073\u307e\u3059\u3002\u306a\u305c\u3053\u308c\u307b\u3069\u5de8\u5927\u306a\u74b0\u304c\u7dad\u6301\u3055\u308c\u3066\u3044\u308b\u306e\u304b\uff1f\u305d\u3053\u306b\u306f\u672a\u77e5\u306e\u5de8\u5927\u885b\u661f\u304c\u96a0\u3055\u308c\u3066\u3044\u308b\u306e\u3067\u3057\u3087\u3046\u304b\u3002\u4eca\u56de\u306f\u3001\u73fe\u4ee3\u5929\u6587\u5b66\u306e\u9650\u754c\u306b\u6311\u3080J1407b\u306e\u5168\u8c8c\u3068\u3001\u305d\u3053\u306b\u96a0\u3055\u308c\u305f\u58ee\u5927\u306a\u5b87\u5b99\u306e\u30e1\u30ab\u30cb\u30ba\u30e0\u3092\u5fb9\u5e95\u89e3\u8aac\u3057\u307e\u3059\u3002",
+        "hashtag_set": [
+          "#J1407b",
+          "#\u5de8\u5927\u60d1\u661f",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u7cfb\u5916\u60d1\u661f"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-15T06:54:42.847618+00:00"
       }
     ],
     "ko": [
@@ -9321,6 +9545,17 @@
           "fb_link": "https://www.facebook.com/reel/1184744434108249",
           "scheduled": true,
           "recorded_at": "2026-12-15T04:42:15.975292+00:00"
+        },
+        "long": {
+          "title": "\u5b58\u5728\u3057\u3066\u306f\u3044\u3051\u306a\u3044\u60d1\u661f\uff1f\u571f\u661f\u306e200\u500d\u306e\u5de8\u5927\u74b0\u3092\u6301\u3064J1407b\u306e\u8b0e",
+          "core_subject": "J1407b Ring System",
+          "video_type": "deep_dive",
+          "yt_video_id": "17RvTPSlTZg",
+          "yt_link": "https://www.youtube.com/watch?v=17RvTPSlTZg",
+          "fb_video_id": "1934071370757987",
+          "fb_link": "https://www.facebook.com/1480340638496773/videos/1934071370757987/",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T07:08:32.333817+00:00"
         }
       },
       "ko": {

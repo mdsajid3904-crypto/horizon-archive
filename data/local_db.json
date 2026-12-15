@@ -757,6 +757,14 @@
       "script_hash": "98abf96b36c4317f2d8fa116ddd2baa73f68eb3a02cac7443d6764ca501ad194",
       "video_type": "short",
       "created_at": "2026-12-15T16:33:23.706764+00:00"
+    },
+    {
+      "topic_slug": "milky-way-radio-filaments",
+      "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+      "title": "1 000 filaments radio : l'anomalie galactique (Partie 3/5)",
+      "script_hash": "63f2d43090080a398e9443703327eba6952f26b6d02694812499c8a872bcba4a",
+      "video_type": "short",
+      "created_at": "2026-12-15T16:50:48.462313+00:00"
     }
   ],
   "used_media_ids": [
@@ -5414,6 +5422,66 @@
       "clip_id": "7220327",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T15:21:34.536891+00:00"
+    },
+    {
+      "clip_id": "9968062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:47:32.977177+00:00"
+    },
+    {
+      "clip_id": "6087675",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:47:41.483790+00:00"
+    },
+    {
+      "clip_id": "5452722",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:47:49.881158+00:00"
+    },
+    {
+      "clip_id": "4056361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:47:58.245617+00:00"
+    },
+    {
+      "clip_id": "8190240",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:06.579263+00:00"
+    },
+    {
+      "clip_id": "505139",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:15.530620+00:00"
+    },
+    {
+      "clip_id": "10310306",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:23.726803+00:00"
+    },
+    {
+      "clip_id": "2288695",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:32.179095+00:00"
+    },
+    {
+      "clip_id": "6836440",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:41.240462+00:00"
+    },
+    {
+      "clip_id": "5742416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:49.646204+00:00"
+    },
+    {
+      "clip_id": "6538786",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:48:57.822439+00:00"
+    },
+    {
+      "clip_id": "7251323",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T16:49:05.959974+00:00"
     }
   ],
   "videos": [
@@ -9321,6 +9389,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "milky-way-radio-filaments",
+      "title": "1 000 filaments radio : l'anomalie galactique (Partie 3/5)",
+      "script_hash": "63f2d43090080a398e9443703327eba6952f26b6d02694812499c8a872bcba4a",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_milky-way-radio-filaments_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 43.39,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the heart of the Milky Way, a thousand mysterious radio filaments defy every known law of astrophysics. These massive, glowing structures are organized in an order that shouldn't exist in nature.\n\n- Each filament spans tens of light-years in length.\n- They appear perfectly aligned with the galactic magnetic field.\n- Current models cannot explain their uniform, synchronized emission patterns.",
+          "hashtags": [
+            "#GalacticFilaments",
+            "#RadioAstronomy",
+            "#MilkyWayMystery",
+            "#CosmicMagneticField"
+          ],
+          "tags": [
+            "space anomaly",
+            "astrophysics",
+            "milky way",
+            "horizon archive",
+            "science mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A thousand massive radio filaments are screaming from the center of our galaxy.\nAre these structures cosmic accidents or the remnants of something entirely artificial?"
+        }
+      },
+      "id": "b1733625baecf14fd88ad2ec1c7e5a22",
+      "created_at": "2026-12-15T16:50:48.480373+00:00",
+      "updated_at": "2026-12-15T17:00:44.084970+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9347,7 +9456,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797266781.32512,
+      "locked_at": 1797353202.0003116,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {
@@ -9754,6 +9863,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-15T15:27:23.580218+00:00"
+      },
+      {
+        "topic_slug": "milky-way-radio-filaments",
+        "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+        "script_hash": "63f2d43090080a398e9443703327eba6952f26b6d02694812499c8a872bcba4a",
+        "normalized_title": "1 000 filaments radio l anomalie galactique",
+        "description_signature": "73493db7d8e12134eeef8b2100045f84c78ebb9175c1e6570c2184f0ff8b23da",
+        "description_preview": "Au c\u0153ur de la Voie lact\u00e9e, un millier de filaments radio myst\u00e9rieux d\u00e9fient toutes les lois de l'astrophysique. Ces structures massives et lumineuses pr\u00e9sentent un ordre qui ne devrait pas exister dans la nature.\n\n- Chaque filament s'\u00e9tend sur des dizaines d'ann\u00e9es-lumi\u00e8re.\n- Un alignement parfait a",
+        "hashtag_set": [
+          "#VoieLact\u00e9e",
+          "#Astronomie",
+          "#Myst\u00e8reCosmique",
+          "#Astrophysique"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T16:50:48.462313+00:00"
       }
     ],
     "en": [
@@ -10748,6 +10873,17 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/2249787122275956/",
           "scheduled": true,
           "recorded_at": "2026-12-15T15:33:02.890710+00:00"
+        },
+        "short3": {
+          "title": "1 000 filaments radio : l'anomalie galactique (Partie 3/5)",
+          "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+          "video_type": "short",
+          "yt_video_id": "t7zpwZlPxRI",
+          "yt_link": "https://www.youtube.com/shorts/t7zpwZlPxRI",
+          "fb_video_id": "1162330183052653",
+          "fb_link": "https://www.facebook.com/reel/1162330183052653",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T17:00:44.078588+00:00"
         }
       },
       "de": {

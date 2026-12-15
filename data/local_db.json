@@ -741,6 +741,14 @@
       "script_hash": "2028b9ff819b18060c4a95bc71912081391d6b64f09d70b530340decb5310654",
       "video_type": "short",
       "created_at": "2026-12-15T14:51:32.203790+00:00"
+    },
+    {
+      "topic_slug": "galactic-center-radio-filaments",
+      "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+      "title": "1 000 filaments myst\u00e9rieux hurlent au centre de notre galaxie",
+      "script_hash": "c9b17427a1034d2b82b6af4b7fc1ddad5348152ac4b15fc4460280953dfddb34",
+      "video_type": "long",
+      "created_at": "2026-12-15T15:27:23.580218+00:00"
     }
   ],
   "used_media_ids": [
@@ -5373,6 +5381,31 @@
       "clip_id": "11152",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T12:27:56.289890+00:00"
+    },
+    {
+      "clip_id": "5148645",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T15:18:23.092201+00:00"
+    },
+    {
+      "clip_id": "6374675",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T15:19:11.086988+00:00"
+    },
+    {
+      "clip_id": "5132276",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T15:19:58.626868+00:00"
+    },
+    {
+      "clip_id": "5261062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T15:20:46.478021+00:00"
+    },
+    {
+      "clip_id": "7220327",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T15:21:34.536891+00:00"
     }
   ],
   "videos": [
@@ -9194,6 +9227,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "galactic-center-radio-filaments",
+      "title": "1 000 filaments myst\u00e9rieux hurlent au centre de notre galaxie",
+      "script_hash": "c9b17427a1034d2b82b6af4b7fc1ddad5348152ac4b15fc4460280953dfddb34",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_galactic-center-radio-filaments_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_galactic-center-radio-filaments_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "fr",
+        "duration": 549.36,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Hidden within the chaotic heart of the Milky Way lies a mystery that has baffled astronomers for four decades. New high-resolution imaging has revealed over one thousand mysterious radio filaments, stretching up to 150 light-years long, hanging vertically in the galactic center. These organized, parallel structures defy the gravitational turbulence of the core, suggesting a massive magnetic engine we are only beginning to understand.\n\nIn this investigation, we explore the origin of these cosmic strands and the near-light-speed particles that inhabit them. From the discovery of the first few 'strings' to the recent mapping of an entire 'cosmic harp,' we delve into the physics of synchrotron radiation and the invisible forces shaping our galaxy. What created these structures, and why are they perfectly aligned in a region of space defined by chaos?\n\nKey Discoveries:\n1. Over 1,000 linear filaments identified in the galactic core.\n2. Strands reaching lengths of 150 light-years while remaining perfectly straight.\n3. High-energy electrons moving at relativistic speeds along magnetic flux tubes.\n4. The unique vertical orientation that distinguishes them from horizontal galactic structures.\n5. The potential connection to a massive outflow event from millions of years ago.",
+          "hashtags": [
+            "#CosmicAnomalies",
+            "#Astrophysics",
+            "#MilkyWayMystery",
+            "#RadioAstronomy"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "radio filaments",
+            "galactic center",
+            "magnetic fields"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep within the heart of our galaxy, 1,000 mysterious strands of plasma are screaming across the radio spectrum. They are 150 light-years long, perfectly parallel, and defy every law of galactic motion. What is the invisible engine powering this cosmic harp? #CosmicMystery #MilkyWay #SpaceDiscovery"
+        }
+      },
+      "id": "45e32e6ad675b69860d1154243f0ca2e",
+      "created_at": "2026-12-15T15:27:23.614037+00:00",
+      "updated_at": "2026-12-15T15:33:02.897210+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -9320,7 +9398,7 @@
     },
     "video_generation_fr_long": {
       "is_locked": false,
-      "locked_at": 1797261206.5568671,
+      "locked_at": 1797347680.8866572,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short2": {
@@ -9595,6 +9673,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T08:17:58.638779+00:00"
+      },
+      {
+        "topic_slug": "galactic-center-radio-filaments",
+        "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+        "script_hash": "c9b17427a1034d2b82b6af4b7fc1ddad5348152ac4b15fc4460280953dfddb34",
+        "normalized_title": "1 000 filaments myst\u00e9rieux hurlent au centre de notre galaxie",
+        "description_signature": "bcf5beaaec1107d96222f1d5fc2c6915e737141c435426767b2e2676a25f8561",
+        "description_preview": "Cach\u00e9 au c\u0153ur chaotique de la Voie Lact\u00e9e se trouve un myst\u00e8re qui intrigue les astronomes depuis quatre d\u00e9cennies. De nouvelles images haute r\u00e9solution ont r\u00e9v\u00e9l\u00e9 plus de mille filaments radio myst\u00e9rieux, s'\u00e9tendant sur 150 ann\u00e9es-lumi\u00e8re, suspendus verticalement au centre galactique. Ces structure",
+        "hashtag_set": [
+          "#HarpeCosmique",
+          "#VoieLact\u00e9e",
+          "#Myst\u00e8reSpatial",
+          "#Astronomie"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-15T15:27:23.580218+00:00"
       }
     ],
     "en": [
@@ -10576,6 +10670,19 @@
           "fb_link": "https://www.facebook.com/reel/1752075076568769",
           "scheduled": true,
           "recorded_at": "2026-12-15T15:01:17.371581+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "1 000 filaments myst\u00e9rieux hurlent au centre de notre galaxie",
+          "core_subject": "The 1,000 Radio Filaments of the Milky Way",
+          "video_type": "medium",
+          "yt_video_id": "66IPo6ZfHdk",
+          "yt_link": "https://www.youtube.com/watch?v=66IPo6ZfHdk",
+          "fb_video_id": "2249787122275956",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/2249787122275956/",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T15:33:02.890710+00:00"
         }
       }
     }

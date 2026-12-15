@@ -693,6 +693,14 @@
       "script_hash": "708dd05acd6b9ba5bd0e023fdade8c2a64915d6dac45bbe7fb22224a6b042e84",
       "video_type": "short",
       "created_at": "2026-12-15T08:17:58.638779+00:00"
+    },
+    {
+      "topic_slug": "pillars-of-creation-ghost-paradox",
+      "core_subject": "The Eagle Nebula's Ghostly Pillars",
+      "title": "Ya fueron destruidos: Los Pilares (Parte 4/5)",
+      "script_hash": "db97d221b2d76e3923173a466cce414614d67cbf501640fd46d2ca4cea5614ba",
+      "video_type": "short",
+      "created_at": "2026-12-15T08:38:57.276880+00:00"
     }
   ],
   "used_media_ids": [
@@ -5060,6 +5068,56 @@
       "clip_id": "7532889",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T08:16:52.742798+00:00"
+    },
+    {
+      "clip_id": "7698475",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:36:41.984341+00:00"
+    },
+    {
+      "clip_id": "2734107",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:36:50.537085+00:00"
+    },
+    {
+      "clip_id": "5375106",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:36:59.426440+00:00"
+    },
+    {
+      "clip_id": "5234306",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:07.837757+00:00"
+    },
+    {
+      "clip_id": "7999465",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:16.387595+00:00"
+    },
+    {
+      "clip_id": "9864294",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:25.152388+00:00"
+    },
+    {
+      "clip_id": "9889582",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:33.836730+00:00"
+    },
+    {
+      "clip_id": "11608",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:42.779065+00:00"
+    },
+    {
+      "clip_id": "7698474",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:37:51.748307+00:00"
+    },
+    {
+      "clip_id": "8199764",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T08:38:00.513510+00:00"
     }
   ],
   "videos": [
@@ -8634,6 +8692,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "pillars-of-creation-ghost-paradox",
+      "title": "Ya fueron destruidos: Los Pilares (Parte 4/5)",
+      "script_hash": "db97d221b2d76e3923173a466cce414614d67cbf501640fd46d2ca4cea5614ba",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_pillars-of-creation-ghost-paradox_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 39.7,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "The Pillars of Creation are one of the most iconic structures in the universe, but they might be a total illusion. New data suggests we are looking at a celestial ghost that was destroyed thousands of years ago.",
+          "hashtags": [
+            "#PillarsOfCreation",
+            "#SupernovaGhost",
+            "#CosmicParadox",
+            "#EagleNebula"
+          ],
+          "tags": [
+            "space mystery",
+            "nebula",
+            "astronomy",
+            "horizon archive",
+            "supernova shockwave"
+          ]
+        },
+        "facebook": {
+          "caption": "A structure five light-years tall is currently being hunted by a supernova blast. Case #04 reveals the universe's most famous ghost. #PillarsOfCreation #SpaceMystery #Cosmos"
+        }
+      },
+      "id": "c2ea5e6fbb0968d200158ca806b5613c",
+      "created_at": "2026-12-15T08:38:57.313795+00:00",
+      "updated_at": "2026-12-15T08:47:18.679293+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -8730,7 +8829,7 @@
     },
     "video_generation_es_short1": {
       "is_locked": false,
-      "locked_at": 1797239106.2457554,
+      "locked_at": 1797323740.6900673,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short3": {
@@ -8921,6 +9020,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T19:14:59.738673+00:00"
+      },
+      {
+        "topic_slug": "pillars-of-creation-ghost-paradox",
+        "core_subject": "The Eagle Nebula's Ghostly Pillars",
+        "script_hash": "db97d221b2d76e3923173a466cce414614d67cbf501640fd46d2ca4cea5614ba",
+        "normalized_title": "ya fueron destruidos los pilares",
+        "description_signature": "cb52c8d6eaccfb2ca06230a0f7a4548524a752fcb72af51edbed612b5ff6605c",
+        "description_preview": "Los Pilares de la Creaci\u00f3n son una de las estructuras m\u00e1s ic\u00f3nicas del cosmos, pero podr\u00edan ser un espejismo. Nuevos datos sugieren que lo que vemos es un fantasma celestial que fue aniquilado hace miles de a\u00f1os.",
+        "hashtag_set": [
+          "#PilaresDeLaCreacion",
+          "#MisteriosDelEspacio",
+          "#NebulosaDelAguila",
+          "#Astrofisica"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T08:38:57.276880+00:00"
       }
     ],
     "fr": [
@@ -9695,6 +9810,17 @@
           "fb_link": "https://www.facebook.com/reel/2263176514540430",
           "scheduled": true,
           "recorded_at": "2026-12-14T19:21:09.159628+00:00"
+        },
+        "short1": {
+          "title": "Ya fueron destruidos: Los Pilares (Parte 4/5)",
+          "core_subject": "The Eagle Nebula's Ghostly Pillars",
+          "video_type": "short",
+          "yt_video_id": "U7D8ArcpPa8",
+          "yt_link": "https://www.youtube.com/shorts/U7D8ArcpPa8",
+          "fb_video_id": "1190263636672395",
+          "fb_link": "https://www.facebook.com/reel/1190263636672395",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T08:47:18.668464+00:00"
         }
       },
       "fr": {
@@ -9863,9 +9989,9 @@
     },
     "es": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-14T15:06:37.796973+00:00"
+      "updated_at": "2026-12-15T08:47:18.674430+00:00"
     },
     "en": {
       "series_number": 1,

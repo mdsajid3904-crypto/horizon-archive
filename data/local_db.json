@@ -749,6 +749,14 @@
       "script_hash": "c9b17427a1034d2b82b6af4b7fc1ddad5348152ac4b15fc4460280953dfddb34",
       "video_type": "long",
       "created_at": "2026-12-15T15:27:23.580218+00:00"
+    },
+    {
+      "topic_slug": "bootes-void-filament-ghosts",
+      "core_subject": "The Cosmic Web Filaments",
+      "title": "Das unsichtbare Skelett des Alls: Das kosmische Netz (Teil 5/5)",
+      "script_hash": "98abf96b36c4317f2d8fa116ddd2baa73f68eb3a02cac7443d6764ca501ad194",
+      "video_type": "short",
+      "created_at": "2026-12-15T16:33:23.706764+00:00"
     }
   ],
   "used_media_ids": [
@@ -9272,6 +9280,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "bootes-void-filament-ghosts",
+      "title": "Das unsichtbare Skelett des Alls: Das kosmische Netz (Teil 5/5)",
+      "script_hash": "98abf96b36c4317f2d8fa116ddd2baa73f68eb3a02cac7443d6764ca501ad194",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bootes-void-filament-ghosts_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short3",
+        "duration": 39.67,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Invisible structures connect the universe, yet they defy conventional detection methods. We explore the hidden architecture governing galactic distribution.\n- Cosmic filaments contain 60% of baryonic matter.\n- Dark matter gravity anchors these invisible bridges.\n- They represent the largest structures in existence.",
+          "hashtags": [
+            "#CosmicWeb",
+            "#DarkMatter",
+            "#Astrophysics",
+            "#FilamentNetwork"
+          ],
+          "tags": [
+            "cosmic web",
+            "dark matter",
+            "space mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The universe is held together by invisible threads we cannot see.\nWhat happens when these cosmic bridges suddenly begin to fray?"
+        }
+      },
+      "id": "d313ee2b48a590e53d39f361dfc12060",
+      "created_at": "2026-12-15T16:33:23.752891+00:00",
+      "updated_at": "2026-12-15T16:36:47.836118+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9293,7 +9342,7 @@
     },
     "video_generation_de_short3": {
       "is_locked": false,
-      "locked_at": 1797177271.799696,
+      "locked_at": 1797352019.7294064,
       "locked_by": "shorts_short3"
     },
     "video_generation_fr_short3": {
@@ -9493,6 +9542,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T12:29:06.734142+00:00"
+      },
+      {
+        "topic_slug": "bootes-void-filament-ghosts",
+        "core_subject": "The Cosmic Web Filaments",
+        "script_hash": "98abf96b36c4317f2d8fa116ddd2baa73f68eb3a02cac7443d6764ca501ad194",
+        "normalized_title": "das unsichtbare skelett des alls das kosmische netz",
+        "description_signature": "1e782ccfe1325c8f3b17b31e40cbcbe191a9d1ee8f20dfe295aa75b1d4c43aa5",
+        "description_preview": "Unsichtbare Strukturen durchziehen das Universum und entziehen sich bisher jedem Nachweis. Wir entschl\u00fcsseln die verborgene Architektur, die die Verteilung der Galaxien im All bestimmt. Diese kosmischen Filamente enthalten 60% der gesamten baryonischen Materie und werden durch die Schwerkraft der Du",
+        "hashtag_set": [
+          "#KosmischesNetz",
+          "#DunkleMaterie",
+          "#Weltraumforschung",
+          "#Astrophysik"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T16:33:23.706764+00:00"
       }
     ],
     "es": [
@@ -10683,6 +10748,19 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/2249787122275956/",
           "scheduled": true,
           "recorded_at": "2026-12-15T15:33:02.890710+00:00"
+        }
+      },
+      "de": {
+        "short3": {
+          "title": "Das unsichtbare Skelett des Alls: Das kosmische Netz (Teil 5/5)",
+          "core_subject": "The Cosmic Web Filaments",
+          "video_type": "short",
+          "yt_video_id": "CHvRKLx0Mng",
+          "yt_link": "https://www.youtube.com/shorts/CHvRKLx0Mng",
+          "fb_video_id": "1586665479932581",
+          "fb_link": "https://www.facebook.com/reel/1586665479932581",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T16:36:47.829327+00:00"
         }
       }
     }

@@ -44,6 +44,15 @@
       "publish_at_utc": "2026-12-15T21:15:00Z",
       "comment_text": "Pensez-vous que la science expliquera un jour The 1,000 Radio Filaments of the Milky Way ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2002893464018916",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2002893464018916",
+      "publish_at_utc": "2026-12-15T22:00:00Z",
+      "comment_text": "Do you think science will ever fully explain RX J1856.5-3754? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0
     }
   ]
 }

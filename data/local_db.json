@@ -765,6 +765,14 @@
       "script_hash": "63f2d43090080a398e9443703327eba6952f26b6d02694812499c8a872bcba4a",
       "video_type": "short",
       "created_at": "2026-12-15T16:50:48.462313+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-neutron-star-wanderer",
+      "core_subject": "RX J1856.5-3754",
+      "title": "The Rogue Star That Should Not Exist (Part 4/5)",
+      "script_hash": "b5f30f10047a7220151c0c4d05e547c0dc21a4c557f24145d1c2b24ef364462d",
+      "video_type": "short",
+      "created_at": "2026-12-15T17:24:21.878673+00:00"
     }
   ],
   "used_media_ids": [
@@ -5482,6 +5490,66 @@
       "clip_id": "7251323",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T16:49:05.959974+00:00"
+    },
+    {
+      "clip_id": "4576072",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:22:18.369849+00:00"
+    },
+    {
+      "clip_id": "8908843",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:22:27.398526+00:00"
+    },
+    {
+      "clip_id": "1867636",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:22:36.364416+00:00"
+    },
+    {
+      "clip_id": "7744557",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:22:44.974109+00:00"
+    },
+    {
+      "clip_id": "3755884",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:22:53.563608+00:00"
+    },
+    {
+      "clip_id": "5129279",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:02.242386+00:00"
+    },
+    {
+      "clip_id": "7505208",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:11.024909+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:19.563936+00:00"
+    },
+    {
+      "clip_id": "10484019",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:28.165700+00:00"
+    },
+    {
+      "clip_id": "2000785",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:38.109027+00:00"
+    },
+    {
+      "clip_id": "625032",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:46.638263+00:00"
+    },
+    {
+      "clip_id": "4055838",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T17:23:55.162137+00:00"
     }
   ],
   "videos": [
@@ -9430,6 +9498,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-neutron-star-wanderer",
+      "title": "The Rogue Star That Should Not Exist (Part 4/5)",
+      "script_hash": "b5f30f10047a7220151c0c4d05e547c0dc21a4c557f24145d1c2b24ef364462d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-neutron-star-wanderer.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 43.1,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A dense stellar remnant drifts through the void, defying every known model of neutron star evolution. This solitary wanderer reveals a cooling rate that challenges the fundamental laws of stellar thermodynamics.\n\n* RX J1856.5-3754 is the closest known isolated neutron star to Earth.\n* Its surface temperature is far cooler than standard models predict for its age.\n* It lacks the expected intense magnetic field signatures found in pulsars.",
+          "hashtags": [
+            "#NeutronStar",
+            "#StellarEvolution",
+            "#CosmicAnomaly",
+            "#RXJ1856"
+          ],
+          "tags": [
+            "neutron star",
+            "space mystery",
+            "stellar physics",
+            "horizon archive",
+            "deep space"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is drifting alone through space, cooling far faster than the laws of physics allow.\nWhat is draining the heat from this dead giant?"
+        }
+      },
+      "id": "01d24a12c01a5dc74364ca59c1e71b95",
+      "created_at": "2026-12-15T17:24:21.904000+00:00",
+      "updated_at": "2026-12-15T17:34:38.775632+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9461,7 +9570,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797269629.1498265,
+      "locked_at": 1797355276.6716235,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -9993,6 +10102,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T21:38:19.484938+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-neutron-star-wanderer",
+        "core_subject": "RX J1856.5-3754",
+        "script_hash": "b5f30f10047a7220151c0c4d05e547c0dc21a4c557f24145d1c2b24ef364462d",
+        "normalized_title": "the rogue star that should not exist",
+        "description_signature": "7c3f95bdb4bf4c72d58efd1acb7ee44adf7b74aeda03ad2b062f7787c328fbae",
+        "description_preview": "A dense stellar remnant drifts through the void, defying every known model of neutron star evolution. This solitary wanderer reveals a cooling rate that challenges the fundamental laws of stellar thermodynamics.\n\n* RX J1856.5-3754 is the closest known isolated neutron star to Earth.\n* Its surface te",
+        "hashtag_set": [
+          "#NeutronStar",
+          "#StellarEvolution",
+          "#CosmicAnomaly",
+          "#RXJ1856"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T17:24:21.878673+00:00"
       }
     ],
     "pt": [
@@ -10898,6 +11023,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-15T16:36:47.829327+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "The Rogue Star That Should Not Exist (Part 4/5)",
+          "core_subject": "RX J1856.5-3754",
+          "video_type": "short",
+          "yt_video_id": "e4oS71EYH1Y",
+          "yt_link": "https://www.youtube.com/shorts/e4oS71EYH1Y",
+          "fb_video_id": "2002893464018916",
+          "fb_link": "https://www.facebook.com/reel/2002893464018916",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T17:34:38.730554+00:00"
+        }
       }
     }
   },
@@ -10916,9 +11054,9 @@
     },
     "en": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-14T17:43:53.006580+00:00"
+      "updated_at": "2026-12-15T17:34:38.765927+00:00"
     },
     "ja": {
       "series_number": 1,

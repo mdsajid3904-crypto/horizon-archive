@@ -51,6 +51,42 @@ TITLE_STYLES = [
 ]
 
 
+NO_HUMAN_PROMPT_CLAUSE = (
+    "strictly no humans, no people, no faces, no portraits, no women, no men, "
+    "purely inanimate environment, architecture, artifacts, or cosmic scenery"
+)
+
+
+def _strip_urls(text: str) -> str:
+    """Removes any http/https/www URLs cleanly without mangling spacing."""
+    cleaned = re.sub(r"(?:https?://|www\.)\S+", "", text or "", flags=re.IGNORECASE)
+    return re.sub(r"[ \t]{2,}", " ", cleaned).strip()
+
+
+def _sanitize_title(title: str, max_chars: int = 70) -> str:
+    """Strips URLs and enforces clean <=70-character curiosity-gap titles."""
+    clean = _strip_urls(title).strip(" -–—|:")
+    if len(clean) <= max_chars:
+        return clean
+    truncated = clean[:max_chars].rsplit(" ", 1)[0].strip()
+    return truncated if len(truncated) >= 24 else clean[:max_chars].strip()
+
+
+def _sanitize_fb_reel_caption(caption: str) -> str:
+    """Enforces clean 2-line engaging hook with strictly ZERO URLs for Facebook Reels."""
+    no_urls = _strip_urls(caption)
+    lines = [ln.strip() for ln in no_urls.splitlines() if ln.strip()]
+    if len(lines) >= 2:
+        return "\n".join(lines[:2])
+    if len(lines) == 1:
+        # Split into 2 balanced sentences if single paragraph
+        parts = [p.strip() for p in re.split(r"(?<=[.!?。！？])\s+", lines[0]) if p.strip()]
+        if len(parts) >= 2:
+            return f"{parts[0]}\n{parts[1]}"
+        return lines[0]
+    return ""
+
+
 def _coerce_dict(val: Any) -> Dict[str, Any]:
     """Safely coerces dict or single-item dict-list from LLM JSON into a dict."""
     if isinstance(val, dict):
@@ -333,16 +369,16 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 {teaser_directive}
 
 VIRAL SHORTS RETENTION RULES:
-1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals (no birds, no fish, no turtles), ZERO musical instruments. Only cosmos, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, carved stone ruins.
+1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
 2. WORD COUNT & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 85 to 105 words (~30-38 seconds spoken). Split into 10 to 12 ultra-fast-paced scenes (~8-10 words each, every 2.5-3.5 seconds the visual changes!) so scrollers stay locked in to the very end.
-3. SCROLL-STOPPING 3-SECOND HOOK: Scene 1 MUST hit immediately in the first 3 seconds with a shocking scale comparison, impossible paradox, or unanswered question. Never start with filler or "Welcome to".
+3. COLD-OPEN 3-SECOND HOOK: Scene 1 MUST hit immediately with the most mysterious fact, impossible paradox, or unanswered question. Strictly ZERO generic welcome or intro lines!
 4. 2-SECOND CLIFFHANGER CTA: The final 2 seconds MUST end on a razor-sharp curiosity cliffhanger tied to the next episode or full investigation — ZERO "like and subscribe", ZERO "follow me", ZERO "comment below".
-5. HIGH-CTR VIRAL TITLE (Style: {chosen_style}, STRICTLY under 58 characters):
-   - Spark deep curiosity and cleanly include the series tag ({part_label}) for non-teaser shorts. Zero clickbait lies.
+5. HIGH-CTR VIRAL TITLE (Style: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
+   - Spark deep curiosity and cleanly include the series tag ({part_label}) for non-teaser shorts. Never include any URL or link.
 6. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
-7. BRAND-FREE FLUX PROMPTS:
-   - `visual_keywords`: 2-3 clean concrete visual search nouns (e.g. "deep space nebula", "volcano magma eruption", "dark ocean underwater").
-   - `flux_prompt`: Authentic raw 35mm documentary camera / NASA observatory description. STRICTLY NEVER write "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo", or any magazine/brand name!
+7. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
+   - `visual_keywords`: 3-4 unambiguous inanimate visual nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears"). NEVER write ambiguous words like "person", "face", "human", "web", or "titan" alone!
+   - `flux_prompt`: Authentic raw 35mm documentary camera / observatory description including "{NO_HUMAN_PROMPT_CLAUSE}". Strictly NEVER include "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo".
 8. BANNED CLICHES: Never use {BANNED_WORDS}.
 9. FORBIDDEN PREVIOUS TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
@@ -356,14 +392,14 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
   "title_style": "{chosen_style}",
   "series_part": {part_num},
   "series_total": {total_parts},
-  "title": "High-CTR Title + ({part_label}) under 58 chars",
+  "title": "High-CTR Title + ({part_label}) under 60 chars, NO URLs",
   "youtube_metadata": {{
-    "description": "2 gripping sentences + 3 verified bullet facts specific to this topic (NO comment-bait lines)",
+    "description": "2 gripping sentences + 3 verified bullet facts specific to this topic (NO timestamps, NO comment-bait lines)",
     "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
     "tags": ["topic tag 1", "topic tag 2", "science mystery", "horizon archive", "space anomaly"]
   }},
   "facebook_metadata": {{
-    "caption": "Short shocking hook + unsolved mystery teaser + 3 topic-specific hashtags (DO NOT mention YouTube or comments)"
+    "caption": "Line 1: Shocking 1-sentence hook\\nLine 2: Unsolved mystery cliffhanger (STRICTLY 2 lines max, ZERO URLs, ZERO links)"
   }},
   "tiktok_metadata": {{
     "caption": "Scroll-stopping 1-liner + 4 topic hashtags (DO NOT mention YouTube)"
@@ -372,8 +408,8 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
     {{
       "scene_number": 1,
       "narration": "Punchy 8-10 word hook narration for Scene 1.",
-      "visual_keywords": "2-3 word clean query",
-      "flux_prompt": "authentic 35mm observatory photograph, dramatic scale contrast, bright clear focal glow, no text, no logos, no humans, no animals",
+      "visual_keywords": "deep space galaxies cosmos nebula",
+      "flux_prompt": "authentic 35mm observatory photograph, dramatic scale contrast, bright clear focal glow, no text, no logos, {NO_HUMAN_PROMPT_CLAUSE}",
       "sfx_theme": "space"
     }}
   ]
@@ -395,9 +431,12 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
                 raise RuntimeError(f"Failed to generate valid Shorts script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
         result["scenes"] = scenes
+        result["title"] = _sanitize_title(result.get("title", ""), max_chars=65)
         yt_meta = _coerce_dict(result.get("youtube_metadata"))
         fb_meta = _coerce_dict(result.get("facebook_metadata"))
         tt_meta = _coerce_dict(result.get("tiktok_metadata"))
+        if fb_meta.get("caption"):
+            fb_meta["caption"] = _sanitize_fb_reel_caption(fb_meta["caption"])
         result["youtube_metadata"] = yt_meta
         result["facebook_metadata"] = fb_meta
         result["tiktok_metadata"] = tt_meta
@@ -439,16 +478,17 @@ You are the executive documentary writer for "{BRAND_NAME}" — high-RPM, ultra-
 
 NICHE: Deep Space Anomalies, Abyssal Ocean Trenches, Extreme Planet Physics, or Ancient Stone Megastructures.
 RULES:
-1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals (no birds, no fish, no turtles), ZERO instruments.
+1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY cosmic phenomena, ancient ruins, museum artifacts, clockwork mechanisms, mountains, volcanic calderas, abyssal trenches.
 2. SCRIPT PACING: Strictly 1300 to 1500 words TOTAL across 14 to 16 rich scenes (~85-100 words per scene).
-3. 20-SECOND COLD OPEN HOOK: Drop straight into an eerie physical paradox or scale shock in Scene 1.
-4. 4-ACT CURIOSITY ARC & RE-HOOKS: Open fresh unresolved questions at the start of every 4-minute segment; resolve mind-bending reality in Act 4 with philosophical awe.
-5. BRAND-FREE VISUALS: STRICTLY NEVER include "National Geographic", "NatGeo", "BBC", or any brand/logo inside `flux_prompt` or `thumbnail_flux_prompt`.
-6. THUMBNAIL HOOK: `thumbnail_title` MUST be 2 to 4 ultra-punchy mystery words max (e.g. "NOTHING ESCAPES HERE", "IT SHOULDN'T EXIST", "330 MILLION LIGHT-YEARS").
-7. HIGH-CTR TITLE ({chosen_style}, under 56 chars): Ultra-clickable curiosity-gap hook.
-8. DYNAMIC TOPIC HASHTAGS: Generate 4 unique hashtags specific to this exact topic — NEVER copy generic boilerplate hashtags or comment-bait lines!
-9. BANNED CLICHES: Never use {BANNED_WORDS}.
-10. FORBIDDEN TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
+3. COLD-OPEN HOOK (First 15 seconds): Drop straight into the most mysterious fact, chilling paradox, or unanswered question in Scene 1. ZERO welcome lines, ZERO "welcome to", ZERO generic intro!
+4. NATURAL MID-ROLL CTA (35-40% mark, around Scene 5 or 6): Weave ONE brief, story-matched line naturally into the mystery inviting viewers to subscribe/follow for the deeper cosmic archive before revealing the next anomaly.
+5. END TEASER (Final Scene): End the last scene with ONE vivid cliffhanger sentence teasing the next documentary investigation.
+6. BRAND-FREE INANIMATE VISUALS & KEYWORDS: `visual_keywords` must use clear inanimate scenery nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears" — NEVER "person", "face", "human", "web", "titan"). Include "{NO_HUMAN_PROMPT_CLAUSE}" inside `flux_prompt` and `thumbnail_flux_prompt`. NEVER include "National Geographic", "NatGeo", "BBC", or any brand/logo.
+7. THUMBNAIL HOOK: `thumbnail_title` MUST be strictly 2 to 4 ultra-punchy curiosity words max (e.g. "NOTHING ESCAPES HERE", "IT SHOULDN'T EXIST").
+8. HIGH-CTR TITLE ({chosen_style}, STRICTLY under 68 chars, ZERO URLs): Clean, irresistible curiosity-gap title with NO URLs or links.
+9. DYNAMIC TOPIC HASHTAGS & ZERO CHAPTERS: Generate 4 unique topic-specific hashtags; STRICTLY NO timestamps, NO video chapters, NO comment-bait spam.
+10. BANNED CLICHES: Never use "welcome to", "don't forget to like", "smash that subscribe button", "like and subscribe", "comment below", "pinned comment", "let's dive in", "delve into", "tapestry".
+11. FORBIDDEN TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
 {"CUSTOM TOPIC: " + custom_topic if custom_topic else "Pick an extraordinary evergreen scientific mystery."}
@@ -458,16 +498,16 @@ Return valid JSON:
   "topic_slug": "unique-hyphenated-slug",
   "core_subject": "core scientific subject name",
   "title_style": "{chosen_style}",
-  "title": "High-CTR Title under 56 chars",
+  "title": "High-CTR Title under 68 chars, NO URLs",
   "thumbnail_title": "2 to 4 punchy words",
-  "thumbnail_flux_prompt": "authentic 8k observatory documentary photography background, bright contrasting cosmic focal glow, clean dark empty sky at top for headline, zero CGI, zero text, zero logos, no humans",
+  "thumbnail_flux_prompt": "authentic 8k observatory documentary photography background, bright contrasting cosmic focal glow, clean dark empty sky at top for headline, zero CGI, zero text, zero logos, {NO_HUMAN_PROMPT_CLAUSE}",
   "youtube_metadata": {{
     "description": "3 gripping paragraphs + 5 verified key discoveries + SEO terms (STRICTLY NEVER INCLUDE TIMESTAMPS OR CHAPTERS; NO comment bait)",
     "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
     "tags": ["space documentary", "universe", "astrophysics", "science documentary", "horizon archive"]
   }},
   "facebook_metadata": {{
-    "caption": "Intriguing story hook + unsolved mystery cliffhanger + 3 topic-specific hashtags (DO NOT mention YouTube or comments)"
+    "caption": "Intriguing story hook + unsolved mystery cliffhanger + 3 topic-specific hashtags (ZERO URLs, DO NOT mention YouTube)"
   }},
   "tiktok_metadata": {{
     "caption": "Preview teaser + 4 topic hashtags (DO NOT mention YouTube)"
@@ -477,8 +517,8 @@ Return valid JSON:
       "scene_number": 1,
       "chapter_title": "Act I - Chapter",
       "narration": "85-100 words of dignified documentary storytelling.",
-      "visual_keywords": "2-3 clean Pixabay words",
-      "flux_prompt": "authentic 35mm documentary observatory photograph, dramatic contrast, borderless frame, zero CGI, zero text, zero logos",
+      "visual_keywords": "deep space galaxies cosmos nebula",
+      "flux_prompt": "authentic 35mm documentary observatory photograph, dramatic contrast, borderless frame, zero CGI, zero text, zero logos, {NO_HUMAN_PROMPT_CLAUSE}",
       "sfx_theme": "space"
     }}
   ]
@@ -497,9 +537,13 @@ Return valid JSON:
                 raise RuntimeError(f"Failed to generate valid Medium script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
         result["scenes"] = scenes
+        result["title"] = _sanitize_title(result.get("title", ""), max_chars=70)
         yt_meta = _coerce_dict(result.get("youtube_metadata"))
+        fb_meta = _coerce_dict(result.get("facebook_metadata"))
+        if fb_meta.get("caption"):
+            fb_meta["caption"] = _strip_urls(fb_meta["caption"])
         result["youtube_metadata"] = yt_meta
-        result["facebook_metadata"] = _coerce_dict(result.get("facebook_metadata"))
+        result["facebook_metadata"] = fb_meta
         result["tiktok_metadata"] = _coerce_dict(result.get("tiktok_metadata"))
 
         full_narration = " ".join([s["narration"] for s in scenes])
@@ -539,12 +583,12 @@ Return valid JSON:
 You are the executive showrunner for "{BRAND_NAME}" architecting a monumental 35-minute Deep-Dive Science Documentary.
 NICHE: Exhaustive exploration of an awe-inspiring, mind-bending Deep Space phenomenon.
 RULES:
-1. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals, ZERO musical instruments.
-2. HIGH-CTR TITLE ({chosen_style}, under 56 chars): Ultra-high-CTR curiosity gap hook.
-3. THUMBNAIL HOOK: `thumbnail_title` must be 2 to 4 bold mystery words max.
+1. STRICT NO-HUMAN INANIMATE VISUALS: {NO_HUMAN_PROMPT_CLAUSE}.
+2. HIGH-CTR TITLE ({chosen_style}, under 68 chars, ZERO URLs): Ultra-high-CTR curiosity gap hook with NO links.
+3. THUMBNAIL HOOK: `thumbnail_title` must be 2 to 4 bold curiosity words max.
 4. DYNAMIC TOPIC HASHTAGS: Generate 4 unique hashtags specific to THIS anomaly (never copy generic templates, and strictly no comment-baiting).
 5. STRICTLY NO TIMESTAMPS OR CHAPTERS in `youtube_metadata.description`.
-6. DEFINE 6 GRAND ACTS (~5 minutes each, every Act containing an explicit curiosity re-hook every 4-5 minutes):
+6. DEFINE 6 GRAND ACTS (~5 minutes each, every Act containing an explicit curiosity re-hook every 4-5 minutes, natural subscribe/follow invitation inside Act 3 (~35-40% mark), and next-documentary teaser at the end of Act 6):
    Act 1: The Initial Cosmic Anomaly & The First Detection
    Act 2: The Breaking of Known Physics & Models
    Act 3: Observational Data & Telescopic Breakthroughs
@@ -561,9 +605,9 @@ Return valid JSON:
   "topic_slug": "deep-dive-slug",
   "core_subject": "subject name",
   "title_style": "{chosen_style}",
-  "title": "Deep Dive Title under 56 chars",
+  "title": "Deep Dive Title under 68 chars, NO URLs",
   "thumbnail_title": "2 to 4 bold words",
-  "thumbnail_flux_prompt": "authentic 8k observatory photography, bright glowing focal center, dark void sky at top, zero CGI, zero logos, zero text, no humans",
+  "thumbnail_flux_prompt": "authentic 8k observatory photography, bright glowing focal center, dark void sky at top, zero CGI, zero logos, zero text, {NO_HUMAN_PROMPT_CLAUSE}",
   "youtube_metadata": {{
     "description": "4-paragraph detailed scientific overview + 8 key discoveries + SEO keywords (STRICTLY NO TIMESTAMPS, CHAPTERS, OR COMMENT BAIT)",
     "hashtags": ["#SpecificTag1", "#SpecificTag2", "#SpecificTag3", "#SpecificTag4"],
@@ -623,12 +667,16 @@ SECTION: {act_title} — Focus: {act_focus}
 DOCUMENTARY SUBJECT: {core_subject} ({master_title})
 
 CRITICAL MANDATORY RULES:
-1. HOOK & 4-5 MINUTE CURIOSITY RE-HOOKS: If Act I (Scene 1), open immediately with an electrifying, jaw-dropping existential mystery in the first 15 seconds. For Acts II-VI, open scene {scene_counter} with a surprising 4-5 minute curiosity re-hook (an unsolved contradiction or escalating stakes) and end scene {scene_counter + 4} with a gripping forward tension transition.
+1. COLD-OPEN HOOK (First 15s) & MID-ROLL CTA (Act 3) & END TEASER (Act 6):
+   - If Act 1 (Scene 1): start immediately in the first 15 seconds with the deepest unresolved paradox or shocking scale fact — ZERO welcome or generic intro!
+   - If Act 3 (roughly 35-40% mark of the documentary): naturally weave ONE story-matched sentence inviting viewers to follow/subscribe for the ongoing cosmic investigation before jumping to the breakthrough data.
+   - If Act 6 (final scene): end with ONE intriguing teaser sentence pointing to the next deep-space investigation.
+   - For all Acts II-VI: open scene {scene_counter} with a surprising 4-5 minute curiosity re-hook and end scene {scene_counter + 4} with forward tension.
 2. WORD COUNT: Every single scene's `narration` MUST be 160 to 185 words minimum of rich, evocative, dignified documentary storytelling. Do NOT truncate or abbreviate! Total for this act must exceed 800 words.
-3. CINEMATIC VISUAL KEYWORDS: `visual_keywords` must be 2 to 3 vivid, ultra-specific search terms for real 4K space photography (e.g. 'galaxy collision space', 'black hole accretion', 'spinning neutron star', 'deep space nebula').
-4. 100% HALAL VISUALS: ZERO humans, ZERO faces, ZERO animals, ZERO musical instruments.
+3. CINEMATIC VISUAL KEYWORDS: `visual_keywords` must use clear inanimate nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears" — NEVER "person", "face", "human", "web", "titan").
+4. STRICT NO-HUMAN INANIMATE VISUALS: Include "{NO_HUMAN_PROMPT_CLAUSE}" in `flux_prompt`. ZERO humans, ZERO faces, ZERO animals.
 5. BRAND-FREE: NEVER include brand logos, BBC, or NatGeo in `flux_prompt`.
-6. NO TIMESTAMPS & NO COMMENT BAIT: Strictly zero timestamps and never mention comments or subscribing.
+6. NO TIMESTAMPS & NO COMMENT BAIT: Strictly zero timestamps and never mention comments or "like and subscribe".
 
 Return valid JSON:
 {{
@@ -637,8 +685,8 @@ Return valid JSON:
       "scene_number": {scene_counter},
       "chapter_title": "{act_title}",
       "narration": "160 to 185 words of profound documentary prose explaining {act_focus}...",
-      "visual_keywords": "deep space nebula",
-      "flux_prompt": "8k anamorphic film photography of deep cosmic phenomena, cinematic volumetric lighting, borderless, zero text, zero logos, no humans",
+      "visual_keywords": "deep space galaxies cosmos nebula",
+      "flux_prompt": "8k anamorphic film photography of deep cosmic phenomena, cinematic volumetric lighting, borderless, zero text, zero logos, {NO_HUMAN_PROMPT_CLAUSE}",
       "sfx_theme": "space"
     }}
   ]
@@ -661,6 +709,7 @@ Return valid JSON:
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
         topic_slug = blueprint.get("topic_slug", f"deep-dive-{int(time.time())}")
 
+        blueprint["title"] = _sanitize_title(master_title, max_chars=70)
         blueprint["scenes"] = all_scenes
         blueprint["script_hash"] = script_hash
         blueprint["video_type"] = "deep_dive"
@@ -744,15 +793,22 @@ Return ONLY valid JSON:
             if native_badge else ""
         )
 
+        is_short_doc = (master_script.get("video_type") == "short")
+        fb_caption_rule = (
+            "4. `facebook_metadata.caption`: strictly 2 engaging lines (hook + unsolved mystery teaser) in natural native {lang_name} with ZERO URLs, ZERO links, ZERO YouTube mentions!"
+            if is_short_doc
+            else "4. `facebook_metadata.caption`: native hook + unsolved mystery cliffhanger + 3 UNIQUE topic-specific native hashtags (STRICTLY ZERO URLs/links, DO NOT mention YouTube!)."
+        ).format(lang_name=lang_name)
+
         meta_prompt = f"""
 You are a top viral YouTube strategist and native copywriter for "{brand}" ({lang_name}, code `{target_lang}`).
 Adapt all titles, thumbnail headline, descriptions, and topic-specific hashtags into natural, high-CTR native {lang_name}.
 STRICT RULES:
 1. Everything MUST be 100% written in natural idiomatic {lang_name} — NO clunky machine typos, NO leftover English sentences!
 2. `thumbnail_title`: strictly 2 to 4 ultra-bold curiosity words in {lang_name}.
-3. `title`: engaging viral curiosity-gap title in {lang_name} (under 58 chars). {badge_rule}
-4. `facebook_metadata.caption`: native hook + unsolved mystery cliffhanger + 3 UNIQUE topic-specific native hashtags (DO NOT mention YouTube, DO NOT ask for comments, DO NOT use generic #reelsfb spam!).
-5. Generate 4 UNIQUE, topic-specific YouTube hashtags in {lang_name} tailored strictly to this subject (not generic static tags).
+3. `title`: engaging viral curiosity-gap title in {lang_name} (STRICTLY under 68 chars, ZERO URLs). {badge_rule}
+{fb_caption_rule}
+5. Generate 4 UNIQUE, topic-specific YouTube hashtags in {lang_name} tailored strictly to this subject (not generic static tags; NO timestamps or chapters).
 6. Do NOT generate comment-bait lines ("comment below", "pinned comment", "like and subscribe").
 
 INPUT:
@@ -800,7 +856,7 @@ Return ONLY valid JSON:
 
         translated_pkg = dict(master_script)
         translated_pkg["language"] = target_lang
-        translated_pkg["title"] = translated_meta.get("title") or master_script.get("title")
+        translated_pkg["title"] = _sanitize_title(translated_meta.get("title") or master_script.get("title", ""), max_chars=70)
         translated_pkg["thumbnail_title"] = translated_meta.get("thumbnail_title") or master_script.get("thumbnail_title")
         if native_badge:
             translated_pkg["series_badge"] = native_badge
@@ -808,7 +864,10 @@ Return ONLY valid JSON:
         if isinstance(translated_meta.get("youtube_metadata"), dict):
             translated_pkg["youtube_metadata"] = translated_meta["youtube_metadata"]
         if isinstance(translated_meta.get("facebook_metadata"), dict):
-            translated_pkg["facebook_metadata"] = translated_meta["facebook_metadata"]
+            fb_m = dict(translated_meta["facebook_metadata"])
+            if fb_m.get("caption"):
+                fb_m["caption"] = _sanitize_fb_reel_caption(fb_m["caption"]) if is_short_doc else _strip_urls(fb_m["caption"])
+            translated_pkg["facebook_metadata"] = fb_m
         if isinstance(translated_meta.get("tiktok_metadata"), dict):
             translated_pkg["tiktok_metadata"] = translated_meta["tiktok_metadata"]
 

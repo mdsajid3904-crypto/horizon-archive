@@ -194,15 +194,16 @@ jobs:
             python run_engine.py --mode short --lang "${{ matrix.target.lang }}" --slot "${{ matrix.target.slot }}"
           fi
 
-      - name: Persist Anti-Duplicate History to Repo
-        if: success()
+      - name: Persist Anti-Duplicate History & Queues to Repo
+        if: always()
         run: |
           git config user.name "Horizon Archive Bot"
           git config user.email "bot@horizonarchive.local"
-          git add data/local_db.json
+          git add data/local_db.json data/playlists_cache.json data/pending_comments.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: sync ${{ matrix.target.lang }} ${{ matrix.target.slot }} history [skip ci]"
             for attempt in 1 2 3 4 5; do
+              git fetch origin main
               git pull --rebase --autostash origin main && git push origin main && break
               sleep $((attempt * 4))
             done

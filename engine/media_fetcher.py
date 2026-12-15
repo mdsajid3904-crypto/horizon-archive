@@ -6,6 +6,7 @@ and clean brand-free Cloudflare Flux fallback.
 """
 
 import json
+import re
 import base64
 import random
 import time
@@ -26,25 +27,50 @@ from engine.config import (
 from engine.db import db
 
 BANNED_HALAL_TAGS = {
-    "people", "person", "man", "men", "woman", "women", "girl", "boy", "kids", "kid",
-    "child", "children", "baby", "babies", "human", "humans", "face", "faces", "portrait",
-    "crowd", "model", "models", "couple", "tourist", "tourists", "traveler", "travelers",
-    "hiker", "hikers", "family", "friends", "female", "male", "guy", "lady", "sitting",
-    "walking", "running", "dancing", "selfie", "hand", "hands", "body", "feet",
+    "people", "person", "man", "men", "woman", "women", "girl", "girls", "boy", "boys",
+    "kids", "kid", "child", "children", "baby", "babies", "human", "humans", "face",
+    "faces", "portrait", "portraits", "crowd", "crowds", "model", "models", "couple",
+    "couples", "tourist", "tourists", "traveler", "travelers", "hiker", "hikers",
+    "family", "friends", "female", "male", "guy", "lady", "ladies", "sitting",
+    "walking", "running", "dancing", "selfie", "selfies", "hand", "hands", "body",
+    "feet", "eyes", "eye", "lips", "actor", "actress", "singer", "hoodie",
     "swimmer", "diver", "climber", "astronaut",
     # Animals & wildlife
     "animal", "animals", "wildlife", "bird", "birds", "eagle", "owl", "fish", "shark",
     "whale", "dolphin", "turtle", "tortoise", "dog", "cat", "horse", "lion", "tiger",
     "bear", "wolf", "deer", "butterfly", "insect", "bee", "ant", "snake", "lizard",
     "frog", "jellyfish", "octopus", "crab", "seal", "penguin", "pet", "pets", "cow",
+    "spider", "web",
     # Musical instruments & stock-template/text-overlay spam
     "music", "guitar", "piano", "violin", "drum", "drums", "orchestra", "concert",
-    "musician", "singer", "band", "saxophone", "trumpet", "flute",
+    "musician", "band", "saxophone", "trumpet", "flute",
     "watermark", "logo", "text", "subscribe", "intro", "outro", "greenscreen",
     "mockup", "typography", "banner", "lowerthird", "youtube", "tiktok",
-    # Irrelevant urban/indoor clips that pollute space/ocean queries
+    # Irrelevant urban/indoor/bulb clips that pollute space/ocean queries
     "hotel", "elevator", "office", "bedroom", "livingroom", "kitchen", "restaurant",
-    "shopping", "mall", "lobby", "apartment", "fashion", "wedding", "party",
+    "shopping", "mall", "lobby", "apartment", "fashion", "wedding", "party", "bulb",
+}
+
+NO_HUMAN_AI_CLAUSE = (
+    "strictly no humans, no people, no faces, no portraits, no women, no men, "
+    "purely inanimate environment, architecture, artifacts, or cosmic scenery"
+)
+
+SAFE_INANIMATE_FALLBACK_QUERIES = [
+    "deep space galaxies cosmos nebula",
+    "quantum physics fluid waves",
+    "ancient stone ruins architecture",
+    "antique clockwork gears",
+]
+
+AMBIGUOUS_QUERY_MAP = {
+    "web": "deep space galaxies cosmos nebula",
+    "spider": "deep space galaxies cosmos nebula",
+    "titan": "saturn moon planetary horizon",
+    "bulb": "supernova starlight plasma corona",
+    "lightbulb": "supernova starlight plasma corona",
+    "mercury": "scorched cratered planet surface",
+    "iris": "spiral galaxy cosmic dust",
 }
 
 
@@ -123,16 +149,42 @@ class MediaFetcher:
         return (self._generate_fallback_image(scene_idx, is_shorts=is_shorts), "image", None)
 
     def _clean_keywords(self, keywords: str) -> str:
-        words = [w.strip(",.") for w in (keywords or "").split() if len(w) > 2][:3]
-        return " ".join(words) if words else "space cosmos"
+        raw_tokens = re.findall(r"[a-zA-Z0-9]+", (keywords or "").lower())
+        if len(raw_tokens) == 1 and raw_tokens[0] in AMBIGUOUS_QUERY_MAP:
+            return AMBIGUOUS_QUERY_MAP[raw_tokens[0]]
+
+        cleaned_words = []
+        for tok in raw_tokens:
+            if len(tok) <= 2 or tok in BANNED_HALAL_TAGS:
+                continue
+            if tok in AMBIGUOUS_QUERY_MAP and len(raw_tokens) <= 2:
+                return AMBIGUOUS_QUERY_MAP[tok]
+            cleaned_words.append(tok)
+
+        cleaned = " ".join(cleaned_words[:4]).strip()
+        if not cleaned or cleaned in ("web", "titan", "star", "space"):
+            return random.choice(SAFE_INANIMATE_FALLBACK_QUERIES)
+        return cleaned
 
     def _is_halal_tags(self, tag_str: str) -> bool:
-        tokens = set()
-        for t in (tag_str or "").lower().replace(",", " ").split():
-            clean_t = t.strip()
-            if clean_t:
-                tokens.add(clean_t)
+        tokens = set(re.findall(r"[a-z]+", (tag_str or "").lower()))
         return not bool(tokens.intersection(BANNED_HALAL_TAGS))
+
+    @staticmethod
+    def _collect_item_metadata_text(item: dict) -> str:
+        parts = [
+            str(item.get("alt") or ""),
+            str(item.get("title") or ""),
+            str(item.get("url") or ""),
+            str(item.get("pageURL") or ""),
+        ]
+        raw_tags = item.get("tags")
+        if isinstance(raw_tags, list):
+            for t in raw_tags:
+                parts.append(str(t.get("title", t) if isinstance(t, dict) else t))
+        elif isinstance(raw_tags, str):
+            parts.append(raw_tags)
+        return " ".join(parts)
 
     def _search_pixabay(
         self, query: str, used_ids: set, scene_idx: int, is_shorts: bool = True
@@ -148,7 +200,8 @@ class MediaFetcher:
 
                 clean_hits = []
                 for h in hits:
-                    if h.get("duration", 0) >= 3 and self._is_halal_tags(h.get("tags", "")):
+                    meta_text = self._collect_item_metadata_text(h)
+                    if h.get("duration", 0) >= 3 and self._is_halal_tags(meta_text):
                         clean_hits.append(h)
 
                 available = [h for h in clean_hits if str(h.get("id")) not in used_ids]
@@ -205,7 +258,7 @@ class MediaFetcher:
 
                 clean_videos = []
                 for v in videos:
-                    v_text = (v.get("url", "") + " " + " ".join([t.get("title", "") for t in v.get("tags", [])]))
+                    v_text = self._collect_item_metadata_text(v)
                     if self._is_halal_tags(v_text):
                         clean_videos.append(v)
 
@@ -242,7 +295,7 @@ class MediaFetcher:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-                hits = [h for h in data.get("hits", []) if self._is_halal_tags(h.get("tags", ""))]
+                hits = [h for h in data.get("hits", []) if self._is_halal_tags(self._collect_item_metadata_text(h))]
                 available = [h for h in hits if str(h.get("id")) not in used_ids] or hits
                 if available:
                     chosen = random.choice(available[:5])
@@ -271,7 +324,7 @@ class MediaFetcher:
             f"authentic raw 35mm documentary photograph, real NASA observatory and scientific field camera aesthetic, "
             f"natural atmospheric lighting, true optical depth of field, subtle real film grain, photorealistic textures, "
             f"edge-to-edge frame, zero CGI, zero 3D render, zero illustration, zero cartoon, "
-            f"zero logos, zero borders, zero text, no humans, no faces, no animals: {clean_p}"
+            f"zero logos, zero borders, zero text, no animals, {NO_HUMAN_AI_CLAUSE}: {clean_p}"
         )
         url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
         body = json.dumps({"prompt": locked_prompt, "steps": 4}).encode("utf-8")

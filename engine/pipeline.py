@@ -34,6 +34,17 @@ from engine.media_fetcher import media_fetcher
 from engine.audio_mixer import audio_mixer
 from engine.video_composer import video_composer
 from engine.thumbnail_generator import thumbnail_gen
+from engine.comments_manager import process_pending_comments
+
+
+def _run_comment_queue_safely(stage: str):
+    """Runs scheduled first-comment queue processor cleanly without ever breaking video pipelines."""
+    try:
+        stats = process_pending_comments()
+        if stats.get("checked"):
+            print(f"[*] Comment queue ({stage}): {stats}")
+    except Exception as ce:
+        print(f"[WARN] Comment queue ({stage}) skipped: {ce}")
 
 
 def send_telegram_notification(message: str):
@@ -261,6 +272,8 @@ class VideoPipeline:
         print(f"🎬 STARTING HORIZON ARCHIVE SHORTS PIPELINE (Slot: {slot} | Langs: {', '.join(l.upper() for l in active_langs)})")
         print("=" * 60)
 
+        _run_comment_queue_safely("pre_short")
+
         if target_lang and not custom_topic and db.has_slot_published(primary_lang, slot, publish_date_bdt):
             print(f"[SKIP] Slot ({primary_lang.upper()}, {slot}, {publish_date_bdt}) already published! Blocking duplicate.")
             return {"status": "skipped_duplicate", "lang": primary_lang, "slot": slot, "date": publish_date_bdt}
@@ -359,6 +372,7 @@ class VideoPipeline:
                 return lang, {
                     "video_path": l_mp4,
                     "title": pkg_script.get("title", title),
+                    "core_subject": pkg_script.get("core_subject", core_subject),
                     "duration": l_dur,
                     "youtube_metadata": pkg_script.get("youtube_metadata"),
                     "facebook_metadata": pkg_script.get("facebook_metadata"),
@@ -474,6 +488,7 @@ class VideoPipeline:
             send_telegram_notification(err_msg)
             raise e
         finally:
+            _run_comment_queue_safely("post_short")
             db.release_lock(lock_key)
             _cleanup_workspace_artifacts()
 
@@ -495,6 +510,8 @@ class VideoPipeline:
         print("\n" + "=" * 60)
         print(f"🎥 STARTING {doc_label} (Langs: {', '.join(l.upper() for l in active_langs)})")
         print("=" * 60)
+
+        _run_comment_queue_safely("pre_long")
 
         if target_lang and not custom_topic and db.has_slot_published(primary_lang, "long", publish_date_bdt):
             print(f"[SKIP] Long slot ({primary_lang.upper()}, {publish_date_bdt}) already published! Blocking duplicate.")
@@ -602,6 +619,7 @@ class VideoPipeline:
                 return lang, {
                     "video_path": l_mp4,
                     "title": pkg_script.get("title", title),
+                    "core_subject": pkg_script.get("core_subject", core_subject),
                     "thumbnail_path": l_thumb,
                     "duration": l_dur,
                     "youtube_metadata": pkg_script.get("youtube_metadata"),
@@ -711,6 +729,7 @@ class VideoPipeline:
             send_telegram_notification(err_msg)
             raise e
         finally:
+            _run_comment_queue_safely("post_long")
             db.release_lock(lock_key)
             _cleanup_workspace_artifacts()
 

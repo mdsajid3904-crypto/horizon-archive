@@ -211,7 +211,9 @@ class ThumbnailGenerator:
                     f"authentic high-budget real documentary camera photograph, NASA observatory and field lens realism, "
                     f"extreme scale contrast, dramatic volumetric light against dark deep cobalt shadow sky at top, "
                     f"natural optical film texture, ultra crisp 8k photo, full bleed borderless frame, "
-                    f"zero CGI, zero 3D render, zero cartoon, zero logos, zero watermarks, zero typography, no humans: {clean_p}"
+                    f"zero CGI, zero 3D render, zero cartoon, zero logos, zero watermarks, zero typography, "
+                    f"strictly no humans, no people, no faces, no portraits, no women, no men, "
+                    f"purely inanimate environment, architecture, artifacts, or cosmic scenery: {clean_p}"
                 )
                 url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
                 body = json.dumps({"prompt": locked_prompt, "steps": 8}).encode("utf-8")

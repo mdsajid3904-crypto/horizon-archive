@@ -12,7 +12,7 @@ import os
 import re
 import random
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import requests
 from typing import Dict, Any, Optional
 
@@ -26,6 +26,11 @@ from engine.config import (
     get_youtube_refresh_token,
     get_facebook_credentials,
     get_channel_profile,
+)
+from engine.comments_manager import (
+    add_video_to_youtube_master_playlist,
+    build_first_comment,
+    enqueue_pending_comment,
 )
 
 
@@ -100,6 +105,7 @@ class SocialPublisher:
         lang: str = "en",
         hashtags: Optional[list] = None,
         linked_long_url: Optional[str] = None,
+        core_subject: Optional[str] = None,
     ) -> Dict[str, Any]:
         """Uploads video to YouTube with quotaExceeded isolation, scheduling, and top CTA link."""
         token = self.get_youtube_access_token(lang)
@@ -136,10 +142,12 @@ class SocialPublisher:
             cta_hdr = LONG_CTA_PREFIX.get(lang.lower(), LONG_CTA_PREFIX["en"])
             clean_desc = f"{cta_hdr} {linked_long_url}\n\n{clean_desc}".strip()
 
-        # Guarantee clean title + dynamic topic-specific hashtags (no repeated static template blocks)
-        final_title = title.strip()
+        # Guarantee clean URL-free curiosity title (<=70 chars) + dynamic topic-specific hashtags
+        final_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE).strip(" -–—|:")
         if is_shorts and "#shorts" not in final_title.lower():
-            final_title = f"{final_title[:91].rstrip()} #shorts"
+            final_title = f"{final_title[:61].rstrip()} #shorts"
+        else:
+            final_title = final_title[:70].strip()
 
         if hashtags:
             clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags]
@@ -151,7 +159,7 @@ class SocialPublisher:
 
         body = {
             "snippet": {
-                "title": final_title[:100],
+                "title": final_title[:70],
                 "description": clean_desc,
                 "tags": tags[:30],
                 "categoryId": "27",
@@ -208,6 +216,25 @@ class SocialPublisher:
                 if should_schedule and iso_publish_time:
                     print(f"[*] ⏰ YouTube [{lang.upper()}] scheduled for exact release: {iso_publish_time}")
 
+                playlist_id = None
+                if not is_shorts and video_id:
+                    try:
+                        playlist_id = add_video_to_youtube_master_playlist(lang, video_id, access_token=token)
+                    except Exception as pe:
+                        print(f"[WARN] Master playlist error [{lang.upper()}]: {pe}")
+                    try:
+                        eff_pub_utc = schedule_time_utc if (should_schedule and schedule_time_utc) else datetime.now(timezone.utc)
+                        c_text = build_first_comment(
+                            "youtube",
+                            lang,
+                            core_subject or final_title,
+                            title=final_title,
+                            playlist_id=playlist_id,
+                        )
+                        enqueue_pending_comment("youtube", lang, str(video_id), eff_pub_utc, c_text)
+                    except Exception as ce:
+                        print(f"[WARN] YouTube comment queue skipped [{lang.upper()}]: {ce}")
+
                 yt_link = (
                     f"https://www.youtube.com/shorts/{video_id}"
                     if is_shorts
@@ -217,6 +244,7 @@ class SocialPublisher:
                     "status": "success",
                     "platform": "youtube",
                     "video_id": video_id,
+                    "playlist_id": playlist_id,
                     "link": yt_link,
                     "scheduled": should_schedule,
                 }
@@ -246,8 +274,9 @@ class SocialPublisher:
         thumbnail_path: Optional[str] = None,
         hashtags: Optional[list] = None,
         linked_long_url: Optional[str] = None,
+        core_subject: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Publishes Reel (9:16) or Horizontal Video (16:9) to Facebook Page cleanly without comment spam."""
+        """Publishes Reel (9:16) or Horizontal Video (16:9) to Facebook Page cleanly with URL-free Reels captions & scheduled first comment."""
         page_id, page_token = get_facebook_credentials(lang)
         if not (page_id and page_token):
             print(f"[INFO] Facebook credentials missing for '{lang}'. Skipping Facebook.")
@@ -256,19 +285,25 @@ class SocialPublisher:
         chan_name = get_channel_profile(lang).get("name", f"Horizon Archive ({lang.upper()})")
         print(f"[*] Publishing to Facebook [{chan_name}] ({'Reel 9:16' if is_shorts else 'Video 16:9'})...")
         try:
-            clean_desc = (description or "").strip()
-            if is_shorts and linked_long_url:
-                cta_hdr = LONG_CTA_PREFIX.get(lang.lower(), LONG_CTA_PREFIX["en"])
-                clean_desc = f"{cta_hdr} {linked_long_url}\n\n{clean_desc}".strip()
-
-            # Ensure topic-specific dynamic hashtags only (never copy-pasted boilerplate!)
-            if hashtags and "#" not in clean_desc:
-                clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:4]]
-                if clean_tags:
-                    clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
+            # Strip ALL URLs from Facebook captions (never put any URL/link on FB Reels)
+            clean_desc = re.sub(r"(?:https?://|www\.)\S+", "", description or "", flags=re.IGNORECASE).strip()
 
             if is_shorts:
-                return self._publish_fb_reel(
+                # Strictly 2 engaging hook lines for Reels (zero URLs or spam blocks)
+                hook_lines = [ln.strip() for ln in clean_desc.splitlines() if ln.strip()]
+                if len(hook_lines) >= 2:
+                    clean_desc = "\n".join(hook_lines[:2])
+                elif len(hook_lines) == 1:
+                    parts = [p.strip() for p in re.split(r"(?<=[.!?。！？])\s+", hook_lines[0]) if p.strip()]
+                    clean_desc = f"{parts[0]}\n{parts[1]}" if len(parts) >= 2 else hook_lines[0]
+            else:
+                if hashtags and "#" not in clean_desc:
+                    clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:4]]
+                    if clean_tags:
+                        clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
+
+            if is_shorts:
+                res = self._publish_fb_reel(
                     page_id=page_id,
                     page_token=page_token,
                     video_path=video_path,
@@ -277,16 +312,27 @@ class SocialPublisher:
                     lang=lang,
                     schedule_time_utc=schedule_time_utc,
                 )
-            return self._publish_fb_chunked_video(
-                page_id=page_id,
-                page_token=page_token,
-                video_path=video_path,
-                title=title,
-                clean_desc=clean_desc,
-                lang=lang,
-                schedule_time_utc=schedule_time_utc,
-                thumbnail_path=thumbnail_path,
-            )
+            else:
+                res = self._publish_fb_chunked_video(
+                    page_id=page_id,
+                    page_token=page_token,
+                    video_path=video_path,
+                    title=title,
+                    clean_desc=clean_desc,
+                    lang=lang,
+                    schedule_time_utc=schedule_time_utc,
+                    thumbnail_path=thumbnail_path,
+                )
+
+            if res.get("status") == "success" and res.get("video_id"):
+                try:
+                    eff_pub_utc = schedule_time_utc if (res.get("scheduled") and schedule_time_utc) else datetime.now(timezone.utc)
+                    c_text = build_first_comment("facebook", lang, core_subject or title, title=title)
+                    enqueue_pending_comment("facebook", lang, str(res["video_id"]), eff_pub_utc, c_text)
+                except Exception as ce:
+                    print(f"[WARN] Facebook comment queue skipped [{lang.upper()}]: {ce}")
+
+            return res
 
         except Exception as e:
             print(f"[ERROR] Facebook publish exception [{lang.upper()}]: {e}")
@@ -733,8 +779,9 @@ class SocialPublisher:
         hashtags: Optional[list] = None,
         linked_long_yt_url: Optional[str] = None,
         linked_long_fb_url: Optional[str] = None,
+        core_subject: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Publishes to YouTube (with quota isolation), Facebook (with jitter & caption CTA), and optional TikTok."""
+        """Publishes to YouTube (with quota isolation), Facebook (with jitter & URL-free Reels captions), and optional TikTok."""
         results = {}
         target_platform = (os.getenv("TARGET_PLATFORM") or "all").strip().lower()
 
@@ -753,6 +800,7 @@ class SocialPublisher:
                 lang=lang,
                 hashtags=hashtags,
                 linked_long_url=linked_long_yt_url,
+                core_subject=core_subject,
             )
             if target_platform == "all":
                 _apply_api_jitter(schedule_time_utc, context=f"between YouTube & Facebook [{lang.upper()}]")
@@ -773,6 +821,7 @@ class SocialPublisher:
                 thumbnail_path=thumbnail_path,
                 hashtags=hashtags,
                 linked_long_url=linked_long_fb_url,
+                core_subject=core_subject,
             )
         else:
             results["facebook"] = {"status": "skipped", "reason": f"TARGET_PLATFORM={target_platform}"}
@@ -822,6 +871,7 @@ class SocialPublisher:
                 hashtags=yt_meta.get("hashtags", []),
                 linked_long_yt_url=linked.get("yt_link"),
                 linked_long_fb_url=linked.get("fb_link"),
+                core_subject=pkg.get("core_subject"),
             )
             all_results[lang] = res
 

@@ -1,15 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_2002893464018916",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "2002893464018916",
-      "publish_at_utc": "2026-12-15T22:00:00Z",
-      "comment_text": "Do you think science will ever fully explain RX J1856.5-3754? Follow our page so you don't miss the next investigation!",
-      "retry_count": 0
-    },
-    {
       "id": "youtube_pt_t6zwQMx42mI",
       "platform": "youtube",
       "lang": "pt",
@@ -52,6 +43,15 @@
       "video_id": "3588204324673639",
       "publish_at_utc": "2026-12-16T02:30:00Z",
       "comment_text": "Do you think science will ever fully explain Australasian Tektite Strewn Field? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1209063028264025",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1209063028264025",
+      "publish_at_utc": "2026-12-16T03:00:00Z",
+      "comment_text": "科学はいつの日かCometary orbital dynamicsの謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
       "retry_count": 0
     }
   ]

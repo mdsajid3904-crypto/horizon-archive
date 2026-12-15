@@ -653,6 +653,14 @@
       "script_hash": "e70bd83cd3d895947db4cbf941576db4287814037d7d43e22e0d8449d40c8376",
       "video_type": "short",
       "created_at": "2026-12-14T22:50:21.702729+00:00"
+    },
+    {
+      "topic_slug": "baryon-acoustic-oscillations",
+      "core_subject": "Baryon Acoustic Oscillations",
+      "title": "\u5b87\u5b99\u3092\u5f62\u4f5c\u3063\u305f\u300c\u6700\u53e4\u306e\u97f3\u300d\u306e\u6b63\u4f53\uff1a\u7b2c4/5\u8a71 \u51cd\u308a\u3064\u3044\u305f\u6ce2\u306e\u8b0e",
+      "script_hash": "24a0fa56f1d6789d7d84a62fed8c03cc7942da09c020a638a5e118751745f7b7",
+      "video_type": "short",
+      "created_at": "2026-12-15T04:38:48.117291+00:00"
     }
   ],
   "used_media_ids": [
@@ -4640,6 +4648,66 @@
       "clip_id": "7395161",
       "provider": "pixabay_photo",
       "used_at": "2026-12-14T22:49:12.357700+00:00"
+    },
+    {
+      "clip_id": "11658",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:36:23.847790+00:00"
+    },
+    {
+      "clip_id": "978",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:36:32.075179+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:36:40.460028+00:00"
+    },
+    {
+      "clip_id": "79374",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:36:49.457628+00:00"
+    },
+    {
+      "clip_id": "2571416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:36:57.685624+00:00"
+    },
+    {
+      "clip_id": "106859",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:05.803470+00:00"
+    },
+    {
+      "clip_id": "2700424",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:14.032938+00:00"
+    },
+    {
+      "clip_id": "6898848",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:22.183546+00:00"
+    },
+    {
+      "clip_id": "2168170",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:30.426143+00:00"
+    },
+    {
+      "clip_id": "795587",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:38.529612+00:00"
+    },
+    {
+      "clip_id": "4980246",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:46.964422+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T04:37:55.093703+00:00"
     }
   ],
   "videos": [
@@ -8004,6 +8072,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "baryon-acoustic-oscillations",
+      "title": "\u5b87\u5b99\u3092\u5f62\u4f5c\u3063\u305f\u300c\u6700\u53e4\u306e\u97f3\u300d\u306e\u6b63\u4f53\uff1a\u7b2c4/5\u8a71 \u51cd\u308a\u3064\u3044\u305f\u6ce2\u306e\u8b0e",
+      "script_hash": "24a0fa56f1d6789d7d84a62fed8c03cc7942da09c020a638a5e118751745f7b7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_baryon-acoustic-oscillations_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short2",
+        "duration": 39.29,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Evidence of early universe sound waves imprinted on the distribution of galaxies. These ancient ripples serve as a standard ruler for measuring the expansion of the cosmos.",
+          "hashtags": [
+            "#CosmicRipples",
+            "#BaryonOscillations",
+            "#UniversalExpansion",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "cosmology",
+            "space mystery",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Sound waves from the dawn of time are still visible across the galaxy map today. How did these ripples freeze into the structure of the universe? #CosmicRipples #BaryonOscillations #UniversalExpansion"
+        }
+      },
+      "id": "9bc0620ac84a2184857f230dc2f60d2a",
+      "created_at": "2026-12-15T04:38:48.134263+00:00",
+      "updated_at": "2026-12-15T04:42:15.987778+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -8075,7 +8184,7 @@
     },
     "video_generation_ja_short2": {
       "is_locked": false,
-      "locked_at": 1797223775.964207,
+      "locked_at": 1797309314.3504422,
       "locked_by": "shorts_short2"
     },
     "video_generation_ko_short2": {
@@ -8598,6 +8707,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-14T21:55:15.124637+00:00"
+      },
+      {
+        "topic_slug": "baryon-acoustic-oscillations",
+        "core_subject": "Baryon Acoustic Oscillations",
+        "script_hash": "24a0fa56f1d6789d7d84a62fed8c03cc7942da09c020a638a5e118751745f7b7",
+        "normalized_title": "\u5b87\u5b99\u3092\u5f62\u4f5c\u3063\u305f \u6700\u53e4\u306e\u97f3 \u306e\u6b63\u4f53 \u7b2c4 5\u8a71 \u51cd\u308a\u3064\u3044\u305f\u6ce2\u306e\u8b0e",
+        "description_signature": "3545033be20ab435de59a87230e9fc17eea948456e2f892f32d2698f053628bd",
+        "description_preview": "\u521d\u671f\u5b87\u5b99\u3092\u99c6\u3051\u629c\u3051\u305f\u97f3\u6ce2\u304c\u3001\u73fe\u5728\u306e\u9280\u6cb3\u306e\u5206\u5e03\u306b\u523b\u307e\u308c\u3066\u3044\u308b\u3002\u3053\u306e\u300c\u30d0\u30ea\u30aa\u30f3\u97f3\u97ff\u632f\u52d5\u300d\u306f\u3001\u5b87\u5b99\u306e\u81a8\u5f35\u901f\u5ea6\u3092\u6b63\u78ba\u306b\u6e2c\u5b9a\u3059\u308b\u305f\u3081\u306e\u7a76\u6975\u306e\u7269\u5dee\u3057\u3068\u306a\u308a\u307e\u3059\u3002\u6642\u3092\u8d85\u3048\u3066\u6b8b\u3055\u308c\u305f\u3001\u592a\u53e4\u306e\u3055\u3056\u306a\u307f\u306e\u8b0e\u306b\u8feb\u308a\u307e\u3059\u3002",
+        "hashtag_set": [
+          "#\u30d0\u30ea\u30aa\u30f3\u97f3\u97ff\u632f\u52d5",
+          "#\u5b87\u5b99\u306e\u81a8\u5f35",
+          "#\u5b87\u5b99\u8ad6",
+          "#\u9280\u6cb3\u5206\u5e03"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T04:38:48.117291+00:00"
       }
     ],
     "ko": [
@@ -9065,6 +9190,17 @@
           "fb_link": "https://www.facebook.com/reel/1161805669915093",
           "scheduled": true,
           "recorded_at": "2026-12-14T22:01:59.359301+00:00"
+        },
+        "short2": {
+          "title": "\u5b87\u5b99\u3092\u5f62\u4f5c\u3063\u305f\u300c\u6700\u53e4\u306e\u97f3\u300d\u306e\u6b63\u4f53\uff1a\u7b2c4/5\u8a71 \u51cd\u308a\u3064\u3044\u305f\u6ce2\u306e\u8b0e",
+          "core_subject": "Baryon Acoustic Oscillations",
+          "video_type": "short",
+          "yt_video_id": "4oy_Rwnvs10",
+          "yt_link": "https://www.youtube.com/shorts/4oy_Rwnvs10",
+          "fb_video_id": "1184744434108249",
+          "fb_link": "https://www.facebook.com/reel/1184744434108249",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T04:42:15.975292+00:00"
         }
       },
       "ko": {
@@ -9103,9 +9239,9 @@
     },
     "ja": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-14T22:01:59.366344+00:00"
+      "updated_at": "2026-12-15T04:42:15.982581+00:00"
     },
     "ko": {
       "series_number": 1,

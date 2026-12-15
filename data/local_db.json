@@ -725,6 +725,14 @@
       "script_hash": "5af3a05ac6b66a48eee98c4372abf7a3c87b5624e33456e9320a11fd1e3985d2",
       "video_type": "short",
       "created_at": "2026-12-15T10:41:58.630156+00:00"
+    },
+    {
+      "topic_slug": "perseus-cluster-cosmic-hum",
+      "core_subject": "Perseus Cluster Acoustic Waves",
+      "title": "Der Schrei aus dem All \u2013 Fall #04 (Teil 4/5)",
+      "script_hash": "26639f20494b48f535c5d938f216a62d0faed1b526c0a0689dbcca6e95b76926",
+      "video_type": "short",
+      "created_at": "2026-12-15T12:29:06.734142+00:00"
     }
   ],
   "used_media_ids": [
@@ -5297,6 +5305,66 @@
       "clip_id": "1822447",
       "provider": "pixabay_photo",
       "used_at": "2026-12-15T10:41:11.114958+00:00"
+    },
+    {
+      "clip_id": "275978",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:26:23.896464+00:00"
+    },
+    {
+      "clip_id": "7368800",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:26:32.330239+00:00"
+    },
+    {
+      "clip_id": "7494361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:26:40.750415+00:00"
+    },
+    {
+      "clip_id": "6741863",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:26:49.179914+00:00"
+    },
+    {
+      "clip_id": "8388244",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:26:57.469652+00:00"
+    },
+    {
+      "clip_id": "67649",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:05.797548+00:00"
+    },
+    {
+      "clip_id": "359970",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:14.245984+00:00"
+    },
+    {
+      "clip_id": "8770681",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:22.632341+00:00"
+    },
+    {
+      "clip_id": "9554109",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:31.198559+00:00"
+    },
+    {
+      "clip_id": "4706924",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:39.443412+00:00"
+    },
+    {
+      "clip_id": "9768540",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:47.706549+00:00"
+    },
+    {
+      "clip_id": "11152",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-15T12:27:56.289890+00:00"
     }
   ],
   "videos": [
@@ -9036,6 +9104,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "perseus-cluster-cosmic-hum",
+      "title": "Der Schrei aus dem All \u2013 Fall #04 (Teil 4/5)",
+      "script_hash": "26639f20494b48f535c5d938f216a62d0faed1b526c0a0689dbcca6e95b76926",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_perseus-cluster-cosmic-hum_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short2",
+        "duration": 39.46,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Discover the terrifying B-flat note emitted by a supermassive black hole 250 million light-years away. This cosmic hum is the deepest sound ever detected in the known universe.",
+          "hashtags": [
+            "#PerseusCluster",
+            "#BlackHoleSound",
+            "#CosmicAcoustics",
+            "#SpaceMystery"
+          ],
+          "tags": [
+            "Perseus Cluster",
+            "black hole sound",
+            "space acoustics",
+            "horizon archive",
+            "cosmic mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A black hole is screaming a note so deep it ripples through the fabric of space. Discover Case #04 of the Perseus anomaly. #PerseusCluster #CosmicHum #SpaceSecrets"
+        }
+      },
+      "id": "d221101644d9acb76d2ba5222779dc3c",
+      "created_at": "2026-12-15T12:29:06.777359+00:00",
+      "updated_at": "2026-12-15T12:40:09.113910+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -9047,7 +9156,7 @@
     },
     "video_generation_de_short2": {
       "is_locked": false,
-      "locked_at": 1797163252.901283,
+      "locked_at": 1797337513.4416158,
       "locked_by": "shorts_short2"
     },
     "video_generation_es_short2": {
@@ -9241,6 +9350,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T07:47:03.763934+00:00"
+      },
+      {
+        "topic_slug": "perseus-cluster-cosmic-hum",
+        "core_subject": "Perseus Cluster Acoustic Waves",
+        "script_hash": "26639f20494b48f535c5d938f216a62d0faed1b526c0a0689dbcca6e95b76926",
+        "normalized_title": "der schrei aus dem all fall",
+        "description_signature": "a4ca20fefb94e430ea39ebce166ee1f9e1a63170b6ccf46c3e6e0a731978a4c1",
+        "description_preview": "Entdecke das unheimliche B-Moll, das ein supermassereiches Schwarzes Loch in 250 Millionen Lichtjahren Entfernung aussendet. Dieses kosmische Summen ist der tiefste Ton, der jemals im bekannten Universum registriert wurde.",
+        "hashtag_set": [
+          "#PerseusHaufen",
+          "#SchwarzesLoch",
+          "#WeltraumSound",
+          "#KosmischeRaetsel"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-15T12:29:06.734142+00:00"
       }
     ],
     "es": [
@@ -10360,6 +10485,17 @@
           "fb_link": "https://www.facebook.com/reel/4944853072415794",
           "scheduled": true,
           "recorded_at": "2026-12-15T07:56:14.576985+00:00"
+        },
+        "short2": {
+          "title": "Der Schrei aus dem All \u2013 Fall #04 (Teil 4/5)",
+          "core_subject": "Perseus Cluster Acoustic Waves",
+          "video_type": "short",
+          "yt_video_id": "zVUvCkgUIDw",
+          "yt_link": "https://www.youtube.com/shorts/zVUvCkgUIDw",
+          "fb_video_id": "1709556330725800",
+          "fb_link": "https://www.facebook.com/reel/1709556330725800",
+          "scheduled": true,
+          "recorded_at": "2026-12-15T12:40:09.094690+00:00"
         }
       }
     }
@@ -10367,9 +10503,9 @@
   "series_state": {
     "de": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-15T07:56:14.587643+00:00"
+      "updated_at": "2026-12-15T12:40:09.105691+00:00"
     },
     "es": {
       "series_number": 1,

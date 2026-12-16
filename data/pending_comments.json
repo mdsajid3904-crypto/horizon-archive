@@ -1,33 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_es_2581388055702781",
-      "platform": "facebook",
-      "lang": "es",
-      "video_id": "2581388055702781",
-      "publish_at_utc": "2026-12-16T19:00:00Z",
-      "comment_text": "¿Crees que la ciencia logrará explicar por completo Quantum Vacuum Fluctuations? ¡Sigue nuestra página para no perderte el próximo episodio!",
-      "retry_count": 0
-    },
-    {
-      "id": "youtube_fr_izHRvrFuFVM",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "izHRvrFuFVM",
-      "publish_at_utc": "2026-12-16T19:15:00Z",
-      "comment_text": "Qu'est-ce qui vous intrigue le plus à propos de Teegarden b Atmospheric Discontinuity ? Partagez votre hypothèse !\n\nDécouvrez toute la série documentaire ici : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1974083300226792",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1974083300226792",
-      "publish_at_utc": "2026-12-16T19:15:00Z",
-      "comment_text": "Pensez-vous que la science expliquera un jour Teegarden b Atmospheric Discontinuity ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_pt_1470500891910364",
       "platform": "facebook",
       "lang": "pt",
@@ -70,6 +43,15 @@
       "video_id": "1810637893501756",
       "publish_at_utc": "2026-12-16T23:00:00Z",
       "comment_text": "Você acha que a ciência vai explicar completamente Lagrange Point 1 Solar Shockwave Stagnation Anomaly? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1148348021148249",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1148348021148249",
+      "publish_at_utc": "2026-12-17T01:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Anomalia de Estagnação da Onda Solar no Ponto de Lagrange 1? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0
     }
   ]

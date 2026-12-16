@@ -949,6 +949,14 @@
       "script_hash": "e8c4e7e175baf791e08d29d992cbb1d5d47f487570932a1ad02119393784feb4",
       "video_type": "long",
       "created_at": "2026-12-16T18:24:33.917285+00:00"
+    },
+    {
+      "topic_slug": "lagrange-point-solar-stagnation",
+      "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+      "title": "A Onda Solar Que Congelou no Espa\u00e7o Parte 5/5",
+      "script_hash": "7ce9142e0113c2a0346c187f4a3dd3bb24f1df2f84633759dd95157f7f500581",
+      "video_type": "short",
+      "created_at": "2026-12-16T19:33:23.167927+00:00"
     }
   ],
   "used_media_ids": [
@@ -7071,6 +7079,61 @@
       "clip_id": "6078275",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T17:51:21.461093+00:00"
+    },
+    {
+      "clip_id": "5567533",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:04.865618+00:00"
+    },
+    {
+      "clip_id": "5426581",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:13.023735+00:00"
+    },
+    {
+      "clip_id": "1868416",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:21.142582+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:29.298490+00:00"
+    },
+    {
+      "clip_id": "9732826",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:37.470254+00:00"
+    },
+    {
+      "clip_id": "377594",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:45.638244+00:00"
+    },
+    {
+      "clip_id": "3914892",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:31:55.036664+00:00"
+    },
+    {
+      "clip_id": "8236115",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:32:03.147756+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:32:11.390906+00:00"
+    },
+    {
+      "clip_id": "10427641",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:32:19.521633+00:00"
+    },
+    {
+      "clip_id": "378903",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T19:32:27.550593+00:00"
     }
   ],
   "videos": [
@@ -11977,6 +12040,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "lagrange-point-solar-stagnation",
+      "title": "A Onda Solar Que Congelou no Espa\u00e7o Parte 5/5",
+      "script_hash": "7ce9142e0113c2a0346c187f4a3dd3bb24f1df2f84633759dd95157f7f500581",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_lagrange-point-solar-stagnation_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short3",
+        "duration": 35.26,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "A massive solar shockwave has reached the Lagrange Point 1, but instead of continuing, it has simply stopped. Physics dictates it should disperse, yet this energy wall remains frozen in the void.\n- Solar plasma velocity dropped to zero instantly at L1.\n- No magnetic explanation accounts for this sudden kinetic halt.\n- The stagnation zone defies current thermodynamics models.",
+          "hashtags": [
+            "#LagrangePoint",
+            "#SolarAnomaly",
+            "#SpacePhysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Lagrange Point 1",
+            "Solar Shockwave",
+            "Space Anomaly",
+            "Horizon Archive",
+            "Astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "A violent solar shockwave hit the Lagrange Point 1 and vanished into a frozen, motionless wall of energy.\nWhat force is capable of halting the sun\u2019s raw fury in the middle of empty space?"
+        }
+      },
+      "id": "8ca754e2531b79fcf0c1816a6ec21418",
+      "created_at": "2026-12-16T19:33:23.190175+00:00",
+      "updated_at": "2026-12-16T19:40:03.441257+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12028,7 +12132,7 @@
     },
     "video_generation_pt_short3": {
       "is_locked": false,
-      "locked_at": 1797192903.4797704,
+      "locked_at": 1797449427.1332655,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short3": {
@@ -12878,6 +12982,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-16T18:24:33.917285+00:00"
+      },
+      {
+        "topic_slug": "lagrange-point-solar-stagnation",
+        "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+        "script_hash": "7ce9142e0113c2a0346c187f4a3dd3bb24f1df2f84633759dd95157f7f500581",
+        "normalized_title": "a onda solar que congelou no espa\u00e7o",
+        "description_signature": "c44b473bbbcf39ed1a61cd984aef6b7672742a19a5f81acae585258eb7cda533",
+        "description_preview": "Uma colossal onda de choque solar atingiu o Ponto de Lagrange 1, mas em vez de continuar a sua trajet\u00f3ria, simplesmente parou no vazio. As leis da f\u00edsica ditam que deveria dispersar-se, no entanto, esta parede de energia permanece est\u00e1tica.\n\n- A velocidade do plasma solar caiu para zero instantaneam",
+        "hashtag_set": [
+          "#PontoDeLagrange",
+          "#AnomaliaSolar",
+          "#Espa\u00e7oProfundo",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T19:33:23.167927+00:00"
       }
     ],
     "ja": [
@@ -14070,6 +14190,17 @@
           "fb_link": "https://www.facebook.com/1379805198560414/videos/1810637893501756/",
           "scheduled": true,
           "recorded_at": "2026-12-16T18:30:33.048772+00:00"
+        },
+        "short3": {
+          "title": "A Onda Solar Que Congelou no Espa\u00e7o Parte 5/5",
+          "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+          "video_type": "short",
+          "yt_video_id": "UxN9h7vGCcU",
+          "yt_link": "https://www.youtube.com/shorts/UxN9h7vGCcU",
+          "fb_video_id": "1148348021148249",
+          "fb_link": "https://www.facebook.com/reel/1148348021148249",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T19:40:03.433160+00:00"
         }
       },
       "en": {

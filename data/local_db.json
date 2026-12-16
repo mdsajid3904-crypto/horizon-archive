@@ -917,6 +917,14 @@
       "script_hash": "ac329b5980768f4e188db6a99f07b5829ea849fa6a670fa579dd6ee855811860",
       "video_type": "long",
       "created_at": "2026-12-16T14:52:21.173722+00:00"
+    },
+    {
+      "topic_slug": "bizarre-radio-echoes-at-the-edge-of-space",
+      "core_subject": "Extragalactic Radio Echoes",
+      "title": "Ecos do Vazio: O Mist\u00e9rio Radiof\u00f4nico (Parte 4/5)",
+      "script_hash": "23253d4c5952dd22863474eab037de4767274dde43a781219089c99d6760ed08",
+      "video_type": "short",
+      "created_at": "2026-12-16T15:35:35.559695+00:00"
     }
   ],
   "used_media_ids": [
@@ -11615,6 +11623,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "bizarre-radio-echoes-at-the-edge-of-space",
+      "title": "Ecos do Vazio: O Mist\u00e9rio Radiof\u00f4nico (Parte 4/5)",
+      "script_hash": "23253d4c5952dd22863474eab037de4767274dde43a781219089c99d6760ed08",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bizarre-radio-echoes-at-the-edge-of-space_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short2",
+        "duration": 41.18,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep space observatories have detected rhythmic, repeating radio signals originating from a region of absolute nothingness. These signals exhibit a delay pattern that defies standard gravitational lensing models.\n\n* Signals repeat every 442 days.\n* Origin point lacks any visible baryonic matter.\n* The frequency shift suggests a non-natural origin.",
+          "hashtags": [
+            "#RadioEchoes",
+            "#CosmicAnomaly",
+            "#DeepSpaceMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space anomaly",
+            "science mystery",
+            "horizon archive",
+            "radio astronomy",
+            "deep space"
+          ]
+        },
+        "facebook": {
+          "caption": "Something is broadcasting from the empty corners of the universe, but the source is completely invisible.\nCould these rhythmic pulses be the first evidence of a structure we cannot perceive?"
+        }
+      },
+      "id": "47256e1096e8352694d2e20f81ca14a3",
+      "created_at": "2026-12-16T15:35:35.614708+00:00",
+      "updated_at": "2026-12-16T15:44:59.595302+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11746,7 +11795,7 @@
     },
     "video_generation_pt_short2": {
       "is_locked": false,
-      "locked_at": 1797265684.8819063,
+      "locked_at": 1797435036.4217656,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_short1": {
@@ -12452,6 +12501,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-15T18:29:25.470115+00:00"
+      },
+      {
+        "topic_slug": "bizarre-radio-echoes-at-the-edge-of-space",
+        "core_subject": "Extragalactic Radio Echoes",
+        "script_hash": "23253d4c5952dd22863474eab037de4767274dde43a781219089c99d6760ed08",
+        "normalized_title": "ecos do vazio o mist\u00e9rio radiof\u00f4nico",
+        "description_signature": "e65e2f4800d1d3129be6c8c71b84335f87dcc04d4732e1e82cc364faf2ecc6a6",
+        "description_preview": "Observat\u00f3rios espaciais detectaram sinais de r\u00e1dio r\u00edtmicos vindo de uma regi\u00e3o de v\u00e1cuo absoluto. O padr\u00e3o de atraso desafia os modelos atuais de lentes gravitacionais.\n\n* Sinais repetidos a cada 442 dias.\n* Origem em ponto sem mat\u00e9ria bari\u00f4nica vis\u00edvel.\n* Desvio de frequ\u00eancia sugere origem n\u00e3o nat",
+        "hashtag_set": [
+          "#EcoEspacial",
+          "#SinaisDoVazio",
+          "#MisteriosCosmicos",
+          "#ArquivoHorizon"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T15:35:35.559695+00:00"
       }
     ],
     "ja": [
@@ -13610,6 +13675,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-16T15:06:18.143041+00:00"
         }
+      },
+      "pt": {
+        "short2": {
+          "title": "Ecos do Vazio: O Mist\u00e9rio Radiof\u00f4nico (Parte 4/5)",
+          "core_subject": "Extragalactic Radio Echoes",
+          "video_type": "short",
+          "yt_video_id": "j1mD7sWk6sk",
+          "yt_link": "https://www.youtube.com/shorts/j1mD7sWk6sk",
+          "fb_video_id": "1470500891910364",
+          "fb_link": "https://www.facebook.com/reel/1470500891910364",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T15:44:59.570055+00:00"
+        }
       }
     }
   },
@@ -13646,9 +13724,9 @@
     },
     "pt": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-15T10:51:08.151213+00:00"
+      "updated_at": "2026-12-16T15:44:59.584169+00:00"
     },
     "fr": {
       "series_number": 1,

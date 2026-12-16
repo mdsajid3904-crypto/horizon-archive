@@ -170,6 +170,7 @@ def _write_json(path: Path, data: Dict[str, Any]) -> None:
 
 
 _YT_SCOPE_CACHE: Dict[str, bool] = {}
+_YT_CHANNEL_ID_CACHE: Dict[str, str] = {}
 
 
 def _has_youtube_comment_scope(lang: str) -> bool:
@@ -236,11 +237,20 @@ def ensure_youtube_master_playlist(lang: str, access_token: Optional[str] = None
     or creates a public localized Master Playlist once and stores its public playlist_id in data/playlists_cache.json.
     """
     lang_key = (lang or "en").lower()
+    env_pl_key = "YOUTUBE_PLAYLIST_ID" if lang_key == "en" else f"YOUTUBE_PLAYLIST_ID_{lang_key.upper()}"
+    env_pl_id = os.getenv(env_pl_key, "").strip()
     cache = _read_json(PLAYLISTS_CACHE_PATH, {"playlists": {}})
     playlists = cache.setdefault("playlists", {})
     cached = playlists.get(lang_key, {})
     if isinstance(cached, dict) and cached.get("playlist_id"):
         return str(cached["playlist_id"])
+    if env_pl_id:
+        playlists[lang_key] = {
+            "playlist_id": env_pl_id,
+            "title": MASTER_PLAYLIST_TITLES.get(lang_key, MASTER_PLAYLIST_TITLES["en"]),
+        }
+        _write_json(PLAYLISTS_CACHE_PATH, cache)
+        return env_pl_id
 
     token = access_token or _get_youtube_token(lang_key)
     if not token:
@@ -349,6 +359,25 @@ def add_video_to_youtube_master_playlist(
         return None
 
 
+def _localize_subject_for_comment(lang_key: str, core_subject: str, title: str) -> str:
+    """Uses translated core_subject or derives clean localized topic from title for non-English channels."""
+    subject = (core_subject or title or "this cosmic mystery").strip()
+    if lang_key == "en":
+        return subject
+    # If core_subject remained pure ASCII English while localized title is available, extract clean topic from title
+    if re.fullmatch(r"[A-Za-z0-9\s\-:,.'()/]+", subject) and title:
+        cleaned_title = re.sub(
+            r"(?:\(|\[|【)\s*(?:part|parte|teil|partie|파트|第)\s*\d+\s*/\s*\d+[^)\]}】]*(?:\)|\]|】)",
+            "",
+            title,
+            flags=re.IGNORECASE,
+        )
+        cleaned_title = re.sub(r"#shorts\b", "", cleaned_title, flags=re.IGNORECASE).strip(" -–—|:?？!！")
+        if cleaned_title and cleaned_title != subject:
+            return cleaned_title
+    return subject
+
+
 def build_first_comment(
     platform: str,
     lang: str,
@@ -358,7 +387,7 @@ def build_first_comment(
 ) -> str:
     """Creates natural native-language first comment without external links."""
     lang_key = (lang or "en").lower()
-    subject = (core_subject or title or "this cosmic mystery").strip()
+    subject = _localize_subject_for_comment(lang_key, core_subject, title)
 
     if platform == "youtube":
         if playlist_id:
@@ -443,10 +472,76 @@ def _is_deleted_error(status_code: int, err_text: str) -> bool:
     return any(m in low for m in DELETED_VIDEO_MARKERS)
 
 
+def _get_youtube_channel_id(lang: str, token: str) -> Optional[str]:
+    lang_key = (lang or "en").lower()
+    if lang_key in _YT_CHANNEL_ID_CACHE:
+        return _YT_CHANNEL_ID_CACHE[lang_key]
+    try:
+        r = requests.get(
+            "https://www.googleapis.com/youtube/v3/channels",
+            params={"part": "id", "mine": "true"},
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=15,
+        )
+        if r.status_code == 200:
+            items = r.json().get("items") or []
+            if items and items[0].get("id"):
+                _YT_CHANNEL_ID_CACHE[lang_key] = str(items[0]["id"])
+                return _YT_CHANNEL_ID_CACHE[lang_key]
+    except Exception:
+        pass
+    return None
+
+
+def _youtube_own_comment_exists(lang: str, token: str, video_id: str) -> bool:
+    """Checks if our own channel already posted a top-level comment on this YouTube video."""
+    channel_id = _get_youtube_channel_id(lang, token)
+    if not channel_id:
+        return False
+    try:
+        r = requests.get(
+            "https://www.googleapis.com/youtube/v3/commentThreads",
+            params={"part": "snippet", "videoId": video_id, "maxResults": 50},
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=15,
+        )
+        if r.status_code != 200:
+            return False
+        for th in r.json().get("items") or []:
+            snip = (th.get("snippet") or {}).get("topLevelComment", {}).get("snippet", {})
+            if (snip.get("authorChannelId") or {}).get("value") == channel_id:
+                return True
+    except Exception:
+        pass
+    return False
+
+
+def _facebook_own_comment_exists(page_id: str, page_token: str, video_id: str) -> bool:
+    """Checks if our own Facebook Page already commented on this post/video/reel."""
+    if not page_id:
+        return False
+    try:
+        r = requests.get(
+            f"https://graph.facebook.com/v21.0/{video_id}/comments",
+            params={"fields": "id,from", "limit": 50, "access_token": page_token},
+            timeout=15,
+        )
+        if r.status_code != 200:
+            return False
+        for c in r.json().get("data") or []:
+            if str((c.get("from") or {}).get("id") or "") == str(page_id):
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def _post_youtube_comment(lang: str, video_id: str, comment_text: str) -> Dict[str, Any]:
     token = _get_youtube_token(lang)
     if not token:
         return {"ok": False, "status_code": 401, "error": "OAuthException: Unable to refresh YouTube access token"}
+    if _youtube_own_comment_exists(lang, token, video_id):
+        return {"ok": True, "already_posted": True}
     try:
         resp = requests.post(
             "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
@@ -467,9 +562,11 @@ def _post_youtube_comment(lang: str, video_id: str, comment_text: str) -> Dict[s
 
 
 def _post_facebook_comment(lang: str, video_id: str, comment_text: str) -> Dict[str, Any]:
-    _, page_token = get_facebook_credentials(lang)
+    page_id, page_token = get_facebook_credentials(lang)
     if not page_token:
         return {"ok": False, "status_code": 401, "error": "OAuthException: Missing Facebook page credential"}
+    if page_id and _facebook_own_comment_exists(page_id, page_token, video_id):
+        return {"ok": True, "already_posted": True}
     try:
         resp = requests.post(
             f"https://graph.facebook.com/v21.0/{video_id}/comments",
@@ -538,7 +635,8 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                     res = _post_facebook_comment(lang, video_id, comment_text)
 
                 if res.get("ok"):
-                    print(f"[✓] Posted smart first comment [{platform.upper()} | {lang.upper()} | {video_id}]")
+                    tag = "Already posted (skipped duplicate)" if res.get("already_posted") else "Posted smart first comment"
+                    print(f"[✓] {tag} [{platform.upper()} | {lang.upper()} | {video_id}]")
                     stats["posted"] += 1
                     changed = True
                     continue

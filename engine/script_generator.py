@@ -914,6 +914,7 @@ TikTok Caption: {master_script.get('tiktok_metadata', {}).get('caption', '')}
 Return ONLY valid JSON:
 {{
   "title": "Native Viral Title in {lang_name}",
+  "core_subject": "Localized scientific subject name in {lang_name}",
   "thumbnail_title": "2-4 BOLD WORDS",
   "youtube_metadata": {{
     "description": "Adapted YouTube description in {lang_name}",
@@ -949,6 +950,7 @@ Return ONLY valid JSON:
         translated_pkg = dict(master_script)
         translated_pkg["language"] = target_lang
         translated_pkg["title"] = _sanitize_title(translated_meta.get("title") or master_script.get("title", ""), max_chars=70)
+        translated_pkg["core_subject"] = translated_meta.get("core_subject") or master_script.get("core_subject", "")
         translated_pkg["thumbnail_title"] = translated_meta.get("thumbnail_title") or master_script.get("thumbnail_title")
         if native_badge:
             translated_pkg["series_badge"] = native_badge

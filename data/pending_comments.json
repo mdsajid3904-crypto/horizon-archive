@@ -89,6 +89,15 @@
       "publish_at_utc": "2026-12-16T13:00:00Z",
       "comment_text": "科学はいつの日かPSR J2144-3933の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1546341270692113",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1546341270692113",
+      "publish_at_utc": "2026-12-16T13:30:00Z",
+      "comment_text": "과학이 언젠가 Planetary Magnetosphere Dynamics의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }

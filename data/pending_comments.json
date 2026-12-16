@@ -1,24 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_ja_1697638331770364",
-      "platform": "facebook",
-      "lang": "ja",
-      "video_id": "1697638331770364",
-      "publish_at_utc": "2026-12-16T09:00:00Z",
-      "comment_text": "科学はいつの日かHigh-Redshift Quasar Anomalyの謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_ko_1971954700455257",
-      "platform": "facebook",
-      "lang": "ko",
-      "video_id": "1971954700455257",
-      "publish_at_utc": "2026-12-16T09:30:00Z",
-      "comment_text": "과학이 언젠가 Cosmic Lithium Depletion의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
-      "retry_count": 0
-    },
-    {
       "id": "youtube_ja_DEVDJF8RJXw",
       "platform": "youtube",
       "lang": "ja",

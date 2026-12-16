@@ -869,6 +869,14 @@
       "script_hash": "0a776f616251f66c03a95cc143eb1b56bd057415e7c02b155052118502d7f87b",
       "video_type": "short",
       "created_at": "2026-12-16T07:36:35.825210+00:00"
+    },
+    {
+      "topic_slug": "ultra-slow-pulsar-paradox",
+      "core_subject": "PSR J2144-3933",
+      "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u6b7b\u306e\u661f\uff1aPSR J2144-3933\u306e\u8b0e\u3010\u7b2c2/5\u8a71\u3011",
+      "script_hash": "e3fbbff4cde469815bc7f1fc2814bda96a957abf6bb1ec5eb08d2a81bd4fb3f8",
+      "video_type": "short",
+      "created_at": "2026-12-16T07:48:08.064060+00:00"
     }
   ],
   "used_media_ids": [
@@ -6391,6 +6399,56 @@
       "clip_id": "2681039",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T07:35:38.126673+00:00"
+    },
+    {
+      "clip_id": "5074659",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:12.379336+00:00"
+    },
+    {
+      "clip_id": "7846048",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:20.723545+00:00"
+    },
+    {
+      "clip_id": "5529802",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:29.072538+00:00"
+    },
+    {
+      "clip_id": "8374099",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:37.635768+00:00"
+    },
+    {
+      "clip_id": "4901413",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:45.838112+00:00"
+    },
+    {
+      "clip_id": "10137982",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:46:54.136681+00:00"
+    },
+    {
+      "clip_id": "4052203",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:47:02.661600+00:00"
+    },
+    {
+      "clip_id": "2878868",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:47:11.247235+00:00"
+    },
+    {
+      "clip_id": "420025",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:47:19.786175+00:00"
+    },
+    {
+      "clip_id": "5426757",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:47:28.076174+00:00"
     }
   ],
   "videos": [
@@ -10883,6 +10941,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "ultra-slow-pulsar-paradox",
+      "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u6b7b\u306e\u661f\uff1aPSR J2144-3933\u306e\u8b0e\u3010\u7b2c2/5\u8a71\u3011",
+      "script_hash": "e3fbbff4cde469815bc7f1fc2814bda96a957abf6bb1ec5eb08d2a81bd4fb3f8",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_ultra-slow-pulsar-paradox_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short3",
+        "duration": 35.38,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "A neutron star that defies the fundamental physics of stellar rotation. This anomaly challenges everything we know about dead star evolution.\n- PSR J2144-3933 rotates once every 350 seconds.\n- It sits far beyond the theoretical 'death line' for pulsars.\n- The magnetic field strength exceeds standard emission capability requirements.",
+          "hashtags": [
+            "#Pulsar",
+            "#NeutronStar",
+            "#CosmicParadox",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "PSR J2144-3933",
+            "pulsar",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star that should not exist is rotating against the laws of physics.\nWhat force keeps this cosmic engine running when it should be silent?"
+        }
+      },
+      "id": "f57e27c88443f29a4938e16f7b71434b",
+      "created_at": "2026-12-16T07:48:08.094800+00:00",
+      "updated_at": "2026-12-16T07:58:18.962786+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -10984,7 +11083,7 @@
     },
     "video_generation_ja_short3": {
       "is_locked": false,
-      "locked_at": 1797324763.4950178,
+      "locked_at": 1797407135.9943097,
       "locked_by": "shorts_short3"
     },
     "video_generation_ko_short3": {
@@ -11834,6 +11933,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-16T05:45:21.930180+00:00"
+      },
+      {
+        "topic_slug": "ultra-slow-pulsar-paradox",
+        "core_subject": "PSR J2144-3933",
+        "script_hash": "e3fbbff4cde469815bc7f1fc2814bda96a957abf6bb1ec5eb08d2a81bd4fb3f8",
+        "normalized_title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u6b7b\u306e\u661f psr j2144 3933\u306e\u8b0e \u7b2c2 5\u8a71",
+        "description_signature": "ca3b432fd9e0feb625f7cb229b515b99abd23281eaeb78639cc97897b31d37fa",
+        "description_preview": "\u661f\u306e\u9032\u5316\u306e\u5e38\u8b58\u3092\u8986\u3059\u7570\u5e38\u5929\u4f53\u3001PSR J2144-3933\u3002\u672c\u6765\u306a\u3089\u6b7b\u3092\u8fce\u3048\u3066\u3044\u308b\u306f\u305a\u306e\u3053\u306e\u4e2d\u6027\u5b50\u661f\u306f\u3001\u306a\u305c\u4eca\u3082\u56de\u8ee2\u3057\u7d9a\u3051\u3066\u3044\u308b\u306e\u304b\uff1f\u300c\u6b7b\u306e\u5883\u754c\u7dda\u300d\u3092\u9065\u304b\u306b\u8d85\u3048\u305f\u5148\u3067\u89b3\u6e2c\u3055\u308c\u305f\u3001\u73fe\u4ee3\u7269\u7406\u5b66\u3092\u63fa\u308b\u304c\u3059\u5b87\u5b99\u306e\u4e0d\u53ef\u89e3\u306a\u73fe\u8c61\u306b\u8feb\u308a\u307e\u3059\u3002",
+        "hashtag_set": [
+          "#\u4e2d\u6027\u5b50\u661f",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#PSRJ2144",
+          "#\u5929\u4f53\u89b3\u6e2c"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T07:48:08.064060+00:00"
       }
     ],
     "ko": [
@@ -12674,6 +12789,17 @@
           "fb_link": "https://www.facebook.com/1480340638496773/videos/1717633923203462/",
           "scheduled": true,
           "recorded_at": "2026-12-16T05:54:52.678069+00:00"
+        },
+        "short3": {
+          "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u6b7b\u306e\u661f\uff1aPSR J2144-3933\u306e\u8b0e\u3010\u7b2c2/5\u8a71\u3011",
+          "core_subject": "PSR J2144-3933",
+          "video_type": "short",
+          "yt_video_id": "YYv0LMJOfro",
+          "yt_link": "https://www.youtube.com/shorts/YYv0LMJOfro",
+          "fb_video_id": "1356008739933086",
+          "fb_link": "https://www.facebook.com/reel/1356008739933086",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T07:58:18.953747+00:00"
         }
       },
       "ko": {

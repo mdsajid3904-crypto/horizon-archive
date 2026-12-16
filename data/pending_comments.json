@@ -80,6 +80,15 @@
       "publish_at_utc": "2026-12-16T12:30:00Z",
       "comment_text": "¿Crees que la ciencia logrará explicar por completo Casimir Effect Vacuum Energy? ¡Sigue nuestra página para no perderte el próximo episodio!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1356008739933086",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1356008739933086",
+      "publish_at_utc": "2026-12-16T13:00:00Z",
+      "comment_text": "科学はいつの日かPSR J2144-3933の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0
     }
   ]
 }

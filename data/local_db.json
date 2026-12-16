@@ -941,6 +941,14 @@
       "script_hash": "76f24e7df13454b7f08d2f5d5d3c4727706c5cbe9a0442979fefe9f736accd2a",
       "video_type": "short",
       "created_at": "2026-12-16T16:36:52.549304+00:00"
+    },
+    {
+      "topic_slug": "coronal-mass-ejection-shockwave-l-point-anomaly",
+      "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+      "title": "O Choque Solar que Simplesmente Parou no Espa\u00e7o",
+      "script_hash": "e8c4e7e175baf791e08d29d992cbb1d5d47f487570932a1ad02119393784feb4",
+      "video_type": "long",
+      "created_at": "2026-12-16T18:24:33.917285+00:00"
     }
   ],
   "used_media_ids": [
@@ -7018,6 +7026,51 @@
       "clip_id": "5985788",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T16:36:37.748604+00:00"
+    },
+    {
+      "clip_id": "1146281",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:42:18.632928+00:00"
+    },
+    {
+      "clip_id": "1506349",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:43:28.223959+00:00"
+    },
+    {
+      "clip_id": "8253292",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:44:35.638641+00:00"
+    },
+    {
+      "clip_id": "6812584",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:45:45.059012+00:00"
+    },
+    {
+      "clip_id": "7607979",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:46:53.964850+00:00"
+    },
+    {
+      "clip_id": "7951411",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:48:00.813663+00:00"
+    },
+    {
+      "clip_id": "3711257",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:49:08.920259+00:00"
+    },
+    {
+      "clip_id": "5224745",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:50:17.807996+00:00"
+    },
+    {
+      "clip_id": "6078275",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T17:51:21.461093+00:00"
     }
   ],
   "videos": [
@@ -11882,6 +11935,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "coronal-mass-ejection-shockwave-l-point-anomaly",
+      "title": "O Choque Solar que Simplesmente Parou no Espa\u00e7o",
+      "script_hash": "e8c4e7e175baf791e08d29d992cbb1d5d47f487570932a1ad02119393784feb4",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_coronal-mass-ejection-shockwave-l-point-anomaly_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_coronal-mass-ejection-shockwave-l-point-anomaly_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "pt",
+        "duration": 1970.2950000000003,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the silent expanse between Earth and the Sun, an unprecedented astrophysical anomaly defies the fundamental laws of magnetohydrodynamics. When a colossal coronal mass ejection hurled a blistering wall of magnetized plasma across the inner solar system, telemetry instruments stationed at the Lagrange 1 orbital outpost recorded a terrifying event: the shock front abruptly ceased all forward momentum, hanging suspended in the vacuum like a jagged scar frozen in time. For over seventy-two hours, this multi-million-degree kinetic barrier refused to dissipate, maintaining its structural integrity against the relentless pressure of the solar wind. Astrometric arrays and deep-space magnetometers registered impossible density gradients within the stagnation zone, suggesting an unseen localized curvature of interplanetary magnetic fields that conventional particle physics models cannot replicate. This documentary examines the raw telemetry data, spectroscopic anomalies, and theoretical fractures emerging from the stagnation event, challenging our understanding of how plasma interacts with localized gravitational wells. Researchers analyzing the particle scattering rates have uncovered anomalous velocity inversions, pointing toward an invisible topological anchor stabilizing the front. As spectrographic archives are cross-referenced with deep-space observatory feeds, astrophysicists are forced to confront whether our current framework of heliospheric mechanics is fundamentally incomplete. Lagrange Point 1, solar shockwave, coronal mass ejection, plasma physics, heliospheric anomaly, interplanetary magnetic field, solar wind stagnation, deep space telemetry.",
+          "hashtags": [
+            "#LagrangePoint1",
+            "#SolarShockwave",
+            "#PlasmaAnomaly",
+            "#HeliosphericPhysics"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A colossal solar shockwave hurled across the inner system abruptly froze in the vacuum of space, defying every known law of plasma physics for days. Dive deep into the telemetry logs of the Lagrange Point anomaly. #LagrangePoint1 #SolarShockwave #PlasmaAnomaly"
+        }
+      },
+      "id": "ede7fcad6d61cb0117fa8ec1395c231b",
+      "created_at": "2026-12-16T18:24:33.946568+00:00",
+      "updated_at": "2026-12-16T18:30:33.061759+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -11918,7 +12013,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797358570.3913631,
+      "locked_at": 1797442179.7002094,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -12767,6 +12862,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T15:35:35.559695+00:00"
+      },
+      {
+        "topic_slug": "coronal-mass-ejection-shockwave-l-point-anomaly",
+        "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+        "script_hash": "e8c4e7e175baf791e08d29d992cbb1d5d47f487570932a1ad02119393784feb4",
+        "normalized_title": "o choque solar que simplesmente parou no espa\u00e7o",
+        "description_signature": "3982434b7db70808b6fac09a9cf76f66a648961457677dd3c6bd1ca646c7c6bf",
+        "description_preview": "Nas profundezas do espa\u00e7o entre a Terra e o Sol, uma anomalia astrof\u00edsica sem precedentes desafia as leis fundamentais da f\u00edsica. Quando uma eje\u00e7\u00e3o de massa coronal colossal lan\u00e7ou uma parede de plasma magnetizado pelo sistema solar interno, instrumentos no Ponto de Lagrange 1 registraram algo aterr",
+        "hashtag_set": [
+          "#PontoLagrange1",
+          "#Astronomia",
+          "#FisicaSolar",
+          "#AnomaliaEspacial"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-16T18:24:33.917285+00:00"
       }
     ],
     "ja": [
@@ -13948,6 +14059,17 @@
           "fb_link": "https://www.facebook.com/reel/1470500891910364",
           "scheduled": true,
           "recorded_at": "2026-12-16T15:44:59.570055+00:00"
+        },
+        "long": {
+          "title": "O Choque Solar que Simplesmente Parou no Espa\u00e7o",
+          "core_subject": "Lagrange Point 1 Solar Shockwave Stagnation Anomaly",
+          "video_type": "deep_dive",
+          "yt_video_id": "MRYvFfLVQzA",
+          "yt_link": "https://www.youtube.com/watch?v=MRYvFfLVQzA",
+          "fb_video_id": "1810637893501756",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/1810637893501756/",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T18:30:33.048772+00:00"
         }
       },
       "en": {

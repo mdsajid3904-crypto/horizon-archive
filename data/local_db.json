@@ -973,6 +973,14 @@
       "script_hash": "44a6f1411bca4d0854d0ef7e65b4f51001a8e0d3293817d19a809ff1caee2271",
       "video_type": "short",
       "created_at": "2026-12-16T21:33:21.100943+00:00"
+    },
+    {
+      "topic_slug": "chiral-molecular-asymmetry-mystery",
+      "core_subject": "Chiral Molecular Asymmetry",
+      "title": "\uc0dd\uba85\uc740 \uc65c \uc67c\uc190\uc7a1\uc774\uc77c\uae4c? \uc6b0\uc8fc\uc758 \uac70\ub300\ud55c \ube44\ub300\uce6d (\ud30c\ud2b8 2/5)",
+      "script_hash": "897755f6bccd973bb3cd7abc176bb881d1bb2c84bb0f36aa12749a54540395a8",
+      "video_type": "short",
+      "created_at": "2026-12-16T22:12:29.884327+00:00"
     }
   ],
   "used_media_ids": [
@@ -7250,6 +7258,66 @@
       "clip_id": "658751",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T21:31:52.813381+00:00"
+    },
+    {
+      "clip_id": "4928852",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:10:14.429807+00:00"
+    },
+    {
+      "clip_id": "10596568",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:10:25.132901+00:00"
+    },
+    {
+      "clip_id": "217042",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:10:33.908947+00:00"
+    },
+    {
+      "clip_id": "2139502",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:10:42.607917+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:10:51.141076+00:00"
+    },
+    {
+      "clip_id": "60543",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:00.300854+00:00"
+    },
+    {
+      "clip_id": "4732450",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:09.068724+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:17.762221+00:00"
+    },
+    {
+      "clip_id": "11146",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:26.361121+00:00"
+    },
+    {
+      "clip_id": "5000915",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:34.870792+00:00"
+    },
+    {
+      "clip_id": "1926264",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:43.397509+00:00"
+    },
+    {
+      "clip_id": "4358577",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T22:11:52.240567+00:00"
     }
   ],
   "videos": [
@@ -12279,6 +12347,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "chiral-molecular-asymmetry-mystery",
+      "title": "\uc0dd\uba85\uc740 \uc65c \uc67c\uc190\uc7a1\uc774\uc77c\uae4c? \uc6b0\uc8fc\uc758 \uac70\ub300\ud55c \ube44\ub300\uce6d (\ud30c\ud2b8 2/5)",
+      "script_hash": "897755f6bccd973bb3cd7abc176bb881d1bb2c84bb0f36aa12749a54540395a8",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_chiral-molecular-asymmetry-mystery_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short1",
+        "duration": 42.55,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Life on Earth exclusively uses left-handed amino acids, a chemical bias that defies simple probability. This biological mirror-image mystery remains one of the greatest barriers to understanding abiogenesis.",
+          "hashtags": [
+            "#Chirality",
+            "#MolecularBiology",
+            "#Abiogenesis",
+            "#MolecularMirror"
+          ],
+          "tags": [
+            "science mystery",
+            "horizon archive",
+            "space anomaly",
+            "molecular biology",
+            "origin of life"
+          ]
+        },
+        "facebook": {
+          "caption": "A single chemical choice defines all life, yet physics demands total symmetry.\nWhy does nature reject the right-handed mirror image of our own DNA?"
+        }
+      },
+      "id": "49eeb110099f7fd6811b5cad06c8507b",
+      "created_at": "2026-12-16T22:12:29.930100+00:00",
+      "updated_at": "2026-12-16T22:22:11.598971+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12345,7 +12454,7 @@
     },
     "video_generation_ko_short1": {
       "is_locked": false,
-      "locked_at": 1797374765.278398,
+      "locked_at": 1797458948.2863548,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short2": {
@@ -13600,6 +13709,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T08:22:43.121058+00:00"
+      },
+      {
+        "topic_slug": "chiral-molecular-asymmetry-mystery",
+        "core_subject": "Chiral Molecular Asymmetry",
+        "script_hash": "897755f6bccd973bb3cd7abc176bb881d1bb2c84bb0f36aa12749a54540395a8",
+        "normalized_title": "\uc0dd\uba85\uc740 \uc65c \uc67c\uc190\uc7a1\uc774\uc77c\uae4c \uc6b0\uc8fc\uc758 \uac70\ub300\ud55c \ube44\ub300\uce6d \ud30c\ud2b8 2 5",
+        "description_signature": "6d88765f96ebee7b37ca2341291e50838f6fd9bd2530c647efaa9bdfdd1b5692",
+        "description_preview": "\uc9c0\uad6c\uc0c1\uc758 \ubaa8\ub4e0 \uc0dd\uba85\uccb4\ub294 \uc67c\uc190\uc7a1\uc774 \uc544\ubbf8\ub178\uc0b0\ub9cc\uc744 \uc0ac\uc6a9\ud569\ub2c8\ub2e4. \uc790\uc5f0\uc758 \ubb3c\ub9ac \ubc95\uce59\uc740 \ub300\uce6d\uc744 \uc9c0\ud5a5\ud558\uc9c0\ub9cc, \uc0dd\uba85\uc740 \uc65c \ub2e8 \ud558\ub098\uc758 \ubc29\ud5a5\ub9cc\uc744 \uc120\ud0dd\ud588\uc744\uae4c\uc694? \uc0dd\uba85 \ud0c4\uc0dd\uc758 \uae30\uc6d0\uc744 \uac00\ub85c\ub9c9\ub294 \uac00\uc7a5 \uac70\ub300\ud55c \ubbf8\uc2a4\ud130\ub9ac, \uadf8 \ud654\ud559\uc801 \ube44\ub300\uce6d\uc758 \uc2e4\uccb4\ub97c \ud30c\ud5e4\uce69\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uc0dd\uba85\uae30\uc6d0",
+          "#\ud0a4\ub784\uc131",
+          "#\ubd84\uc790\uc0dd\ubb3c\ud559",
+          "#\uacfc\ud559\ubbf8\uc2a4\ud130\ub9ac"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T22:12:29.884327+00:00"
       }
     ]
   },
@@ -14469,6 +14594,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-16T21:38:28.098482+00:00"
         }
+      },
+      "ko": {
+        "short1": {
+          "title": "\uc0dd\uba85\uc740 \uc65c \uc67c\uc190\uc7a1\uc774\uc77c\uae4c? \uc6b0\uc8fc\uc758 \uac70\ub300\ud55c \ube44\ub300\uce6d (\ud30c\ud2b8 2/5)",
+          "core_subject": "Chiral Molecular Asymmetry",
+          "video_type": "short",
+          "yt_video_id": "HkaokAfip-8",
+          "yt_link": "https://www.youtube.com/shorts/HkaokAfip-8",
+          "fb_video_id": "2460115367727704",
+          "fb_link": "https://www.facebook.com/reel/2460115367727704",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T22:22:11.582570+00:00"
+        }
       }
     }
   },
@@ -14499,9 +14637,9 @@
     },
     "ko": {
       "series_number": 2,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-16T04:25:42.874712+00:00"
+      "updated_at": "2026-12-16T22:22:11.591310+00:00"
     },
     "pt": {
       "series_number": 1,

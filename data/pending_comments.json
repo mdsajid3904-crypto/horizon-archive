@@ -1,15 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_2456916808446036",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "2456916808446036",
-      "publish_at_utc": "2026-12-16T22:00:00Z",
-      "comment_text": "Do you think science will ever fully explain Quantum Fluid Dynamics? Follow our page so you don't miss the next investigation!",
-      "retry_count": 0
-    },
-    {
       "id": "youtube_pt_MRYvFfLVQzA",
       "platform": "youtube",
       "lang": "pt",
@@ -52,6 +43,15 @@
       "video_id": "1027444246550825",
       "publish_at_utc": "2026-12-17T03:00:00Z",
       "comment_text": "科学はいつの日か準結晶の物質の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_2460115367727704",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2460115367727704",
+      "publish_at_utc": "2026-12-17T03:30:00Z",
+      "comment_text": "과학이 언젠가 키랄성 분자 비대칭의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
       "retry_count": 0
     }
   ]

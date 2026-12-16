@@ -244,8 +244,8 @@ async function handleStatusCheck(chatId) {{
       let cpStatus = "✅ No Copyright";
 
       try {{
-        const fields = "id,name,followers_count,videos.limit(5){{id,status,published,privacy}}";
-        const pageRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}?fields=${{encodeURIComponent(fields)}}&access_token=${{pageToken}}`).then((r) => r.json());
+        const fields = "id,title,description,status,published,privacy";
+        const pageRes = await fetch(`https://graph.facebook.com/v21.0/${{pageId}}?fields=${{encodeURIComponent(`id,name,followers_count,videos.limit(5){{${{fields}}}}`)}}&access_token=${{pageToken}}`).then((r) => r.json());
         followers = parseInt(pageRes.followers_count || 0, 10);
 
         for (const v of pageRes.videos?.data || []) {{
@@ -256,11 +256,12 @@ async function handleStatusCheck(chatId) {{
             cpStatus = "🚨 Copyright Match";
             break;
           }}
-          if (pubSt === "rejected") {{
+          if (pubSt === "rejected" || st.video_status === "error") {{
             cpStatus = "🚨 Blocked / Rejected";
             break;
           }}
-          if (v.published === false || (v.privacy && v.privacy.value !== "EVERYONE")) {{
+          const hasRealMeta = Boolean((v.description && v.description.trim()) || (v.title && v.title.trim()));
+          if (hasRealMeta && v.published === true && v.privacy && v.privacy.value && v.privacy.value !== "EVERYONE") {{
             cpStatus = "⚠️ Restricted";
             break;
           }}

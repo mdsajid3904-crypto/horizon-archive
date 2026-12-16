@@ -845,6 +845,14 @@
       "script_hash": "30f439ea2a337cc8bda873e2ab1c395e6b056d72b342dac535549d30a1964411",
       "video_type": "long",
       "created_at": "2026-12-16T06:18:35.521818+00:00"
+    },
+    {
+      "topic_slug": "quantum-zeno-effect-anomaly",
+      "core_subject": "Quantum Zeno Effect",
+      "title": "Stoppt Beobachtung die Zeit? Der Zeno-Effekt (Teil 5/5)",
+      "script_hash": "beacb5e6abc592d046f836a906aef03b071458af34a09c6d691d0cd208c5b6ab",
+      "video_type": "short",
+      "created_at": "2026-12-16T06:50:16.685261+00:00"
     }
   ],
   "used_media_ids": [
@@ -6197,6 +6205,61 @@
       "clip_id": "10356765",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T06:13:33.107616+00:00"
+    },
+    {
+      "clip_id": "339344",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:47:52.835653+00:00"
+    },
+    {
+      "clip_id": "2019937",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:01.082351+00:00"
+    },
+    {
+      "clip_id": "3607878",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:09.378630+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:17.568734+00:00"
+    },
+    {
+      "clip_id": "10301147",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:25.762116+00:00"
+    },
+    {
+      "clip_id": "2170110",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:34.456891+00:00"
+    },
+    {
+      "clip_id": "7474695",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:42.748366+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:50.794061+00:00"
+    },
+    {
+      "clip_id": "744151",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:48:58.949640+00:00"
+    },
+    {
+      "clip_id": "11658",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:49:07.370576+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:49:15.577494+00:00"
     }
   ],
   "videos": [
@@ -10566,6 +10629,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "quantum-zeno-effect-anomaly",
+      "title": "Stoppt Beobachtung die Zeit? Der Zeno-Effekt (Teil 5/5)",
+      "script_hash": "beacb5e6abc592d046f836a906aef03b071458af34a09c6d691d0cd208c5b6ab",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-zeno-effect-anomaly_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short1",
+        "duration": 36.7,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Quantum mechanics reveals that observing a system can force it to remain frozen in its current state indefinitely. This final investigation explores how measurement itself fundamentally alters the fabric of reality.\n- The Zeno Effect prevents radioactive decay through constant observation.\n- Quantum systems collapse into fixed states when measured repeatedly.\n- This challenges the independence of objective physical reality.",
+          "hashtags": [
+            "#QuantumZeno",
+            "#QuantumPhysics",
+            "#MeasurementParadox",
+            "#RealityAnomaly"
+          ],
+          "tags": [
+            "Quantum Mechanics",
+            "Zeno Effect",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Can the simple act of looking at an atom stop it from ever changing?\nThe final discovery suggests reality is only as stable as our observation of it."
+        }
+      },
+      "id": "5526bd3227eadb51af8066bd3b2ceee6",
+      "created_at": "2026-12-16T06:50:16.711869+00:00",
+      "updated_at": "2026-12-16T07:01:26.387183+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -10657,7 +10761,7 @@
     },
     "video_generation_de_short1": {
       "is_locked": false,
-      "locked_at": 1797320622.756509,
+      "locked_at": 1797403615.4388523,
       "locked_by": "shorts_short1"
     },
     "video_generation_es_short1": {
@@ -10803,6 +10907,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T16:33:23.706764+00:00"
+      },
+      {
+        "topic_slug": "quantum-zeno-effect-anomaly",
+        "core_subject": "Quantum Zeno Effect",
+        "script_hash": "beacb5e6abc592d046f836a906aef03b071458af34a09c6d691d0cd208c5b6ab",
+        "normalized_title": "stoppt beobachtung die zeit der zeno effekt",
+        "description_signature": "4b4878d95fbbc546fc522d3a5b4f8a8d96450df471a4c9a0fe6c189157dbe419",
+        "description_preview": "Die Quantenmechanik enth\u00fcllt ein bizarres Ph\u00e4nomen: Die blo\u00dfe Beobachtung eines Systems kann es in seinem Zustand einfrieren. In dieser finalen Untersuchung analysieren wir, wie Messungen die Struktur der Realit\u00e4t grundlegend ver\u00e4ndern.\n\n- Der Zeno-Effekt verhindert radioaktiven Zerfall durch st\u00e4ndi",
+        "hashtag_set": [
+          "#Quantenphysik",
+          "#ZenoEffekt",
+          "#Quantenmechanik",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T06:50:16.685261+00:00"
       }
     ],
     "es": [
@@ -12193,6 +12313,17 @@
           "fb_link": "https://www.facebook.com/reel/1586665479932581",
           "scheduled": true,
           "recorded_at": "2026-12-15T16:36:47.829327+00:00"
+        },
+        "short1": {
+          "title": "Stoppt Beobachtung die Zeit? Der Zeno-Effekt (Teil 5/5)",
+          "core_subject": "Quantum Zeno Effect",
+          "video_type": "short",
+          "yt_video_id": "0Qt8VpWW6hA",
+          "yt_link": "https://www.youtube.com/shorts/0Qt8VpWW6hA",
+          "fb_video_id": "1746704726785323",
+          "fb_link": "https://www.facebook.com/reel/1746704726785323",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T07:01:26.363904+00:00"
         }
       },
       "en": {
@@ -12317,10 +12448,10 @@
   },
   "series_state": {
     "de": {
-      "series_number": 1,
-      "next_part": 5,
+      "series_number": 2,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-15T12:40:09.105691+00:00"
+      "updated_at": "2026-12-16T07:01:26.377006+00:00"
     },
     "es": {
       "series_number": 2,

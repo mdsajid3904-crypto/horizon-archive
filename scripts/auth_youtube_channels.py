@@ -151,6 +151,50 @@ def save_token_to_env(lang: str, refresh_token: str):
 
     os.environ[key] = refresh_token
     print(f"[✓] Saved {key} to {DOTENV_PATH.name}")
+    sync_secret_to_github(key, refresh_token)
+
+
+def sync_secret_to_github(secret_name: str, secret_value: str) -> bool:
+    """Encrypts and uploads a secret directly to GitHub Actions Secrets via REST API."""
+    gh_token = os.getenv("GITHUB_TOKEN", "").strip()
+    gh_repo = (os.getenv("GITHUB_REPO") or "mdsajid3904-crypto/horizon-archive").strip()
+    if not (gh_token and gh_repo and secret_value):
+        print(f"[WARN] Skipping GitHub Secret sync for {secret_name} (missing GITHUB_TOKEN/GITHUB_REPO).")
+        return False
+    try:
+        import base64
+        import requests
+        from nacl import encoding, public
+
+        headers = {
+            "Authorization": f"Bearer {gh_token}",
+            "Accept": "application/vnd.github.v3+json",
+        }
+        pk_url = f"https://api.github.com/repos/{gh_repo}/actions/secrets/public-key"
+        pk_resp = requests.get(pk_url, headers=headers, timeout=15)
+        if pk_resp.status_code != 200:
+            print(f"[WARN] GitHub public-key fetch failed ({pk_resp.status_code}) for {secret_name}")
+            return False
+        pk_data = pk_resp.json()
+        pub_key = public.PublicKey(pk_data["key"].encode("utf-8"), encoding.Base64Encoder)
+        encrypted = public.SealedBox(pub_key).encrypt(secret_value.encode("utf-8"))
+        enc_str = base64.b64encode(encrypted).decode("utf-8")
+
+        sec_url = f"https://api.github.com/repos/{gh_repo}/actions/secrets/{secret_name}"
+        sec_resp = requests.put(
+            sec_url,
+            headers=headers,
+            json={"encrypted_value": enc_str, "key_id": pk_data["key_id"]},
+            timeout=15,
+        )
+        if sec_resp.status_code in (201, 204):
+            print(f"[✓] Synced {secret_name} -> GitHub Actions Secrets ({gh_repo})!")
+            return True
+        print(f"[WARN] GitHub secret PUT failed ({sec_resp.status_code}) for {secret_name}")
+        return False
+    except Exception as ge:
+        print(f"[WARN] GitHub secret sync exception for {secret_name}: {ge}")
+        return False
 
 def update_channel_config(lang: str, refresh_token: str, channel_info: Dict[str, str]):
     """Updates config/channels.json with channel details."""
@@ -296,10 +340,18 @@ def main():
     parser.add_argument("--lang", choices=["en", "es", "de", "fr", "pt", "ja", "ko"], help="Directly authenticate a single language channel")
     parser.add_argument("--code", type=str, help="Authorization code or redirect URL containing code=")
     parser.add_argument("--all", action="store_true", help="Connect all remaining 6 channels in sequence")
+    parser.add_argument("--langs", type=str, help="Comma-separated list of language codes to authenticate in sequence")
     parser.add_argument("--status", action="store_true", help="Display connection status of all channels and exit")
     args = parser.parse_args()
 
     if args.status:
+        show_status()
+        return
+
+    if args.langs:
+        seq = [x.strip().lower() for x in args.langs.split(",") if x.strip().lower() in SUPPORTED_LANGUAGES]
+        for lang in seq:
+            authenticate_channel(lang)
         show_status()
         return
 

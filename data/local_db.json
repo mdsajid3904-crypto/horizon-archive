@@ -925,6 +925,14 @@
       "script_hash": "23253d4c5952dd22863474eab037de4767274dde43a781219089c99d6760ed08",
       "video_type": "short",
       "created_at": "2026-12-16T15:35:35.559695+00:00"
+    },
+    {
+      "topic_slug": "teegarden-b-atmospheric-discontinuity",
+      "core_subject": "Teegarden b Atmospheric Discontinuity",
+      "title": "Teegarden b : L'anomalie qui d\u00e9fie la physique (Partie 5/5)",
+      "script_hash": "16678dca5d71836794f4c9baf1456d8d5343cec09020d3b600a3a1ff4d04878c",
+      "video_type": "short",
+      "created_at": "2026-12-16T15:50:24.462510+00:00"
     }
   ],
   "used_media_ids": [
@@ -6882,6 +6890,66 @@
       "clip_id": "10580026",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T14:33:41.869807+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:47:56.145937+00:00"
+    },
+    {
+      "clip_id": "10533552",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:04.354759+00:00"
+    },
+    {
+      "clip_id": "1109180",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:12.450140+00:00"
+    },
+    {
+      "clip_id": "7697363",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:20.663157+00:00"
+    },
+    {
+      "clip_id": "4900643",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:29.009659+00:00"
+    },
+    {
+      "clip_id": "3023131",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:37.104004+00:00"
+    },
+    {
+      "clip_id": "5092487",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:45.308052+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:48:53.559165+00:00"
+    },
+    {
+      "clip_id": "10120157",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:49:01.750113+00:00"
+    },
+    {
+      "clip_id": "7605414",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:49:09.920948+00:00"
+    },
+    {
+      "clip_id": "484699",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:49:18.092161+00:00"
+    },
+    {
+      "clip_id": "10528056",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T15:49:26.297873+00:00"
     }
   ],
   "videos": [
@@ -11664,6 +11732,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "teegarden-b-atmospheric-discontinuity",
+      "title": "Teegarden b : L'anomalie qui d\u00e9fie la physique (Partie 5/5)",
+      "script_hash": "16678dca5d71836794f4c9baf1456d8d5343cec09020d3b600a3a1ff4d04878c",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_teegarden-b-atmospheric-discontinuity_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 43.3,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the habitable zone lies an exoplanet possessing an atmospheric profile that breaks every known model of planetary formation. We examine the silent, impossible chemistry occurring twelve light-years away.\n- Teegarden b orbits a stable red dwarf star.\n- Its atmospheric density contradicts its calculated mass.\n- Spectroscopic anomalies suggest non-natural chemical signatures.",
+          "hashtags": [
+            "#TeegardenB",
+            "#ExoplanetAnomaly",
+            "#DeepSpaceMystery",
+            "#CosmicParadox"
+          ],
+          "tags": [
+            "Teegarden b",
+            "exoplanet",
+            "space mystery",
+            "horizon archive",
+            "astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "A planet twelve light-years away is hiding an atmospheric secret that renders our current planetary formation models obsolete.\nWhy does Teegarden b maintain a profile that should be physically impossible?"
+        }
+      },
+      "id": "ba67152ad0d781df5fab750b3b261127",
+      "created_at": "2026-12-16T15:50:24.514233+00:00",
+      "updated_at": "2026-12-16T15:58:00.264536+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11690,7 +11799,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797353202.0003116,
+      "locked_at": 1797436036.9712713,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {
@@ -12225,6 +12334,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-16T14:52:21.173722+00:00"
+      },
+      {
+        "topic_slug": "teegarden-b-atmospheric-discontinuity",
+        "core_subject": "Teegarden b Atmospheric Discontinuity",
+        "script_hash": "16678dca5d71836794f4c9baf1456d8d5343cec09020d3b600a3a1ff4d04878c",
+        "normalized_title": "teegarden b l anomalie qui d\u00e9fie la physique",
+        "description_signature": "7a204dc12623c5e0fb6bdcdbf0c24384aefb6d54f6d3e6915a6cfe963dc55253",
+        "description_preview": "Situ\u00e9e dans la zone habitable, une exoplan\u00e8te poss\u00e8de une signature atmosph\u00e9rique qui contredit tous nos mod\u00e8les actuels de formation plan\u00e9taire. Nous analysons l'\u00e9trange chimie silencieuse d\u00e9couverte \u00e0 douze ann\u00e9es-lumi\u00e8re de nous.\n\n- Teegarden b orbite autour d'une naine rouge stable.\n- Sa densit\u00e9",
+        "hashtag_set": [
+          "#TeegardenB",
+          "#Exoplan\u00e8te",
+          "#Astronomie",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T15:50:24.462510+00:00"
       }
     ],
     "en": [
@@ -13674,6 +13799,17 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/1974083300226792/",
           "scheduled": true,
           "recorded_at": "2026-12-16T15:06:18.143041+00:00"
+        },
+        "short3": {
+          "title": "Teegarden b : L'anomalie qui d\u00e9fie la physique (Partie 5/5)",
+          "core_subject": "Teegarden b Atmospheric Discontinuity",
+          "video_type": "short",
+          "yt_video_id": "zZAvqwgsf_g",
+          "yt_link": "https://www.youtube.com/shorts/zZAvqwgsf_g",
+          "fb_video_id": "1429207675954569",
+          "fb_link": "https://www.facebook.com/reel/1429207675954569",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T15:58:00.254750+00:00"
         }
       },
       "pt": {

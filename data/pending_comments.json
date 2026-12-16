@@ -35,6 +35,24 @@
       "publish_at_utc": "2026-12-16T11:00:00Z",
       "comment_text": "科学はいつの日かThe Ultra-Slow Pulsar Paradoxの謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
       "retry_count": 0
+    },
+    {
+      "id": "youtube_ko_YopPFkYUKLU",
+      "platform": "youtube",
+      "lang": "ko",
+      "video_id": "YopPFkYUKLU",
+      "publish_at_utc": "2026-12-16T11:30:00Z",
+      "comment_text": "Planetary Magnetosphere Dynamics에서 가장 미스터리하게 느껴지는 부분은 무엇인가요? 여러분의 생각을 남겨주세요!\n\n전체 다큐멘터리 시리즈 모아보기: https://www.youtube.com/playlist?list=PLXY4nmxWc5jE",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1504671844904660",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1504671844904660",
+      "publish_at_utc": "2026-12-16T11:30:00Z",
+      "comment_text": "과학이 언젠가 Planetary Magnetosphere Dynamics의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }

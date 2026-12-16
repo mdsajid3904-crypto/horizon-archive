@@ -837,6 +837,14 @@
       "script_hash": "0e751316df75c66e87d56eb3135e8428222a6cebeb0a493a89e0465d91b0ffa0",
       "video_type": "long",
       "created_at": "2026-12-16T05:45:21.930180+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetosphere-anomaly",
+      "core_subject": "Planetary Magnetosphere Dynamics",
+      "title": "\uc790\uae30\uc7a5\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \ud589\uc131: \ubb3c\ub9ac\ud559\uc758 \ubc95\uce59\uc774 \ubb34\ub108\uc84c\ub2e4",
+      "script_hash": "30f439ea2a337cc8bda873e2ab1c395e6b056d72b342dac535549d30a1964411",
+      "video_type": "long",
+      "created_at": "2026-12-16T06:18:35.521818+00:00"
     }
   ],
   "used_media_ids": [
@@ -6114,6 +6122,81 @@
       "clip_id": "3607885",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T05:40:38.795645+00:00"
+    },
+    {
+      "clip_id": "3897616",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:08:01.050288+00:00"
+    },
+    {
+      "clip_id": "1859616",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:10:24.014158+00:00"
+    },
+    {
+      "clip_id": "3212803",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:10:38.163940+00:00"
+    },
+    {
+      "clip_id": "63129",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:10:54.366620+00:00"
+    },
+    {
+      "clip_id": "1772978",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:11:09.673451+00:00"
+    },
+    {
+      "clip_id": "8317167",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:11:23.416569+00:00"
+    },
+    {
+      "clip_id": "1582014",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:11:37.958868+00:00"
+    },
+    {
+      "clip_id": "11030",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:11:52.810699+00:00"
+    },
+    {
+      "clip_id": "10123467",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:12:07.343579+00:00"
+    },
+    {
+      "clip_id": "7381976",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:12:21.077365+00:00"
+    },
+    {
+      "clip_id": "2543838",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:12:34.946739+00:00"
+    },
+    {
+      "clip_id": "9827472",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:12:50.008198+00:00"
+    },
+    {
+      "clip_id": "6538890",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:13:05.212254+00:00"
+    },
+    {
+      "clip_id": "7566424",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:13:18.902534+00:00"
+    },
+    {
+      "clip_id": "10356765",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T06:13:33.107616+00:00"
     }
   ],
   "videos": [
@@ -10440,6 +10523,49 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-rogue-magnetosphere-anomaly",
+      "title": "\uc790\uae30\uc7a5\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \ud589\uc131: \ubb3c\ub9ac\ud559\uc758 \ubc95\uce59\uc774 \ubb34\ub108\uc84c\ub2e4",
+      "script_hash": "30f439ea2a337cc8bda873e2ab1c395e6b056d72b342dac535549d30a1964411",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetosphere-anomaly_ko.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetosphere-anomaly_ko.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ko",
+        "duration": 577.207666,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the silence of the outer solar system, a singular planetary body defies the fundamental laws of core-driven magnetism. While conventional physics dictates that a rotating, molten metallic interior is mandatory for generating a protective magnetosphere, this anomaly maintains a powerful, stable shield despite a cold, geologically dead core. \n\nResearchers are forced to confront the possibility of external induction or ancient, trapped currents that refuse to dissipate. This investigation examines the thermal history of the planet and the inexplicable energy signatures radiating from its desolate crust, challenging our understanding of how worlds sustain protection against stellar winds.\n\nKey discoveries include the detection of localized magnetic anomalies, the absence of convective internal heat, persistent aurora-like emissions, the role of ionized exterior dust shells, and the breakdown of dynamo theory application in non-active celestial bodies. These findings suggest that our current models for planetary defense mechanisms are incomplete and perhaps fundamentally flawed.",
+          "hashtags": [
+            "#CosmicAnomaly",
+            "#PlanetaryScience",
+            "#Astrophysics",
+            "#SpaceMystery"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "planetary physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A world exists that ignores the rules of planetary physics, maintaining a magnetic shield despite having no internal engine to power it. What unseen force is keeping this dead rock protected from the constant assault of solar radiation? The anomaly defies every calculation we have for core-driven magnetism. #CosmicAnomaly #PlanetaryScience #Astrophysics"
+        }
+      },
+      "id": "edee296d93253b5e1fc571d0bb3f5ee6",
+      "created_at": "2026-12-16T06:18:35.547703+00:00",
+      "updated_at": "2026-12-16T06:29:00.756963+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -10526,7 +10652,7 @@
     },
     "video_generation_ko_long": {
       "is_locked": false,
-      "locked_at": 1797233496.0346153,
+      "locked_at": 1797401240.5008588,
       "locked_by": "long_pipeline"
     },
     "video_generation_de_short1": {
@@ -11489,6 +11615,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T04:14:53.502571+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetosphere-anomaly",
+        "core_subject": "Planetary Magnetosphere Dynamics",
+        "script_hash": "30f439ea2a337cc8bda873e2ab1c395e6b056d72b342dac535549d30a1964411",
+        "normalized_title": "\uc790\uae30\uc7a5\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \ud589\uc131 \ubb3c\ub9ac\ud559\uc758 \ubc95\uce59\uc774 \ubb34\ub108\uc84c\ub2e4",
+        "description_signature": "9b38f4ded025bf579f5989bbef608668c718e621f36d16c9fb9e5c5a82688db3",
+        "description_preview": "\uc678\ud0dc\uc591\uacc4 \uae4a\uc740 \uacf3, \ud589\uc131 \uc790\uae30\uc7a5 \ud615\uc131\uc758 \uae30\ubcf8 \uc6d0\uce59\uc744 \uc815\uba74\uc73c\ub85c \uac70\uc2a4\ub974\ub294 \uae30\uc774\ud55c \ucc9c\uccb4\uac00 \ubc1c\uacac\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \ud1b5\uc0c1\uc801\uc73c\ub85c \ud589\uc131\uc774 \uac15\ub825\ud55c \uc790\uae30\uc7a5\uc744 \uc720\uc9c0\ud558\ub824\uba74 \ub0b4\ubd80\uc5d0 \ub728\uac81\uace0 \ud68c\uc804\ud558\ub294 \uae08\uc18d \ud575\uc774 \ud544\uc218\uc801\uc774\uc9c0\ub9cc, \uc774 \ud589\uc131\uc740 \ucc28\uac11\uac8c \uc2dd\uc5b4\ubc84\ub9b0 \uc8fd\uc740 \ud575\uc744 \uac00\uc9c0\uace0\ub3c4 \uac15\ub825\ud55c \uc790\uae30 \ubc29\uc5b4\ub9c9\uc744 \uc720\uc9c0\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.\n\n\uacfc\ud559\uc790\ub4e4\uc740 \uc678\ubd80 \uc720\ub3c4 \uc804\ub958\ub098 \uace0\ub300\uc758 \uc794\ub958 \uc5d0\ub108\uc9c0\uac00 \uc774 \ud604\uc0c1\uc744 \uc124\uba85\ud560 \uc218 \uc788\uc744\uc9c0 \uace0\uc2ec\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ubc88 \uc601\uc0c1\uc5d0\uc11c\ub294 \uc774 \ud589\uc131\uc758 \uc5f4\uc801 \uc774\ub825\uacfc \uc9c0\ud45c\uba74\uc5d0\uc11c \ubc29\ucd9c\ub418\ub294 \ubd88\uac00\uc0ac\uc758\ud55c \uc5d0\ub108\uc9c0 \uc2e0\ud638\ub97c \ubd84\uc11d\ud558\uba70, \uc131\uac04 \ubc14\ub78c\uc73c\ub85c\ubd80\ud130 \uc2a4\uc2a4\ub85c\ub97c \ubcf4\ud638\ud558\ub294 \ud589\uc131\uc758 \ubc29\uc5b4 \uae30\uc81c\uc5d0 \ub300\ud55c ",
+        "hashtag_set": [
+          "#\ud589\uc131\uc790\uae30\uc7a5",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559",
+          "#\uc678\uacc4\ud589\uc131"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-16T06:18:35.521818+00:00"
       }
     ]
   },
@@ -12158,6 +12300,17 @@
           "fb_link": "https://www.facebook.com/reel/1971954700455257",
           "scheduled": true,
           "recorded_at": "2026-12-16T04:25:42.863418+00:00"
+        },
+        "long": {
+          "title": "\uc790\uae30\uc7a5\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \ud589\uc131: \ubb3c\ub9ac\ud559\uc758 \ubc95\uce59\uc774 \ubb34\ub108\uc84c\ub2e4",
+          "core_subject": "Planetary Magnetosphere Dynamics",
+          "video_type": "medium",
+          "yt_video_id": "YopPFkYUKLU",
+          "yt_link": "https://www.youtube.com/watch?v=YopPFkYUKLU",
+          "fb_video_id": "1504671844904660",
+          "fb_link": "https://www.facebook.com/1445828488619849/videos/1504671844904660/",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T06:29:00.748790+00:00"
         }
       }
     }

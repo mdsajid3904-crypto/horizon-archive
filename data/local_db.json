@@ -957,6 +957,14 @@
       "script_hash": "7ce9142e0113c2a0346c187f4a3dd3bb24f1df2f84633759dd95157f7f500581",
       "video_type": "short",
       "created_at": "2026-12-16T19:33:23.167927+00:00"
+    },
+    {
+      "topic_slug": "coronal-mass-ejection-shockwave",
+      "core_subject": "Coronal Mass Ejection Particle Acceleration Anomaly",
+      "title": "A Billion Tons of Plasma Defying Physics (Part 1/5)",
+      "script_hash": "0b89077807002dae85224ae8222b29cf438875b7716873458b4175296dd57ff9",
+      "video_type": "short",
+      "created_at": "2026-12-16T21:13:43.355940+00:00"
     }
   ],
   "used_media_ids": [
@@ -7134,6 +7142,56 @@
       "clip_id": "378903",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T19:32:27.550593+00:00"
+    },
+    {
+      "clip_id": "10195033",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:04.507842+00:00"
+    },
+    {
+      "clip_id": "1236614",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:13.058672+00:00"
+    },
+    {
+      "clip_id": "6149846",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:21.858318+00:00"
+    },
+    {
+      "clip_id": "1219954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:30.512305+00:00"
+    },
+    {
+      "clip_id": "10138042",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:39.344930+00:00"
+    },
+    {
+      "clip_id": "8097265",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:48.019078+00:00"
+    },
+    {
+      "clip_id": "8029038",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:12:56.789565+00:00"
+    },
+    {
+      "clip_id": "7662469",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:13:05.245546+00:00"
+    },
+    {
+      "clip_id": "640888",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:13:14.063552+00:00"
+    },
+    {
+      "clip_id": "7462421",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T21:13:22.500091+00:00"
     }
   ],
   "videos": [
@@ -12081,6 +12139,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "coronal-mass-ejection-shockwave",
+      "title": "A Billion Tons of Plasma Defying Physics (Part 1/5)",
+      "script_hash": "0b89077807002dae85224ae8222b29cf438875b7716873458b4175296dd57ff9",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_coronal-mass-ejection-shockwave.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 39.1,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Witness the colossal solar eruption that accelerates subatomic particles past impossible theoretical thresholds. This investigation uncovers the hidden mechanics governing extreme stellar explosions.\n\u2022 10 billion tons of magnetized plasma ejected instantly\n\u2022 Particle speeds exceeding standard magnetohydrodynamic limits\n\u2022 Solar shockwave behavior baffling modern astrophysicists",
+          "hashtags": [
+            "#CoronalMassEjection",
+            "#SolarFlare",
+            "#PlasmaPhysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "coronal mass ejection",
+            "solar physics",
+            "plasma shockwave",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A billion tons of solar plasma accelerates into deep space with zero friction loss.\nWhat drives this impossible speed before it strikes planetary magnetic fields?"
+        }
+      },
+      "id": "fa075c5ff27b65e1eaca7eab15a87229",
+      "created_at": "2026-12-16T21:13:43.391860+00:00",
+      "updated_at": "2026-12-16T21:21:04.721515+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12137,7 +12236,7 @@
     },
     "video_generation_en_short3": {
       "is_locked": false,
-      "locked_at": 1797371026.534818,
+      "locked_at": 1797455406.7328455,
       "locked_by": "shorts_short3"
     },
     "video_generation_ja_short1": {
@@ -12836,6 +12935,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T16:36:52.549304+00:00"
+      },
+      {
+        "topic_slug": "coronal-mass-ejection-shockwave",
+        "core_subject": "Coronal Mass Ejection Particle Acceleration Anomaly",
+        "script_hash": "0b89077807002dae85224ae8222b29cf438875b7716873458b4175296dd57ff9",
+        "normalized_title": "a billion tons of plasma defying physics",
+        "description_signature": "df34208a0ea4985ce7e1bf07686ebe78bb7cb4b833e9156810a1bdbb8dee032c",
+        "description_preview": "Witness the colossal solar eruption that accelerates subatomic particles past impossible theoretical thresholds. This investigation uncovers the hidden mechanics governing extreme stellar explosions.\n\u2022 10 billion tons of magnetized plasma ejected instantly\n\u2022 Particle speeds exceeding standard magnet",
+        "hashtag_set": [
+          "#CoronalMassEjection",
+          "#SolarFlare",
+          "#PlasmaPhysics",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T21:13:43.355940+00:00"
       }
     ],
     "pt": [
@@ -14214,6 +14329,17 @@
           "fb_link": "https://www.facebook.com/reel/2456916808446036",
           "scheduled": true,
           "recorded_at": "2026-12-16T16:49:07.531417+00:00"
+        },
+        "short3": {
+          "title": "A Billion Tons of Plasma Defying Physics (Part 1/5)",
+          "core_subject": "Coronal Mass Ejection Particle Acceleration Anomaly",
+          "video_type": "short",
+          "yt_video_id": "4AHuWesQQ-o",
+          "yt_link": "https://www.youtube.com/shorts/4AHuWesQQ-o",
+          "fb_video_id": "1505756628173078",
+          "fb_link": "https://www.facebook.com/reel/1505756628173078",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T21:21:04.709106+00:00"
         }
       }
     }

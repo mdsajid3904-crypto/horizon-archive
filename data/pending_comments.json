@@ -1,24 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_pt_1470500891910364",
-      "platform": "facebook",
-      "lang": "pt",
-      "video_id": "1470500891910364",
-      "publish_at_utc": "2026-12-16T21:00:00Z",
-      "comment_text": "Você acha que a ciência vai explicar completamente Extragalactic Radio Echoes? Siga nossa página para acompanhar os próximos mistérios!",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1429207675954569",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1429207675954569",
-      "publish_at_utc": "2026-12-16T21:15:00Z",
-      "comment_text": "Pensez-vous que la science expliquera un jour Teegarden b Atmospheric Discontinuity ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_en_2456916808446036",
       "platform": "facebook",
       "lang": "en",
@@ -52,6 +34,15 @@
       "video_id": "1148348021148249",
       "publish_at_utc": "2026-12-17T01:00:00Z",
       "comment_text": "Você acha que a ciência vai explicar completamente Anomalia de Estagnação da Onda Solar no Ponto de Lagrange 1? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1505756628173078",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1505756628173078",
+      "publish_at_utc": "2026-12-17T02:30:00Z",
+      "comment_text": "Do you think science will ever fully explain Coronal Mass Ejection Particle Acceleration Anomaly? Follow our page so you don't miss the next investigation!",
       "retry_count": 0
     }
   ]

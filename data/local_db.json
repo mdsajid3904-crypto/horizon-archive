@@ -893,6 +893,14 @@
       "script_hash": "b2e726d0caf347fc4bbe9f0b9b6dee1bdd0ae8ff79f34e0d437ed713230f7ff3",
       "video_type": "short",
       "created_at": "2026-12-16T11:43:28.959779+00:00"
+    },
+    {
+      "topic_slug": "chandra-limit-breach",
+      "core_subject": "Type Ia Supernova Progenitor Paradox",
+      "title": "\u00c9toiles d\u00e9fiant la gravit\u00e9 : Le paradoxe interdit (Partie 4/5)",
+      "script_hash": "f97cef12a4b49cf8d4b35feef68205971d91e0d6151dbd92d610ce8cde2c5485",
+      "video_type": "short",
+      "created_at": "2026-12-16T11:55:28.415621+00:00"
     }
   ],
   "used_media_ids": [
@@ -6585,6 +6593,66 @@
       "clip_id": "1066410",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T11:42:40.674920+00:00"
+    },
+    {
+      "clip_id": "8433579",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:52:58.410206+00:00"
+    },
+    {
+      "clip_id": "1854259",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:07.399274+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:15.726178+00:00"
+    },
+    {
+      "clip_id": "2979470",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:24.123339+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:32.435708+00:00"
+    },
+    {
+      "clip_id": "3283970",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:40.979492+00:00"
+    },
+    {
+      "clip_id": "3077172",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:49.387986+00:00"
+    },
+    {
+      "clip_id": "1239281",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:53:57.641895+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:54:05.813741+00:00"
+    },
+    {
+      "clip_id": "11152",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:54:14.084464+00:00"
+    },
+    {
+      "clip_id": "10610016",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:54:22.281547+00:00"
+    },
+    {
+      "clip_id": "8384359",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:54:30.491079+00:00"
     }
   ],
   "videos": [
@@ -11200,6 +11268,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "chandra-limit-breach",
+      "title": "\u00c9toiles d\u00e9fiant la gravit\u00e9 : Le paradoxe interdit (Partie 4/5)",
+      "script_hash": "f97cef12a4b49cf8d4b35feef68205971d91e0d6151dbd92d610ce8cde2c5485",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_chandra-limit-breach_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short2",
+        "duration": 39.43,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "White dwarfs are shattering the Chandrasekhar limit, defying decades of established stellar physics. We explore the impossible explosions that shouldn't be happening at all.\n- White dwarfs have a strict mass limit of 1.4 solar masses.\n- Observed 'super-Chandrasekhar' supernovae exceed this limit significantly.\n- These explosions imply unknown physics or hidden massive companions.",
+          "hashtags": [
+            "#WhiteDwarf",
+            "#SupernovaAnomaly",
+            "#StellarPhysics",
+            "#CosmicParadox"
+          ],
+          "tags": [
+            "stella evolution",
+            "supernova",
+            "physics mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star explodes with impossible mass, shattering the fundamental laws of stellar physics.\nWhat hidden mechanism is fueling these forbidden cosmic detonations?"
+        }
+      },
+      "id": "e3e407a3d622c8638ea2415c47ace7c4",
+      "created_at": "2026-12-16T11:55:28.443976+00:00",
+      "updated_at": "2026-12-16T12:00:30.184754+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11321,7 +11430,7 @@
     },
     "video_generation_fr_short2": {
       "is_locked": false,
-      "locked_at": 1797252619.4330564,
+      "locked_at": 1797421926.205715,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_long": {
@@ -11713,6 +11822,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T07:19:13.720982+00:00"
+      },
+      {
+        "topic_slug": "chandra-limit-breach",
+        "core_subject": "Type Ia Supernova Progenitor Paradox",
+        "script_hash": "f97cef12a4b49cf8d4b35feef68205971d91e0d6151dbd92d610ce8cde2c5485",
+        "normalized_title": "\u00e9toiles d\u00e9fiant la gravit\u00e9 le paradoxe interdit",
+        "description_signature": "8519c8a2ccf1ed8f86b56277a3121f3c9cc2451b080c5f90a9c31e936d1fa861",
+        "description_preview": "Les naines blanches brisent la limite de Chandrasekhar, d\u00e9fiant des d\u00e9cennies de physique stellaire. Nous explorons ces explosions impossibles qui ne devraient tout simplement pas exister. Ces supernovas 'super-Chandrasekhar' d\u00e9passent largement la limite th\u00e9orique de 1,4 masse solaire, sugg\u00e9rant so",
+        "hashtag_set": [
+          "#Astronomie",
+          "#Supernova",
+          "#Astrophysique",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T11:55:28.415621+00:00"
       }
     ],
     "en": [
@@ -12932,6 +13057,17 @@
           "fb_link": "https://www.facebook.com/reel/1858466931957536",
           "scheduled": true,
           "recorded_at": "2026-12-16T07:31:25.932985+00:00"
+        },
+        "short2": {
+          "title": "\u00c9toiles d\u00e9fiant la gravit\u00e9 : Le paradoxe interdit (Partie 4/5)",
+          "core_subject": "Type Ia Supernova Progenitor Paradox",
+          "video_type": "short",
+          "yt_video_id": "dQ9zNMjlD5c",
+          "yt_link": "https://www.youtube.com/shorts/dQ9zNMjlD5c",
+          "fb_video_id": "2272909009967278",
+          "fb_link": "https://www.facebook.com/reel/2272909009967278",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T12:00:30.161277+00:00"
         }
       },
       "de": {
@@ -13150,9 +13286,9 @@
     },
     "fr": {
       "series_number": 1,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-16T07:31:25.944325+00:00"
+      "updated_at": "2026-12-16T12:00:30.173947+00:00"
     }
   }
 }

@@ -885,6 +885,14 @@
       "script_hash": "a6f95b2ba56369fc32d0dcba4cc7c6cf80edaf4c29d7344fa6dace3f0676ffbf",
       "video_type": "short",
       "created_at": "2026-12-16T08:22:43.121058+00:00"
+    },
+    {
+      "topic_slug": "bose-einstein-condensate-anomalies",
+      "core_subject": "Bose-Einstein Condensate Quantum State",
+      "title": "Materie wird zu einem Atom: Bose-Einstein-Kondensat (Teil 1/5)",
+      "script_hash": "b2e726d0caf347fc4bbe9f0b9b6dee1bdd0ae8ff79f34e0d437ed713230f7ff3",
+      "video_type": "short",
+      "created_at": "2026-12-16T11:43:28.959779+00:00"
     }
   ],
   "used_media_ids": [
@@ -6517,6 +6525,66 @@
       "clip_id": "5512634",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T08:21:50.342377+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:10.542723+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:18.806909+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:27.070256+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:35.157051+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:43.302997+00:00"
+    },
+    {
+      "clip_id": "2646215",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:51.642639+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:41:59.893820+00:00"
+    },
+    {
+      "clip_id": "2381918",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:42:08.070296+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:42:16.089343+00:00"
+    },
+    {
+      "clip_id": "2796043",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:42:24.427209+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:42:32.790097+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T11:42:40.674920+00:00"
     }
   ],
   "videos": [
@@ -11091,6 +11159,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "bose-einstein-condensate-anomalies",
+      "title": "Materie wird zu einem Atom: Bose-Einstein-Kondensat (Teil 1/5)",
+      "script_hash": "b2e726d0caf347fc4bbe9f0b9b6dee1bdd0ae8ff79f34e0d437ed713230f7ff3",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bose-einstein-condensate-anomalies_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short2",
+        "duration": 43.39,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "At near absolute zero, thousands of atoms collapse into a single quantum entity, defying all known laws of classical physics. We investigate the mechanism behind this macroscopic wave function transition.\n* Atoms lose individual identity to form a singular super-atom.\n* Quantum states become visible to the naked eye.\n* The energy transition occurs at nanokelvin temperatures.",
+          "hashtags": [
+            "#QuantumPhysics",
+            "#BoseEinstein",
+            "#QuantumAnomaly",
+            "#AbsoluteZero"
+          ],
+          "tags": [
+            "quantum physics",
+            "bose-einstein condensate",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Thousands of individual atoms suddenly collapse into a single, impossible super-atom.\nHow can matter exist in two states simultaneously without collapsing into chaos?"
+        }
+      },
+      "id": "3993e63ce84ada6dda744b121f2ba10d",
+      "created_at": "2026-12-16T11:43:29.003554+00:00",
+      "updated_at": "2026-12-16T11:50:35.337210+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11102,7 +11211,7 @@
     },
     "video_generation_de_short2": {
       "is_locked": false,
-      "locked_at": 1797337513.4416158,
+      "locked_at": 1797421208.0508895,
       "locked_by": "shorts_short2"
     },
     "video_generation_es_short2": {
@@ -11344,6 +11453,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T06:50:16.685261+00:00"
+      },
+      {
+        "topic_slug": "bose-einstein-condensate-anomalies",
+        "core_subject": "Bose-Einstein Condensate Quantum State",
+        "script_hash": "b2e726d0caf347fc4bbe9f0b9b6dee1bdd0ae8ff79f34e0d437ed713230f7ff3",
+        "normalized_title": "materie wird zu einem atom bose einstein kondensat",
+        "description_signature": "e3e60817cc8a42cbd5561202c330077826ac00d808e80f00a9a2bc61a8e52334",
+        "description_preview": "Nahe dem absoluten Nullpunkt verschmelzen tausende Atome zu einer einzigen Quanten-Einheit und trotzen dabei der klassischen Physik. Wir untersuchen den Mechanismus hinter diesem makroskopischen Wellenfunktions-\u00dcbergang.\n\n* Atome verlieren ihre Identit\u00e4t und bilden ein Super-Atom.\n* Quantenzust\u00e4nde ",
+        "hashtag_set": [
+          "#Quantenphysik",
+          "#BoseEinstein",
+          "#MaterieZustand",
+          "#Quantenmechanik"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T11:43:28.959779+00:00"
       }
     ],
     "es": [
@@ -12831,6 +12956,17 @@
           "fb_link": "https://www.facebook.com/reel/1746704726785323",
           "scheduled": true,
           "recorded_at": "2026-12-16T07:01:26.363904+00:00"
+        },
+        "short2": {
+          "title": "Materie wird zu einem Atom: Bose-Einstein-Kondensat (Teil 1/5)",
+          "core_subject": "Bose-Einstein Condensate Quantum State",
+          "video_type": "short",
+          "yt_video_id": "inHi7Ar_s8g",
+          "yt_link": "https://www.youtube.com/shorts/inHi7Ar_s8g",
+          "fb_video_id": "1148562738007381",
+          "fb_link": "https://www.facebook.com/reel/1148562738007381",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T11:50:35.315092+00:00"
         }
       },
       "en": {
@@ -12978,9 +13114,9 @@
   "series_state": {
     "de": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-16T07:01:26.377006+00:00"
+      "updated_at": "2026-12-16T11:50:35.327251+00:00"
     },
     "es": {
       "series_number": 2,

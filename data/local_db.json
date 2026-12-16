@@ -829,6 +829,14 @@
       "script_hash": "7690ac57c8ea04f167d8f9fa66a3d887bcb56705c14a26e9d1b02109d2e4bc77",
       "video_type": "short",
       "created_at": "2026-12-16T04:14:53.502571+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-neutron-pulsar-j2144-3933",
+      "core_subject": "The Ultra-Slow Pulsar Paradox",
+      "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u300c\u6b7b\u306e\u661f\u300d\uff1aPSR J2144-3933\u306e\u8b0e",
+      "script_hash": "0e751316df75c66e87d56eb3135e8428222a6cebeb0a493a89e0465d91b0ffa0",
+      "video_type": "long",
+      "created_at": "2026-12-16T05:45:21.930180+00:00"
     }
   ],
   "used_media_ids": [
@@ -6031,6 +6039,81 @@
       "clip_id": "5410078",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T04:14:02.170813+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:35:08.814295+00:00"
+    },
+    {
+      "clip_id": "6607469",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:37:27.187880+00:00"
+    },
+    {
+      "clip_id": "2942305",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:37:41.933104+00:00"
+    },
+    {
+      "clip_id": "10257973",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:37:57.570892+00:00"
+    },
+    {
+      "clip_id": "8554724",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:38:13.055530+00:00"
+    },
+    {
+      "clip_id": "1281662",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:38:27.059043+00:00"
+    },
+    {
+      "clip_id": "791747",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:38:41.935359+00:00"
+    },
+    {
+      "clip_id": "3490482",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:38:57.368208+00:00"
+    },
+    {
+      "clip_id": "2456251",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:39:13.046112+00:00"
+    },
+    {
+      "clip_id": "1205634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:39:26.598700+00:00"
+    },
+    {
+      "clip_id": "1842205",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:39:40.867968+00:00"
+    },
+    {
+      "clip_id": "2179083",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:39:55.528052+00:00"
+    },
+    {
+      "clip_id": "3471402",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:40:10.833380+00:00"
+    },
+    {
+      "clip_id": "2947500",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:40:24.731255+00:00"
+    },
+    {
+      "clip_id": "3607885",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T05:40:38.795645+00:00"
     }
   ],
   "videos": [
@@ -10312,6 +10395,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-neutron-pulsar-j2144-3933",
+      "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u300c\u6b7b\u306e\u661f\u300d\uff1aPSR J2144-3933\u306e\u8b0e",
+      "script_hash": "0e751316df75c66e87d56eb3135e8428222a6cebeb0a493a89e0465d91b0ffa0",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-neutron-pulsar-j2144-3933_ja.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-neutron-pulsar-j2144-3933_ja.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ja",
+        "duration": 578.2747909999999,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Deep within the galactic shadows lies an object that challenges the fundamental mechanics of stellar evolution. PSR J2144-3933 operates at a rhythm so lethargic it forces astrophysicists to reconsider the rotational energy limits of neutron stars. This anomaly pulsates every 8.5 seconds, a duration far beyond the theoretical death-line of magnetic decay and rotational drag.\n\nAs the cosmic archive continues to catalog these celestial outliers, we examine the strange interaction between intense magnetic fields and the cooling crust of a dead star. The absence of expected high-energy emissions suggests a mechanism of energy conservation that current models cannot reconcile, leaving a gap in our understanding of how matter behaves under extreme gravitational pressure.\n\nKey discoveries include: 1. The 8.5-second rotation period exceeding the pulsar death-line. 2. A complete lack of high-energy X-ray signatures. 3. The existence of a ultra-weak magnetic field configuration. 4. Evidence of anomalous cooling in stellar remnants. 5. The challenge to current magnetohydrodynamic rotational models.",
+          "hashtags": [
+            "#NeutronStars",
+            "#Astrophysics",
+            "#SpaceMystery",
+            "#CosmicAnomalies"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "neutron star",
+            "pulsar",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "Somewhere in the void, a dead star is spinning at a pace that breaks the rules of stellar physics. It rotates so slowly that it should have gone silent billions of years ago, yet it continues to pulse with rhythmic precision. What keeps this stellar relic alive when every law of nature says it should be dark? Explore the mystery of the forbidden rotation. #NeutronStars #SpaceMystery #Astrophysics"
+        }
+      },
+      "id": "7819e68973533ef2ff517ad48bb6fa1d",
+      "created_at": "2026-12-16T05:45:21.962318+00:00",
+      "updated_at": "2026-12-16T05:54:52.686115+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -10393,7 +10521,7 @@
     },
     "video_generation_ja_long": {
       "is_locked": false,
-      "locked_at": 1797316295.8003166,
+      "locked_at": 1797399257.092638,
       "locked_by": "long_pipeline"
     },
     "video_generation_ko_long": {
@@ -11199,6 +11327,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T03:43:15.849087+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-neutron-pulsar-j2144-3933",
+        "core_subject": "The Ultra-Slow Pulsar Paradox",
+        "script_hash": "0e751316df75c66e87d56eb3135e8428222a6cebeb0a493a89e0465d91b0ffa0",
+        "normalized_title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b \u6b7b\u306e\u661f psr j2144 3933\u306e\u8b0e",
+        "description_signature": "3fc3abef1824c0c731c1309230e4198d2115187e4079949092b7d4539a404274",
+        "description_preview": "\u9280\u6cb3\u306e\u6df1\u6df5\u306b\u3001\u6052\u661f\u9032\u5316\u306e\u5e38\u8b58\u3092\u8986\u3059\u7570\u8cea\u306a\u5929\u4f53\u304c\u5b58\u5728\u3057\u307e\u3059\u3002PSR J2144-3933\u306f\u3001\u7406\u8ad6\u4e0a\u306e\u9650\u754c\u3092\u5927\u304d\u304f\u8d85\u3048\u308b8.5\u79d2\u3068\u3044\u3046\u6975\u3081\u3066\u7de9\u3084\u304b\u306a\u5468\u671f\u3067\u56de\u8ee2\u3059\u308b\u4e2d\u6027\u5b50\u661f\u3067\u3059\u3002\u901a\u5e38\u3001\u78c1\u6c17\u6e1b\u8870\u3068\u56de\u8ee2\u30a8\u30cd\u30eb\u30ae\u30fc\u306e\u5236\u7d04\u306b\u3088\u308a\u3001\u3053\u306e\u901f\u5ea6\u3067\u306f\u30d1\u30eb\u30b5\u30fc\u3068\u3057\u3066\u306e\u6d3b\u52d5\u306f\u505c\u6b62\u3057\u3066\u3044\u308b\u306f\u305a\u3067\u3059\u3002\n\n\u306a\u305c\u3053\u306e\u6b7b\u306b\u3086\u304f\u661f\u306f\u3001\u7269\u7406\u6cd5\u5247\u306e\u300c\u30c7\u30c3\u30c9\u30e9\u30a4\u30f3\u300d\u3092\u8d8a\u3048\u3066\u8108\u52d5\u3057\u7d9a\u3051\u3066\u3044\u308b\u306e\u304b\u3002\u9ad8\u30a8\u30cd\u30eb\u30ae\u30fcX\u7dda\u306e\u6b20\u5982\u3068\u7570\u5e38\u306a\u78c1\u5834\u69cb\u9020\u3001\u305d\u3057\u3066\u8aac\u660e\u306e\u3064\u304b\u306a\u3044\u51b7\u5374\u73fe\u8c61\u3002\u73fe\u4ee3\u5929\u4f53\u7269\u7406\u5b66\u304c\u76f4\u9762\u3059\u308b\u3053\u306e\u30d1\u30e9\u30c9\u30c3\u30af\u30b9\u3092\u3001\u89b3\u6e2c\u30c7\u30fc\u30bf\u304b\u3089\u7d10\u89e3\u304d\u307e\u3059\u3002\n\n\u4e3b\u306a\u30c8\u30d4\u30c3\u30af\uff1a\n1. \u7406\u8ad6\u3092\u8986\u30598.5\u79d2\u306e\u56de\u8ee2\u5468\u671f\n2. \u30d1\u30eb\u30b5\u30fc\u306e\u300c\u6b7b\u306e\u7dda\u300d\u3092\u8d85\u3048\u308b\u8b0e\n3. \u89b3\u6e2c\u3055",
+        "hashtag_set": [
+          "#\u30d1\u30eb\u30b5\u30fc",
+          "#\u4e2d\u6027\u5b50\u661f",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u5929\u4f53\u7269\u7406\u5b66"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-16T05:45:21.930180+00:00"
       }
     ],
     "ko": [
@@ -11979,6 +12123,17 @@
           "fb_link": "https://www.facebook.com/reel/1697638331770364",
           "scheduled": true,
           "recorded_at": "2026-12-16T03:50:35.292491+00:00"
+        },
+        "long": {
+          "title": "\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3059\u308b\u300c\u6b7b\u306e\u661f\u300d\uff1aPSR J2144-3933\u306e\u8b0e",
+          "core_subject": "The Ultra-Slow Pulsar Paradox",
+          "video_type": "medium",
+          "yt_video_id": "DEVDJF8RJXw",
+          "yt_link": "https://www.youtube.com/watch?v=DEVDJF8RJXw",
+          "fb_video_id": "1717633923203462",
+          "fb_link": "https://www.facebook.com/1480340638496773/videos/1717633923203462/",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T05:54:52.678069+00:00"
         }
       },
       "ko": {

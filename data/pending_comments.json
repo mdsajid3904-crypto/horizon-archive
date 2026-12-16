@@ -62,6 +62,15 @@
       "publish_at_utc": "2026-12-16T12:00:00Z",
       "comment_text": "Wird die Wissenschaft Quantum Zeno Effect jemals vollständig erklären können? Folge unserer Seite für die nächsten Entdeckungen!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1858466931957536",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1858466931957536",
+      "publish_at_utc": "2026-12-16T12:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour The Great Void Filaments ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0
     }
   ]
 }

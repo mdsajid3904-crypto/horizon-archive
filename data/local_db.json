@@ -853,6 +853,14 @@
       "script_hash": "beacb5e6abc592d046f836a906aef03b071458af34a09c6d691d0cd208c5b6ab",
       "video_type": "short",
       "created_at": "2026-12-16T06:50:16.685261+00:00"
+    },
+    {
+      "topic_slug": "bootes-void-filament-anomaly",
+      "core_subject": "The Great Void Filaments",
+      "title": "Les filaments fant\u00f4mes du vide : Partie 3/5",
+      "script_hash": "090bd7e53075b45cf8f520e2a377b6376acbca7676758b9c73d23a1e660a60d1",
+      "video_type": "short",
+      "created_at": "2026-12-16T07:19:13.720982+00:00"
     }
   ],
   "used_media_ids": [
@@ -6260,6 +6268,66 @@
       "clip_id": "5512634",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T06:49:15.577494+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:15:46.254311+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:15:54.365819+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:02.331117+00:00"
+    },
+    {
+      "clip_id": "9573417",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:11.044039+00:00"
+    },
+    {
+      "clip_id": "2590003",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:19.322511+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:27.348657+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:35.254097+00:00"
+    },
+    {
+      "clip_id": "286303",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:43.630913+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:51.616659+00:00"
+    },
+    {
+      "clip_id": "8863513",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:16:59.687367+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:17:07.762211+00:00"
+    },
+    {
+      "clip_id": "1937090",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:17:15.661569+00:00"
     }
   ],
   "videos": [
@@ -10670,6 +10738,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "bootes-void-filament-anomaly",
+      "title": "Les filaments fant\u00f4mes du vide : Partie 3/5",
+      "script_hash": "090bd7e53075b45cf8f520e2a377b6376acbca7676758b9c73d23a1e660a60d1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bootes-void-filament-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short1",
+        "duration": 40.3,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the largest empty space in our universe, invisible structures are pulling light into impossible shapes. We analyze the dark matter skeletons that shouldn't exist in a perfect vacuum.\n- The Bo\u00f6tes Void spans 330 million light-years.\n- Dark matter filaments bridge the vast, empty expanses.\n- Gravitational lensing reveals matter where zero atoms exist.",
+          "hashtags": [
+            "#BootesVoid",
+            "#DarkMatter",
+            "#CosmicWeb",
+            "#SpaceAnomaly"
+          ],
+          "tags": [
+            "cosmic web",
+            "dark matter",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A region of space so empty it defies the laws of galaxy formation.\nHow can a void contain bridges of matter that shouldn't be there?"
+        }
+      },
+      "id": "cf1ef93e39f85e104091de06c1da90d4",
+      "created_at": "2026-12-16T07:19:13.757705+00:00",
+      "updated_at": "2026-12-16T07:31:25.955359+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -10806,7 +10915,7 @@
     },
     "video_generation_fr_short1": {
       "is_locked": false,
-      "locked_at": 1797322464.3549473,
+      "locked_at": 1797405284.6998107,
       "locked_by": "shorts_short1"
     }
   },
@@ -11135,6 +11244,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T16:50:48.462313+00:00"
+      },
+      {
+        "topic_slug": "bootes-void-filament-anomaly",
+        "core_subject": "The Great Void Filaments",
+        "script_hash": "090bd7e53075b45cf8f520e2a377b6376acbca7676758b9c73d23a1e660a60d1",
+        "normalized_title": "les filaments fant\u00f4mes du vide",
+        "description_signature": "0c475599b24d87c63bb0199af23d7ac2db1cb3c4f1447cabaacc43d7c3dfbf43",
+        "description_preview": "Au c\u0153ur du plus grand espace vide de notre univers, des structures invisibles d\u00e9forment la lumi\u00e8re. Nous analysons ces squelettes de mati\u00e8re noire qui ne devraient pas exister dans un vide absolu. Le vide du Bouvier s'\u00e9tend sur 330 millions d'ann\u00e9es-lumi\u00e8re. Des filaments de mati\u00e8re noire relient ce",
+        "hashtag_set": [
+          "#VideDuBouvier",
+          "#MatiereNoire",
+          "#Cosmologie",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T07:19:13.720982+00:00"
       }
     ],
     "en": [
@@ -12300,6 +12425,17 @@
           "fb_link": "https://www.facebook.com/reel/1162330183052653",
           "scheduled": true,
           "recorded_at": "2026-12-15T17:00:44.078588+00:00"
+        },
+        "short1": {
+          "title": "Les filaments fant\u00f4mes du vide : Partie 3/5",
+          "core_subject": "The Great Void Filaments",
+          "video_type": "short",
+          "yt_video_id": "SJNfAhEmCuI",
+          "yt_link": "https://www.youtube.com/shorts/SJNfAhEmCuI",
+          "fb_video_id": "1858466931957536",
+          "fb_link": "https://www.facebook.com/reel/1858466931957536",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T07:31:25.932985+00:00"
         }
       },
       "de": {
@@ -12485,9 +12621,9 @@
     },
     "fr": {
       "series_number": 1,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-15T08:29:04.327811+00:00"
+      "updated_at": "2026-12-16T07:31:25.944325+00:00"
     }
   }
 }

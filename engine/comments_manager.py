@@ -6,6 +6,7 @@ Strictly never persists any tokens, secrets, or credentials into repository JSON
 """
 
 import json
+import os
 import re
 import urllib.parse
 import urllib.request
@@ -166,6 +167,30 @@ def _write_json(path: Path, data: Dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+_YT_SCOPE_CACHE: Dict[str, bool] = {}
+
+
+def _has_youtube_comment_scope(lang: str) -> bool:
+    """Checks (and caches) whether a channel's YouTube OAuth token includes youtube.force-ssl for commentThreads.insert."""
+    lang_key = (lang or "en").lower()
+    if lang_key in _YT_SCOPE_CACHE:
+        return _YT_SCOPE_CACHE[lang_key]
+    token = _get_youtube_token(lang_key)
+    if not token:
+        _YT_SCOPE_CACHE[lang_key] = False
+        return False
+    try:
+        r = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": token}, timeout=10)
+        if r.status_code == 200:
+            scopes = str(r.json().get("scope") or "")
+            has_scope = "youtube.force-ssl" in scopes
+            _YT_SCOPE_CACHE[lang_key] = has_scope
+            return has_scope
+    except Exception:
+        return True
+    return True
 
 
 def _get_youtube_token(lang: str) -> Optional[str]:
@@ -364,11 +389,20 @@ def enqueue_pending_comment(
         return False
     try:
         data = _read_json(PENDING_COMMENTS_PATH, {"comments": []})
+        clean_platform = platform.lower()
+        clean_lang = (lang or "en").lower()
+        unsupported = data.get("unsupported") or {}
+
+        if clean_platform == "youtube" and not _has_youtube_comment_scope(clean_lang):
+            print(f"[INFO] Skipping YT comment queue [{clean_lang.upper()}]: token lacks youtube.force-ssl scope.")
+            return False
+        if clean_platform == "facebook" and unsupported.get("facebook") and os.getenv("FB_COMMENTS_ENABLED") != "1":
+            print(f"[INFO] Skipping FB comment queue [{clean_lang.upper()}]: {unsupported['facebook']}")
+            return False
+
         items: List[Dict[str, Any]] = [
             c for c in (data.get("comments") or []) if isinstance(c, dict)
         ]
-        clean_platform = platform.lower()
-        clean_lang = (lang or "en").lower()
         item_id = f"{clean_platform}_{clean_lang}_{video_id}"
 
         if any(c.get("id") == item_id for c in items):
@@ -473,6 +507,7 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
 
         now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
         remaining: List[Dict[str, Any]] = []
+        unsupported: Dict[str, str] = dict(data.get("unsupported") or {})
         changed = False
 
         for item in items:
@@ -525,8 +560,21 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                 retry_count += 1
                 changed = True
 
-                if _is_permission_error(status_code, err_txt) or retry_count >= 3:
-                    reason_tag = "Permission Error" if _is_permission_error(status_code, err_txt) else f"Failed after {retry_count} attempts"
+                if _is_permission_error(status_code, err_txt):
+                    low_err = err_txt.lower()
+                    if "pages_manage_engagement" in low_err or "(#200)" in low_err:
+                        unsupported["facebook"] = "pages_manage_engagement requires Meta App Review"
+                        print(f"[INFO] FB comment skipped [{lang.upper()}/{video_id}]: App Review required for pages_manage_engagement (no Telegram spam).")
+                    elif "insufficientpermissions" in low_err or "youtube.force-ssl" in low_err or status_code == 403:
+                        _YT_SCOPE_CACHE[lang] = False
+                        print(f"[INFO] YT comment skipped [{lang.upper()}/{video_id}]: OAuth token lacks youtube.force-ssl scope (no Telegram spam).")
+                    else:
+                        print(f"[WARN] Permission error for {platform}/{lang}/{video_id}: {_sanitize_error_text(err_txt)}")
+                    stats["dropped"] += 1
+                    continue
+
+                if retry_count >= 3:
+                    reason_tag = f"Failed after {retry_count} attempts"
                     alert_msg = (
                         f"⚠️ COMMENT BOT ALERT ({reason_tag})\n"
                         f"• Platform: {platform.upper()}\n"
@@ -549,7 +597,10 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                 remaining.append(item)
 
         if changed:
-            _write_json(PENDING_COMMENTS_PATH, {"comments": remaining})
+            out_payload: Dict[str, Any] = {"comments": remaining}
+            if unsupported:
+                out_payload["unsupported"] = unsupported
+            _write_json(PENDING_COMMENTS_PATH, out_payload)
     except Exception as e:
         print(f"[WARN] Comment queue processor error: {_sanitize_error_text(e)}")
     return stats

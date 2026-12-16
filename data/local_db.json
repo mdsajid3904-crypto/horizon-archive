@@ -933,6 +933,14 @@
       "script_hash": "16678dca5d71836794f4c9baf1456d8d5343cec09020d3b600a3a1ff4d04878c",
       "video_type": "short",
       "created_at": "2026-12-16T15:50:24.462510+00:00"
+    },
+    {
+      "topic_slug": "boojum-superfluid-vortices",
+      "core_subject": "Quantum Fluid Dynamics",
+      "title": "Quantum Fluid Ghosts: The Boojum Anomaly (Part 5/5)",
+      "script_hash": "76f24e7df13454b7f08d2f5d5d3c4727706c5cbe9a0442979fefe9f736accd2a",
+      "video_type": "short",
+      "created_at": "2026-12-16T16:36:52.549304+00:00"
     }
   ],
   "used_media_ids": [
@@ -6950,6 +6958,66 @@
       "clip_id": "10528056",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T15:49:26.297873+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:02.782835+00:00"
+    },
+    {
+      "clip_id": "54506",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:11.116286+00:00"
+    },
+    {
+      "clip_id": "5971598",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:19.531092+00:00"
+    },
+    {
+      "clip_id": "7845201",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:28.546366+00:00"
+    },
+    {
+      "clip_id": "7532783",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:37.042820+00:00"
+    },
+    {
+      "clip_id": "4395829",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:45.493102+00:00"
+    },
+    {
+      "clip_id": "4428918",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:35:54.255563+00:00"
+    },
+    {
+      "clip_id": "268169",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:36:03.094078+00:00"
+    },
+    {
+      "clip_id": "64371",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:36:11.809995+00:00"
+    },
+    {
+      "clip_id": "1887231",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:36:20.299683+00:00"
+    },
+    {
+      "clip_id": "1088702",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:36:29.203831+00:00"
+    },
+    {
+      "clip_id": "5985788",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T16:36:37.748604+00:00"
     }
   ],
   "videos": [
@@ -11773,6 +11841,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "boojum-superfluid-vortices",
+      "title": "Quantum Fluid Ghosts: The Boojum Anomaly (Part 5/5)",
+      "script_hash": "76f24e7df13454b7f08d2f5d5d3c4727706c5cbe9a0442979fefe9f736accd2a",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_boojum-superfluid-vortices.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 41.95,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the cooling limits of absolute zero, matter adopts a state that defies classical reality. These bizarre topological defects, known as boojums, challenge our fundamental understanding of fluid surface physics.",
+          "hashtags": [
+            "#QuantumPhysics",
+            "#Superfluidity",
+            "#Boojum",
+            "#AbsoluteZero"
+          ],
+          "tags": [
+            "quantum physics",
+            "superfluid",
+            "science mystery",
+            "horizon archive",
+            "atomic anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Matter shouldn't behave like this at the edge of absolute zero.\nWhat happens when these quantum ghosts finally collapse?"
+        }
+      },
+      "id": "c3a338e558649ece2db57341099ce80e",
+      "created_at": "2026-12-16T16:36:52.583199+00:00",
+      "updated_at": "2026-12-16T16:49:07.551033+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11804,7 +11913,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797355276.6716235,
+      "locked_at": 1797438828.2870736,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -12512,6 +12621,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T21:45:57.588093+00:00"
+      },
+      {
+        "topic_slug": "boojum-superfluid-vortices",
+        "core_subject": "Quantum Fluid Dynamics",
+        "script_hash": "76f24e7df13454b7f08d2f5d5d3c4727706c5cbe9a0442979fefe9f736accd2a",
+        "normalized_title": "quantum fluid ghosts the boojum anomaly",
+        "description_signature": "551ffdfc0254719dc80446b1580f643c6553f0e850c0c3a69b295c3a23bf86b0",
+        "description_preview": "Deep within the cooling limits of absolute zero, matter adopts a state that defies classical reality. These bizarre topological defects, known as boojums, challenge our fundamental understanding of fluid surface physics.",
+        "hashtag_set": [
+          "#QuantumPhysics",
+          "#Superfluidity",
+          "#Boojum",
+          "#AbsoluteZero"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T16:36:52.549304+00:00"
       }
     ],
     "pt": [
@@ -13824,6 +13949,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-16T15:44:59.570055+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "Quantum Fluid Ghosts: The Boojum Anomaly (Part 5/5)",
+          "core_subject": "Quantum Fluid Dynamics",
+          "video_type": "short",
+          "yt_video_id": "9IPtRC_xpaQ",
+          "yt_link": "https://www.youtube.com/shorts/9IPtRC_xpaQ",
+          "fb_video_id": "2456916808446036",
+          "fb_link": "https://www.facebook.com/reel/2456916808446036",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T16:49:07.531417+00:00"
+        }
       }
     }
   },
@@ -13841,10 +13979,10 @@
       "updated_at": "2026-12-16T14:00:00.862726+00:00"
     },
     "en": {
-      "series_number": 1,
-      "next_part": 5,
+      "series_number": 2,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-15T17:34:38.765927+00:00"
+      "updated_at": "2026-12-16T16:49:07.542365+00:00"
     },
     "ja": {
       "series_number": 2,

@@ -909,6 +909,14 @@
       "script_hash": "897ad7ce572b603f1bed7a3875cbd71c3279a687201a8be11a1880e90b8004aa",
       "video_type": "short",
       "created_at": "2026-12-16T13:52:43.744460+00:00"
+    },
+    {
+      "topic_slug": "teegarden-b-spectral-anomalies",
+      "core_subject": "Teegarden b Atmospheric Discontinuity",
+      "title": "Teegarden b : Cette plan\u00e8te ne devrait pas exister",
+      "script_hash": "ac329b5980768f4e188db6a99f07b5829ea849fa6a670fa579dd6ee855811860",
+      "video_type": "long",
+      "created_at": "2026-12-16T14:52:21.173722+00:00"
     }
   ],
   "used_media_ids": [
@@ -6721,6 +6729,151 @@
       "clip_id": "7859855",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T13:51:37.480950+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:14:14.602414+00:00"
+    },
+    {
+      "clip_id": "7305547",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:23:07.918723+00:00"
+    },
+    {
+      "clip_id": "1685590",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:23:34.019669+00:00"
+    },
+    {
+      "clip_id": "2063957",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:23:58.787362+00:00"
+    },
+    {
+      "clip_id": "403074",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:24:27.221651+00:00"
+    },
+    {
+      "clip_id": "3095703",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:24:53.815969+00:00"
+    },
+    {
+      "clip_id": "3490954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:25:18.276874+00:00"
+    },
+    {
+      "clip_id": "9658151",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:25:42.233229+00:00"
+    },
+    {
+      "clip_id": "921067",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:26:05.172712+00:00"
+    },
+    {
+      "clip_id": "11098",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:26:30.824724+00:00"
+    },
+    {
+      "clip_id": "7090994",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:26:53.728147+00:00"
+    },
+    {
+      "clip_id": "7237725",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:27:17.624179+00:00"
+    },
+    {
+      "clip_id": "8383920",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:27:38.961731+00:00"
+    },
+    {
+      "clip_id": "2005066",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:28:00.639783+00:00"
+    },
+    {
+      "clip_id": "67705",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:28:23.896862+00:00"
+    },
+    {
+      "clip_id": "853030",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:28:44.932647+00:00"
+    },
+    {
+      "clip_id": "4051288",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:29:04.840880+00:00"
+    },
+    {
+      "clip_id": "67718",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:29:27.047322+00:00"
+    },
+    {
+      "clip_id": "284421",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:29:48.652796+00:00"
+    },
+    {
+      "clip_id": "826831",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:30:09.675516+00:00"
+    },
+    {
+      "clip_id": "4786182",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:30:33.087090+00:00"
+    },
+    {
+      "clip_id": "1905608",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:30:57.844933+00:00"
+    },
+    {
+      "clip_id": "1005434",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:31:21.152759+00:00"
+    },
+    {
+      "clip_id": "4907329",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:31:43.845027+00:00"
+    },
+    {
+      "clip_id": "9187543",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:32:07.224288+00:00"
+    },
+    {
+      "clip_id": "1853262",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:32:31.658335+00:00"
+    },
+    {
+      "clip_id": "11001",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:32:54.832226+00:00"
+    },
+    {
+      "clip_id": "8249322",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:33:18.442528+00:00"
+    },
+    {
+      "clip_id": "10580026",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T14:33:41.869807+00:00"
     }
   ],
   "videos": [
@@ -11418,6 +11571,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "teegarden-b-spectral-anomalies",
+      "title": "Teegarden b : Cette plan\u00e8te ne devrait pas exister",
+      "script_hash": "ac329b5980768f4e188db6a99f07b5829ea849fa6a670fa579dd6ee855811860",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_teegarden-b-spectral-anomalies_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_teegarden-b-spectral-anomalies_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "fr",
+        "duration": 2105.978207,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the silence of the galactic neighborhood, a signal emerges from the orbit of a dormant red dwarf. Teegarden b, a world of terrestrial mass, presents a thermal signature that defies current planetary formation models. This documentary investigates the cold, rocky landscape and the inexplicable spectral deviations that suggest an atmospheric composition inconsistent with its stellar environment.\n\nResearchers have scrutinized the light curves for years, uncovering a rhythmic pulse of infrared radiation that radiates from the planet's surface. Unlike standard planetary emissions, this data suggests a non-uniform thermal distribution, hinting at either unique geological activity or an unidentified mechanism of heat regulation. The absence of traditional volcanic markers leaves astrophysicists questioning the very foundation of stellar-planetary interaction.\n\nBy analyzing the cross-section of light passing through the exoplanetary atmosphere, the team at Horizon Archive reconstructs the conditions of this enigmatic world. From the stabilization of its orbit to the strange magnetic shielding protecting its surface, every finding pushes the boundaries of exoplanetary science. The data suggests that we are witnessing a phenomenon that challenges the limitations of terrestrial-analog classification.\n\nAs we peer into the depths of the Teegarden system, the mystery of this silent world grows. We invite you to follow the Horizon Archive as we continue to map the frontiers of the unknown. Our next investigation will delve into the strange, flickering light echoes of the distant Ophiuchus Cloud, revealing secrets of the early universe.\n\nKey Discoveries: 1. Non-uniform infrared surface distribution. 2. Anomalous atmospheric spectral density. 3. Orbital stability in high-radiation zones. 4. Magnetic field flux exceeding standard mass-ratio predictions. 5. Absence of expected volcanic thermal signatures. 6. Rhythmic pulse patterns in light curves. 7. Unexpected chemical equilibrium in the upper atmosphere. 8. Paradoxical density-to-mass ratio.\n\nKeywords: exoplanet, astronomy, red dwarf, deep space, astrophysics, Teegarden b, planetary science, space exploration, cosmic mystery.",
+          "hashtags": [
+            "#TeegardenB",
+            "#ExoplanetAnomaly",
+            "#RedDwarfMystery",
+            "#DeepSpaceSpectral"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "exoplanet",
+            "Teegarden b"
+          ]
+        },
+        "facebook": {
+          "caption": "A world orbiting a dormant star is sending back data that breaks our models of planetary physics. Discover the mystery of Teegarden b, where the climate refuses to follow the laws of nature. #TeegardenB #ExoplanetAnomaly #RedDwarfMystery"
+        }
+      },
+      "id": "7afdfcdb9fecf88badd59f56364d928c",
+      "created_at": "2026-12-16T14:52:21.244606+00:00",
+      "updated_at": "2026-12-16T15:06:18.151157+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -11544,7 +11741,7 @@
     },
     "video_generation_fr_long": {
       "is_locked": false,
-      "locked_at": 1797347680.8866572,
+      "locked_at": 1797430195.4650354,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short2": {
@@ -11963,6 +12160,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T11:55:28.415621+00:00"
+      },
+      {
+        "topic_slug": "teegarden-b-spectral-anomalies",
+        "core_subject": "Teegarden b Atmospheric Discontinuity",
+        "script_hash": "ac329b5980768f4e188db6a99f07b5829ea849fa6a670fa579dd6ee855811860",
+        "normalized_title": "teegarden b cette plan\u00e8te ne devrait pas exister",
+        "description_signature": "7887a32fa9fdd076285a4132054337d2225df388972de25f0db72c08c6ddcc98",
+        "description_preview": "Aux confins de notre voisinage galactique, un signal \u00e9merge de l'orbite d'une naine rouge endormie. Teegarden b, un monde de masse terrestre, pr\u00e9sente une signature thermique qui d\u00e9fie tous les mod\u00e8les de formation plan\u00e9taire actuels. Ce documentaire explore ce paysage rocheux et froid, ainsi que le",
+        "hashtag_set": [
+          "#TeegardenB",
+          "#Exoplanetologie",
+          "#AstronomieAnomalie",
+          "#HorizonArchive"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-16T14:52:21.173722+00:00"
       }
     ],
     "en": [
@@ -13383,6 +13596,19 @@
           "fb_link": "https://www.facebook.com/reel/2581388055702781",
           "scheduled": true,
           "recorded_at": "2026-12-16T14:00:00.851605+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "Teegarden b : Cette plan\u00e8te ne devrait pas exister",
+          "core_subject": "Teegarden b Atmospheric Discontinuity",
+          "video_type": "deep_dive",
+          "yt_video_id": "izHRvrFuFVM",
+          "yt_link": "https://www.youtube.com/watch?v=izHRvrFuFVM",
+          "fb_video_id": "1974083300226792",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/1974083300226792/",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T15:06:18.143041+00:00"
         }
       }
     }

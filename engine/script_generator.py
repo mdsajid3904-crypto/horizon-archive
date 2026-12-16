@@ -160,6 +160,38 @@ def _normalize_scenes(
     return clean
 
 
+def _expand_scenes_if_needed(scenes: List[Dict[str, Any]], min_count: int) -> List[Dict[str, Any]]:
+    """Splits long multi-sentence scenes cleanly so valid 4-5 scene LLM outputs reach rapid-cut scene counts."""
+    expanded = [dict(s) for s in scenes]
+    while len(expanded) < min_count:
+        best_idx = -1
+        best_parts: List[str] = []
+        best_len = 0
+        for idx, sc in enumerate(expanded):
+            narr = str(sc.get("narration") or "").strip()
+            parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", narr) if p.strip()]
+            if len(parts) < 2:
+                words = narr.split()
+                if len(words) >= 14:
+                    mid = len(words) // 2
+                    parts = [" ".join(words[:mid]), " ".join(words[mid:])]
+            if len(parts) >= 2 and len(narr) > best_len:
+                best_len = len(narr)
+                best_idx = idx
+                best_parts = parts
+        if best_idx == -1:
+            break
+        orig = expanded[best_idx]
+        split_at = max(1, len(best_parts) // 2)
+        first_s = dict(orig, narration=" ".join(best_parts[:split_at]))
+        second_s = dict(orig, narration=" ".join(best_parts[split_at:]))
+        expanded = expanded[:best_idx] + [first_s, second_s] + expanded[best_idx + 1:]
+
+    for i, sc in enumerate(expanded, start=1):
+        sc["scene_number"] = i
+    return expanded
+
+
 def clean_and_parse_json(text: Any) -> Dict[str, Any]:
     """Robustly cleans and repairs LLM JSON output using json_repair, always returning a dict."""
     if isinstance(text, dict):
@@ -266,32 +298,40 @@ class ScriptGenerator:
         }
 
         if self.api_key:
-            ordered_models = self._next_round_robin_models()
-            for model in ordered_models:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.api_key}"
-                try:
-                    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
-                    with urllib.request.urlopen(req, timeout=60) as resp:
-                        data = json.loads(resp.read().decode("utf-8"))
-                        text = data["candidates"][0]["content"]["parts"][0]["text"]
-                        parsed = clean_and_parse_json(text)
-                        if parsed and isinstance(parsed, dict):
-                            # Reject meta-schema definitions (which contain $schema or properties without actual scenes)
-                            if "$schema" in parsed or ("properties" in parsed and "scenes" not in parsed):
-                                print(f"[WARN] Gemini model {model} returned JSON Schema metadata instead of data. Switching...")
-                                continue
-                            return parsed
-                        print(f"[WARN] Gemini model {model} returned empty/unparseable JSON. Switching...")
-                except urllib.error.HTTPError as he:
-                    if he.code in (429, 503):
-                        print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model in 2s...")
-                        time.sleep(2)
-                    else:
-                        print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model...")
-                except Exception as e:
-                    print(f"[WARN] Gemini model {model} failed ({e}). Switching to next model...")
+            for pass_num in range(2):
+                ordered_models = self._next_round_robin_models()
+                for model in ordered_models:
+                    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.api_key}"
+                    try:
+                        req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
+                        with urllib.request.urlopen(req, timeout=60) as resp:
+                            data = json.loads(resp.read().decode("utf-8"))
+                            text = data["candidates"][0]["content"]["parts"][0]["text"]
+                            parsed = clean_and_parse_json(text)
+                            if parsed and isinstance(parsed, dict):
+                                if "$schema" in parsed or ("properties" in parsed and "scenes" not in parsed):
+                                    print(f"[WARN] Gemini model {model} returned JSON Schema metadata instead of data. Switching...")
+                                    continue
+                                return parsed
+                            print(f"[WARN] Gemini model {model} returned empty/unparseable JSON. Switching...")
+                    except urllib.error.HTTPError as he:
+                        if he.code in (429, 503):
+                            print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model in 2s...")
+                            time.sleep(2)
+                        else:
+                            print(f"[WARN] Gemini model {model} HTTP {he.code} -> switching to next model...")
+                    except Exception as e:
+                        print(f"[WARN] Gemini model {model} failed ({e}). Switching to next model...")
 
-        print("[+] All Gemini models busy/unavailable — engaging Cloudflare Workers AI 70B emergency backup...")
+                if pass_num == 0:
+                    print("[+] Gemini pass 1 busy — trying Cloudflare Workers AI 70B backup...")
+                    try:
+                        return self._call_cloudflare_llm(prompt, max_tokens=max_tokens)
+                    except Exception as cf_err:
+                        print(f"[WARN] Cloudflare backup unavailable ({cf_err}). Cooling down 6s for Gemini pass 2...")
+                        time.sleep(6)
+
+        print("[+] Engaging final Cloudflare Workers AI 70B fallback...")
         return self._call_cloudflare_llm(prompt, max_tokens=max_tokens)
 
     def _call_cloudflare_llm(self, prompt: str, max_tokens: int = 4096) -> Dict[str, Any]:
@@ -330,6 +370,18 @@ class ScriptGenerator:
                     parsed = clean_and_parse_json(text)
                     if isinstance(parsed, dict) and parsed:
                         return parsed
+            except urllib.error.HTTPError as he:
+                last_err = he
+                err_txt = ""
+                try:
+                    err_txt = he.read().decode("utf-8", errors="ignore")
+                except Exception:
+                    pass
+                print(f"[WARN] Cloudflare model {m} HTTP {he.code}: {err_txt[:120] or he.reason}")
+                if he.code == 429 and ("4006" in err_txt or "10,000 neurons" in err_txt.lower()):
+                    break
+                if he.code == 429:
+                    time.sleep(2)
             except Exception as e:
                 last_err = e
                 print(f"[WARN] Cloudflare model {m} failed: {e}")
@@ -436,14 +488,26 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
         result = self._call_gemini(prompt, max_tokens=4096)
 
         scenes = _normalize_scenes(result.get("scenes"))
-        if len(scenes) < 6:
+        if 3 <= len(scenes) < 8:
+            scenes = _expand_scenes_if_needed(scenes, min_count=8)
+        if len(scenes) < 4:
             if _retry < 3:
                 print(f"[WARN] Incomplete/malformed Shorts script generated ({len(scenes)} valid scenes, attempt {_retry + 1}/3). Retrying...")
                 return self.generate_shorts_script(custom_topic, _retry=_retry + 1, series_info=series_info, linked_long_video=linked_long_video, lang=lang)
-            print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
-            result = self._call_cloudflare_llm(prompt, max_tokens=4096)
-            scenes = _normalize_scenes(result.get("scenes"))
-            if len(scenes) < 6:
+            print("[WARN] Gemini retries exhausted. Engaging backup pass...")
+            try:
+                cf_res = self._call_cloudflare_llm(prompt, max_tokens=4096)
+                cf_scenes = _expand_scenes_if_needed(_normalize_scenes(cf_res.get("scenes")), min_count=8)
+                if len(cf_scenes) >= 4:
+                    result, scenes = cf_res, cf_scenes
+            except Exception as cf_e:
+                print(f"[WARN] Cloudflare fallback failed ({cf_e}); retrying Gemini after cooldown...")
+                time.sleep(4)
+                g_res = self._call_gemini(prompt, max_tokens=4096)
+                g_scenes = _expand_scenes_if_needed(_normalize_scenes(g_res.get("scenes")), min_count=8)
+                if len(g_scenes) >= 4:
+                    result, scenes = g_res, g_scenes
+            if len(scenes) < 4:
                 raise RuntimeError(f"Failed to generate valid Shorts script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
         result["scenes"] = scenes
@@ -542,14 +606,26 @@ Return valid JSON:
 """
         result = self._call_gemini(prompt, max_tokens=8192)
         scenes = _normalize_scenes(result.get("scenes"))
-        if len(scenes) < 10:
+        if 6 <= len(scenes) < 10:
+            scenes = _expand_scenes_if_needed(scenes, min_count=10)
+        if len(scenes) < 6:
             if _retry < 2:
                 print(f"[WARN] Incomplete/malformed Medium documentary script ({len(scenes)} valid scenes, attempt {_retry + 1}/2). Retrying...")
                 return self.generate_long_script(custom_topic, _retry=_retry + 1, lang=lang)
-            print("[WARN] Gemini retries exhausted. Engaging direct Cloudflare Workers AI 70B fallback...")
-            result = self._call_cloudflare_llm(prompt, max_tokens=8192)
-            scenes = _normalize_scenes(result.get("scenes"))
-            if len(scenes) < 10:
+            print("[WARN] Gemini retries exhausted. Engaging backup pass...")
+            try:
+                cf_res = self._call_cloudflare_llm(prompt, max_tokens=8192)
+                cf_scenes = _expand_scenes_if_needed(_normalize_scenes(cf_res.get("scenes")), min_count=10)
+                if len(cf_scenes) >= 6:
+                    result, scenes = cf_res, cf_scenes
+            except Exception as cf_e:
+                print(f"[WARN] Cloudflare fallback failed ({cf_e}); retrying Gemini after cooldown...")
+                time.sleep(4)
+                g_res = self._call_gemini(prompt, max_tokens=8192)
+                g_scenes = _expand_scenes_if_needed(_normalize_scenes(g_res.get("scenes")), min_count=10)
+                if len(g_scenes) >= 6:
+                    result, scenes = g_res, g_scenes
+            if len(scenes) < 6:
                 raise RuntimeError(f"Failed to generate valid Medium script with scenes from both Gemini and Cloudflare (got {len(scenes)})")
 
         result["scenes"] = scenes

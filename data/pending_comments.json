@@ -44,6 +44,15 @@
       "publish_at_utc": "2026-12-17T02:30:00Z",
       "comment_text": "Do you think science will ever fully explain Coronal Mass Ejection Particle Acceleration Anomaly? Follow our page so you don't miss the next investigation!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1027444246550825",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1027444246550825",
+      "publish_at_utc": "2026-12-17T03:00:00Z",
+      "comment_text": "科学はいつの日か準結晶の物質の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0
     }
   ]
 }

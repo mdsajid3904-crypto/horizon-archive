@@ -821,6 +821,14 @@
       "script_hash": "71a3625a47b91e090ef0c8c4bd7be5becd75ef0b9cd29c8090bb69168ea66d19",
       "video_type": "short",
       "created_at": "2026-12-16T03:43:15.849087+00:00"
+    },
+    {
+      "topic_slug": "the-great-lithium-anomaly",
+      "core_subject": "Cosmic Lithium Depletion",
+      "title": "\uc6b0\uc8fc\uc5d0\uc11c \uc0ac\ub77c\uc9c4 \ub9ac\ud2ac\uc758 \ubbf8\uc2a4\ud130\ub9ac (\ud30c\ud2b8 1/5)",
+      "script_hash": "7690ac57c8ea04f167d8f9fa66a3d887bcb56705c14a26e9d1b02109d2e4bc77",
+      "video_type": "short",
+      "created_at": "2026-12-16T04:14:53.502571+00:00"
     }
   ],
   "used_media_ids": [
@@ -5968,6 +5976,61 @@
       "clip_id": "11171",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T03:41:56.588814+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:12:37.996949+00:00"
+    },
+    {
+      "clip_id": "3746423",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:12:46.658817+00:00"
+    },
+    {
+      "clip_id": "2369664",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:12:54.983978+00:00"
+    },
+    {
+      "clip_id": "7138837",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:03.470193+00:00"
+    },
+    {
+      "clip_id": "3489394",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:11.748423+00:00"
+    },
+    {
+      "clip_id": "6899543",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:19.868445+00:00"
+    },
+    {
+      "clip_id": "2390290",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:28.135361+00:00"
+    },
+    {
+      "clip_id": "408364",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:36.486665+00:00"
+    },
+    {
+      "clip_id": "944823",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:45.013096+00:00"
+    },
+    {
+      "clip_id": "6295286",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:13:53.721156+00:00"
+    },
+    {
+      "clip_id": "5410078",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T04:14:02.170813+00:00"
     }
   ],
   "videos": [
@@ -10208,6 +10271,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-great-lithium-anomaly",
+      "title": "\uc6b0\uc8fc\uc5d0\uc11c \uc0ac\ub77c\uc9c4 \ub9ac\ud2ac\uc758 \ubbf8\uc2a4\ud130\ub9ac (\ud30c\ud2b8 1/5)",
+      "script_hash": "7690ac57c8ea04f167d8f9fa66a3d887bcb56705c14a26e9d1b02109d2e4bc77",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-great-lithium-anomaly_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short2",
+        "duration": 39.5,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "The universe is hiding a massive chemical secret. Scientists have discovered that lithium levels in the oldest stars are three times lower than what the Big Bang predicted.\n\n* Lithium is a primordial element created during the Big Bang.\n* Current stellar models cannot explain where the missing atoms went.\n* This discrepancy challenges our fundamental understanding of galactic evolution.",
+          "hashtags": [
+            "#CosmicLithium",
+            "#StellarMystery",
+            "#BigBangParadox",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "lithium depletion",
+            "astrophysics",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The Big Bang should have left behind a specific amount of lithium, but it is gone.\nWhat force is stripping the oldest stars of their elemental foundation?"
+        }
+      },
+      "id": "278889d66d5aff858f5f571a5b63f7ed",
+      "created_at": "2026-12-16T04:14:53.551913+00:00",
+      "updated_at": "2026-12-16T04:25:42.887946+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -10284,7 +10388,7 @@
     },
     "video_generation_ko_short2": {
       "is_locked": false,
-      "locked_at": 1797311584.1897907,
+      "locked_at": 1797394309.855786,
       "locked_by": "shorts_short2"
     },
     "video_generation_ja_long": {
@@ -11225,6 +11329,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T22:49:10.357240+00:00"
+      },
+      {
+        "topic_slug": "the-great-lithium-anomaly",
+        "core_subject": "Cosmic Lithium Depletion",
+        "script_hash": "7690ac57c8ea04f167d8f9fa66a3d887bcb56705c14a26e9d1b02109d2e4bc77",
+        "normalized_title": "\uc6b0\uc8fc\uc5d0\uc11c \uc0ac\ub77c\uc9c4 \ub9ac\ud2ac\uc758 \ubbf8\uc2a4\ud130\ub9ac \ud30c\ud2b8 1 5",
+        "description_signature": "289c9bc274c007c1a0e8b5de16702586faa14458d1178e3b3a5385207d592642",
+        "description_preview": "\uc6b0\uc8fc\uac00 \uac70\ub300\ud55c \ud654\ud559\uc801 \ube44\ubc00\uc744 \uc228\uae30\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uacfc\ud559\uc790\ub4e4\uc740 \uac00\uc7a5 \uc624\ub798\ub41c \ubcc4\ub4e4 \uc18d \ub9ac\ud2ac \ud568\ub7c9\uc774 \ube45\ubc45 \uc774\ub860\uc774 \uc608\uce21\ud55c \uc218\uce58\ubcf4\ub2e4 3\ubc30\ub098 \ub0ae\ub2e4\ub294 \uc0ac\uc2e4\uc744 \ubc1c\uacac\ud588\uc2b5\ub2c8\ub2e4. \n\n* \ub9ac\ud2ac\uc740 \ube45\ubc45 \ub2f9\uc2dc \uc0dd\uc131\ub41c \uc6d0\uc2dc \uc6d0\uc18c\uc785\ub2c8\ub2e4. \n* \ud604\uc7ac\uc758 \ubcc4 \uc9c4\ud654 \ubaa8\ub378\ub85c\ub294 \uc0ac\ub77c\uc9c4 \uc6d0\uc790\ub4e4\uc758 \ud589\ubc29\uc744 \uc124\uba85\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. \n* \uc774\ub7ec\ud55c \ubd88\uc77c\uce58\ub294 \uc740\ud558 \uc9c4\ud654\uc5d0 \ub300\ud55c \uc6b0\ub9ac\uc758 \uadfc\ubcf8\uc801\uc778 \uc774\ud574\ub97c \ub4a4\ud754\ub4e4\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ub9ac\ud2ac\uacb0\ud54d",
+          "#\ube45\ubc45\uc774\ub860",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T04:14:53.502571+00:00"
       }
     ]
   },
@@ -11872,6 +11992,17 @@
           "fb_link": "https://www.facebook.com/reel/3535312119983965",
           "scheduled": true,
           "recorded_at": "2026-12-15T22:57:49.549424+00:00"
+        },
+        "short2": {
+          "title": "\uc6b0\uc8fc\uc5d0\uc11c \uc0ac\ub77c\uc9c4 \ub9ac\ud2ac\uc758 \ubbf8\uc2a4\ud130\ub9ac (\ud30c\ud2b8 1/5)",
+          "core_subject": "Cosmic Lithium Depletion",
+          "video_type": "short",
+          "yt_video_id": "kVmgJTzPjYc",
+          "yt_link": "https://www.youtube.com/shorts/kVmgJTzPjYc",
+          "fb_video_id": "1971954700455257",
+          "fb_link": "https://www.facebook.com/reel/1971954700455257",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T04:25:42.863418+00:00"
         }
       }
     }
@@ -11903,9 +12034,9 @@
     },
     "ko": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-15T22:57:49.558674+00:00"
+      "updated_at": "2026-12-16T04:25:42.874712+00:00"
     },
     "pt": {
       "series_number": 1,

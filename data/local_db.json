@@ -861,6 +861,14 @@
       "script_hash": "090bd7e53075b45cf8f520e2a377b6376acbca7676758b9c73d23a1e660a60d1",
       "video_type": "short",
       "created_at": "2026-12-16T07:19:13.720982+00:00"
+    },
+    {
+      "topic_slug": "casimir-effect-void",
+      "core_subject": "Casimir Effect Vacuum Energy",
+      "title": "\u00bfQu\u00e9 empuja el vac\u00edo? El misterio del Efecto Casimir (Parte 1/5)",
+      "script_hash": "0a776f616251f66c03a95cc143eb1b56bd057415e7c02b155052118502d7f87b",
+      "video_type": "short",
+      "created_at": "2026-12-16T07:36:35.825210+00:00"
     }
   ],
   "used_media_ids": [
@@ -6328,6 +6336,61 @@
       "clip_id": "1937090",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T07:17:15.661569+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:12.765556+00:00"
+    },
+    {
+      "clip_id": "5136188",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:21.745969+00:00"
+    },
+    {
+      "clip_id": "7705780",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:30.100121+00:00"
+    },
+    {
+      "clip_id": "7200851",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:38.751477+00:00"
+    },
+    {
+      "clip_id": "7439231",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:47.492178+00:00"
+    },
+    {
+      "clip_id": "1937089",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:34:55.971598+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:35:04.522163+00:00"
+    },
+    {
+      "clip_id": "5436762",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:35:13.142627+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:35:21.482341+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:35:29.819427+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T07:35:38.126673+00:00"
     }
   ],
   "videos": [
@@ -10779,6 +10842,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "casimir-effect-void",
+      "title": "\u00bfQu\u00e9 empuja el vac\u00edo? El misterio del Efecto Casimir (Parte 1/5)",
+      "script_hash": "0a776f616251f66c03a95cc143eb1b56bd057415e7c02b155052118502d7f87b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_casimir-effect-void_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 38.95,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "The void is not empty; it is a violent, churning sea of invisible energy. Discover the mysterious force that physically moves solid objects from absolute nothingness.\n* Quantum fluctuations create real pressure in a vacuum.\n* Casimir force can spontaneously fuse nanoscopic machine components.\n* Zero-point energy remains the most profound energy density paradox.",
+          "hashtags": [
+            "#CasimirEffect",
+            "#QuantumVacuum",
+            "#ZeroPointEnergy",
+            "#PhysicsParadox"
+          ],
+          "tags": [
+            "quantum physics",
+            "science mystery",
+            "horizon archive",
+            "space anomaly",
+            "vacuum energy"
+          ]
+        },
+        "facebook": {
+          "caption": "Absolute nothingness is hiding a force capable of crushing solid matter.\nWhat happens when the vacuum of space decides to push back?"
+        }
+      },
+      "id": "35d012bc3a0fafc8fc80e5f53dd6af4f",
+      "created_at": "2026-12-16T07:36:35.885968+00:00",
+      "updated_at": "2026-12-16T07:43:48.514786+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -10875,7 +10979,7 @@
     },
     "video_generation_es_short1": {
       "is_locked": false,
-      "locked_at": 1797323740.6900673,
+      "locked_at": 1797406383.5958357,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short3": {
@@ -11146,6 +11250,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-15T14:51:32.203790+00:00"
+      },
+      {
+        "topic_slug": "casimir-effect-void",
+        "core_subject": "Casimir Effect Vacuum Energy",
+        "script_hash": "0a776f616251f66c03a95cc143eb1b56bd057415e7c02b155052118502d7f87b",
+        "normalized_title": "qu\u00e9 empuja el vac\u00edo el misterio del efecto casimir",
+        "description_signature": "845b865f8969145330d49517ae215a2bb2495b8e2fd8083f518161c1f3b40a76",
+        "description_preview": "El vac\u00edo no est\u00e1 vac\u00edo; es un mar violento de energ\u00eda invisible. Descubre la fuerza misteriosa capaz de mover objetos s\u00f3lidos desde la nada absoluta.\n\n* Las fluctuaciones cu\u00e1nticas crean presi\u00f3n real en el vac\u00edo.\n* La fuerza de Casimir puede fusionar componentes nanosc\u00f3picos.\n* La energ\u00eda del punto ",
+        "hashtag_set": [
+          "#EfectoCasimir",
+          "#FisicaCuantica",
+          "#EnergiaDelVacio",
+          "#MisteriosDelUniverso"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T07:36:35.825210+00:00"
       }
     ],
     "fr": [
@@ -12401,6 +12521,17 @@
           "fb_link": "https://www.facebook.com/reel/1752075076568769",
           "scheduled": true,
           "recorded_at": "2026-12-15T15:01:17.371581+00:00"
+        },
+        "short1": {
+          "title": "\u00bfQu\u00e9 empuja el vac\u00edo? El misterio del Efecto Casimir (Parte 1/5)",
+          "core_subject": "Casimir Effect Vacuum Energy",
+          "video_type": "short",
+          "yt_video_id": "86t3eOWogoM",
+          "yt_link": "https://www.youtube.com/shorts/86t3eOWogoM",
+          "fb_video_id": "2978373552549167",
+          "fb_link": "https://www.facebook.com/reel/2978373552549167",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T07:43:48.501042+00:00"
         }
       },
       "fr": {
@@ -12591,9 +12722,9 @@
     },
     "es": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-15T15:01:17.380595+00:00"
+      "updated_at": "2026-12-16T07:43:48.508495+00:00"
     },
     "en": {
       "series_number": 1,

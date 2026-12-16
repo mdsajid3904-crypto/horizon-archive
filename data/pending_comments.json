@@ -71,6 +71,15 @@
       "publish_at_utc": "2026-12-16T12:15:00Z",
       "comment_text": "Pensez-vous que la science expliquera un jour The Great Void Filaments ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2978373552549167",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2978373552549167",
+      "publish_at_utc": "2026-12-16T12:30:00Z",
+      "comment_text": "¿Crees que la ciencia logrará explicar por completo Casimir Effect Vacuum Energy? ¡Sigue nuestra página para no perderte el próximo episodio!",
+      "retry_count": 0
     }
   ]
 }

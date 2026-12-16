@@ -901,6 +901,14 @@
       "script_hash": "f97cef12a4b49cf8d4b35feef68205971d91e0d6151dbd92d610ce8cde2c5485",
       "video_type": "short",
       "created_at": "2026-12-16T11:55:28.415621+00:00"
+    },
+    {
+      "topic_slug": "quantum-vacuum-fluctuation-void",
+      "core_subject": "Quantum Vacuum Fluctuations",
+      "title": "\u00bfEl vac\u00edo hierve? La realidad cu\u00e1ntica (Parte 2/5)",
+      "script_hash": "897ad7ce572b603f1bed7a3875cbd71c3279a687201a8be11a1880e90b8004aa",
+      "video_type": "short",
+      "created_at": "2026-12-16T13:52:43.744460+00:00"
     }
   ],
   "used_media_ids": [
@@ -6653,6 +6661,66 @@
       "clip_id": "8384359",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T11:54:30.491079+00:00"
+    },
+    {
+      "clip_id": "8472080",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:05.931178+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:14.256743+00:00"
+    },
+    {
+      "clip_id": "5096532",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:22.613874+00:00"
+    },
+    {
+      "clip_id": "6129753",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:31.276312+00:00"
+    },
+    {
+      "clip_id": "7832746",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:39.623106+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:48.059643+00:00"
+    },
+    {
+      "clip_id": "1497233",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:50:56.179775+00:00"
+    },
+    {
+      "clip_id": "5242101",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:51:04.436339+00:00"
+    },
+    {
+      "clip_id": "7539730",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:51:12.717628+00:00"
+    },
+    {
+      "clip_id": "2766493",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:51:20.888114+00:00"
+    },
+    {
+      "clip_id": "10484019",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:51:29.215361+00:00"
+    },
+    {
+      "clip_id": "7859855",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-16T13:51:37.480950+00:00"
     }
   ],
   "videos": [
@@ -11309,6 +11377,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-vacuum-fluctuation-void",
+      "title": "\u00bfEl vac\u00edo hierve? La realidad cu\u00e1ntica (Parte 2/5)",
+      "script_hash": "897ad7ce572b603f1bed7a3875cbd71c3279a687201a8be11a1880e90b8004aa",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-vacuum-fluctuation-void_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 41.64,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Empty space is not empty; it is a chaotic storm of subatomic particles appearing and vanishing. This fundamental paradox challenges our understanding of reality and the stability of the universe.\n- Vacuum energy density is 120 orders of magnitude higher than predicted.\n- Virtual particles emerge from nothingness constantly.\n- These fluctuations exert measurable physical pressure.",
+          "hashtags": [
+            "#QuantumFluctuation",
+            "#VacuumEnergy",
+            "#PhysicsMystery",
+            "#QuantumVoid"
+          ],
+          "tags": [
+            "quantum physics",
+            "vacuum energy",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The vacuum of space is a violent, churning sea of energy.\nWhat happens if this invisible force suddenly shifts?"
+        }
+      },
+      "id": "fdcaee0bf3c1aa3c30fd01dd4b07937f",
+      "created_at": "2026-12-16T13:52:43.781718+00:00",
+      "updated_at": "2026-12-16T14:00:00.872352+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -11325,7 +11434,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797346047.0510144,
+      "locked_at": 1797428941.0345895,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -11708,6 +11817,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T07:36:35.825210+00:00"
+      },
+      {
+        "topic_slug": "quantum-vacuum-fluctuation-void",
+        "core_subject": "Quantum Vacuum Fluctuations",
+        "script_hash": "897ad7ce572b603f1bed7a3875cbd71c3279a687201a8be11a1880e90b8004aa",
+        "normalized_title": "el vac\u00edo hierve la realidad cu\u00e1ntica",
+        "description_signature": "bf8d0ed39450334e196b31cf9d114b3eefa20587a449de3f213693e26840a037",
+        "description_preview": "El espacio vac\u00edo no est\u00e1 realmente vac\u00edo; es una tormenta ca\u00f3tica de part\u00edculas subat\u00f3micas que aparecen y desaparecen. Esta paradoja fundamental desaf\u00eda nuestra comprensi\u00f3n de la realidad y la estabilidad del universo.\n\n- La densidad de energ\u00eda del vac\u00edo es 120 \u00f3rdenes de magnitud mayor a lo predic",
+        "hashtag_set": [
+          "#EnergiaDelVacio",
+          "#MecanicaCuantica",
+          "#FisicaCuantica",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-16T13:52:43.744460+00:00"
       }
     ],
     "fr": [
@@ -13245,6 +13370,21 @@
           "recorded_at": "2026-12-16T08:28:57.468678+00:00"
         }
       }
+    },
+    "2026-12-17": {
+      "es": {
+        "short2": {
+          "title": "\u00bfEl vac\u00edo hierve? La realidad cu\u00e1ntica (Parte 2/5)",
+          "core_subject": "Quantum Vacuum Fluctuations",
+          "video_type": "short",
+          "yt_video_id": "_aTr6u9DLXo",
+          "yt_link": "https://www.youtube.com/shorts/_aTr6u9DLXo",
+          "fb_video_id": "2581388055702781",
+          "fb_link": "https://www.facebook.com/reel/2581388055702781",
+          "scheduled": true,
+          "recorded_at": "2026-12-16T14:00:00.851605+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -13256,9 +13396,9 @@
     },
     "es": {
       "series_number": 2,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-16T07:43:48.508495+00:00"
+      "updated_at": "2026-12-16T14:00:00.862726+00:00"
     },
     "en": {
       "series_number": 1,

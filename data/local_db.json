@@ -1061,6 +1061,14 @@
       "script_hash": "d3508aa03e3bf0c567158a1e251826c0b9c0c2136845f543388a1d2970b31aa1",
       "video_type": "short",
       "created_at": "2026-12-17T11:51:01.546961+00:00"
+    },
+    {
+      "topic_slug": "quantum-zombie-stars",
+      "core_subject": "Stellar Necrosis Paradox",
+      "title": "Estrellas que desaf\u00edan la muerte: Paradoja Necrosis (Parte 4/5)",
+      "script_hash": "6ad59c3e3823a68124fc9be06bb025448a0776bd6343f3360d30ca249825e3df",
+      "video_type": "short",
+      "created_at": "2026-12-17T13:54:13.769943+00:00"
     }
   ],
   "used_media_ids": [
@@ -8048,6 +8056,66 @@
       "clip_id": "3023131",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T11:50:03.828732+00:00"
+    },
+    {
+      "clip_id": "2211944",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:51:33.716348+00:00"
+    },
+    {
+      "clip_id": "4901432",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:51:41.894877+00:00"
+    },
+    {
+      "clip_id": "5865704",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:51:50.067687+00:00"
+    },
+    {
+      "clip_id": "449475",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:51:58.295304+00:00"
+    },
+    {
+      "clip_id": "10217381",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:06.387676+00:00"
+    },
+    {
+      "clip_id": "6932417",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:14.426973+00:00"
+    },
+    {
+      "clip_id": "3207492",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:23.852458+00:00"
+    },
+    {
+      "clip_id": "63340",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:32.085563+00:00"
+    },
+    {
+      "clip_id": "2277401",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:40.452553+00:00"
+    },
+    {
+      "clip_id": "2830092",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:48.750445+00:00"
+    },
+    {
+      "clip_id": "8508889",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:52:56.846762+00:00"
+    },
+    {
+      "clip_id": "4408750",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T13:53:05.224472+00:00"
     }
   ],
   "videos": [
@@ -13532,6 +13600,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-zombie-stars",
+      "title": "Estrellas que desaf\u00edan la muerte: Paradoja Necrosis (Parte 4/5)",
+      "script_hash": "6ad59c3e3823a68124fc9be06bb025448a0776bd6343f3360d30ca249825e3df",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-zombie-stars_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 42.7,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Some stars continue to emit massive energy long after their nuclear fuel is completely exhausted. This stellar defiance challenges our fundamental understanding of thermodynamic equilibrium in the deep cosmos.\n- Stellar cores should cool instantly upon fuel depletion\n- Residual thermal radiation persists for millennia\n- Observations suggest an unknown energy injection mechanism",
+          "hashtags": [
+            "#StellarNecrosis",
+            "#QuantumDefiance",
+            "#CosmicAnomaly",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "stella physics",
+            "dark stars",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is technically dead, yet it continues to burn brightly against all laws of physics.\nIs the universe hiding a secret energy source within these decaying shells?"
+        }
+      },
+      "id": "8a5bd297bc23d02c14cc2d0da6e478df",
+      "created_at": "2026-12-17T13:54:13.814342+00:00",
+      "updated_at": "2026-12-17T13:58:02.206595+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13548,7 +13657,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797428941.0345895,
+      "locked_at": 1797515428.3123064,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -13979,6 +14088,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T07:38:41.521754+00:00"
+      },
+      {
+        "topic_slug": "quantum-zombie-stars",
+        "core_subject": "Stellar Necrosis Paradox",
+        "script_hash": "6ad59c3e3823a68124fc9be06bb025448a0776bd6343f3360d30ca249825e3df",
+        "normalized_title": "estrellas que desaf\u00edan la muerte paradoja necrosis",
+        "description_signature": "ca388aabdf82b6fa0cdd9c846ccc83cd6f5767268124b285f208d62ed3cebf7e",
+        "description_preview": "Existen estrellas que siguen emitiendo energ\u00eda masiva mucho despu\u00e9s de haber agotado su combustible nuclear. Esta rebeld\u00eda estelar desaf\u00eda nuestra comprensi\u00f3n fundamental del equilibrio termodin\u00e1mico en el cosmos profundo. Los n\u00facleos estelares deber\u00edan enfriarse instant\u00e1neamente tras el agotamiento",
+        "hashtag_set": [
+          "#NecrosisEstelar",
+          "#MisteriosCosmicos",
+          "#Astrofisica",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T13:54:13.769943+00:00"
       }
     ],
     "fr": [
@@ -16024,6 +16149,21 @@
           "recorded_at": "2026-12-17T06:56:17.813717+00:00"
         }
       }
+    },
+    "2026-12-18": {
+      "es": {
+        "short2": {
+          "title": "Estrellas que desaf\u00edan la muerte: Paradoja Necrosis (Parte 4/5)",
+          "core_subject": "Stellar Necrosis Paradox",
+          "video_type": "short",
+          "yt_video_id": "m_pxdrffApQ",
+          "yt_link": "https://www.youtube.com/shorts/m_pxdrffApQ",
+          "fb_video_id": "2346045282602927",
+          "fb_link": "https://www.facebook.com/reel/2346045282602927",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T13:58:02.185817+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -16035,9 +16175,9 @@
     },
     "es": {
       "series_number": 2,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-17T07:44:14.017193+00:00"
+      "updated_at": "2026-12-17T13:58:02.196842+00:00"
     },
     "en": {
       "series_number": 2,

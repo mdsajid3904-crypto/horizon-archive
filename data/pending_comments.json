@@ -94,6 +94,25 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Ce trou noir fait de lumière défie la physique ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122115681417560238"
+    },
+    {
+      "id": "youtube_es_m_pxdrffApQ",
+      "platform": "youtube",
+      "lang": "es",
+      "video_id": "m_pxdrffApQ",
+      "publish_at_utc": "2026-12-17T19:00:00Z",
+      "comment_text": "¿Qué opinas sobre Estrellas que desafían la muerte: Paradoja Necrosis (Parte 4/? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2346045282602927",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2346045282602927",
+      "publish_at_utc": "2026-12-17T19:00:00Z",
+      "comment_text": "¿Crees que la ciencia logrará explicar por completo Estrellas que desafían la muerte: Paradoja Necrosis? ¡Sigue nuestra página para no perderte el próximo episodio!",
+      "retry_count": 0,
+      "post_id": "122116708179551592"
     }
   ]
 }

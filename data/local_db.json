@@ -997,6 +997,14 @@
       "script_hash": "d5b6663171946923d54eeaf180ef236c51afc91634bbfcc28308eaa8cba294c1",
       "video_type": "long",
       "created_at": "2026-12-17T06:08:46.869339+00:00"
+    },
+    {
+      "topic_slug": "magnetohydrodynamic-solar-tachocline",
+      "core_subject": "Solar Tachocline Shear Layer",
+      "title": "Geheime Sonnenschicht enth\u00fcllt Teil 2/5",
+      "script_hash": "1b5fbb6d3caa265f2b0f05197f7ea90b01e1f13189635b69b8e6b4f3a6a64d86",
+      "video_type": "short",
+      "created_at": "2026-12-17T06:52:10.341222+00:00"
     }
   ],
   "used_media_ids": [
@@ -7539,6 +7547,61 @@
       "clip_id": "7322225",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T05:53:11.855170+00:00"
+    },
+    {
+      "clip_id": "7857576",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:49:39.858479+00:00"
+    },
+    {
+      "clip_id": "6816102",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:49:48.288873+00:00"
+    },
+    {
+      "clip_id": "7109293",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:49:56.566644+00:00"
+    },
+    {
+      "clip_id": "7986771",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:04.745122+00:00"
+    },
+    {
+      "clip_id": "6225842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:13.145953+00:00"
+    },
+    {
+      "clip_id": "921782",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:21.433239+00:00"
+    },
+    {
+      "clip_id": "21669",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:29.805475+00:00"
+    },
+    {
+      "clip_id": "2078326",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:38.086369+00:00"
+    },
+    {
+      "clip_id": "11608",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:46.382130+00:00"
+    },
+    {
+      "clip_id": "8499896",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:50:54.864915+00:00"
+    },
+    {
+      "clip_id": "6974251",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T06:51:03.040208+00:00"
     }
   ],
   "videos": [
@@ -12695,6 +12758,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "magnetohydrodynamic-solar-tachocline",
+      "title": "Geheime Sonnenschicht enth\u00fcllt Teil 2/5",
+      "script_hash": "1b5fbb6d3caa265f2b0f05197f7ea90b01e1f13189635b69b8e6b4f3a6a64d86",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_magnetohydrodynamic-solar-tachocline_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short1",
+        "duration": 40.54,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Deep within the interior of our solar system sits an extreme boundary where plasma dynamics shift violently. This hidden layer creates intense magnetic fields that defy our standard models of stellar physics.",
+          "hashtags": [
+            "#SolarTachocline",
+            "#PlasmaPhysics",
+            "#StellarCore",
+            "#SolarMagnetism"
+          ],
+          "tags": [
+            "solar tachocline",
+            "plasma physics",
+            "stellar interior",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep inside the Sun, an invisible magnetic engine tears plasma apart at impossible speeds.\nWhat happens when this hidden boundary shifts without warning?"
+        }
+      },
+      "id": "39d7602d730f1c5288364aceca1d5d47",
+      "created_at": "2026-12-17T06:52:10.375226+00:00",
+      "updated_at": "2026-12-17T06:56:17.835111+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12786,7 +12890,7 @@
     },
     "video_generation_de_short1": {
       "is_locked": false,
-      "locked_at": 1797403615.4388523,
+      "locked_at": 1797490057.5378025,
       "locked_by": "shorts_short1"
     },
     "video_generation_es_short1": {
@@ -12964,6 +13068,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T11:43:28.959779+00:00"
+      },
+      {
+        "topic_slug": "magnetohydrodynamic-solar-tachocline",
+        "core_subject": "Solar Tachocline Shear Layer",
+        "script_hash": "1b5fbb6d3caa265f2b0f05197f7ea90b01e1f13189635b69b8e6b4f3a6a64d86",
+        "normalized_title": "geheime sonnenschicht enth\u00fcllt",
+        "description_signature": "81826f6258ef6cca880c14d806daa1806d3e88e9e9177834d14258be3f3a5fd5",
+        "description_preview": "Tief im Inneren unseres Sterns verbirgt sich eine extreme Grenze, an der sich die Plasmadynamik gewaltsam ver\u00e4ndert. Diese verborgene Schicht erzeugt intensive Magnetfelder, die unsere g\u00e4ngigen Modelle der Stellarphysik auf eine harte Probe stellen.",
+        "hashtag_set": [
+          "#Sonnendynamik",
+          "#Plasmaphysik",
+          "#Sternen kern",
+          "#SolareMagnetfeld"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T06:52:10.341222+00:00"
       }
     ],
     "es": [
@@ -14968,15 +15088,28 @@
           "scheduled": true,
           "recorded_at": "2026-12-17T04:26:10.971897+00:00"
         }
+      },
+      "de": {
+        "short1": {
+          "title": "Geheime Sonnenschicht enth\u00fcllt Teil 2/5",
+          "core_subject": "Solar Tachocline Shear Layer",
+          "video_type": "short",
+          "yt_video_id": "Nu54Dpm4pYE",
+          "yt_link": "https://www.youtube.com/shorts/Nu54Dpm4pYE",
+          "fb_video_id": "3672380372943591",
+          "fb_link": "https://www.facebook.com/reel/3672380372943591",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T06:56:17.813717+00:00"
+        }
       }
     }
   },
   "series_state": {
     "de": {
       "series_number": 2,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-16T11:50:35.327251+00:00"
+      "updated_at": "2026-12-17T06:56:17.825288+00:00"
     },
     "es": {
       "series_number": 2,

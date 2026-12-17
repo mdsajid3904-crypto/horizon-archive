@@ -989,6 +989,14 @@
       "script_hash": "d85f809385710be819b4b560bd8f9f9001f60fef803e2c1513b841183e478c7b",
       "video_type": "short",
       "created_at": "2026-12-17T04:15:29.234678+00:00"
+    },
+    {
+      "topic_slug": "the-stellar-merger-remnant-gk-persei",
+      "core_subject": "GK Persei Nova Remnant Dynamics",
+      "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u3001\u306a\u305c\u4eca\u3082\u300c\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\u300d\u3092\u653e\u3064\u306e\u304b\uff1f",
+      "script_hash": "d5b6663171946923d54eeaf180ef236c51afc91634bbfcc28308eaa8cba294c1",
+      "video_type": "long",
+      "created_at": "2026-12-17T06:08:46.869339+00:00"
     }
   ],
   "used_media_ids": [
@@ -7386,6 +7394,151 @@
       "clip_id": "2681090",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T04:14:35.661192+00:00"
+    },
+    {
+      "clip_id": "3033448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:40:21.036715+00:00"
+    },
+    {
+      "clip_id": "2357504",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:45:17.953872+00:00"
+    },
+    {
+      "clip_id": "11009",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:45:34.895419+00:00"
+    },
+    {
+      "clip_id": "7880077",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:45:52.685242+00:00"
+    },
+    {
+      "clip_id": "11595",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:46:09.782455+00:00"
+    },
+    {
+      "clip_id": "5310589",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:46:25.949449+00:00"
+    },
+    {
+      "clip_id": "2276843",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:46:43.120902+00:00"
+    },
+    {
+      "clip_id": "165192",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:47:02.551304+00:00"
+    },
+    {
+      "clip_id": "9067749",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:47:21.227426+00:00"
+    },
+    {
+      "clip_id": "11180",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:47:38.863238+00:00"
+    },
+    {
+      "clip_id": "10149886",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:47:57.506264+00:00"
+    },
+    {
+      "clip_id": "1866820",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:48:15.110183+00:00"
+    },
+    {
+      "clip_id": "3698073",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:48:33.240699+00:00"
+    },
+    {
+      "clip_id": "6931997",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:48:50.365946+00:00"
+    },
+    {
+      "clip_id": "6852620",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:49:08.504472+00:00"
+    },
+    {
+      "clip_id": "1850461",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:49:25.679689+00:00"
+    },
+    {
+      "clip_id": "6717711",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:49:43.750729+00:00"
+    },
+    {
+      "clip_id": "1419954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:49:59.720875+00:00"
+    },
+    {
+      "clip_id": "3209688",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:50:16.824262+00:00"
+    },
+    {
+      "clip_id": "7213208",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:50:34.436819+00:00"
+    },
+    {
+      "clip_id": "1655503",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:50:51.485155+00:00"
+    },
+    {
+      "clip_id": "3183750",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:51:08.228814+00:00"
+    },
+    {
+      "clip_id": "4929711",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:51:26.760125+00:00"
+    },
+    {
+      "clip_id": "2901158",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:51:44.791199+00:00"
+    },
+    {
+      "clip_id": "2156209",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:52:03.129404+00:00"
+    },
+    {
+      "clip_id": "2747457",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:52:19.566306+00:00"
+    },
+    {
+      "clip_id": "8338930",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:52:37.423816+00:00"
+    },
+    {
+      "clip_id": "2453242",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:52:55.259270+00:00"
+    },
+    {
+      "clip_id": "7322225",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T05:53:11.855170+00:00"
     }
   ],
   "videos": [
@@ -12497,6 +12650,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-stellar-merger-remnant-gk-persei",
+      "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u3001\u306a\u305c\u4eca\u3082\u300c\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\u300d\u3092\u653e\u3064\u306e\u304b\uff1f",
+      "script_hash": "d5b6663171946923d54eeaf180ef236c51afc91634bbfcc28308eaa8cba294c1",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-stellar-merger-remnant-gk-persei_ja.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-stellar-merger-remnant-gk-persei_ja.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "ja",
+        "duration": 1961.6699999999996,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Deep within the Perseus constellation lies a stellar graveyard that refuses to remain silent. GK Persei, a classical nova that erupted over a century ago, continues to exhibit rhythmic, high-energy outbursts that defy standard stellar evolution models. This documentary investigates the complex interaction between the white dwarf remnant and its companion, revealing a mechanism of accretion that challenges our understanding of thermodynamic stability in binary systems. Through advanced spectral analysis, we observe the cold, expanding shells of gas colliding with interstellar medium, creating shockwaves that propagate through the cosmic vacuum.\n\nThe investigation reveals that the remnant is not merely cooling; it is actively reprocessing gravitational potential energy into localized radiation bursts. We analyze the unique orbital period of this system and why its eruption frequency deviates from every known mathematical prediction for recurrent novae. Scientists have mapped the chemical composition of the ejecta, finding an unexpected abundance of heavy elements that suggest a non-linear fusion process occurring beneath the surface layer. This anomaly forces a re-evaluation of how binary stars reach their final, stable state.\n\nKey discoveries include the detection of non-thermal X-ray emissions, the mapping of the asymmetric shell morphology, the unexpected spin-up rate of the white dwarf, the discovery of forbidden spectral lines in the cooling gas, the correlation between accretion disk instability and local magnetic field fluctuations, the observation of high-velocity jets emanating from the polar regions, the identification of shock-induced ionization zones, and the precise measurement of the orbital decay rate. These findings provide a rare glimpse into the chaotic final stages of stellar life, where gravity and thermal pressure engage in a continuous, violent struggle.\n\nAstrophysics, stellar evolution, GK Persei, binary star systems, white dwarf dynamics, space science, cosmic phenomena, Horizon Archive.",
+          "hashtags": [
+            "#GKPersei",
+            "#NovaRemnant",
+            "#StellarAccretion",
+            "#BinaryStarDynamics"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "GK Persei",
+            "white dwarf",
+            "stellar death"
+          ]
+        },
+        "facebook": {
+          "caption": "A star that died over a century ago is now waking up in ways that physics cannot explain. The GK Persei remnant remains one of the most enigmatic objects in our galaxy, emitting energy pulses that shatter our current models of stellar decay. Journey into the heart of the Perseus constellation to witness the impossible. #GKPersei #StellarEvolution #CosmicAnomaly"
+        }
+      },
+      "id": "f6912f6839a66cd4fd7af7abfbc2c6ee",
+      "created_at": "2026-12-17T06:08:46.889144+00:00",
+      "updated_at": "2026-12-17T06:17:08.596713+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -12578,7 +12776,7 @@
     },
     "video_generation_ja_long": {
       "is_locked": false,
-      "locked_at": 1797399257.092638,
+      "locked_at": 1797485821.4498117,
       "locked_by": "long_pipeline"
     },
     "video_generation_ko_long": {
@@ -13640,6 +13838,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T21:33:21.100943+00:00"
+      },
+      {
+        "topic_slug": "the-stellar-merger-remnant-gk-persei",
+        "core_subject": "GK Persei Nova Remnant Dynamics",
+        "script_hash": "d5b6663171946923d54eeaf180ef236c51afc91634bbfcc28308eaa8cba294c1",
+        "normalized_title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c \u306a\u305c\u4eca\u3082 \u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc \u3092\u653e\u3064\u306e\u304b",
+        "description_signature": "42eac8ac1bd71f1848f280834a706cb45e2035912806e31e615a65d11d68e864",
+        "description_preview": "\u30da\u30eb\u30bb\u30a6\u30b9\u5ea7\u306e\u6df1\u6df5\u3067\u3001\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u6c88\u9ed9\u3092\u7834\u308a\u7d9a\u3051\u3066\u3044\u308b\u3002100\u5e74\u4ee5\u4e0a\u524d\u306b\u7206\u767a\u3057\u305f\u65b0\u661f\u300cGK\u30da\u30eb\u30bb\u30a6\u30b9\u5ea7\u300d\u306f\u3001\u73fe\u4ee3\u306e\u6052\u661f\u9032\u5316\u8ad6\u3067\u306f\u8aac\u660e\u306e\u3064\u304b\u306a\u3044\u5947\u5999\u306a\u9ad8\u30a8\u30cd\u30eb\u30ae\u30fc\u653e\u5c04\u3092\u7e70\u308a\u8fd4\u3057\u3066\u3044\u308b\u3002\u767d\u8272\u77ee\u661f\u3068\u305d\u306e\u4f34\u661f\u304c\u7e54\u308a\u306a\u3059\u6975\u9650\u306e\u76f8\u4e92\u4f5c\u7528\u3068\u306f\u4f55\u304b\u3002\u672c\u7de8\u3067\u306f\u3001\u51b7\u5374\u3055\u308c\u308b\u306f\u305a\u306e\u6b8b\u9ab8\u304c\u91cd\u529b\u30a8\u30cd\u30eb\u30ae\u30fc\u3092\u518d\u51e6\u7406\u3057\u3001\u5c40\u6240\u7684\u306a\u653e\u5c04\u30d0\u30fc\u30b9\u30c8\u3092\u5f15\u304d\u8d77\u3053\u3059\u9a5a\u7570\u306e\u30e1\u30ab\u30cb\u30ba\u30e0\u306b\u8feb\u308b\u3002\n\n\u6700\u65b0\u306e\u30b9\u30da\u30af\u30c8\u30eb\u89e3\u6790\u306b\u3088\u308a\u3001\u661f\u306e\u8868\u9762\u4e0b\u3067\u767a\u751f\u3057\u3066\u3044\u308b\u975e\u7dda\u5f62\u6838\u878d\u5408\u306e\u75d5\u8de1\u3084\u3001\u4e88\u6e2c\u3092\u8986\u3059\u8ecc\u9053\u5468\u671f\u306e\u4e71\u308c\u304c\u660e\u3089\u304b\u306b\u306a\u3063\u305f\u3002\u91cd\u529b\u306e\u5d29\u58ca\u3068\u71b1\u5727\u529b\u304c\u6fc0\u3057\u304f\u885d\u7a81\u3059\u308b\u5b87\u5b99\u306e\u66b4\u529b\u7684\u306a\u7d42\u7109\u3002\u305d\u306e\u6df7\u6c8c\u306e\u4e2d\u3067\u89b3\u6e2c\u3055\u308c\u305f\u3001\u7981\u65ad\u306e\u30b9\u30da\u30af\u30c8\u30eb\u7dda\u3068\u9ad8\u901f\u5ea6\u30b8\u30a7\u30c3\u30c8\u306e\u8b0e\u3092\u89e3\u304d\u660e\u304b",
+        "hashtag_set": [
+          "#GK\u30da\u30eb\u30bb\u30a6\u30b9\u5ea7",
+          "#\u65b0\u661f\u6b8b\u9ab8",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u5929\u4f53\u7269\u7406\u5b66"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-17T06:08:46.869339+00:00"
       }
     ],
     "ko": [
@@ -14718,6 +14932,17 @@
           "fb_link": "https://www.facebook.com/reel/1027444246550825",
           "scheduled": true,
           "recorded_at": "2026-12-16T21:38:28.098482+00:00"
+        },
+        "long": {
+          "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u3001\u306a\u305c\u4eca\u3082\u300c\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\u300d\u3092\u653e\u3064\u306e\u304b\uff1f",
+          "core_subject": "GK Persei Nova Remnant Dynamics",
+          "video_type": "deep_dive",
+          "yt_video_id": "b0b72IPxvXM",
+          "yt_link": "https://www.youtube.com/watch?v=b0b72IPxvXM",
+          "fb_video_id": "1149594771176189",
+          "fb_link": "https://www.facebook.com/1480340638496773/videos/1149594771176189/",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T06:17:08.587845+00:00"
         }
       },
       "ko": {

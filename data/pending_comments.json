@@ -64,6 +64,25 @@
       "comment_text": "Wird die Wissenschaft Geheime Sonnenschicht enthüllt Teil 2/5 jemals vollständig erklären können? Folge unserer Seite für die nächsten Entdeckungen!",
       "retry_count": 0,
       "post_id": "122117300493554203"
+    },
+    {
+      "id": "youtube_fr_8Y4jF-grwvs",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "8Y4jF-grwvs",
+      "publish_at_utc": "2026-12-17T12:15:00Z",
+      "comment_text": "Que pensez-vous de Asymétrie baryonique ? Partagez votre point de vue pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_4086316921674728",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "4086316921674728",
+      "publish_at_utc": "2026-12-17T12:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Asymétrie baryonique ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0,
+      "post_id": "122115607683560238"
     }
   ]
 }

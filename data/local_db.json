@@ -1005,6 +1005,14 @@
       "script_hash": "1b5fbb6d3caa265f2b0f05197f7ea90b01e1f13189635b69b8e6b4f3a6a64d86",
       "video_type": "short",
       "created_at": "2026-12-17T06:52:10.341222+00:00"
+    },
+    {
+      "topic_slug": "baryon-asymmetry-paradox",
+      "core_subject": "Baryon Asymmetry",
+      "title": "Pourquoi la mati\u00e8re existe-t-elle ? | Partie 5/5",
+      "script_hash": "8a5d63f144393ca73d61efdefc113708d62b5024859f2d122f11dc988b0aabcf",
+      "video_type": "short",
+      "created_at": "2026-12-17T07:19:04.239465+00:00"
     }
   ],
   "used_media_ids": [
@@ -7602,6 +7610,66 @@
       "clip_id": "6974251",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T06:51:03.040208+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:16:57.127819+00:00"
+    },
+    {
+      "clip_id": "7200886",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:05.675402+00:00"
+    },
+    {
+      "clip_id": "5329359",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:13.627717+00:00"
+    },
+    {
+      "clip_id": "4724867",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:21.538358+00:00"
+    },
+    {
+      "clip_id": "3630370",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:29.392067+00:00"
+    },
+    {
+      "clip_id": "2662636",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:37.387221+00:00"
+    },
+    {
+      "clip_id": "845136",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:45.476663+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:17:53.507769+00:00"
+    },
+    {
+      "clip_id": "11146",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:18:01.639576+00:00"
+    },
+    {
+      "clip_id": "6769948",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:18:09.485014+00:00"
+    },
+    {
+      "clip_id": "5121782",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:18:17.333606+00:00"
+    },
+    {
+      "clip_id": "10592325",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:18:25.656482+00:00"
     }
   ],
   "videos": [
@@ -12799,6 +12867,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "baryon-asymmetry-paradox",
+      "title": "Pourquoi la mati\u00e8re existe-t-elle ? | Partie 5/5",
+      "script_hash": "8a5d63f144393ca73d61efdefc113708d62b5024859f2d122f11dc988b0aabcf",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_baryon-asymmetry-paradox_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short1",
+        "duration": 39.6,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "The universe should contain zero matter, yet we exist. This final investigation explores the silent imbalance that built the cosmos.\n- Matter and antimatter annihilation should have left only light.\n- A tiny fraction of matter survived the Big Bang.\n- Unknown physics continue to hide the source of this imbalance.",
+          "hashtags": [
+            "#BaryonAsymmetry",
+            "#CosmicParadox",
+            "#MatterMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "baryon asymmetry",
+            "cosmic mystery",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The universe should be empty, yet here we are.\nWhat hidden force cheated the laws of physics to create existence?"
+        }
+      },
+      "id": "a490ae68faa4192f0dbae4835930ae55",
+      "created_at": "2026-12-17T07:19:04.257334+00:00",
+      "updated_at": "2026-12-17T07:30:30.711912+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12935,7 +13044,7 @@
     },
     "video_generation_fr_short1": {
       "is_locked": false,
-      "locked_at": 1797405284.6998107,
+      "locked_at": 1797491759.6466527,
       "locked_by": "shorts_short1"
     }
   },
@@ -13392,6 +13501,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T15:50:24.462510+00:00"
+      },
+      {
+        "topic_slug": "baryon-asymmetry-paradox",
+        "core_subject": "Baryon Asymmetry",
+        "script_hash": "8a5d63f144393ca73d61efdefc113708d62b5024859f2d122f11dc988b0aabcf",
+        "normalized_title": "pourquoi la mati\u00e8re existe t elle",
+        "description_signature": "3032c6fc3851c888c84c963de6a8feae2f3dc984f2758e55b62cf186c4fff6bc",
+        "description_preview": "L'univers ne devrait contenir aucune mati\u00e8re, pourtant nous sommes l\u00e0. Cette ultime enqu\u00eate explore le d\u00e9s\u00e9quilibre silencieux qui a fa\u00e7onn\u00e9 le cosmos. L'annihilation totale entre mati\u00e8re et antimati\u00e8re aurait d\u00fb laisser place au vide absolu. Seule une infime fraction de mati\u00e8re a surv\u00e9cu au Big Ban",
+        "hashtag_set": [
+          "#AsymetrieBaryonique",
+          "#OrigineUnivers",
+          "#MystereCosmique",
+          "#PhysiqueFondamentale"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T07:19:04.239465+00:00"
       }
     ],
     "en": [
@@ -14980,6 +15105,17 @@
           "fb_link": "https://www.facebook.com/reel/1429207675954569",
           "scheduled": true,
           "recorded_at": "2026-12-16T15:58:00.254750+00:00"
+        },
+        "short1": {
+          "title": "Pourquoi la mati\u00e8re existe-t-elle ? | Partie 5/5",
+          "core_subject": "Baryon Asymmetry",
+          "video_type": "short",
+          "yt_video_id": "8Y4jF-grwvs",
+          "yt_link": "https://www.youtube.com/shorts/8Y4jF-grwvs",
+          "fb_video_id": "4086316921674728",
+          "fb_link": "https://www.facebook.com/reel/4086316921674728",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T07:30:30.692593+00:00"
         }
       },
       "pt": {
@@ -15142,10 +15278,10 @@
       "updated_at": "2026-12-16T15:44:59.584169+00:00"
     },
     "fr": {
-      "series_number": 1,
-      "next_part": 5,
+      "series_number": 2,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-16T12:00:30.173947+00:00"
+      "updated_at": "2026-12-17T07:30:30.703291+00:00"
     }
   }
 }

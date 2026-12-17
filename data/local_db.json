@@ -1101,6 +1101,14 @@
       "script_hash": "76332a4873f56d90e41eef6285bcfc63b35ce7b6b4b57c5c32acf37186f6ba6d",
       "video_type": "short",
       "created_at": "2026-12-17T16:42:17.657810+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-geode-anomaly",
+      "core_subject": "Mineralogical Physics of Self-Organizing Crystals",
+      "title": "A Anomalia de Cristal que Desafia as Leis da Geologia",
+      "script_hash": "46432032dc11feebe0196f4b7f4f55d57410401294f3de5eec8c463682cf2d70",
+      "video_type": "long",
+      "created_at": "2026-12-17T17:44:55.889413+00:00"
     }
   ],
   "used_media_ids": [
@@ -8343,6 +8351,26 @@
       "clip_id": "10603217",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T15:49:19.582841+00:00"
+    },
+    {
+      "clip_id": "7929727",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T17:33:11.657259+00:00"
+    },
+    {
+      "clip_id": "3167693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T17:34:03.707383+00:00"
+    },
+    {
+      "clip_id": "9429492",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T17:34:58.438459+00:00"
+    },
+    {
+      "clip_id": "11008",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T17:35:49.900166+00:00"
     }
   ],
   "videos": [
@@ -14035,6 +14063,49 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-geode-anomaly",
+      "title": "A Anomalia de Cristal que Desafia as Leis da Geologia",
+      "script_hash": "46432032dc11feebe0196f4b7f4f55d57410401294f3de5eec8c463682cf2d70",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-geode-anomaly_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-geode-anomaly_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "pt",
+        "duration": 498.5525,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the crust of the Earth lie structures that challenge our fundamental understanding of thermodynamics. These geological formations exhibit internal growth patterns that should be physically impossible according to current crystal lattice theory. As we examine the atomic precision of these formations, we uncover a process that mimics biological complexity within entirely inorganic matter.\n\nThis investigation explores the intersection of pressure, time, and chaotic symmetry. By analyzing the rare isotopes found within these specific mineral voids, researchers have identified energy signatures that remain unexplained by standard volcanic or hydrothermal models. The architecture of these minerals suggests an ancient, self-regulating mechanism buried beneath miles of solid rock.\n\nJoin the archive as we peel back the layers of the crust to witness the formation of the impossible. We look past the standard geological timeline to question how such intricate, repeating structures can emerge from extreme heat and crushing pressure without an external catalyst. Discover the silent, growing secrets of the deep Earth.",
+          "hashtags": [
+            "#GeologyMystery",
+            "#CrystalPhysics",
+            "#EarthAnomalies",
+            "#DeepEarth"
+          ],
+          "tags": [
+            "geology",
+            "crystal physics",
+            "earth science",
+            "documentary",
+            "horizon archive",
+            "mineralogy"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep beneath the Earth, crystals are forming in patterns that defy the known laws of thermodynamics. How does a cold, inanimate stone generate such complex, repeating geometry without an external catalyst? We are uncovering a geological paradox that rewrites the history of our planet's crust. The deeper we dig, the more the stone seems to pulse with a rhythm of its own. #GeologyMystery #CrystalPhysics #EarthAnomalies"
+        }
+      },
+      "id": "eb20ae7f1c2d0c83672521b84e64ec2c",
+      "created_at": "2026-12-17T17:44:55.929453+00:00",
+      "updated_at": "2026-12-17T17:52:17.484004+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -14071,7 +14142,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797442179.7002094,
+      "locked_at": 1797528600.115911,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -15144,6 +15215,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T15:34:16.406773+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-geode-anomaly",
+        "core_subject": "Mineralogical Physics of Self-Organizing Crystals",
+        "script_hash": "46432032dc11feebe0196f4b7f4f55d57410401294f3de5eec8c463682cf2d70",
+        "normalized_title": "a anomalia de cristal que desafia as leis da geologia",
+        "description_signature": "d1bdd4111d8fcad650998fa7a4d3b653116b59e708c3100c62df81ae3e045c1c",
+        "description_preview": "Nas profundezas da crosta terrestre, existem estruturas que desafiam o nosso entendimento fundamental da termodin\u00e2mica. Estas forma\u00e7\u00f5es geol\u00f3gicas exibem padr\u00f5es de crescimento interno que deveriam ser fisicamente imposs\u00edveis segundo a teoria atual das redes cristalinas. Ao examinarmos a precis\u00e3o at",
+        "hashtag_set": [
+          "#AnomaliasGeologicas",
+          "#FisicaDosCristais",
+          "#GeologiaProibida",
+          "#Mist\u00e9riosDaTerra"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-17T17:44:55.889413+00:00"
       }
     ],
     "ja": [
@@ -16657,6 +16744,17 @@
           "fb_link": "https://www.facebook.com/reel/1148687544614825",
           "scheduled": true,
           "recorded_at": "2026-12-17T15:45:26.217844+00:00"
+        },
+        "long": {
+          "title": "A Anomalia de Cristal que Desafia as Leis da Geologia",
+          "core_subject": "Mineralogical Physics of Self-Organizing Crystals",
+          "video_type": "medium",
+          "yt_video_id": "Brfeba9dNxY",
+          "yt_link": "https://www.youtube.com/watch?v=Brfeba9dNxY",
+          "fb_video_id": "2132717200705513",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/2132717200705513/",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T17:52:17.470282+00:00"
         }
       },
       "en": {

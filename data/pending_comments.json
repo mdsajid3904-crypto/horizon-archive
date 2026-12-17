@@ -93,6 +93,24 @@
       "comment_text": "Do you think science will ever fully explain Stellar Light Echoes? Follow our page so you don't miss the next investigation!",
       "retry_count": 0,
       "post_id": "122110376049568246"
+    },
+    {
+      "id": "youtube_pt_Brfeba9dNxY",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "Brfeba9dNxY",
+      "publish_at_utc": "2026-12-17T23:00:00Z",
+      "comment_text": "O que mais intriga você sobre Física Mineralógica de Cristais Auto-Organizáveis? Compartilhe sua teoria nos comentários!\n\nAssista à coleção completa de documentários aqui: https://www.youtube.com/playlist?list=PLAWWIHKb-OXQ",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_2132717200705513",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2132717200705513",
+      "publish_at_utc": "2026-12-17T23:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Física Mineralógica de Cristais Auto-Organizáveis? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0
     }
   ]
 }

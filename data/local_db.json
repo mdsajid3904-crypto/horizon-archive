@@ -1133,6 +1133,14 @@
       "script_hash": "e9799f46ef7bd19e53f9d281063750c394856574103045ca8f0b74dcf07b75ef",
       "video_type": "short",
       "created_at": "2026-12-17T21:31:10.364653+00:00"
+    },
+    {
+      "topic_slug": "quantum-metric-expansion-voids",
+      "core_subject": "Quantum Metric Expansion",
+      "title": "\ube5b\ubcf4\ub2e4 \ube60\ub978 \uc6b0\uc8fc\uc758 \ud33d\ucc3d, \uadf8 \ub05d\uc740? \ud30c\ud2b8 4/5",
+      "script_hash": "7f83da9d7fecad9ce33f83562cae77c6ff3afa50546493d9dac15123b9d141b0",
+      "video_type": "short",
+      "created_at": "2026-12-17T22:07:17.245952+00:00"
     }
   ],
   "used_media_ids": [
@@ -8465,6 +8473,66 @@
       "clip_id": "11171",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T21:30:26.371706+00:00"
+    },
+    {
+      "clip_id": "1784292",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:04:46.955320+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:04:55.334311+00:00"
+    },
+    {
+      "clip_id": "4319223",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:03.572777+00:00"
+    },
+    {
+      "clip_id": "10212379",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:11.790067+00:00"
+    },
+    {
+      "clip_id": "8175062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:20.244996+00:00"
+    },
+    {
+      "clip_id": "7185995",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:28.812133+00:00"
+    },
+    {
+      "clip_id": "8149802",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:37.164606+00:00"
+    },
+    {
+      "clip_id": "1013280",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:45.583768+00:00"
+    },
+    {
+      "clip_id": "7338028",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:05:54.131782+00:00"
+    },
+    {
+      "clip_id": "2633",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:06:02.443780+00:00"
+    },
+    {
+      "clip_id": "7428926",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:06:10.907317+00:00"
+    },
+    {
+      "clip_id": "540830",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T22:06:19.441673+00:00"
     }
   ],
   "videos": [
@@ -14326,6 +14394,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-metric-expansion-voids",
+      "title": "\ube5b\ubcf4\ub2e4 \ube60\ub978 \uc6b0\uc8fc\uc758 \ud33d\ucc3d, \uadf8 \ub05d\uc740? \ud30c\ud2b8 4/5",
+      "script_hash": "7f83da9d7fecad9ce33f83562cae77c6ff3afa50546493d9dac15123b9d141b0",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-metric-expansion-voids_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short1",
+        "duration": 40.32,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "The fabric of our universe is tearing apart faster than light can traverse. We examine the invisible tension driving this cosmic acceleration.\n* Metric expansion creates new space between galaxies every millisecond.\n* Dark energy density remains constant as the volume increases infinitely.\n* Local gravity clusters are the only structures resisting this expansion.",
+          "hashtags": [
+            "#MetricExpansion",
+            "#CosmicAcceleration",
+            "#DarkEnergyMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "quantum physics",
+            "cosmology",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The universe is growing faster than physics allows.\nWhat happens when the expansion eventually shreds every atom?"
+        }
+      },
+      "id": "472966d015455f835f54422e3fe3ab27",
+      "created_at": "2026-12-17T22:07:17.302216+00:00",
+      "updated_at": "2026-12-17T22:11:14.683849+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14392,7 +14501,7 @@
     },
     "video_generation_ko_short1": {
       "is_locked": false,
-      "locked_at": 1797458948.2863548,
+      "locked_at": 1797545007.910283,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short2": {
@@ -15967,6 +16076,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T08:21:27.258612+00:00"
+      },
+      {
+        "topic_slug": "quantum-metric-expansion-voids",
+        "core_subject": "Quantum Metric Expansion",
+        "script_hash": "7f83da9d7fecad9ce33f83562cae77c6ff3afa50546493d9dac15123b9d141b0",
+        "normalized_title": "\ube5b\ubcf4\ub2e4 \ube60\ub978 \uc6b0\uc8fc\uc758 \ud33d\ucc3d \uadf8 \ub05d\uc740 \ud30c\ud2b8 4 5",
+        "description_signature": "e4879f499c4a870186739dd9e0806cb6d7643d5be0b7c7cf3367342ad3897cc1",
+        "description_preview": "\uc6b0\uc8fc\uc758 \uc2dc\uacf5\uac04\uc774 \ube5b\uc774 \uc774\ub3d9\ud558\ub294 \uc18d\ub3c4\ubcf4\ub2e4 \ub354 \ube60\ub974\uac8c \ucc22\uc5b4\uc9c0\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774 \uac70\ub300\ud55c \uc6b0\uc8fc \uac00\uc18d \ud33d\ucc3d\uc744 \uc774\ub044\ub294 \ubcf4\uc774\uc9c0 \uc54a\ub294 \uc7a5\ub825\uc744 \ud30c\ud5e4\uce69\ub2c8\ub2e4.\n\n* \uacc4\ub7c9 \ud33d\ucc3d\uc740 \ub9e4 \uc21c\uac04 \uc740\ud558 \uc0ac\uc774\uc5d0 \uc0c8\ub85c\uc6b4 \uacf5\uac04\uc744 \ub9cc\ub4e4\uc5b4\ub0c5\ub2c8\ub2e4.\n* \uc554\ud751 \uc5d0\ub108\uc9c0\uc758 \ubc00\ub3c4\ub294 \ubd80\ud53c\uac00 \ubb34\ud55c\ud788 \ucee4\uc838\ub3c4 \uc77c\uc815\ud558\uac8c \uc720\uc9c0\ub429\ub2c8\ub2e4.\n* \uad6d\ubd80 \uc911\ub825 \uc131\ub2e8\ub9cc\uc774 \uc774 \uac70\ub300\ud55c \ud33d\ucc3d\uc5d0 \uc800\ud56d\ud558\ub294 \uc720\uc77c\ud55c \uad6c\uc870\uc785\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uc6b0\uc8fc\ud33d\ucc3d",
+          "#\uc554\ud751\uc5d0\ub108\uc9c0",
+          "#\uc6b0\ub300\uac00\uc18d\ub3c4",
+          "#\uc2dc\uacf5\uac04"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T22:07:17.245952+00:00"
       }
     ]
   },
@@ -17072,6 +17197,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-17T21:42:15.524541+00:00"
         }
+      },
+      "ko": {
+        "short1": {
+          "title": "\ube5b\ubcf4\ub2e4 \ube60\ub978 \uc6b0\uc8fc\uc758 \ud33d\ucc3d, \uadf8 \ub05d\uc740? \ud30c\ud2b8 4/5",
+          "core_subject": "Quantum Metric Expansion",
+          "video_type": "short",
+          "yt_video_id": "N9HypSO1qVg",
+          "yt_link": "https://www.youtube.com/shorts/N9HypSO1qVg",
+          "fb_video_id": "2358377868282438",
+          "fb_link": "https://www.facebook.com/reel/2358377868282438",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T22:11:14.664399+00:00"
+        }
       }
     }
   },
@@ -17102,9 +17240,9 @@
     },
     "ko": {
       "series_number": 2,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-17T04:26:10.981591+00:00"
+      "updated_at": "2026-12-17T22:11:14.674939+00:00"
     },
     "pt": {
       "series_number": 2,

@@ -1013,6 +1013,14 @@
       "script_hash": "8a5d63f144393ca73d61efdefc113708d62b5024859f2d122f11dc988b0aabcf",
       "video_type": "short",
       "created_at": "2026-12-17T07:19:04.239465+00:00"
+    },
+    {
+      "topic_slug": "bizarre-star-pulsation-anomaly",
+      "core_subject": "Stellar Asteroseismology",
+      "title": "La estrella que late mal Parte 3/5",
+      "script_hash": "990c70d162cbc1585d82aa80b9be8a6979df2b132ba096e7894f39446d2fbc3b",
+      "video_type": "short",
+      "created_at": "2026-12-17T07:38:41.521754+00:00"
     }
   ],
   "used_media_ids": [
@@ -7670,6 +7678,66 @@
       "clip_id": "10592325",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T07:18:25.656482+00:00"
+    },
+    {
+      "clip_id": "4695973",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:36:30.024868+00:00"
+    },
+    {
+      "clip_id": "10407209",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:36:38.207999+00:00"
+    },
+    {
+      "clip_id": "6527964",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:36:46.331768+00:00"
+    },
+    {
+      "clip_id": "6099842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:36:54.640404+00:00"
+    },
+    {
+      "clip_id": "6010",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:03.056993+00:00"
+    },
+    {
+      "clip_id": "2427544",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:11.486924+00:00"
+    },
+    {
+      "clip_id": "1656071",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:19.823508+00:00"
+    },
+    {
+      "clip_id": "4252410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:28.261629+00:00"
+    },
+    {
+      "clip_id": "9303542",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:36.552713+00:00"
+    },
+    {
+      "clip_id": "6528079",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:44.792050+00:00"
+    },
+    {
+      "clip_id": "725134",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:37:53.008854+00:00"
+    },
+    {
+      "clip_id": "200604",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:38:01.174189+00:00"
     }
   ],
   "videos": [
@@ -12908,6 +12976,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "bizarre-star-pulsation-anomaly",
+      "title": "La estrella que late mal Parte 3/5",
+      "script_hash": "990c70d162cbc1585d82aa80b9be8a6979df2b132ba096e7894f39446d2fbc3b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bizarre-star-pulsation-anomaly_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 40.78,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Deep within the galactic core, a singular star defies the fundamental laws of stellar oscillation. Its rhythmic heartbeat suggests a hidden internal structure never before observed by modern physics.\n- The star vibrates at frequencies mathematically impossible for its mass.\n- Internal density layers appear to be shifting against gravity.\n- Observers report a rhythmic signal that repeats every 42 minutes.",
+          "hashtags": [
+            "#Asteroseismology",
+            "#StellarAnomaly",
+            "#CosmicPulse",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space anomaly",
+            "stellar physics",
+            "science mystery",
+            "horizon archive",
+            "deep space"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is beating like a heart, but its rhythm defies every law of stellar physics.\nWhat is buried inside its core to force such an impossible vibration?"
+        }
+      },
+      "id": "eeac6b9de46c2262b00e8bac64d90b18",
+      "created_at": "2026-12-17T07:38:41.556903+00:00",
+      "updated_at": "2026-12-17T07:44:14.027319+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13004,7 +13113,7 @@
     },
     "video_generation_es_short1": {
       "is_locked": false,
-      "locked_at": 1797406383.5958357,
+      "locked_at": 1797492900.402785,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short3": {
@@ -13339,6 +13448,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T13:52:43.744460+00:00"
+      },
+      {
+        "topic_slug": "bizarre-star-pulsation-anomaly",
+        "core_subject": "Stellar Asteroseismology",
+        "script_hash": "990c70d162cbc1585d82aa80b9be8a6979df2b132ba096e7894f39446d2fbc3b",
+        "normalized_title": "la estrella que late mal",
+        "description_signature": "71bdcfaf70532aa649419766ead1f71304a237098f18cc8fb033ce56849131fc",
+        "description_preview": "En las profundidades del n\u00facleo gal\u00e1ctico, una estrella singular desaf\u00eda las leyes fundamentales de la oscilaci\u00f3n estelar. Su ritmo card\u00edaco sugiere una estructura interna oculta jam\u00e1s observada por la f\u00edsica moderna.\n\n- La estrella vibra a frecuencias matem\u00e1ticamente imposibles para su masa.\n- Las ",
+        "hashtag_set": [
+          "#Astrosismologia",
+          "#AnomaliaEstelar",
+          "#PulsarCosmico",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T07:38:41.521754+00:00"
       }
     ],
     "fr": [
@@ -15081,6 +15206,17 @@
           "fb_link": "https://www.facebook.com/reel/2581388055702781",
           "scheduled": true,
           "recorded_at": "2026-12-16T14:00:00.851605+00:00"
+        },
+        "short1": {
+          "title": "La estrella que late mal Parte 3/5",
+          "core_subject": "Stellar Asteroseismology",
+          "video_type": "short",
+          "yt_video_id": "N9UgW5hIMG4",
+          "yt_link": "https://www.youtube.com/shorts/N9UgW5hIMG4",
+          "fb_video_id": "1225388523493662",
+          "fb_link": "https://www.facebook.com/reel/1225388523493662",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T07:44:14.005197+00:00"
         }
       },
       "fr": {
@@ -15249,9 +15385,9 @@
     },
     "es": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-16T14:00:00.862726+00:00"
+      "updated_at": "2026-12-17T07:44:14.017193+00:00"
     },
     "en": {
       "series_number": 2,

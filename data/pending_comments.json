@@ -83,6 +83,25 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Asymétrie baryonique ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122115607683560238"
+    },
+    {
+      "id": "youtube_es_N9UgW5hIMG4",
+      "platform": "youtube",
+      "lang": "es",
+      "video_id": "N9UgW5hIMG4",
+      "publish_at_utc": "2026-12-17T12:30:00Z",
+      "comment_text": "¿Qué opinas sobre Astrosismología estelar? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1225388523493662",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1225388523493662",
+      "publish_at_utc": "2026-12-17T12:30:00Z",
+      "comment_text": "¿Crees que la ciencia logrará explicar por completo Astrosismología estelar? ¡Sigue nuestra página para no perderte el próximo episodio!",
+      "retry_count": 0,
+      "post_id": "122116623237551592"
     }
   ]
 }

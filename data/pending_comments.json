@@ -111,6 +111,25 @@
       "comment_text": "Do you think science will ever fully explain Diamond Exoplanet Physics? Follow our page so you don't miss the next investigation!",
       "retry_count": 0,
       "post_id": "122110441695568246"
+    },
+    {
+      "id": "youtube_ja_FrmS9HnvE6I",
+      "platform": "youtube",
+      "lang": "ja",
+      "video_id": "FrmS9HnvE6I",
+      "publish_at_utc": "2026-12-18T03:00:00Z",
+      "comment_text": "量子Z粒子停滞異常についてどう考えますか？次の宇宙ミステリーもぜひお楽しみに！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_29619483751078431",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "29619483751078431",
+      "publish_at_utc": "2026-12-18T03:00:00Z",
+      "comment_text": "科学はいつの日か量子Z粒子停滞異常の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122115084867570875"
     }
   ]
 }

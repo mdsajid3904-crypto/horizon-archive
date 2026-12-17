@@ -1125,6 +1125,14 @@
       "script_hash": "443e945445a4185b1691d3b81a274a815dbd5bd7b2de9deb05651551c6382143",
       "video_type": "short",
       "created_at": "2026-12-17T21:10:52.597456+00:00"
+    },
+    {
+      "topic_slug": "quantum-z-particle-stasis",
+      "core_subject": "Quantum Z-Particle Stasis Anomaly",
+      "title": "\u6642\u304c\u6b62\u307e\u3063\u305f\u7c92\u5b50\uff1f\u300cZ\u7570\u5e38\u300d\u306e\u6b63\u4f53\u3068\u306f\u3010\u7b2c3/5\u8a71\u3011",
+      "script_hash": "e9799f46ef7bd19e53f9d281063750c394856574103045ca8f0b74dcf07b75ef",
+      "video_type": "short",
+      "created_at": "2026-12-17T21:31:10.364653+00:00"
     }
   ],
   "used_media_ids": [
@@ -8407,6 +8415,56 @@
       "clip_id": "3728911",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T19:22:23.399142+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:28:54.067791+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:29:02.479605+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:29:10.934390+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:29:28.201980+00:00"
+    },
+    {
+      "clip_id": "7122338",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:29:45.359800+00:00"
+    },
+    {
+      "clip_id": "202077",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:29:53.518478+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:30:01.646421+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:30:09.938729+00:00"
+    },
+    {
+      "clip_id": "6803696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:30:18.311272+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T21:30:26.371706+00:00"
     }
   ],
   "videos": [
@@ -14227,6 +14285,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-z-particle-stasis",
+      "title": "\u6642\u304c\u6b62\u307e\u3063\u305f\u7c92\u5b50\uff1f\u300cZ\u7570\u5e38\u300d\u306e\u6b63\u4f53\u3068\u306f\u3010\u7b2c3/5\u8a71\u3011",
+      "script_hash": "e9799f46ef7bd19e53f9d281063750c394856574103045ca8f0b74dcf07b75ef",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-z-particle-stasis_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short1",
+        "duration": 42.58,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Quantum physics reveals a terrifying state where matter ceases to interact with the flow of time. This observation suggests our reality is anchored by a mechanism we cannot yet touch.\n- Z-particles exhibit absolute zero temporal entropy.\n- The anomaly persists despite massive thermal fluctuations.\n- Data confirms these particles exist outside standard entropy laws.",
+          "hashtags": [
+            "#QuantumAnomaly",
+            "#ParticlePhysics",
+            "#TemporalStasis",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "quantum physics",
+            "particle anomaly",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Subatomic particles are refusing to age, defying every known law of thermodynamics.\nWhat happens to the structure of the universe if time simply stops for matter?"
+        }
+      },
+      "id": "97158c6a7ced0f4f4b7502a2f92b3d05",
+      "created_at": "2026-12-17T21:31:10.427646+00:00",
+      "updated_at": "2026-12-17T21:42:15.553686+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14288,7 +14387,7 @@
     },
     "video_generation_ja_short1": {
       "is_locked": false,
-      "locked_at": 1797456557.2672522,
+      "locked_at": 1797542874.741258,
       "locked_by": "shorts_short1"
     },
     "video_generation_ko_short1": {
@@ -15626,6 +15725,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T07:50:11.040426+00:00"
+      },
+      {
+        "topic_slug": "quantum-z-particle-stasis",
+        "core_subject": "Quantum Z-Particle Stasis Anomaly",
+        "script_hash": "e9799f46ef7bd19e53f9d281063750c394856574103045ca8f0b74dcf07b75ef",
+        "normalized_title": "\u6642\u304c\u6b62\u307e\u3063\u305f\u7c92\u5b50 z\u7570\u5e38 \u306e\u6b63\u4f53\u3068\u306f \u7b2c3 5\u8a71",
+        "description_signature": "8013a5836bbfd2289741e80c6e0b514600e71fd4d22d0aab5fc392e37277aaf6",
+        "description_preview": "\u91cf\u5b50\u529b\u5b66\u304c\u66b4\u304f\u3001\u7269\u8cea\u304c\u6642\u9593\u306e\u6d41\u308c\u304b\u3089\u5207\u308a\u96e2\u3055\u308c\u308b\u6050\u6016\u306e\u9818\u57df\u3002\u89b3\u6e2c\u3055\u308c\u305f\u4e8b\u5b9f\u306f\u3001\u6211\u3005\u306e\u73fe\u5b9f\u304c\u672a\u77e5\u306e\u30e1\u30ab\u30cb\u30ba\u30e0\u306b\u3088\u3063\u3066\u56fa\u5b9a\u3055\u308c\u3066\u3044\u308b\u53ef\u80fd\u6027\u3092\u793a\u5506\u3057\u3066\u3044\u307e\u3059\u3002\n\n\u30fbZ\u7c92\u5b50\u304c\u793a\u3059\u7d76\u5bfe\u7684\u306a\u6642\u9593\u30a8\u30f3\u30c8\u30ed\u30d4\u30fc\u30bc\u30ed\n\u30fb\u71b1\u7684\u5909\u52d5\u3092\u7121\u8996\u3057\u3066\u7d99\u7d9a\u3059\u308b\u7570\u5e38\u73fe\u8c61\n\u30fb\u6a19\u6e96\u30a8\u30f3\u30c8\u30ed\u30d4\u30fc\u5247\u3092\u8d85\u8d8a\u3057\u305f\u7c92\u5b50\u306e\u5b58\u5728\u8a3c\u660e",
+        "hashtag_set": [
+          "#\u91cf\u5b50\u529b\u5b66",
+          "#Z\u7c92\u5b50",
+          "#\u6642\u9593\u505c\u6b62",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T21:31:10.364653+00:00"
       }
     ],
     "ko": [
@@ -16944,6 +17059,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-17T21:14:50.343874+00:00"
         }
+      },
+      "ja": {
+        "short1": {
+          "title": "\u6642\u304c\u6b62\u307e\u3063\u305f\u7c92\u5b50\uff1f\u300cZ\u7570\u5e38\u300d\u306e\u6b63\u4f53\u3068\u306f\u3010\u7b2c3/5\u8a71\u3011",
+          "core_subject": "Quantum Z-Particle Stasis Anomaly",
+          "video_type": "short",
+          "yt_video_id": "FrmS9HnvE6I",
+          "yt_link": "https://www.youtube.com/shorts/FrmS9HnvE6I",
+          "fb_video_id": "29619483751078431",
+          "fb_link": "https://www.facebook.com/reel/29619483751078431",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T21:42:15.524541+00:00"
+        }
       }
     }
   },
@@ -16968,9 +17096,9 @@
     },
     "ja": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-16T21:38:28.112777+00:00"
+      "updated_at": "2026-12-17T21:42:15.540424+00:00"
     },
     "ko": {
       "series_number": 2,

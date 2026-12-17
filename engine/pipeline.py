@@ -38,13 +38,8 @@ from engine.comments_manager import process_pending_comments
 
 
 def _run_comment_queue_safely(stage: str):
-    """Runs scheduled first-comment queue processor cleanly without ever breaking video pipelines."""
-    try:
-        stats = process_pending_comments()
-        if stats.get("checked"):
-            print(f"[*] Comment queue ({stage}): {stats}")
-    except Exception as ce:
-        print(f"[WARN] Comment queue ({stage}) skipped: {ce}")
+    """Queue processing is handled by post_comments.yml (with concurrency lock) to avoid stale-checkout race drops."""
+    return None
 
 
 def send_telegram_notification(message: str):

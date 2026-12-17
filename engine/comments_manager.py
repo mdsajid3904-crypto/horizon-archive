@@ -409,6 +409,7 @@ def enqueue_pending_comment(
     video_id: str,
     publish_at_utc: Optional[datetime],
     comment_text: str,
+    post_id: Optional[str] = None,
 ) -> bool:
     """
     Queues a scheduled first comment into data/pending_comments.json with strictly non-secret fields.
@@ -438,7 +439,7 @@ def enqueue_pending_comment(
         if clean_platform == "facebook":
             clean_text = re.sub(r"(?:https?://|www\.)\S+", "", clean_text, flags=re.IGNORECASE).strip()
 
-        items.append({
+        entry: Dict[str, Any] = {
             "id": item_id,
             "platform": clean_platform,
             "lang": clean_lang,
@@ -446,7 +447,10 @@ def enqueue_pending_comment(
             "publish_at_utc": pub_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "comment_text": clean_text,
             "retry_count": 0,
-        })
+        }
+        if post_id:
+            entry["post_id"] = str(post_id)
+        items.append(entry)
         data["comments"] = items
         _write_json(PENDING_COMMENTS_PATH, data)
         print(f"[✓] Queued smart first comment: {item_id} (target >= {pub_dt.strftime('%Y-%m-%d %H:%M UTC')})")
@@ -561,26 +565,72 @@ def _post_youtube_comment(lang: str, video_id: str, comment_text: str) -> Dict[s
         return {"ok": False, "status_code": 0, "error": _sanitize_error_text(e)}
 
 
-def _post_facebook_comment(lang: str, video_id: str, comment_text: str) -> Dict[str, Any]:
+def _is_video_still_private_or_processing(platform: str, lang: str, video_id: str) -> bool:
+    """Returns True if the target video is still private/scheduled/unpublished/processing (must stay pending)."""
+    try:
+        if platform == "youtube":
+            tok = _get_youtube_token(lang)
+            if not tok:
+                return False
+            r = requests.get(
+                "https://www.googleapis.com/youtube/v3/videos",
+                params={"part": "status", "id": video_id},
+                headers={"Authorization": f"Bearer {tok}"},
+                timeout=15,
+            )
+            if r.status_code == 200:
+                items = r.json().get("items") or []
+                if items:
+                    st = items[0].get("status") or {}
+                    if st.get("privacyStatus") != "public" or st.get("uploadStatus") == "uploaded":
+                        return True
+        elif platform == "facebook":
+            _, page_token = get_facebook_credentials(lang)
+            if not page_token:
+                return False
+            r = requests.get(
+                f"https://graph.facebook.com/v21.0/{video_id}",
+                params={"fields": "id,published,status", "access_token": page_token},
+                timeout=15,
+            )
+            if r.status_code == 200:
+                j = r.json()
+                vid_st = (j.get("status") or {}).get("video_status")
+                if j.get("published") is False or vid_st == "processing":
+                    return True
+    except Exception:
+        pass
+    return False
+
+
+def _post_facebook_comment(lang: str, video_id: str, comment_text: str, post_id: Optional[str] = None) -> Dict[str, Any]:
     page_id, page_token = get_facebook_credentials(lang)
     if not page_token:
         return {"ok": False, "status_code": 401, "error": "OAuthException: Missing Facebook page credential"}
-    if page_id and _facebook_own_comment_exists(page_id, page_token, video_id):
-        return {"ok": True, "already_posted": True}
-    try:
-        resp = requests.post(
-            f"https://graph.facebook.com/v21.0/{video_id}/comments",
-            data={"message": comment_text, "access_token": page_token},
-            timeout=20,
-        )
-        if resp.status_code in (200, 201):
-            j = resp.json()
-            if "error" not in j:
-                return {"ok": True}
-            return {"ok": False, "status_code": resp.status_code, "error": _sanitize_error_text(j["error"])}
-        return {"ok": False, "status_code": resp.status_code, "error": _sanitize_error_text(resp.text)}
-    except Exception as e:
-        return {"ok": False, "status_code": 0, "error": _sanitize_error_text(e)}
+    targets = [str(video_id)]
+    if post_id and str(post_id) != str(video_id):
+        targets.append(str(post_id))
+    for tid in targets:
+        if page_id and _facebook_own_comment_exists(page_id, page_token, tid):
+            return {"ok": True, "already_posted": True}
+    last_err = {"ok": False, "status_code": 0, "error": "Unknown Facebook comment failure"}
+    for tid in targets:
+        try:
+            resp = requests.post(
+                f"https://graph.facebook.com/v21.0/{tid}/comments",
+                data={"message": comment_text, "access_token": page_token},
+                timeout=20,
+            )
+            if resp.status_code in (200, 201):
+                j = resp.json()
+                if "error" not in j:
+                    return {"ok": True}
+                last_err = {"ok": False, "status_code": resp.status_code, "error": _sanitize_error_text(j["error"])}
+            else:
+                last_err = {"ok": False, "status_code": resp.status_code, "error": _sanitize_error_text(resp.text)}
+        except Exception as e:
+            last_err = {"ok": False, "status_code": 0, "error": _sanitize_error_text(e)}
+    return last_err
 
 
 def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, int]:
@@ -623,16 +673,22 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                     remaining.append(item)
                     continue
 
-                if elapsed_sec > 86400:
-                    print(f"[INFO] Removing expired comment item >24h old: {platform}/{lang}/{video_id}")
+                if elapsed_sec > 172800:
+                    print(f"[INFO] Removing expired comment item >48h old: {platform}/{lang}/{video_id}")
                     stats["dropped"] += 1
                     changed = True
+                    continue
+
+                if _is_video_still_private_or_processing(platform, lang, video_id):
+                    print(f"[INFO] Video still Private/Scheduled/Processing ({platform}/{lang}/{video_id}) — keeping pending.")
+                    stats["deferred"] += 1
+                    remaining.append(item)
                     continue
 
                 if platform == "youtube":
                     res = _post_youtube_comment(lang, video_id, comment_text)
                 else:
-                    res = _post_facebook_comment(lang, video_id, comment_text)
+                    res = _post_facebook_comment(lang, video_id, comment_text, post_id=item.get("post_id"))
 
                 if res.get("ok"):
                     tag = "Already posted (skipped duplicate)" if res.get("already_posted") else "Posted smart first comment"
@@ -643,6 +699,12 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
 
                 err_txt = str(res.get("error") or "Unknown error")
                 status_code = int(res.get("status_code") or 0)
+
+                if _is_video_still_private_or_processing(platform, lang, video_id):
+                    print(f"[INFO] Video not yet live ({platform}/{lang}/{video_id}) — keeping pending for retry.")
+                    stats["deferred"] += 1
+                    remaining.append(item)
+                    continue
 
                 if _is_deleted_error(status_code, err_txt):
                     print(f"[INFO] Video unavailable/deleted ({platform}/{lang}/{video_id}), removing from queue: {err_txt}")

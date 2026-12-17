@@ -222,6 +222,7 @@ class SocialPublisher:
                         playlist_id = add_video_to_youtube_master_playlist(lang, video_id, access_token=token)
                     except Exception as pe:
                         print(f"[WARN] Master playlist error [{lang.upper()}]: {pe}")
+                if video_id:
                     try:
                         eff_pub_utc = schedule_time_utc if (should_schedule and schedule_time_utc) else datetime.now(timezone.utc)
                         c_text = build_first_comment(
@@ -328,7 +329,9 @@ class SocialPublisher:
                 try:
                     eff_pub_utc = schedule_time_utc if (res.get("scheduled") and schedule_time_utc) else datetime.now(timezone.utc)
                     c_text = build_first_comment("facebook", lang, core_subject or title, title=title)
-                    enqueue_pending_comment("facebook", lang, str(res["video_id"]), eff_pub_utc, c_text)
+                    enqueue_pending_comment(
+                        "facebook", lang, str(res["video_id"]), eff_pub_utc, c_text, post_id=res.get("post_id")
+                    )
                 except Exception as ce:
                     print(f"[WARN] Facebook comment queue skipped [{lang.upper()}]: {ce}")
 

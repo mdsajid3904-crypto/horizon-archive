@@ -1029,6 +1029,14 @@
       "script_hash": "b37b443f83b2dc59a37c6b4dbcb16072c04f177d1a8d3951bbc4c128cefc4421",
       "video_type": "short",
       "created_at": "2026-12-17T07:50:11.040426+00:00"
+    },
+    {
+      "topic_slug": "quantum-tunneling-stellar-fusion",
+      "core_subject": "Quantum Tunneling in Stellar Cores",
+      "title": "\ubcc4\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \uc774\uc720: \uc591\uc790 \ud130\ub110\ub9c1\uc758 \uae30\uc801 (\ud30c\ud2b8 4/5)",
+      "script_hash": "6e434c78d697a11af3188cb6fdb659a2f53d6e48eedc1b824b123c5f488dbbb6",
+      "video_type": "short",
+      "created_at": "2026-12-17T08:21:27.258612+00:00"
     }
   ],
   "used_media_ids": [
@@ -7806,6 +7814,61 @@
       "clip_id": "10424088",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T07:49:12.297434+00:00"
+    },
+    {
+      "clip_id": "5480855",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:12.257186+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:20.715365+00:00"
+    },
+    {
+      "clip_id": "7463141",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:29.150727+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:37.145064+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:45.513530+00:00"
+    },
+    {
+      "clip_id": "614644",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:19:54.122351+00:00"
+    },
+    {
+      "clip_id": "4282566",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:20:02.357311+00:00"
+    },
+    {
+      "clip_id": "5129279",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:20:10.674208+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:20:18.790688+00:00"
+    },
+    {
+      "clip_id": "6803696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:20:26.827706+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T08:20:34.867198+00:00"
     }
   ],
   "videos": [
@@ -13126,6 +13189,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-tunneling-stellar-fusion",
+      "title": "\ubcc4\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \uc774\uc720: \uc591\uc790 \ud130\ub110\ub9c1\uc758 \uae30\uc801 (\ud30c\ud2b8 4/5)",
+      "script_hash": "6e434c78d697a11af3188cb6fdb659a2f53d6e48eedc1b824b123c5f488dbbb6",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-tunneling-stellar-fusion_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short3",
+        "duration": 37.13,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Our sun defies the fundamental laws of classical physics every single second. Without a bizarre quantum loophole, the entire universe would be pitch black and devoid of light.",
+          "hashtags": [
+            "#QuantumTunneling",
+            "#StellarFusion",
+            "#CosmicPhysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "quantum mechanics",
+            "stellar fusion",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Stars should be cold, dead rocks, yet they burn with infinite fury.\nThe secret lies in a forbidden path that breaks every rule of reality."
+        }
+      },
+      "id": "fea0fc2cc69b8375fc61be5f692f5079",
+      "created_at": "2026-12-17T08:21:27.290254+00:00",
+      "updated_at": "2026-12-17T08:30:46.815353+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13232,7 +13336,7 @@
     },
     "video_generation_ko_short3": {
       "is_locked": false,
-      "locked_at": 1797409179.717634,
+      "locked_at": 1797495485.745505,
       "locked_by": "shorts_short3"
     },
     "video_generation_pt_short1": {
@@ -14559,6 +14663,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T04:15:29.234678+00:00"
+      },
+      {
+        "topic_slug": "quantum-tunneling-stellar-fusion",
+        "core_subject": "Quantum Tunneling in Stellar Cores",
+        "script_hash": "6e434c78d697a11af3188cb6fdb659a2f53d6e48eedc1b824b123c5f488dbbb6",
+        "normalized_title": "\ubcc4\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \uc774\uc720 \uc591\uc790 \ud130\ub110\ub9c1\uc758 \uae30\uc801 \ud30c\ud2b8 4 5",
+        "description_signature": "0ea61106c3e1663ddda2a03e763f96f119af17075de8c3834289e104d6698b47",
+        "description_preview": "\uc6b0\ub9ac \ud0dc\uc591\uc740 \ub9e4 \uc21c\uac04 \uace0\uc804 \ubb3c\ub9ac\ud559\uc758 \ubc95\uce59\uc744 \uac70\uc2a4\ub974\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc591\uc790\uc5ed\ud559\uc774\ub77c\ub294 \uae30\ubb18\ud55c \ud5c8\uc810\uc774 \uc5c6\ub2e4\uba74, \uc6b0\uc8fc\ub294 \ube5b \ud55c \uc810 \uc5c6\ub294 \ucc28\uac00\uc6b4 \uc554\ud751\uc73c\ub85c \uac00\ub4dd \ucc3c\uc744 \uac83\uc785\ub2c8\ub2e4. \ubcc4\uc774 \ud0c0\uc624\ub97c \uc218 \uc788\uac8c \ub9cc\ub4dc\ub294 \uc6b0\uc8fc\uc758 \uac00\uc7a5 \uacbd\uc774\ub85c\uc6b4 \ubc95\uce59, \uc591\uc790 \ud130\ub110\ub9c1\uc758 \uc138\uacc4\ub85c \uc548\ub0b4\ud569\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uc591\uc790\ud130\ub110\ub9c1",
+          "#\ubcc4\uc758\ud0c4\uc0dd",
+          "#\uc6b0\uc8fc\ubb3c\ub9ac\ud559",
+          "#\ud638\ub77c\uc774\uc98c\uc544\uce74\uc774\ube0c"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T08:21:27.258612+00:00"
       }
     ]
   },
@@ -15495,6 +15615,17 @@
           "fb_link": "https://www.facebook.com/reel/4501581906771320",
           "scheduled": true,
           "recorded_at": "2026-12-17T04:26:10.971897+00:00"
+        },
+        "short3": {
+          "title": "\ubcc4\uc774 \uc874\uc7ac\ud560 \uc218 \uc5c6\ub294 \uc774\uc720: \uc591\uc790 \ud130\ub110\ub9c1\uc758 \uae30\uc801 (\ud30c\ud2b8 4/5)",
+          "core_subject": "Quantum Tunneling in Stellar Cores",
+          "video_type": "short",
+          "yt_video_id": "AczT2vVgWT8",
+          "yt_link": "https://www.youtube.com/shorts/AczT2vVgWT8",
+          "fb_video_id": "1510141704393417",
+          "fb_link": "https://www.facebook.com/reel/1510141704393417",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T08:30:46.802486+00:00"
         }
       },
       "de": {

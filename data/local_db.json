@@ -981,6 +981,14 @@
       "script_hash": "897755f6bccd973bb3cd7abc176bb881d1bb2c84bb0f36aa12749a54540395a8",
       "video_type": "short",
       "created_at": "2026-12-16T22:12:29.884327+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-mystery",
+      "core_subject": "Neutron Star Glitch Phenomenon",
+      "title": "\uac11\uc790\uae30 \uac00\uc18d\ud558\ub294 \uc8fd\uc740 \ubcc4\uc758 \ube44\ubc00: \uc911\uc131\uc790\ubcc4 \uae00\ub9ac\uce58 (\ud30c\ud2b8 3/5)",
+      "script_hash": "d85f809385710be819b4b560bd8f9f9001f60fef803e2c1513b841183e478c7b",
+      "video_type": "short",
+      "created_at": "2026-12-17T04:15:29.234678+00:00"
     }
   ],
   "used_media_ids": [
@@ -7318,6 +7326,66 @@
       "clip_id": "4358577",
       "provider": "pixabay_photo",
       "used_at": "2026-12-16T22:11:52.240567+00:00"
+    },
+    {
+      "clip_id": "5812294",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:02.113601+00:00"
+    },
+    {
+      "clip_id": "4835965",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:10.524182+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:18.785405+00:00"
+    },
+    {
+      "clip_id": "4768502",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:26.922857+00:00"
+    },
+    {
+      "clip_id": "9599635",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:35.605490+00:00"
+    },
+    {
+      "clip_id": "5306120",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:44.073206+00:00"
+    },
+    {
+      "clip_id": "4695973",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:13:52.840393+00:00"
+    },
+    {
+      "clip_id": "653937",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:14:01.527642+00:00"
+    },
+    {
+      "clip_id": "3412442",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:14:10.119781+00:00"
+    },
+    {
+      "clip_id": "7679665",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:14:18.419080+00:00"
+    },
+    {
+      "clip_id": "7957849",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:14:26.973835+00:00"
+    },
+    {
+      "clip_id": "2681090",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T04:14:35.661192+00:00"
     }
   ],
   "videos": [
@@ -12388,6 +12456,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-mystery",
+      "title": "\uac11\uc790\uae30 \uac00\uc18d\ud558\ub294 \uc8fd\uc740 \ubcc4\uc758 \ube44\ubc00: \uc911\uc131\uc790\ubcc4 \uae00\ub9ac\uce58 (\ud30c\ud2b8 3/5)",
+      "script_hash": "d85f809385710be819b4b560bd8f9f9001f60fef803e2c1513b841183e478c7b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_neutron-star-glitch-mystery_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short2",
+        "duration": 46.7,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Neutron stars spin with perfect, clockwork precision until they inexplicably accelerate without warning. These sudden velocity jumps defy our understanding of superfluid internal friction and rotational dynamics.",
+          "hashtags": [
+            "#NeutronStar",
+            "#Superfluidity",
+            "#SpaceAnomaly",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "neutron star",
+            "space mystery",
+            "science mystery",
+            "horizon archive",
+            "pulsar"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star just defied the laws of physics by spinning faster in a millisecond.\nWhat internal force is powerful enough to break a pulsar's momentum?"
+        }
+      },
+      "id": "ed4c0ed52ad2eb6b81a693dc47dbb62f",
+      "created_at": "2026-12-17T04:15:29.275357+00:00",
+      "updated_at": "2026-12-17T04:26:10.989211+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -12464,7 +12573,7 @@
     },
     "video_generation_ko_short2": {
       "is_locked": false,
-      "locked_at": 1797394309.855786,
+      "locked_at": 1797480719.7923672,
       "locked_by": "shorts_short2"
     },
     "video_generation_ja_long": {
@@ -13725,6 +13834,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T22:12:29.884327+00:00"
+      },
+      {
+        "topic_slug": "neutron-star-glitch-mystery",
+        "core_subject": "Neutron Star Glitch Phenomenon",
+        "script_hash": "d85f809385710be819b4b560bd8f9f9001f60fef803e2c1513b841183e478c7b",
+        "normalized_title": "\uac11\uc790\uae30 \uac00\uc18d\ud558\ub294 \uc8fd\uc740 \ubcc4\uc758 \ube44\ubc00 \uc911\uc131\uc790\ubcc4 \uae00\ub9ac\uce58 \ud30c\ud2b8 3 5",
+        "description_signature": "a6655eb1290afcc31f1525f23ff603c14e08405a383aa4090cf664045c2ef953",
+        "description_preview": "\uc911\uc131\uc790\ubcc4\uc740 \uc2dc\uacc4\ud0dc\uc5fd\ucc98\ub7fc \uc815\ud655\ud558\uac8c \ud68c\uc804\ud558\uc9c0\ub9cc, \uc544\ubb34\ub7f0 \uc608\uace0 \uc5c6\uc774 \uac11\uc790\uae30 \uc18d\ub3c4\ub97c \ub192\uc774\ub294 \uae30\uc774\ud55c \ud604\uc0c1\uc744 \ubcf4\uc785\ub2c8\ub2e4. \uc774\ub7ec\ud55c \uae09\uaca9\ud55c \ud68c\uc804 \uc18d\ub3c4\uc758 \ubcc0\ud654\ub294 \ucd08\uc720\uccb4 \ub0b4\ubd80 \ub9c8\ucc30\uacfc \ud68c\uc804 \uc5ed\ud559\uc5d0 \ub300\ud55c \uae30\uc874\uc758 \ubb3c\ub9ac\ud559\uc801 \uc774\ud574\ub97c \uc644\uc804\ud788 \ub4a4\ud754\ub4e4\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc8fd\uc740 \ubcc4\uc758 \ub0b4\ubd80\uc5d0\uc11c \ub3c4\ub300\uccb4 \ubb34\uc2a8 \uc77c\uc774 \ubc8c\uc5b4\uc9c0\uace0 \uc788\ub294 \uac83\uc77c\uae4c\uc694?",
+        "hashtag_set": [
+          "#\uc911\uc131\uc790\ubcc4",
+          "#\ud384\uc11c",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T04:15:29.234678+00:00"
       }
     ]
   },
@@ -14606,6 +14731,17 @@
           "fb_link": "https://www.facebook.com/reel/2460115367727704",
           "scheduled": true,
           "recorded_at": "2026-12-16T22:22:11.582570+00:00"
+        },
+        "short2": {
+          "title": "\uac11\uc790\uae30 \uac00\uc18d\ud558\ub294 \uc8fd\uc740 \ubcc4\uc758 \ube44\ubc00: \uc911\uc131\uc790\ubcc4 \uae00\ub9ac\uce58 (\ud30c\ud2b8 3/5)",
+          "core_subject": "Neutron Star Glitch Phenomenon",
+          "video_type": "short",
+          "yt_video_id": "7h1UdsOT0GY",
+          "yt_link": "https://www.youtube.com/shorts/7h1UdsOT0GY",
+          "fb_video_id": "4501581906771320",
+          "fb_link": "https://www.facebook.com/reel/4501581906771320",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T04:26:10.971897+00:00"
         }
       }
     }
@@ -14637,9 +14773,9 @@
     },
     "ko": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-16T22:22:11.591310+00:00"
+      "updated_at": "2026-12-17T04:26:10.981591+00:00"
     },
     "pt": {
       "series_number": 1,

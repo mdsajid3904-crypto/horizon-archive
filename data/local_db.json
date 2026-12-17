@@ -1069,6 +1069,14 @@
       "script_hash": "6ad59c3e3823a68124fc9be06bb025448a0776bd6343f3360d30ca249825e3df",
       "video_type": "short",
       "created_at": "2026-12-17T13:54:13.769943+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-pulse",
+      "core_subject": "Magnetar X-Ray Transients",
+      "title": "Une \u00e9toile morte vient de hurler \u00e0 travers la galaxie",
+      "script_hash": "aeaa8c5fecb69a1ce616bfad67bb0e4cc099826a5e18dda1b107526a8ac5def1",
+      "video_type": "long",
+      "created_at": "2026-12-17T14:24:04.350881+00:00"
     }
   ],
   "used_media_ids": [
@@ -8116,6 +8124,81 @@
       "clip_id": "4408750",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T13:53:05.224472+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:12:04.554899+00:00"
+    },
+    {
+      "clip_id": "1280107",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:14:56.414819+00:00"
+    },
+    {
+      "clip_id": "6860582",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:15:10.339798+00:00"
+    },
+    {
+      "clip_id": "7051319",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:15:23.881990+00:00"
+    },
+    {
+      "clip_id": "275950",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:15:37.185055+00:00"
+    },
+    {
+      "clip_id": "6619488",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:15:50.309500+00:00"
+    },
+    {
+      "clip_id": "9933086",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:16:03.292445+00:00"
+    },
+    {
+      "clip_id": "5342049",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:16:16.939129+00:00"
+    },
+    {
+      "clip_id": "164713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:16:30.922706+00:00"
+    },
+    {
+      "clip_id": "2072271",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:16:44.042535+00:00"
+    },
+    {
+      "clip_id": "6656067",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:16:57.424617+00:00"
+    },
+    {
+      "clip_id": "3273419",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:17:10.615971+00:00"
+    },
+    {
+      "clip_id": "7160804",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:17:23.829400+00:00"
+    },
+    {
+      "clip_id": "7468945",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:17:36.791374+00:00"
+    },
+    {
+      "clip_id": "2045453",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T14:17:50.129534+00:00"
     }
   ],
   "videos": [
@@ -13641,6 +13724,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-pulse",
+      "title": "Une \u00e9toile morte vient de hurler \u00e0 travers la galaxie",
+      "script_hash": "aeaa8c5fecb69a1ce616bfad67bb0e4cc099826a5e18dda1b107526a8ac5def1",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetar-x-ray-pulse_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetar-x-ray-pulse_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "fr",
+        "duration": 578.364499,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "A silent, invisible force suddenly erupted from a graveyard of dead stars, emitting an X-ray pulse that defies every known model of stellar death. This anomaly, detected deep within the Galactic Plane, challenges our understanding of magnetic field decay and the fundamental limits of high-energy astrophysics. \n\nWhat happens when a neutron star, long considered dormant, begins to release energy equivalent to the output of a billion suns in a fraction of a second? We investigate the physics of the magnetic collapse that triggered this silent scream from the abyss.\n\nKey Discoveries: 1. Spontaneous magnetic reconnection in vacuum. 2. Anomalous X-ray bursts from non-pulsating remnants. 3. Decay of ultra-strong magnetic fields. 4. The transition from active pulsar to dead magnetar. 5. Unexplained photon polarization patterns. \n\n#Magnetar #Astrophysics #DeepSpace #HorizonArchive",
+          "hashtags": [
+            "#Magnetar",
+            "#Astrophysics",
+            "#DeepSpace",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "magnetar",
+            "neutron star"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent, invisible force just erupted from a stellar graveyard. Astronomers are baffled by a dead star that suddenly screamed across the galaxy with enough energy to rival a billion suns. What triggers such a violent awakening in the cold, dark vacuum of space? The answer lies in the physics of a magnetic collapse we are only just beginning to comprehend. #Magnetar #SpaceMystery #DeepSpace"
+        }
+      },
+      "id": "d95218b36d9c84622c56cc5a57f71ca8",
+      "created_at": "2026-12-17T14:24:04.370916+00:00",
+      "updated_at": "2026-12-17T14:30:48.092649+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -13767,7 +13894,7 @@
     },
     "video_generation_fr_long": {
       "is_locked": false,
-      "locked_at": 1797430195.4650354,
+      "locked_at": 1797516651.7351077,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short2": {
@@ -14298,6 +14425,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T11:51:01.546961+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetar-x-ray-pulse",
+        "core_subject": "Magnetar X-Ray Transients",
+        "script_hash": "aeaa8c5fecb69a1ce616bfad67bb0e4cc099826a5e18dda1b107526a8ac5def1",
+        "normalized_title": "une \u00e9toile morte vient de hurler \u00e0 travers la galaxie",
+        "description_signature": "5d812b86317cff39ba8c738ea3515ff84dc5e93a8afbabe50e5003dd4b1f6c9a",
+        "description_preview": "Une force silencieuse et invisible a soudainement \u00e9rupt\u00e9 d'un cimeti\u00e8re d'\u00e9toiles mortes, \u00e9mettant une impulsion de rayons X qui d\u00e9fie tous les mod\u00e8les connus de mort stellaire. Cette anomalie, d\u00e9tect\u00e9e au c\u0153ur du plan galactique, remet en question notre compr\u00e9hension de la d\u00e9cadence des champs magn",
+        "hashtag_set": [
+          "#Magnetar",
+          "#Astrophysique",
+          "#EspaceProfond",
+          "#HorizonArchive"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-17T14:24:04.350881+00:00"
       }
     ],
     "en": [
@@ -16162,6 +16305,19 @@
           "fb_link": "https://www.facebook.com/reel/2346045282602927",
           "scheduled": true,
           "recorded_at": "2026-12-17T13:58:02.185817+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "Une \u00e9toile morte vient de hurler \u00e0 travers la galaxie",
+          "core_subject": "Magnetar X-Ray Transients",
+          "video_type": "medium",
+          "yt_video_id": "reUNU2MwOkA",
+          "yt_link": "https://www.youtube.com/watch?v=reUNU2MwOkA",
+          "fb_video_id": "1213131221055126",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/1213131221055126/",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T14:30:48.083160+00:00"
         }
       }
     }

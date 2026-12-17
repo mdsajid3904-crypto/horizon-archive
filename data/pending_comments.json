@@ -75,6 +75,24 @@
       "comment_text": "¿Crees que la ciencia logrará explicar por completo Estrellas que desafían la muerte: Paradoja Necrosis? ¡Sigue nuestra página para no perderte el próximo episodio!",
       "retry_count": 0,
       "post_id": "122116708179551592"
+    },
+    {
+      "id": "youtube_fr_reUNU2MwOkA",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "reUNU2MwOkA",
+      "publish_at_utc": "2026-12-17T19:15:00Z",
+      "comment_text": "Qu'est-ce qui vous intrigue le plus à propos de Magnétars et sursauts X ? Partagez votre hypothèse !\n\nDécouvrez toute la série documentaire ici : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1213131221055126",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1213131221055126",
+      "publish_at_utc": "2026-12-17T19:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Magnétars et sursauts X ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0
     }
   ]
 }

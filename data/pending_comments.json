@@ -93,6 +93,25 @@
       "comment_text": "Você acha que a ciência vai explicar completamente Gelo Superiônico VII? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0,
       "post_id": "122114802921554752"
+    },
+    {
+      "id": "youtube_fr_BMYQZy6MV-g",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "BMYQZy6MV-g",
+      "publish_at_utc": "2026-12-17T21:15:00Z",
+      "comment_text": "Que pensez-vous de Magnétars et transitoires rayons X ? Partagez votre point de vue pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_2635687763600157",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2635687763600157",
+      "publish_at_utc": "2026-12-17T21:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Magnétars et transitoires rayons X ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0,
+      "post_id": "122115746319560238"
     }
   ]
 }

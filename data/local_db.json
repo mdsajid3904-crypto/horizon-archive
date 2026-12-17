@@ -1085,6 +1085,14 @@
       "script_hash": "17b133b47d8e9bf22b9f1196fa9379e66f42f2fa6e4479fec1278b992cb6c4a7",
       "video_type": "short",
       "created_at": "2026-12-17T15:34:16.406773+00:00"
+    },
+    {
+      "topic_slug": "magnetar-x-ray-transient-anomaly",
+      "core_subject": "Magnetar X-Ray Transients",
+      "title": "Une \u00e9toile morte a hurl\u00e9 ? (Partie 2/5)",
+      "script_hash": "34aa1d07acf42219e16d7a41871be46a31a01777e70da2bd43d975e90e2d3f31",
+      "video_type": "short",
+      "created_at": "2026-12-17T15:51:00.348828+00:00"
     }
   ],
   "used_media_ids": [
@@ -8267,6 +8275,66 @@
       "clip_id": "1177291",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T15:32:59.075026+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:47:47.177650+00:00"
+    },
+    {
+      "clip_id": "1867395",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:47:55.581206+00:00"
+    },
+    {
+      "clip_id": "6482353",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:04.025600+00:00"
+    },
+    {
+      "clip_id": "785588",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:12.363244+00:00"
+    },
+    {
+      "clip_id": "4695490",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:20.773877+00:00"
+    },
+    {
+      "clip_id": "7615196",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:29.304318+00:00"
+    },
+    {
+      "clip_id": "2591062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:37.657397+00:00"
+    },
+    {
+      "clip_id": "8459167",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:46.084642+00:00"
+    },
+    {
+      "clip_id": "4686590",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:48:54.454261+00:00"
+    },
+    {
+      "clip_id": "61086",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:49:02.912610+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:49:11.334017+00:00"
+    },
+    {
+      "clip_id": "10603217",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:49:19.582841+00:00"
     }
   ],
   "videos": [
@@ -13877,6 +13945,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "magnetar-x-ray-transient-anomaly",
+      "title": "Une \u00e9toile morte a hurl\u00e9 ? (Partie 2/5)",
+      "script_hash": "34aa1d07acf42219e16d7a41871be46a31a01777e70da2bd43d975e90e2d3f31",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_magnetar-x-ray-transient-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 38.11,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "A silent stellar corpse has suddenly erupted with an impossible burst of high-energy radiation. We investigate the physics-breaking nature of these magnetar transients that defy our current understanding of gravity.",
+          "hashtags": [
+            "#Magnetar",
+            "#NeutronStar",
+            "#CosmicXRay",
+            "#DeepSpaceAnomaly"
+          ],
+          "tags": [
+            "magnetar",
+            "neutron star",
+            "astrophysics",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star has just screamed across the galaxy, releasing energy that shouldn't exist.\nWhat happens when the laws of physics collapse under the weight of a magnetar's final cry?"
+        }
+      },
+      "id": "79d1a9c990774f97a2ac9cc5513f7554",
+      "created_at": "2026-12-17T15:51:00.444111+00:00",
+      "updated_at": "2026-12-17T16:00:14.020033+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13903,7 +14012,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797436036.9712713,
+      "locked_at": 1797522427.7682815,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {
@@ -14550,6 +14659,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-17T14:24:04.350881+00:00"
+      },
+      {
+        "topic_slug": "magnetar-x-ray-transient-anomaly",
+        "core_subject": "Magnetar X-Ray Transients",
+        "script_hash": "34aa1d07acf42219e16d7a41871be46a31a01777e70da2bd43d975e90e2d3f31",
+        "normalized_title": "une \u00e9toile morte a hurl\u00e9",
+        "description_signature": "d69fff0c3af797838d723c789b56a1473c4d18f0df4c10bc17059f9c209ecf92",
+        "description_preview": "Un cadavre stellaire silencieux vient d'\u00e9mettre un sursaut de rayonnement impossible. Nous analysons la nature d\u00e9fiant les lois de la physique de ces magn\u00e9tars transitoires qui remettent en question notre compr\u00e9hension de la gravit\u00e9.",
+        "hashtag_set": [
+          "#Magn\u00e9tar",
+          "#\u00c9toile\u00c0Neutrons",
+          "#Astrophysique",
+          "#Ph\u00e9nom\u00e8neCosmique"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T15:51:00.348828+00:00"
       }
     ],
     "en": [
@@ -16443,6 +16568,17 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/1213131221055126/",
           "scheduled": true,
           "recorded_at": "2026-12-17T14:30:48.083160+00:00"
+        },
+        "short3": {
+          "title": "Une \u00e9toile morte a hurl\u00e9 ? (Partie 2/5)",
+          "core_subject": "Magnetar X-Ray Transients",
+          "video_type": "short",
+          "yt_video_id": "BMYQZy6MV-g",
+          "yt_link": "https://www.youtube.com/shorts/BMYQZy6MV-g",
+          "fb_video_id": "2635687763600157",
+          "fb_link": "https://www.facebook.com/reel/2635687763600157",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T16:00:14.008980+00:00"
         }
       },
       "pt": {

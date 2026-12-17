@@ -1053,6 +1053,14 @@
       "script_hash": "4af824d44b4359b4b7c391387419025daafd55acd4b6f9a94f591eb9aa355949",
       "video_type": "short",
       "created_at": "2026-12-17T11:34:12.796342+00:00"
+    },
+    {
+      "topic_slug": "kugelblitz-light-singularity",
+      "core_subject": "Kugelblitz Paradox",
+      "title": "Ce trou noir fait de lumi\u00e8re d\u00e9fie la physique (Partie 1/5)",
+      "script_hash": "d3508aa03e3bf0c567158a1e251826c0b9c0c2136845f543388a1d2970b31aa1",
+      "video_type": "short",
+      "created_at": "2026-12-17T11:51:01.546961+00:00"
     }
   ],
   "used_media_ids": [
@@ -8005,6 +8013,41 @@
       "clip_id": "4740401",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T11:33:55.117894+00:00"
+    },
+    {
+      "clip_id": "549106",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:13.213304+00:00"
+    },
+    {
+      "clip_id": "11145",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:21.503366+00:00"
+    },
+    {
+      "clip_id": "972978",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:30.055388+00:00"
+    },
+    {
+      "clip_id": "8300738",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:38.649014+00:00"
+    },
+    {
+      "clip_id": "1859687",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:46.937780+00:00"
+    },
+    {
+      "clip_id": "5027674",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:49:55.565069+00:00"
+    },
+    {
+      "clip_id": "3023131",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:50:03.828732+00:00"
     }
   ],
   "videos": [
@@ -13448,6 +13491,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "kugelblitz-light-singularity",
+      "title": "Ce trou noir fait de lumi\u00e8re d\u00e9fie la physique (Partie 1/5)",
+      "script_hash": "d3508aa03e3bf0c567158a1e251826c0b9c0c2136845f543388a1d2970b31aa1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_kugelblitz-light-singularity_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short2",
+        "duration": 32.4,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Can light alone create a gravitational singularity? Explore the Kugelblitz paradox where energy density warps reality into a black hole.\n\n- Kugelblitz black holes are formed from radiation instead of matter.\n- They would emit Hawking radiation at temperatures far exceeding normal stars.\n- Current technology cannot focus enough energy to create one.",
+          "hashtags": [
+            "#Kugelblitz",
+            "#BlackHolePhysics",
+            "#SpaceAnomaly",
+            "#TheoreticalPhysics"
+          ],
+          "tags": [
+            "kugelblitz",
+            "black hole",
+            "space mystery",
+            "horizon archive",
+            "physics paradox"
+          ]
+        },
+        "facebook": {
+          "caption": "A black hole made entirely of light shouldn't exist.\nThe Kugelblitz paradox challenges everything we know about gravity."
+        }
+      },
+      "id": "5182c24811033a225703f9b182671f30",
+      "created_at": "2026-12-17T11:51:01.567969+00:00",
+      "updated_at": "2026-12-17T12:02:33.981837+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13569,7 +13653,7 @@
     },
     "video_generation_fr_short2": {
       "is_locked": false,
-      "locked_at": 1797421926.205715,
+      "locked_at": 1797507958.6863701,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_long": {
@@ -14073,6 +14157,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T07:19:04.239465+00:00"
+      },
+      {
+        "topic_slug": "kugelblitz-light-singularity",
+        "core_subject": "Kugelblitz Paradox",
+        "script_hash": "d3508aa03e3bf0c567158a1e251826c0b9c0c2136845f543388a1d2970b31aa1",
+        "normalized_title": "ce trou noir fait de lumi\u00e8re d\u00e9fie la physique",
+        "description_signature": "ce31c080ebe5b6d40827997b56a0592d4bdaaff5e7f59a9996620b79831f3add",
+        "description_preview": "La lumi\u00e8re seule peut-elle cr\u00e9er une singularit\u00e9 gravitationnelle ? D\u00e9couvrez le paradoxe du Kugelblitz, une fronti\u00e8re th\u00e9orique o\u00f9 une densit\u00e9 d'\u00e9nergie pure d\u00e9forme l'espace-temps au point de former un trou noir. Form\u00e9 par le rayonnement et non par la mati\u00e8re, cet objet extr\u00eame \u00e9mettrait une radia",
+        "hashtag_set": [
+          "#Kugelblitz",
+          "#TrouNoir",
+          "#Astrophysique",
+          "#PhysiqueQuantique"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T11:51:01.546961+00:00"
       }
     ],
     "en": [
@@ -15747,6 +15847,17 @@
           "fb_link": "https://www.facebook.com/reel/4086316921674728",
           "scheduled": true,
           "recorded_at": "2026-12-17T07:30:30.692593+00:00"
+        },
+        "short2": {
+          "title": "Ce trou noir fait de lumi\u00e8re d\u00e9fie la physique (Partie 1/5)",
+          "core_subject": "Kugelblitz Paradox",
+          "video_type": "short",
+          "yt_video_id": "kg0U8iBJKWw",
+          "yt_link": "https://www.youtube.com/shorts/kg0U8iBJKWw",
+          "fb_video_id": "1910806670136610",
+          "fb_link": "https://www.facebook.com/reel/1910806670136610",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T12:02:33.961811+00:00"
         }
       },
       "pt": {
@@ -15954,9 +16065,9 @@
     },
     "fr": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-17T07:30:30.703291+00:00"
+      "updated_at": "2026-12-17T12:02:33.972909+00:00"
     }
   }
 }

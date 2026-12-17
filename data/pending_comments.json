@@ -132,6 +132,25 @@
       "comment_text": "Do you think science will ever fully explain Supercritical Liquid Metal Tides in Exoplanet Interiors? Follow our page so you don't miss the next investigation!",
       "retry_count": 0,
       "post_id": "122110286751568246"
+    },
+    {
+      "id": "youtube_fr_kg0U8iBJKWw",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "kg0U8iBJKWw",
+      "publish_at_utc": "2026-12-17T17:15:00Z",
+      "comment_text": "Que pensez-vous de Ce trou noir fait de lumière défie la physique ? Partagez votre point de vue pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1910806670136610",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1910806670136610",
+      "publish_at_utc": "2026-12-17T17:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Ce trou noir fait de lumière défie la physique ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0,
+      "post_id": "122115681417560238"
     }
   ]
 }

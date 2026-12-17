@@ -1093,6 +1093,14 @@
       "script_hash": "34aa1d07acf42219e16d7a41871be46a31a01777e70da2bd43d975e90e2d3f31",
       "video_type": "short",
       "created_at": "2026-12-17T15:51:00.348828+00:00"
+    },
+    {
+      "topic_slug": "frozen-light-echo-anomaly",
+      "core_subject": "Stellar Light Echoes",
+      "title": "What Happens If Light Gets Trapped In Time? (Part 2/5)",
+      "script_hash": "76332a4873f56d90e41eef6285bcfc63b35ce7b6b4b57c5c32acf37186f6ba6d",
+      "video_type": "short",
+      "created_at": "2026-12-17T16:42:17.657810+00:00"
     }
   ],
   "used_media_ids": [
@@ -13986,6 +13994,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "frozen-light-echo-anomaly",
+      "title": "What Happens If Light Gets Trapped In Time? (Part 2/5)",
+      "script_hash": "76332a4873f56d90e41eef6285bcfc63b35ce7b6b4b57c5c32acf37186f6ba6d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_frozen-light-echo-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 38.47,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Evidence shows that some ancient stellar explosions are still echoing across the cosmos. We investigate why these light signals refuse to fade into the void.",
+          "hashtags": [
+            "#StellarEcho",
+            "#CosmicPhysics",
+            "#LightParadox",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space mystery",
+            "stellar explosion",
+            "light echo",
+            "horizon archive",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "A star died thousands of years ago, yet its light is still burning in the wrong place.\nWhat if the fabric of space is recording its final moments?"
+        }
+      },
+      "id": "da35240d1ed649db30e5635acc006b3e",
+      "created_at": "2026-12-17T16:42:17.676061+00:00",
+      "updated_at": "2026-12-17T16:54:28.368397+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14017,7 +14066,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797438828.2870736,
+      "locked_at": 1797525500.878078,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -14885,6 +14934,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T11:34:12.796342+00:00"
+      },
+      {
+        "topic_slug": "frozen-light-echo-anomaly",
+        "core_subject": "Stellar Light Echoes",
+        "script_hash": "76332a4873f56d90e41eef6285bcfc63b35ce7b6b4b57c5c32acf37186f6ba6d",
+        "normalized_title": "what happens if light gets trapped in time",
+        "description_signature": "48ec9124657ab4d8cd4ab7b66d88e0ea28e2893c05bb24224c3f771aa40d7958",
+        "description_preview": "Evidence shows that some ancient stellar explosions are still echoing across the cosmos. We investigate why these light signals refuse to fade into the void.",
+        "hashtag_set": [
+          "#StellarEcho",
+          "#CosmicPhysics",
+          "#LightParadox",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T16:42:17.657810+00:00"
       }
     ],
     "pt": [
@@ -16593,6 +16658,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-17T15:45:26.217844+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "What Happens If Light Gets Trapped In Time? (Part 2/5)",
+          "core_subject": "Stellar Light Echoes",
+          "video_type": "short",
+          "yt_video_id": "0rliyyPXxx0",
+          "yt_link": "https://www.youtube.com/shorts/0rliyyPXxx0",
+          "fb_video_id": "1161965846211813",
+          "fb_link": "https://www.facebook.com/reel/1161965846211813",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T16:54:28.347373+00:00"
+        }
       }
     }
   },
@@ -16611,9 +16689,9 @@
     },
     "en": {
       "series_number": 2,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-17T11:40:01.456244+00:00"
+      "updated_at": "2026-12-17T16:54:28.359060+00:00"
     },
     "ja": {
       "series_number": 2,

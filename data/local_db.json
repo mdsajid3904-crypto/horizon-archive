@@ -1077,6 +1077,14 @@
       "script_hash": "aeaa8c5fecb69a1ce616bfad67bb0e4cc099826a5e18dda1b107526a8ac5def1",
       "video_type": "long",
       "created_at": "2026-12-17T14:24:04.350881+00:00"
+    },
+    {
+      "topic_slug": "superionic-ice-vii-anomaly",
+      "core_subject": "Superionic Ice VII",
+      "title": "Gelo Met\u00e1lico: O Mist\u00e9rio dos Mundos Congelados (Parte 1/5)",
+      "script_hash": "17b133b47d8e9bf22b9f1196fa9379e66f42f2fa6e4479fec1278b992cb6c4a7",
+      "video_type": "short",
+      "created_at": "2026-12-17T15:34:16.406773+00:00"
     }
   ],
   "used_media_ids": [
@@ -8199,6 +8207,66 @@
       "clip_id": "2045453",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T14:17:50.129534+00:00"
+    },
+    {
+      "clip_id": "10080900",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:31:26.902030+00:00"
+    },
+    {
+      "clip_id": "4523343",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:31:35.073130+00:00"
+    },
+    {
+      "clip_id": "8428738",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:31:43.866529+00:00"
+    },
+    {
+      "clip_id": "4309678",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:31:52.143381+00:00"
+    },
+    {
+      "clip_id": "4840132",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:00.502306+00:00"
+    },
+    {
+      "clip_id": "1174192",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:08.775671+00:00"
+    },
+    {
+      "clip_id": "4704072",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:16.915957+00:00"
+    },
+    {
+      "clip_id": "10424010",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:25.307691+00:00"
+    },
+    {
+      "clip_id": "634572",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:33.925924+00:00"
+    },
+    {
+      "clip_id": "8207730",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:42.282143+00:00"
+    },
+    {
+      "clip_id": "11084",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:50.762411+00:00"
+    },
+    {
+      "clip_id": "1177291",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T15:32:59.075026+00:00"
     }
   ],
   "videos": [
@@ -13768,6 +13836,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "superionic-ice-vii-anomaly",
+      "title": "Gelo Met\u00e1lico: O Mist\u00e9rio dos Mundos Congelados (Parte 1/5)",
+      "script_hash": "17b133b47d8e9bf22b9f1196fa9379e66f42f2fa6e4479fec1278b992cb6c4a7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_superionic-ice-vii-anomaly_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short2",
+        "duration": 41.28,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within icy exoplanets, water defies conventional physics by turning into a conductive, metallic state. This extreme phase of matter shifts our understanding of planetary magnetic fields forever.\n\n* Superionic Ice VII exists at extreme pressures.\n* It exhibits properties of both liquid and solid.\n* This state generates unexpected, intense planetary magnetism.",
+          "hashtags": [
+            "#SuperionicIce",
+            "#ExoplanetPhysics",
+            "#ExtremeMatter",
+            "#PlanetaryScience"
+          ],
+          "tags": [
+            "ice vii",
+            "planetary science",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep inside frozen worlds, water transforms into a strange, metallic state that shouldn't exist.\nWhat happens when the laws of thermodynamics are rewritten by extreme pressure?"
+        }
+      },
+      "id": "49f0778672c6e2e7ab85507bd7eb48c1",
+      "created_at": "2026-12-17T15:34:16.476877+00:00",
+      "updated_at": "2026-12-17T15:45:26.246276+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13899,7 +14008,7 @@
     },
     "video_generation_pt_short2": {
       "is_locked": false,
-      "locked_at": 1797435036.4217656,
+      "locked_at": 1797521420.0437067,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_short1": {
@@ -14829,6 +14938,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T09:45:27.342869+00:00"
+      },
+      {
+        "topic_slug": "superionic-ice-vii-anomaly",
+        "core_subject": "Superionic Ice VII",
+        "script_hash": "17b133b47d8e9bf22b9f1196fa9379e66f42f2fa6e4479fec1278b992cb6c4a7",
+        "normalized_title": "gelo met\u00e1lico o mist\u00e9rio dos mundos congelados",
+        "description_signature": "8732d3828fb81e288888a46f761a89b2c1ac11309465a15068b5d87330510418",
+        "description_preview": "Nas profundezas de exoplanetas congelados, a \u00e1gua desafia as leis da f\u00edsica ao se transformar em um estado met\u00e1lico condutor. Essa fase extrema da mat\u00e9ria altera para sempre nossa compreens\u00e3o sobre os campos magn\u00e9ticos planet\u00e1rios.\n\n* O Gelo Superi\u00f4nico VII existe sob press\u00f5es inimagin\u00e1veis.\n* Ele e",
+        "hashtag_set": [
+          "#GeloSuperi\u00f4nico",
+          "#F\u00edsicaPlanet\u00e1ria",
+          "#Mat\u00e9riaEx\u00f3tica",
+          "#HorizonArchivePT"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T15:34:16.406773+00:00"
       }
     ],
     "ja": [
@@ -16319,6 +16444,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-17T14:30:48.083160+00:00"
         }
+      },
+      "pt": {
+        "short2": {
+          "title": "Gelo Met\u00e1lico: O Mist\u00e9rio dos Mundos Congelados (Parte 1/5)",
+          "core_subject": "Superionic Ice VII",
+          "video_type": "short",
+          "yt_video_id": "f797DiDFPd4",
+          "yt_link": "https://www.youtube.com/shorts/f797DiDFPd4",
+          "fb_video_id": "1148687544614825",
+          "fb_link": "https://www.facebook.com/reel/1148687544614825",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T15:45:26.217844+00:00"
+        }
       }
     }
   },
@@ -16355,9 +16493,9 @@
     },
     "pt": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-17T09:50:16.448204+00:00"
+      "updated_at": "2026-12-17T15:45:26.232500+00:00"
     },
     "fr": {
       "series_number": 2,

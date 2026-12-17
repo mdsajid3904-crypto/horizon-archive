@@ -93,6 +93,25 @@
       "publish_at_utc": "2026-12-17T19:15:00Z",
       "comment_text": "Pensez-vous que la science expliquera un jour Magnétars et sursauts X ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0
+    },
+    {
+      "id": "youtube_pt_f797DiDFPd4",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "f797DiDFPd4",
+      "publish_at_utc": "2026-12-17T21:00:00Z",
+      "comment_text": "O que você acha sobre Gelo Superiônico VII? Compartilhe sua opinião para os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1148687544614825",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1148687544614825",
+      "publish_at_utc": "2026-12-17T21:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Gelo Superiônico VII? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0,
+      "post_id": "122114802921554752"
     }
   ]
 }

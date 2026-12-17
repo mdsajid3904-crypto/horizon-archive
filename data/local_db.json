@@ -1117,6 +1117,14 @@
       "script_hash": "79566c40badbc049f644388014948823a12730e1906bb3c0fcee61dd1abca700",
       "video_type": "long",
       "created_at": "2026-12-17T19:25:10.252131+00:00"
+    },
+    {
+      "topic_slug": "diamond-exoplanet-physics",
+      "core_subject": "Diamond Exoplanet Physics",
+      "title": "A World Of Solid Diamond? (Part 3/5)",
+      "script_hash": "443e945445a4185b1691d3b81a274a815dbd5bd7b2de9deb05651551c6382143",
+      "video_type": "short",
+      "created_at": "2026-12-17T21:10:52.597456+00:00"
     }
   ],
   "used_media_ids": [
@@ -14178,6 +14186,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "diamond-exoplanet-physics",
+      "title": "A World Of Solid Diamond? (Part 3/5)",
+      "script_hash": "443e945445a4185b1691d3b81a274a815dbd5bd7b2de9deb05651551c6382143",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_diamond-exoplanet-physics.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 39.94,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the cosmos, planets composed of pure crystalline carbon defy conventional planetary formation theories. Discover the extreme gravitational pressures that turn entire worlds into solid gemstone behemoths.\n- Carbon-rich stars create diamond-heavy planetary cores.\n- Pressures reaching gigapascals force carbon into crystalline structures.\n- These worlds lack traditional geological shifting or plate tectonics.",
+          "hashtags": [
+            "#Exoplanet",
+            "#DiamondWorld",
+            "#CosmicPhysics",
+            "#Astronomy"
+          ],
+          "tags": [
+            "diamond planet",
+            "exoplanet",
+            "space mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine an entire world where the mantle is not molten rock, but pure, solid diamond.\nCould such a crushing environment actually sustain an atmosphere, or is it a dead, glittering tomb?"
+        }
+      },
+      "id": "0c2d2b93b0f93228475b1c4d5365e18f",
+      "created_at": "2026-12-17T21:10:52.639548+00:00",
+      "updated_at": "2026-12-17T21:14:50.356194+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14234,7 +14283,7 @@
     },
     "video_generation_en_short3": {
       "is_locked": false,
-      "locked_at": 1797455406.7328455,
+      "locked_at": 1797541655.9643848,
       "locked_by": "shorts_short3"
     },
     "video_generation_ja_short1": {
@@ -15109,6 +15158,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-17T19:25:10.252131+00:00"
+      },
+      {
+        "topic_slug": "diamond-exoplanet-physics",
+        "core_subject": "Diamond Exoplanet Physics",
+        "script_hash": "443e945445a4185b1691d3b81a274a815dbd5bd7b2de9deb05651551c6382143",
+        "normalized_title": "a world of solid diamond",
+        "description_signature": "cd9e1fdaec9ea68d713046fbe11a723929a5b10dce3afcfb6536ea1fd71addb5",
+        "description_preview": "Deep within the cosmos, planets composed of pure crystalline carbon defy conventional planetary formation theories. Discover the extreme gravitational pressures that turn entire worlds into solid gemstone behemoths.\n- Carbon-rich stars create diamond-heavy planetary cores.\n- Pressures reaching gigap",
+        "hashtag_set": [
+          "#Exoplanet",
+          "#DiamondWorld",
+          "#CosmicPhysics",
+          "#Astronomy"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T21:10:52.597456+00:00"
       }
     ],
     "pt": [
@@ -16867,6 +16932,17 @@
           "fb_link": "https://www.facebook.com/1461566567041140/videos/30079043478354087/",
           "scheduled": true,
           "recorded_at": "2026-12-17T19:34:32.720116+00:00"
+        },
+        "short3": {
+          "title": "A World Of Solid Diamond? (Part 3/5)",
+          "core_subject": "Diamond Exoplanet Physics",
+          "video_type": "short",
+          "yt_video_id": "Wr1TSIQWfAw",
+          "yt_link": "https://www.youtube.com/shorts/Wr1TSIQWfAw",
+          "fb_video_id": "2605540223299671",
+          "fb_link": "https://www.facebook.com/reel/2605540223299671",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T21:14:50.343874+00:00"
         }
       }
     }

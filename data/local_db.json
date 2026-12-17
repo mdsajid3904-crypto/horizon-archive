@@ -1037,6 +1037,14 @@
       "script_hash": "6e434c78d697a11af3188cb6fdb659a2f53d6e48eedc1b824b123c5f488dbbb6",
       "video_type": "short",
       "created_at": "2026-12-17T08:21:27.258612+00:00"
+    },
+    {
+      "topic_slug": "photon-sphere-shadow-traps",
+      "core_subject": "Black Hole Photon Sphere Confinement",
+      "title": "Luz Presa em \u00d3rbita Eterna? Parte 5/5",
+      "script_hash": "53a286ae72c0e649d70e57fb3512ba6c1b357f5f66e97d3674dd9ccb91803eb9",
+      "video_type": "short",
+      "created_at": "2026-12-17T09:45:27.342869+00:00"
     }
   ],
   "used_media_ids": [
@@ -7869,6 +7877,66 @@
       "clip_id": "2601927",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T08:20:34.867198+00:00"
+    },
+    {
+      "clip_id": "1219954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:42:41.730040+00:00"
+    },
+    {
+      "clip_id": "10226776",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:42:50.835391+00:00"
+    },
+    {
+      "clip_id": "58217",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:42:59.379711+00:00"
+    },
+    {
+      "clip_id": "7768078",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:07.766872+00:00"
+    },
+    {
+      "clip_id": "1913525",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:16.180415+00:00"
+    },
+    {
+      "clip_id": "52106",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:25.029112+00:00"
+    },
+    {
+      "clip_id": "8070703",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:33.341721+00:00"
+    },
+    {
+      "clip_id": "7677111",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:41.892425+00:00"
+    },
+    {
+      "clip_id": "4810454",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:50.522608+00:00"
+    },
+    {
+      "clip_id": "4559617",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:43:58.771643+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:44:07.083947+00:00"
+    },
+    {
+      "clip_id": "7733877",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T09:44:15.403034+00:00"
     }
   ],
   "videos": [
@@ -13230,6 +13298,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "photon-sphere-shadow-traps",
+      "title": "Luz Presa em \u00d3rbita Eterna? Parte 5/5",
+      "script_hash": "53a286ae72c0e649d70e57fb3512ba6c1b357f5f66e97d3674dd9ccb91803eb9",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_photon-sphere-shadow-traps_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short1",
+        "duration": 39.98,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Light does not always escape a black hole; sometimes, it is forced into an eternal, circular orbit. We explore the physics of the photon sphere where gravity bends reality into a closed loop.",
+          "hashtags": [
+            "#PhotonSphere",
+            "#EventHorizon",
+            "#BlackHolePhysics",
+            "#CosmicLoop"
+          ],
+          "tags": [
+            "astrophysics",
+            "black hole",
+            "photon sphere",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Light rays are circling a black hole in a prison of pure gravity.\nWhat happens when the captured light finally decides to escape?"
+        }
+      },
+      "id": "7e1d1ef4a84b034233a9507f9b5f08a9",
+      "created_at": "2026-12-17T09:45:27.381027+00:00",
+      "updated_at": "2026-12-17T09:50:16.456319+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13341,7 +13450,7 @@
     },
     "video_generation_pt_short1": {
       "is_locked": false,
-      "locked_at": 1797414334.9648933,
+      "locked_at": 1797500472.3624735,
       "locked_by": "shorts_short1"
     },
     "video_generation_en_short1": {
@@ -14211,6 +14320,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T19:33:23.167927+00:00"
+      },
+      {
+        "topic_slug": "photon-sphere-shadow-traps",
+        "core_subject": "Black Hole Photon Sphere Confinement",
+        "script_hash": "53a286ae72c0e649d70e57fb3512ba6c1b357f5f66e97d3674dd9ccb91803eb9",
+        "normalized_title": "luz presa em \u00f3rbita eterna",
+        "description_signature": "0c16a9cb05421ac513faf7f88f1074f07f3eecf1219ce79c065a03c2a0fe84d5",
+        "description_preview": "A luz nem sempre escapa de um buraco negro; \u00e0s vezes, ela \u00e9 for\u00e7ada a entrar em uma \u00f3rbita circular eterna. Exploramos a f\u00edsica da esfera de f\u00f3tons, onde a gravidade dobra a realidade em um loop fechado.",
+        "hashtag_set": [
+          "#EsferaDeF\u00f3tons",
+          "#HorizonteDeEventos",
+          "#F\u00edsicaDeBuracosNegros",
+          "#LoopC\u00f3smico"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T09:45:27.342869+00:00"
       }
     ],
     "ja": [
@@ -15532,6 +15657,17 @@
           "fb_link": "https://www.facebook.com/reel/1148348021148249",
           "scheduled": true,
           "recorded_at": "2026-12-16T19:40:03.433160+00:00"
+        },
+        "short1": {
+          "title": "Luz Presa em \u00d3rbita Eterna? Parte 5/5",
+          "core_subject": "Black Hole Photon Sphere Confinement",
+          "video_type": "short",
+          "yt_video_id": "rlVPfDPlxsA",
+          "yt_link": "https://www.youtube.com/shorts/rlVPfDPlxsA",
+          "fb_video_id": "2687860975064432",
+          "fb_link": "https://www.facebook.com/reel/2687860975064432",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T09:50:16.438740+00:00"
         }
       },
       "en": {
@@ -15675,10 +15811,10 @@
       "updated_at": "2026-12-17T04:26:10.981591+00:00"
     },
     "pt": {
-      "series_number": 1,
-      "next_part": 5,
+      "series_number": 2,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-16T15:44:59.584169+00:00"
+      "updated_at": "2026-12-17T09:50:16.448204+00:00"
     },
     "fr": {
       "series_number": 2,

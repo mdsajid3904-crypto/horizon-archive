@@ -140,6 +140,25 @@
       "comment_text": "과학이 언젠가 항성 핵의 양자 터널링의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
       "retry_count": 0,
       "post_id": "122110588197570305"
+    },
+    {
+      "id": "youtube_pt_rlVPfDPlxsA",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "rlVPfDPlxsA",
+      "publish_at_utc": "2026-12-17T15:00:00Z",
+      "comment_text": "O que você acha sobre Esfera de Fótons do Buraco Negro? Compartilhe sua opinião para os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_2687860975064432",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2687860975064432",
+      "publish_at_utc": "2026-12-17T15:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Esfera de Fótons do Buraco Negro? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0,
+      "post_id": "122114708079554752"
     }
   ]
 }

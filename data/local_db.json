@@ -1109,6 +1109,14 @@
       "script_hash": "46432032dc11feebe0196f4b7f4f55d57410401294f3de5eec8c463682cf2d70",
       "video_type": "long",
       "created_at": "2026-12-17T17:44:55.889413+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetism-of-PSR-J1719-1438",
+      "core_subject": "Diamond Exoplanet Physics",
+      "title": "What Happens If An Entire Planet Is Made Of Solid Diamond?",
+      "script_hash": "79566c40badbc049f644388014948823a12730e1906bb3c0fcee61dd1abca700",
+      "video_type": "long",
+      "created_at": "2026-12-17T19:25:10.252131+00:00"
     }
   ],
   "used_media_ids": [
@@ -8371,6 +8379,26 @@
       "clip_id": "11008",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T17:35:49.900166+00:00"
+    },
+    {
+      "clip_id": "6897046",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T19:19:48.930684+00:00"
+    },
+    {
+      "clip_id": "8308438",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T19:20:40.707870+00:00"
+    },
+    {
+      "clip_id": "3292934",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T19:21:31.060062+00:00"
+    },
+    {
+      "clip_id": "3728911",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T19:22:23.399142+00:00"
     }
   ],
   "videos": [
@@ -14106,6 +14134,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-rogue-magnetism-of-PSR-J1719-1438",
+      "title": "What Happens If An Entire Planet Is Made Of Solid Diamond?",
+      "script_hash": "79566c40badbc049f644388014948823a12730e1906bb3c0fcee61dd1abca700",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetism-of-PSR-J1719-1438.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetism-of-PSR-J1719-1438_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "en",
+        "duration": 569.2087910000001,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the galactic plane, a celestial anomaly defies the known laws of planetary formation. Once a massive star, now reduced to a pulsar, this object orbits a companion that is no longer a planet, but a crystalline remnant of pure carbon, compressed into a diamond the size of Jupiter. The sheer density and gravitational interaction between these two bodies create a physics puzzle that challenges our understanding of stellar evolution and the lifecycle of binary systems.\n\nThis investigation explores the mechanical breakdown of a star-turned-diamond. We analyze the extreme pressures required to crystallize an entire world, the orbital instability governing its path, and the silence of a system that should have been torn apart by tidal forces. As the pulsar pulses with rhythmic intensity, the diamond companion remains an inert, glittering tomb of carbon, drifting through the void.\n\nDiscover the mechanics of stellar carbon conversion, the gravitational tethering of pulsar binaries, the spectral analysis of crystalline exoplanets, the decay of orbital angular momentum, and the implications of carbon-rich planetary remnants in our galaxy. Explore the chilling reality of worlds that exist as geological paradoxes.",
+          "hashtags": [
+            "#DiamondPlanet",
+            "#PulsarPhysics",
+            "#ExoplanetMystery",
+            "#CosmicAnomalies"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "pulsar",
+            "diamond planet"
+          ]
+        },
+        "facebook": {
+          "caption": "A star dies and leaves behind a ghost: a planet composed entirely of crystalline carbon, drifting in the dark. It is a world of impossible density, compressed by forces that should have shattered a planet into dust. Why does this diamond sphere persist in the shadow of a pulsar, and what does its existence tell us about the final stages of stellar life? Join the exploration of the galaxy's most precious and paradoxical graveyard. #DiamondPlanet #CosmicMystery #Astrophysics"
+        }
+      },
+      "id": "adbe222a68adc17476ed943987744a6d",
+      "created_at": "2026-12-17T19:25:10.300269+00:00",
+      "updated_at": "2026-12-17T19:34:32.731805+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -14152,7 +14224,7 @@
     },
     "video_generation_en_long": {
       "is_locked": false,
-      "locked_at": 1797364528.48129,
+      "locked_at": 1797534932.631998,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short3": {
@@ -15021,6 +15093,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T16:42:17.657810+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetism-of-PSR-J1719-1438",
+        "core_subject": "Diamond Exoplanet Physics",
+        "script_hash": "79566c40badbc049f644388014948823a12730e1906bb3c0fcee61dd1abca700",
+        "normalized_title": "what happens if an entire planet is made of solid diamond",
+        "description_signature": "7ec6c7bbfd720408528dd8d06d0ccfbad6bff63596b6b8be06098a263f984c18",
+        "description_preview": "Deep within the galactic plane, a celestial anomaly defies the known laws of planetary formation. Once a massive star, now reduced to a pulsar, this object orbits a companion that is no longer a planet, but a crystalline remnant of pure carbon, compressed into a diamond the size of Jupiter. The shee",
+        "hashtag_set": [
+          "#DiamondPlanet",
+          "#PulsarPhysics",
+          "#ExoplanetMystery",
+          "#CosmicAnomalies"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-17T19:25:10.252131+00:00"
       }
     ],
     "pt": [
@@ -16768,6 +16856,17 @@
           "fb_link": "https://www.facebook.com/reel/1161965846211813",
           "scheduled": true,
           "recorded_at": "2026-12-17T16:54:28.347373+00:00"
+        },
+        "long": {
+          "title": "What Happens If An Entire Planet Is Made Of Solid Diamond?",
+          "core_subject": "Diamond Exoplanet Physics",
+          "video_type": "medium",
+          "yt_video_id": "8hh3VwGj55w",
+          "yt_link": "https://www.youtube.com/watch?v=8hh3VwGj55w",
+          "fb_video_id": "30079043478354087",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/30079043478354087/",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T19:34:32.720116+00:00"
         }
       }
     }

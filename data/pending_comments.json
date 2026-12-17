@@ -111,6 +111,24 @@
       "publish_at_utc": "2026-12-17T23:00:00Z",
       "comment_text": "Você acha que a ciência vai explicar completamente Física Mineralógica de Cristais Auto-Organizáveis? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0
+    },
+    {
+      "id": "youtube_en_8hh3VwGj55w",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "8hh3VwGj55w",
+      "publish_at_utc": "2026-12-18T00:30:00Z",
+      "comment_text": "What fascinates you most about Diamond Exoplanet Physics? Share your theory below!\n\nExplore the full documentary series here: https://www.youtube.com/playlist?list=PLZD0J4LFUuDI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_30079043478354087",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "30079043478354087",
+      "publish_at_utc": "2026-12-18T00:30:00Z",
+      "comment_text": "Do you think science will ever fully explain Diamond Exoplanet Physics? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0
     }
   ]
 }

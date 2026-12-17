@@ -1045,6 +1045,14 @@
       "script_hash": "53a286ae72c0e649d70e57fb3512ba6c1b357f5f66e97d3674dd9ccb91803eb9",
       "video_type": "short",
       "created_at": "2026-12-17T09:45:27.342869+00:00"
+    },
+    {
+      "topic_slug": "super-critical-liquid-metal-tides",
+      "core_subject": "Supercritical Liquid Metal Tides in Exoplanet Interiors",
+      "title": "The Planets That Should Melt (Part 1/5)",
+      "script_hash": "4af824d44b4359b4b7c391387419025daafd55acd4b6f9a94f591eb9aa355949",
+      "video_type": "short",
+      "created_at": "2026-12-17T11:34:12.796342+00:00"
     }
   ],
   "used_media_ids": [
@@ -7937,6 +7945,66 @@
       "clip_id": "7733877",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T09:44:15.403034+00:00"
+    },
+    {
+      "clip_id": "7629045",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:32:22.558142+00:00"
+    },
+    {
+      "clip_id": "3359690",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:32:31.150890+00:00"
+    },
+    {
+      "clip_id": "8509243",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:32:40.313962+00:00"
+    },
+    {
+      "clip_id": "5445451",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:32:48.641584+00:00"
+    },
+    {
+      "clip_id": "4970738",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:32:56.937583+00:00"
+    },
+    {
+      "clip_id": "4455840",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:05.214425+00:00"
+    },
+    {
+      "clip_id": "1961538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:13.555765+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:21.599071+00:00"
+    },
+    {
+      "clip_id": "7629771",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:29.637168+00:00"
+    },
+    {
+      "clip_id": "7445243",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:38.029032+00:00"
+    },
+    {
+      "clip_id": "7772450",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:46.316860+00:00"
+    },
+    {
+      "clip_id": "4740401",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T11:33:55.117894+00:00"
     }
   ],
   "videos": [
@@ -13339,6 +13407,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "super-critical-liquid-metal-tides",
+      "title": "The Planets That Should Melt (Part 1/5)",
+      "script_hash": "4af824d44b4359b4b7c391387419025daafd55acd4b6f9a94f591eb9aa355949",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_super-critical-liquid-metal-tides.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short1",
+        "duration": 38.54,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within rogue exoplanets, liquid metal oceans are shifting in ways that defy current planetary formation models. This series investigates the extreme internal pressures creating these impossible tidal forces.\n* Interior pressures exceed one million times Earth's atmospheric pressure.\n* Liquid iron-nickel mixtures exhibit supercritical fluid properties.\n* Tidal heating rates suggest internal temperatures rivaling stellar cores.",
+          "hashtags": [
+            "#SupercriticalFluid",
+            "#ExoplanetGeology",
+            "#PlanetaryCore",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "exoplanet",
+            "geophysics",
+            "space mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Entire planetary cores are turning into liquid metal tides that shouldn't exist.\nWhat happens when a planet's gravity fights its own molten interior?"
+        }
+      },
+      "id": "dd0da5537f072a0c172fb460c338751f",
+      "created_at": "2026-12-17T11:34:12.833857+00:00",
+      "updated_at": "2026-12-17T11:40:01.467677+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13455,7 +13564,7 @@
     },
     "video_generation_en_short1": {
       "is_locked": false,
-      "locked_at": 1797251760.2461445,
+      "locked_at": 1797507067.022353,
       "locked_by": "shorts_short1"
     },
     "video_generation_fr_short2": {
@@ -14158,6 +14267,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-16T21:13:43.355940+00:00"
+      },
+      {
+        "topic_slug": "super-critical-liquid-metal-tides",
+        "core_subject": "Supercritical Liquid Metal Tides in Exoplanet Interiors",
+        "script_hash": "4af824d44b4359b4b7c391387419025daafd55acd4b6f9a94f591eb9aa355949",
+        "normalized_title": "the planets that should melt",
+        "description_signature": "dfbfcf39ee0a6ff4f05971b4819c4d387facc344ec4b6438bdd4725559ed9b1b",
+        "description_preview": "Deep within rogue exoplanets, liquid metal oceans are shifting in ways that defy current planetary formation models. This series investigates the extreme internal pressures creating these impossible tidal forces.\n* Interior pressures exceed one million times Earth's atmospheric pressure.\n* Liquid ir",
+        "hashtag_set": [
+          "#SupercriticalFluid",
+          "#ExoplanetGeology",
+          "#PlanetaryCore",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T11:34:12.796342+00:00"
       }
     ],
     "pt": [
@@ -15692,6 +15817,17 @@
           "fb_link": "https://www.facebook.com/reel/1505756628173078",
           "scheduled": true,
           "recorded_at": "2026-12-16T21:21:04.709106+00:00"
+        },
+        "short1": {
+          "title": "The Planets That Should Melt (Part 1/5)",
+          "core_subject": "Supercritical Liquid Metal Tides in Exoplanet Interiors",
+          "video_type": "short",
+          "yt_video_id": "3ThNYELWNGQ",
+          "yt_link": "https://www.youtube.com/shorts/3ThNYELWNGQ",
+          "fb_video_id": "1713225910344897",
+          "fb_link": "https://www.facebook.com/reel/1713225910344897",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T11:40:01.443704+00:00"
         }
       },
       "ja": {
@@ -15794,9 +15930,9 @@
     },
     "en": {
       "series_number": 2,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-16T16:49:07.542365+00:00"
+      "updated_at": "2026-12-17T11:40:01.456244+00:00"
     },
     "ja": {
       "series_number": 2,

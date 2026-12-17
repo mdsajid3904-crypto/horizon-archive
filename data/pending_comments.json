@@ -131,6 +131,25 @@
       "comment_text": "Você acha que a ciência vai explicar completamente Esfera de Fótons do Buraco Negro? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0,
       "post_id": "122114708079554752"
+    },
+    {
+      "id": "youtube_en_3ThNYELWNGQ",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "3ThNYELWNGQ",
+      "publish_at_utc": "2026-12-17T17:00:00Z",
+      "comment_text": "What is your take on Supercritical Liquid Metal Tides in Exoplanet Interiors? Share your thoughts as we uncover the next cosmic anomaly!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1713225910344897",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1713225910344897",
+      "publish_at_utc": "2026-12-17T17:00:00Z",
+      "comment_text": "Do you think science will ever fully explain Supercritical Liquid Metal Tides in Exoplanet Interiors? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0,
+      "post_id": "122110286751568246"
     }
   ]
 }

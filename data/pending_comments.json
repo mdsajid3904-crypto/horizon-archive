@@ -102,6 +102,25 @@
       "comment_text": "¿Crees que la ciencia logrará explicar por completo Astrosismología estelar? ¡Sigue nuestra página para no perderte el próximo episodio!",
       "retry_count": 0,
       "post_id": "122116623237551592"
+    },
+    {
+      "id": "youtube_ja_XDgzeoQap60",
+      "platform": "youtube",
+      "lang": "ja",
+      "video_id": "XDgzeoQap60",
+      "publish_at_utc": "2026-12-17T13:00:00Z",
+      "comment_text": "GKペルセウス座新星の異常活動についてどう考えますか？次の宇宙ミステリーもぜひお楽しみに！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1169047035914648",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1169047035914648",
+      "publish_at_utc": "2026-12-17T13:00:00Z",
+      "comment_text": "科学はいつの日かGKペルセウス座新星の異常活動の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122114797011570875"
     }
   ]
 }

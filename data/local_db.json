@@ -1021,6 +1021,14 @@
       "script_hash": "990c70d162cbc1585d82aa80b9be8a6979df2b132ba096e7894f39446d2fbc3b",
       "video_type": "short",
       "created_at": "2026-12-17T07:38:41.521754+00:00"
+    },
+    {
+      "topic_slug": "gk-persei-nova-remnant-paradox",
+      "core_subject": "GK Persei Nova Remnant Dynamics",
+      "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u653e\u3064\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\uff08\u7b2c3/5\u8a71\uff09",
+      "script_hash": "b37b443f83b2dc59a37c6b4dbcb16072c04f177d1a8d3951bbc4c128cefc4421",
+      "video_type": "short",
+      "created_at": "2026-12-17T07:50:11.040426+00:00"
     }
   ],
   "used_media_ids": [
@@ -7738,6 +7746,66 @@
       "clip_id": "200604",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T07:38:01.174189+00:00"
+    },
+    {
+      "clip_id": "8472080",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:47:39.747455+00:00"
+    },
+    {
+      "clip_id": "3156775",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:47:47.953304+00:00"
+    },
+    {
+      "clip_id": "8496026",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:47:56.235161+00:00"
+    },
+    {
+      "clip_id": "4702140",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:04.576615+00:00"
+    },
+    {
+      "clip_id": "6536782",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:12.888089+00:00"
+    },
+    {
+      "clip_id": "7743777",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:21.944768+00:00"
+    },
+    {
+      "clip_id": "11127",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:30.233662+00:00"
+    },
+    {
+      "clip_id": "4390973",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:38.525714+00:00"
+    },
+    {
+      "clip_id": "4663284",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:47.310920+00:00"
+    },
+    {
+      "clip_id": "3366587",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:48:55.665492+00:00"
+    },
+    {
+      "clip_id": "6485513",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:49:04.016370+00:00"
+    },
+    {
+      "clip_id": "10424088",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-17T07:49:12.297434+00:00"
     }
   ],
   "videos": [
@@ -13017,6 +13085,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "gk-persei-nova-remnant-paradox",
+      "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u653e\u3064\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\uff08\u7b2c3/5\u8a71\uff09",
+      "script_hash": "b37b443f83b2dc59a37c6b4dbcb16072c04f177d1a8d3951bbc4c128cefc4421",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_gk-persei-nova-remnant-paradox_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short3",
+        "duration": 36.89,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "GK Persei continues to defy stellar evolution models by emitting high-energy flares a century after its explosive death. This anomalous behavior challenges our fundamental understanding of white dwarf remnant dynamics and binary star accretion physics.\n\n- GK Persei exploded as a classical nova in 1901.\n- The remnant displays recurring, unexpected energetic outbursts.\n- Current models cannot account for the sustained accretion instability.",
+          "hashtags": [
+            "#GKPersei",
+            "#NovaRemnant",
+            "#StellarEvolution",
+            "#CosmicAnomaly"
+          ],
+          "tags": [
+            "GK Persei",
+            "Nova Remnant",
+            "space mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star officially declared dead in 1901 is inexplicably screaming with energy today.\nWhat mechanism is fueling this impossible resurrection from the grave of a supernova?"
+        }
+      },
+      "id": "a848162a3f631fa754c7eddabd2c9a17",
+      "created_at": "2026-12-17T07:50:11.075503+00:00",
+      "updated_at": "2026-12-17T07:58:15.836999+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -13118,7 +13227,7 @@
     },
     "video_generation_ja_short3": {
       "is_locked": false,
-      "locked_at": 1797407135.9943097,
+      "locked_at": 1797493617.780904,
       "locked_by": "shorts_short3"
     },
     "video_generation_ko_short3": {
@@ -14224,6 +14333,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-17T06:08:46.869339+00:00"
+      },
+      {
+        "topic_slug": "gk-persei-nova-remnant-paradox",
+        "core_subject": "GK Persei Nova Remnant Dynamics",
+        "script_hash": "b37b443f83b2dc59a37c6b4dbcb16072c04f177d1a8d3951bbc4c128cefc4421",
+        "normalized_title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u653e\u3064\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc \u7b2c3 5\u8a71",
+        "description_signature": "a8c4714d5c783fb91a23708973adf2c9d8e0a747d2d352d01f46f4405e558cc1",
+        "description_preview": "1901\u5e74\u306b\u7206\u767a\u3057\u3001\u6b7b\u3092\u8fce\u3048\u305f\u306f\u305a\u306e\u300cGK\u30da\u30eb\u30bb\u30a6\u30b9\u5ea7\u65b0\u661f\u300d\u3002\u3057\u304b\u3057\u3001100\u5e74\u4ee5\u4e0a\u304c\u7d4c\u904e\u3057\u305f\u73fe\u5728\u3082\u3001\u3053\u306e\u661f\u306f\u4e0d\u53ef\u89e3\u306a\u9ad8\u30a8\u30cd\u30eb\u30ae\u30fc\u30d5\u30ec\u30a2\u3092\u653e\u3061\u7d9a\u3051\u3066\u3044\u307e\u3059\u3002\u73fe\u5728\u306e\u6052\u661f\u9032\u5316\u30e2\u30c7\u30eb\u3067\u306f\u8aac\u660e\u304c\u3064\u304b\u306a\u3044\u3053\u306e\u7570\u5e38\u306a\u6319\u52d5\u306f\u3001\u767d\u8272\u77ee\u661f\u306e\u6b8b\u9ab8\u3084\u9023\u661f\u306e\u964d\u7740\u7269\u7406\u5b66\u3068\u3044\u3046\u5e38\u8b58\u3092\u6839\u5e95\u304b\u3089\u8986\u3059\u3082\u306e\u3067\u3059\u3002\u306a\u305c\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u518d\u3073\u76ee\u899a\u3081\u3001\u30a8\u30cd\u30eb\u30ae\u30fc\u3092\u653e\u3061\u7d9a\u3051\u308b\u306e\u304b\u3002\u305d\u306e\u8b0e\u306b\u8feb\u308a\u307e\u3059\u3002",
+        "hashtag_set": [
+          "#GK\u30da\u30eb\u30bb\u30a6\u30b9\u5ea7\u65b0\u661f",
+          "#\u65b0\u661f\u6b8b\u9ab8",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u6052\u661f\u9032\u5316\u8ad6"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-17T07:50:11.040426+00:00"
       }
     ],
     "ko": [
@@ -15335,6 +15460,17 @@
           "fb_link": "https://www.facebook.com/1480340638496773/videos/1149594771176189/",
           "scheduled": true,
           "recorded_at": "2026-12-17T06:17:08.587845+00:00"
+        },
+        "short3": {
+          "title": "100\u5e74\u524d\u306b\u6b7b\u3093\u3060\u306f\u305a\u306e\u661f\u304c\u653e\u3064\u7981\u65ad\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\uff08\u7b2c3/5\u8a71\uff09",
+          "core_subject": "GK Persei Nova Remnant Dynamics",
+          "video_type": "short",
+          "yt_video_id": "XDgzeoQap60",
+          "yt_link": "https://www.youtube.com/shorts/XDgzeoQap60",
+          "fb_video_id": "1169047035914648",
+          "fb_link": "https://www.facebook.com/reel/1169047035914648",
+          "scheduled": true,
+          "recorded_at": "2026-12-17T07:58:15.826901+00:00"
         }
       },
       "ko": {

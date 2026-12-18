@@ -1285,6 +1285,14 @@
       "script_hash": "f595b10a41a262d688b17b284df1ae7dea8903c8022680df4b888bcf9a1d0875",
       "video_type": "short",
       "created_at": "2026-12-18T18:36:19.417257+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-supermassive-black-hole-runaway-b3-1715",
+      "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+      "title": "A 20-Million-MPH Black Hole Is Currently Fleeing Its Galaxy",
+      "script_hash": "ee63e1239b3eebfd9d701250eeda53b62e3293be6a0cd15ebb0608eb6e1243d3",
+      "video_type": "long",
+      "created_at": "2026-12-18T19:26:34.536862+00:00"
     }
   ],
   "used_media_ids": [
@@ -9652,6 +9660,26 @@
       "clip_id": "1461288",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T17:37:48.613548+00:00"
+    },
+    {
+      "clip_id": "11029",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T19:21:15.511706+00:00"
+    },
+    {
+      "clip_id": "8149815",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T19:22:07.169983+00:00"
+    },
+    {
+      "clip_id": "8015974",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T19:22:58.435446+00:00"
+    },
+    {
+      "clip_id": "7677986",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T19:23:52.544270+00:00"
     }
   ],
   "videos": [
@@ -16303,6 +16331,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-supermassive-black-hole-runaway-b3-1715",
+      "title": "A 20-Million-MPH Black Hole Is Currently Fleeing Its Galaxy",
+      "script_hash": "ee63e1239b3eebfd9d701250eeda53b62e3293be6a0cd15ebb0608eb6e1243d3",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-supermassive-black-hole-runaway-b3-1715.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-supermassive-black-hole-runaway-b3-1715_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "en",
+        "duration": 547.0765,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A gargantuan object, millions of times the mass of our sun, has been violently ejected from the center of its home galaxy. This supermassive black hole is currently tearing through the intergalactic medium at speeds exceeding twenty million miles per hour, leaving a trail of compressed gas and newborn stars in its wake. It is a cosmic anomaly that defies the static laws of galactic evolution.\n\nAstronomers have tracked this runaway titan across vast distances, observing a wake of ionized gas that stretches for hundreds of thousands of light-years. This phenomenon, likely triggered by a triple-galactic collision, highlights the sheer kinetic violence hidden within the depths of the universe. The gravitational displacement required to launch such a massive structure suggests a scale of energy release rarely witnessed in the modern epoch.\n\nAs this dark behemoth continues its lonely trajectory, it serves as a stark reminder of the instability inherent in gravity-dominated systems. By studying this trajectory, researchers are uncovering the mechanisms that dictate how galaxies are dismantled and reshaped over eons. The physics governing this escape trajectory remain one of the most significant challenges to current models of galactic orbital dynamics.\n\nKey Discoveries:\n1. Ejection velocity reaching 1,600 kilometers per second.\n2. A trailing wake of star formation spanning 200,000 light-years.\n3. Origin traced to a three-body gravitational slingshot event.\n4. Anomalous thermal signatures detected within the compressed shock front.\n5. Evidence of a displaced galactic core lacking a central mass.\n\nKeywords: astrophysics, black hole dynamics, supermassive black hole, galactic evolution, deep space anomalies.",
+          "hashtags": [
+            "#CosmicAnomaly",
+            "#BlackHolePhysics",
+            "#SpaceDiscovery",
+            "#GalacticEvolution"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "black hole",
+            "galaxy"
+          ]
+        },
+        "facebook": {
+          "caption": "A celestial titan is on the run. Millions of times heavier than the sun, this supermassive black hole has been slingshot out of its galaxy at speeds that defy logic. It leaves behind a trail of fire and fractured stars, wandering the silent void of intergalactic space. What happens when the anchor of a galaxy decides to leave? #CosmicAnomaly #BlackHolePhysics #SpaceDiscovery"
+        }
+      },
+      "id": "b07c0f6098def2e1169b014f9ad13571",
+      "created_at": "2026-12-18T19:26:34.569854+00:00",
+      "updated_at": "2026-12-18T19:33:40.530326+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -16349,7 +16421,7 @@
     },
     "video_generation_en_long": {
       "is_locked": false,
-      "locked_at": 1797534932.631998,
+      "locked_at": 1797621468.128237,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short3": {
@@ -17410,6 +17482,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T16:34:55.246975+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-supermassive-black-hole-runaway-b3-1715",
+        "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+        "script_hash": "ee63e1239b3eebfd9d701250eeda53b62e3293be6a0cd15ebb0608eb6e1243d3",
+        "normalized_title": "a 20 million mph black hole is currently fleeing its galaxy",
+        "description_signature": "de3290a8d29d84fe9887c8f0dc7fd8538ccfb7ec95de9e76183dd04138a06459",
+        "description_preview": "A gargantuan object, millions of times the mass of our sun, has been violently ejected from the center of its home galaxy. This supermassive black hole is currently tearing through the intergalactic medium at speeds exceeding twenty million miles per hour, leaving a trail of compressed gas and newbo",
+        "hashtag_set": [
+          "#CosmicAnomaly",
+          "#BlackHolePhysics",
+          "#SpaceDiscovery",
+          "#GalacticEvolution"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-18T19:26:34.536862+00:00"
       }
     ],
     "pt": [
@@ -19576,6 +19664,17 @@
           "fb_link": "https://www.facebook.com/reel/1928195421885854",
           "scheduled": true,
           "recorded_at": "2026-12-18T16:45:52.667663+00:00"
+        },
+        "long": {
+          "title": "A 20-Million-MPH Black Hole Is Currently Fleeing Its Galaxy",
+          "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+          "video_type": "medium",
+          "yt_video_id": "F4-kfEZGYwc",
+          "yt_link": "https://www.youtube.com/watch?v=F4-kfEZGYwc",
+          "fb_video_id": "2107474613295673",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/2107474613295673/",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T19:33:40.517024+00:00"
         }
       }
     }

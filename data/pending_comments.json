@@ -132,6 +132,25 @@
       "comment_text": "Do you think science will ever fully explain Neutron Star Starquakes? Follow our page so you don't miss the next investigation!",
       "retry_count": 0,
       "post_id": "122110637193568246"
+    },
+    {
+      "id": "youtube_fr_Gry7MaLP_LA",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "Gry7MaLP_LA",
+      "publish_at_utc": "2026-12-18T17:15:00Z",
+      "comment_text": "Que pensez-vous de Un trou noir de lumière pure ? Partie 3/5 ? Partagez votre point de vue pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1863947991519701",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1863947991519701",
+      "publish_at_utc": "2026-12-18T17:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Un trou noir de lumière pure ? Partie 3/5 ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0,
+      "post_id": "122116164687560238"
     }
   ]
 }

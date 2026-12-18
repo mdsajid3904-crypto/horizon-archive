@@ -1269,6 +1269,14 @@
       "script_hash": "24e55d5f4726420cfa29d3ab1f9e4f18491056264a85e793e63b2ac81ed3b246",
       "video_type": "short",
       "created_at": "2026-12-18T16:34:55.246975+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-v1647-orionis",
+      "core_subject": "V1647 Orionis Light Echo Dynamics",
+      "title": "A Estrela que Pisca na Escurid\u00e3o Total",
+      "script_hash": "28936b4c217d413610c825e4a5123fb43a31b364c5137b5873bec8d06f3c13af",
+      "video_type": "long",
+      "created_at": "2026-12-18T17:43:58.040812+00:00"
     }
   ],
   "used_media_ids": [
@@ -9616,6 +9624,26 @@
       "clip_id": "565645",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T16:34:33.417827+00:00"
+    },
+    {
+      "clip_id": "3818894",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T17:34:59.053340+00:00"
+    },
+    {
+      "clip_id": "3012862",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T17:35:53.313129+00:00"
+    },
+    {
+      "clip_id": "8192037",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T17:36:53.839079+00:00"
+    },
+    {
+      "clip_id": "1461288",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T17:37:48.613548+00:00"
     }
   ],
   "videos": [
@@ -16182,6 +16210,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-v1647-orionis",
+      "title": "A Estrela que Pisca na Escurid\u00e3o Total",
+      "script_hash": "28936b4c217d413610c825e4a5123fb43a31b364c5137b5873bec8d06f3c13af",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-nebula-v1647-orionis_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-nebula-v1647-orionis_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "pt",
+        "duration": 565.715374,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the dark clouds of the Orion complex, a young stellar object defies the expected laws of accretion. V1647 Orionis does not merely shine; it pulsates with a rhythmic, inexplicable intensity that forces light to echo against surrounding dust, revealing a geometry that shouldn't exist in a star so young.\n\nThis phenomenon challenges our understanding of how stars transition from protostellar clouds to stable fusion. The light echoes travel through the interstellar medium like ripples in a pond, yet the source mechanism remains a silent, swirling mystery of gravitational instability and magnetic flux.\n\nWe examine the raw data from orbital observatories that captured these spectral shifts. From the sudden brightening of the nebula to the long-term dimming, this anomaly provides a rare, unfiltered look into the violent, unpredictable birth of a star system hidden within the cold, silent depths of the Orion constellation.\n\nKey Discoveries: 1. Unpredictable eruptive accretion cycles. 2. Light echoes mapping hidden dust architecture. 3. Magnetic field interference in stellar growth. 4. Spectral signatures of forbidden thermal spikes. 5. Rapid transition states in protostellar evolution.",
+          "hashtags": [
+            "#V1647Orionis",
+            "#CosmicAnomalies",
+            "#StellarEvolution",
+            "#DeepSpaceArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "V1647 Orionis",
+            "stellar birth"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep within the Orion nebula, a star is doing something that breaks the rules of stellar birth. It pulses with an intensity that shouldn't be possible, casting shadows through the interstellar dust in a rhythmic dance that has baffled observers for decades. What force could possibly drive a star to blink with such mechanical precision? The silence of the void hides a secret that is only now beginning to emerge from the darkness. #V1647Orionis #AstronomyMystery #DeepSpace"
+        }
+      },
+      "id": "51c6fb501ed2d88613ac9e4317e0994f",
+      "created_at": "2026-12-18T17:43:58.076378+00:00",
+      "updated_at": "2026-12-18T17:49:59.532462+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -16218,7 +16290,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797528600.115911,
+      "locked_at": 1797615062.1157873,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -17515,6 +17587,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T15:33:59.874012+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-nebula-v1647-orionis",
+        "core_subject": "V1647 Orionis Light Echo Dynamics",
+        "script_hash": "28936b4c217d413610c825e4a5123fb43a31b364c5137b5873bec8d06f3c13af",
+        "normalized_title": "a estrela que pisca na escurid\u00e3o total",
+        "description_signature": "88e6c8023cdc4f9c0b68ce2a0c35c88cc9f4458c7f7512d36c2344c64f921f54",
+        "description_preview": "Nas profundezas das nuvens escuras do complexo de \u00d3rion, um objeto estelar jovem desafia as leis da acre\u00e7\u00e3o. V1647 Orionis n\u00e3o apenas brilha; ela pulsa com uma intensidade r\u00edtmica e inexplic\u00e1vel que for\u00e7a a luz a ecoar contra a poeira circundante, revelando uma geometria que n\u00e3o deveria existir em u",
+        "hashtag_set": [
+          "#V1647Orionis",
+          "#EcosDeLuz",
+          "#NascimentoEstelar",
+          "#Mist\u00e9riosDoCosmo"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-18T17:43:58.040812+00:00"
       }
     ],
     "ja": [
@@ -19387,6 +19475,17 @@
           "fb_link": "https://www.facebook.com/reel/1518178383738960",
           "scheduled": true,
           "recorded_at": "2026-12-18T15:41:36.102810+00:00"
+        },
+        "long": {
+          "title": "A Estrela que Pisca na Escurid\u00e3o Total",
+          "core_subject": "V1647 Orionis Light Echo Dynamics",
+          "video_type": "medium",
+          "yt_video_id": "auHcpFUlxF4",
+          "yt_link": "https://www.youtube.com/watch?v=auHcpFUlxF4",
+          "fb_video_id": "1474987930982387",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/1474987930982387/",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T17:49:59.516607+00:00"
         }
       },
       "en": {

@@ -57,6 +57,24 @@
       "comment_text": "Do you think science will ever fully explain Acoustic Levitation in Planetary Nebulae? Follow our page so you don't miss the next investigation!",
       "retry_count": 0,
       "post_id": "122110732947568246"
+    },
+    {
+      "id": "youtube_pt_auHcpFUlxF4",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "auHcpFUlxF4",
+      "publish_at_utc": "2026-12-18T23:00:00Z",
+      "comment_text": "O que mais intriga você sobre Dinâmica de ecos de luz de V1647 Orionis? Compartilhe sua teoria nos comentários!\n\nAssista à coleção completa de documentários aqui: https://www.youtube.com/playlist?list=PLAWWIHKb-OXQ",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1474987930982387",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1474987930982387",
+      "publish_at_utc": "2026-12-18T23:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Dinâmica de ecos de luz de V1647 Orionis? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0
     }
   ]
 }

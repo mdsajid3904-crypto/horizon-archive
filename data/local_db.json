@@ -1149,6 +1149,14 @@
       "script_hash": "7700a7e5d1299a8c78ebd080531a17de51124b89ff417a712d5a33f168dec517",
       "video_type": "short",
       "created_at": "2026-12-18T04:20:47.149516+00:00"
+    },
+    {
+      "topic_slug": "stellar-coronal-mass-ejection-shockwave",
+      "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+      "title": "\u771f\u7a7a\u3092\u7a81\u304d\u629c\u3051\u308b\u7834\u58ca\u7684\u30a8\u30cd\u30eb\u30ae\u30fc\u3002\u661f\u304c\u653e\u3063\u305f\u300c\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\u300d\u306e\u8b0e",
+      "script_hash": "d0d598a12d6345e0c52b87706a4845cc31e8c57c3cb246defa20878134f1a587",
+      "video_type": "long",
+      "created_at": "2026-12-18T05:43:49.942195+00:00"
     }
   ],
   "used_media_ids": [
@@ -8601,6 +8609,61 @@
       "clip_id": "1066410",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T04:19:44.892381+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:37:07.536175+00:00"
+    },
+    {
+      "clip_id": "6888193",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:38:30.872204+00:00"
+    },
+    {
+      "clip_id": "1655504",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:38:41.011561+00:00"
+    },
+    {
+      "clip_id": "11186",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:38:52.847230+00:00"
+    },
+    {
+      "clip_id": "7497360",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:39:04.239118+00:00"
+    },
+    {
+      "clip_id": "1761027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:39:14.779547+00:00"
+    },
+    {
+      "clip_id": "11581",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:39:28.338214+00:00"
+    },
+    {
+      "clip_id": "11107",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:39:42.137599+00:00"
+    },
+    {
+      "clip_id": "11170",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:39:55.762789+00:00"
+    },
+    {
+      "clip_id": "6122257",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:40:09.414261+00:00"
+    },
+    {
+      "clip_id": "1335759",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T05:40:22.855675+00:00"
     }
   ],
   "videos": [
@@ -14544,6 +14607,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "stellar-coronal-mass-ejection-shockwave",
+      "title": "\u771f\u7a7a\u3092\u7a81\u304d\u629c\u3051\u308b\u7834\u58ca\u7684\u30a8\u30cd\u30eb\u30ae\u30fc\u3002\u661f\u304c\u653e\u3063\u305f\u300c\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\u300d\u306e\u8b0e",
+      "script_hash": "d0d598a12d6345e0c52b87706a4845cc31e8c57c3cb246defa20878134f1a587",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_stellar-coronal-mass-ejection-shockwave_ja.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_stellar-coronal-mass-ejection-shockwave_ja.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ja",
+        "duration": 351.440458,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Deep within the outer reaches of stellar physics, certain massive stars unleash sudden, invisible shockwaves that propagate through the cosmic void without losing momentum. These colossal outbursts challenge our understanding of stellar magnetohydrodynamics and plasma acceleration.\n\nResearchers utilizing deep-space telemetry have tracked massive coronal outbursts crossing light-years of interstellar space, maintaining velocities that defy standard thermodynamic decay models. The mechanisms driving these persistent acceleration fronts remain entirely unmapped by contemporary astrophysics.\n\nExplore the boundaries of extreme star physics and high-energy plasma mechanics as we examine the invisible forces reshaping our understanding of stellar evolution.\n\nVerified key discoveries include: anomalous plasma velocity retention across interstellar distances, unexpected magnetic field amplification during shock propagation, long-range energetic particle acceleration without dissipation, synchronized coronal mass ejection echoes, and unexplained bow shock formations in low-density vacuum regions.",
+          "hashtags": [
+            "#StellarPhysics",
+            "#CosmicShockwave",
+            "#Astrophysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "stellar physics",
+            "cosmic shockwave",
+            "astrophysics",
+            "science documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent star unleashes an invisible shockwave that crosses light-years of empty space without losing speed. What powers this impossible acceleration front? Uncover the physics of the void."
+        }
+      },
+      "id": "fc63a04b71ac65b713bdd95227d1f417",
+      "created_at": "2026-12-18T05:43:49.965177+00:00",
+      "updated_at": "2026-12-18T05:53:05.546881+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -14625,7 +14730,7 @@
     },
     "video_generation_ja_long": {
       "is_locked": false,
-      "locked_at": 1797485821.4498117,
+      "locked_at": 1797572082.4914174,
       "locked_by": "long_pipeline"
     },
     "video_generation_ko_long": {
@@ -15959,6 +16064,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T21:31:10.364653+00:00"
+      },
+      {
+        "topic_slug": "stellar-coronal-mass-ejection-shockwave",
+        "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+        "script_hash": "d0d598a12d6345e0c52b87706a4845cc31e8c57c3cb246defa20878134f1a587",
+        "normalized_title": "\u771f\u7a7a\u3092\u7a81\u304d\u629c\u3051\u308b\u7834\u58ca\u7684\u30a8\u30cd\u30eb\u30ae\u30fc \u661f\u304c\u653e\u3063\u305f \u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2 \u306e\u8b0e",
+        "description_signature": "6d9ef6051fee045ed8863bff7d34118fe25993fb619ec9daca22431f37e20817",
+        "description_preview": "\u6052\u661f\u7269\u7406\u5b66\u306e\u6df1\u6df5\u306b\u304a\u3044\u3066\u3001\u7279\u5b9a\u306e\u5de8\u5927\u306a\u6052\u661f\u305f\u3061\u304c\u3001\u5b87\u5b99\u306e\u865a\u7121\u3092\u7a81\u304d\u629c\u3051\u308b\u300c\u76ee\u306b\u898b\u3048\u306a\u3044\u885d\u6483\u6ce2\u300d\u3092\u653e\u3063\u3066\u3044\u308b\u3053\u3068\u304c\u5224\u660e\u3057\u307e\u3057\u305f\u3002\u9a5a\u304f\u3079\u304d\u3053\u3068\u306b\u3001\u3053\u308c\u3089\u306e\u885d\u6483\u6ce2\u306f\u52e2\u3044\u3092\u5931\u3046\u3053\u3068\u306a\u304f\u5e83\u5927\u306a\u771f\u7a7a\u3092\u4f1d\u64ad\u3057\u7d9a\u3051\u3066\u3044\u307e\u3059\u3002\u3053\u306e\u5de8\u5927\u306a\u7206\u767a\u73fe\u8c61\u306f\u3001\u73fe\u4ee3\u306e\u6052\u661f\u78c1\u6c17\u6d41\u4f53\u529b\u5b66\u3084\u30d7\u30e9\u30ba\u30de\u52a0\u901f\u306e\u5e38\u8b58\u3092\u6839\u5e95\u304b\u3089\u8986\u3059\u3082\u306e\u3067\u3059\u3002\n\n\u6df1\u5b87\u5b99\u30c6\u30ec\u30e1\u30c8\u30ea\u3092\u7528\u3044\u305f\u7814\u7a76\u306b\u3088\u308a\u3001\u3053\u308c\u3089\u306e\u30b3\u30ed\u30ca\u8cea\u91cf\u653e\u51fa\u304c\u4f55\u5149\u5e74\u3082\u306e\u661f\u9593\u7a7a\u9593\u3092\u6a2a\u65ad\u3057\u3001\u6a19\u6e96\u7684\u306a\u71b1\u529b\u5b66\u7684\u6e1b\u8870\u30e2\u30c7\u30eb\u3067\u306f\u8aac\u660e\u306e\u3064\u304b\u306a\u3044\u901f\u5ea6\u3092\u7dad\u6301\u3057\u3066\u3044\u308b\u3053\u3068\u304c\u8ffd\u8de1\u3055\u308c\u307e\u3057\u305f\u3002\u3053\u306e\u6301\u7d9a\u7684\u306a\u52a0\u901f\u30d5\u30ed\u30f3\u30c8\u3092\u7a81\u304d\u52d5\u304b\u3059\u30e1\u30ab\u30cb\u30ba\u30e0\u306f\u3001\u73fe\u4ee3\u306e\u5929\u4f53\u7269\u7406\u5b66\u306b\u304a\u3044\u3066\u3082\u672a\u3060\u89e3\u660e\u3055\u308c\u3066\u3044\u306a\u3044\u9818\u57df\u3067\u3059\u3002\n\n\u6975\u9650\u72b6\u614b\u306b\u3042\u308b\u6052\u661f",
+        "hashtag_set": [
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u5929\u4f53\u7269\u7406\u5b66",
+          "#\u6052\u661f\u7206\u767a",
+          "#\u30d7\u30e9\u30ba\u30de\u7269\u7406"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-18T05:43:49.942195+00:00"
       }
     ],
     "ko": [
@@ -17321,6 +17442,17 @@
           "fb_link": "https://www.facebook.com/reel/29619483751078431",
           "scheduled": true,
           "recorded_at": "2026-12-17T21:42:15.524541+00:00"
+        },
+        "long": {
+          "title": "\u771f\u7a7a\u3092\u7a81\u304d\u629c\u3051\u308b\u7834\u58ca\u7684\u30a8\u30cd\u30eb\u30ae\u30fc\u3002\u661f\u304c\u653e\u3063\u305f\u300c\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\u300d\u306e\u8b0e",
+          "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+          "video_type": "medium",
+          "yt_video_id": "EfWiXtcJeVY",
+          "yt_link": "https://www.youtube.com/watch?v=EfWiXtcJeVY",
+          "fb_video_id": "949071868217651",
+          "fb_link": "https://www.facebook.com/1480340638496773/videos/949071868217651/",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T05:53:05.536989+00:00"
         }
       },
       "ko": {

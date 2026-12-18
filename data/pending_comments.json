@@ -149,6 +149,25 @@
       "comment_text": "과학이 언젠가 마그네타 자기장 정체 현상의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
       "retry_count": 0,
       "post_id": "122110980513570305"
+    },
+    {
+      "id": "youtube_pt_gXtOxcz8haE",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "gXtOxcz8haE",
+      "publish_at_utc": "2026-12-18T15:00:00Z",
+      "comment_text": "O que você acha sobre Vazios de Matéria Bariônica Escura? Compartilhe sua opinião para os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1850206846213890",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1850206846213890",
+      "publish_at_utc": "2026-12-18T15:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Vazios de Matéria Bariônica Escura? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0,
+      "post_id": "122114990811554752"
     }
   ]
 }

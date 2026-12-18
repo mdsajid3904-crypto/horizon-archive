@@ -1229,6 +1229,14 @@
       "script_hash": "7c31e6fc687a043c09852d1020f14e4b1851025ec5e0c2099a1243578f46131f",
       "video_type": "short",
       "created_at": "2026-12-18T11:50:32.582301+00:00"
+    },
+    {
+      "topic_slug": "casimir-plate-resonance",
+      "core_subject": "Casimir Effect Plate Resonance",
+      "title": "\u00bfEl vac\u00edo empuja? La Fuerza de Casimir (Parte 1/5)",
+      "script_hash": "c11742bbfc87376b43242dd62182e32fdf3b3d7429c71465e2e8c1c20f60d668",
+      "video_type": "short",
+      "created_at": "2026-12-18T13:49:17.973925+00:00"
     }
   ],
   "used_media_ids": [
@@ -9271,6 +9279,66 @@
       "clip_id": "6988627",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T11:49:47.687796+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:46:54.078125+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:02.242254+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:10.441301+00:00"
+    },
+    {
+      "clip_id": "5129279",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:18.726518+00:00"
+    },
+    {
+      "clip_id": "117278",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:27.127665+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:35.421678+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:43.479020+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:51.588902+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:47:59.727645+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:48:07.885881+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:48:15.858525+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T13:48:24.042922+00:00"
     }
   ],
   "videos": [
@@ -15629,6 +15697,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "casimir-plate-resonance",
+      "title": "\u00bfEl vac\u00edo empuja? La Fuerza de Casimir (Parte 1/5)",
+      "script_hash": "c11742bbfc87376b43242dd62182e32fdf3b3d7429c71465e2e8c1c20f60d668",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_casimir-plate-resonance_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 45.82,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "The vacuum of space is not empty; it is a roiling, chaotic sea of fluctuating energy. We explore the physical force that pushes two uncharged plates together in total darkness.\n\n* Casimir effect creates real mechanical pressure from virtual particles.\n* Vacuum fluctuations exert force without any exchange of matter.\n* This phenomenon defies classical physics in sub-microscopic gaps.",
+          "hashtags": [
+            "#CasimirEffect",
+            "#QuantumVacuum",
+            "#ZeroPointEnergy",
+            "#PhysicsParadox"
+          ],
+          "tags": [
+            "quantum physics",
+            "vacuum energy",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "The vacuum of space is not empty\u2014it is pushing on everything.\nWhat happens when we measure the nothingness between two plates?"
+        }
+      },
+      "id": "d8943a76ef5715edf34d548cdc7751f6",
+      "created_at": "2026-12-18T13:49:18.006684+00:00",
+      "updated_at": "2026-12-18T13:55:52.346786+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15645,7 +15754,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797515428.3123064,
+      "locked_at": 1797601522.853945,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -16124,6 +16233,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T07:43:02.306336+00:00"
+      },
+      {
+        "topic_slug": "casimir-plate-resonance",
+        "core_subject": "Casimir Effect Plate Resonance",
+        "script_hash": "c11742bbfc87376b43242dd62182e32fdf3b3d7429c71465e2e8c1c20f60d668",
+        "normalized_title": "el vac\u00edo empuja la fuerza de casimir",
+        "description_signature": "4a089ec595b252e850da0fbc7a152ed9368be3a1ca1ffd5d1f5630634cc39080",
+        "description_preview": "El vac\u00edo del espacio no est\u00e1 vac\u00edo; es un mar ca\u00f3tico de energ\u00eda fluctuante. Exploramos la fuerza f\u00edsica que une dos placas sin carga en la oscuridad total.\n\n* El efecto cascimir crea presi\u00f3n mec\u00e1nica real a partir de part\u00edculas virtuales.\n* Las fluctuaciones del vac\u00edo ejercen fuerza sin intercambio",
+        "hashtag_set": [
+          "#EfectoCasimir",
+          "#VacioCuantico",
+          "#EnergiaDelPuntoCero",
+          "#ParadojaFisica"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T13:49:17.973925+00:00"
       }
     ],
     "fr": [
@@ -18704,6 +18829,21 @@
           "recorded_at": "2026-12-18T07:00:37.698152+00:00"
         }
       }
+    },
+    "2026-12-19": {
+      "es": {
+        "short2": {
+          "title": "\u00bfEl vac\u00edo empuja? La Fuerza de Casimir (Parte 1/5)",
+          "core_subject": "Casimir Effect Plate Resonance",
+          "video_type": "short",
+          "yt_video_id": "SM8_rLwlcLM",
+          "yt_link": "https://www.youtube.com/shorts/SM8_rLwlcLM",
+          "fb_video_id": "2597827220712216",
+          "fb_link": "https://www.facebook.com/reel/2597827220712216",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T13:55:52.312775+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -18715,9 +18855,9 @@
     },
     "es": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-18T07:46:48.433876+00:00"
+      "updated_at": "2026-12-18T13:55:52.328116+00:00"
     },
     "en": {
       "series_number": 2,

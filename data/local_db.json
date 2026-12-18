@@ -1181,6 +1181,14 @@
       "script_hash": "0fe344661538e22145bb3bc5cec093b3798f45a5a5c033c8e0200a4650170eef",
       "video_type": "short",
       "created_at": "2026-12-18T07:25:31.984520+00:00"
+    },
+    {
+      "topic_slug": "photon-sphere-stagnation",
+      "core_subject": "Photon Sphere Light Trapping",
+      "title": "Luz atrapada en el tiempo: La Esfera de Fotones (Parte 5/5)",
+      "script_hash": "468fc3e908127eac9c3555f8004516266fb9b4bed9d153c47c0449467b5ef20d",
+      "video_type": "short",
+      "created_at": "2026-12-18T07:43:02.306336+00:00"
     }
   ],
   "used_media_ids": [
@@ -8883,6 +8891,61 @@
       "clip_id": "2573724",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T07:24:54.839522+00:00"
+    },
+    {
+      "clip_id": "1219954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:04.181846+00:00"
+    },
+    {
+      "clip_id": "17832",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:12.728763+00:00"
+    },
+    {
+      "clip_id": "7194038",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:20.989673+00:00"
+    },
+    {
+      "clip_id": "4928400",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:29.084479+00:00"
+    },
+    {
+      "clip_id": "7917515",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:37.421919+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:45.542976+00:00"
+    },
+    {
+      "clip_id": "10102767",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:41:54.018339+00:00"
+    },
+    {
+      "clip_id": "7189712",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:42:02.241146+00:00"
+    },
+    {
+      "clip_id": "2038406",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:42:10.970635+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:42:19.258317+00:00"
+    },
+    {
+      "clip_id": "8332729",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:42:27.483630+00:00"
     }
   ],
   "videos": [
@@ -14995,6 +15058,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "photon-sphere-stagnation",
+      "title": "Luz atrapada en el tiempo: La Esfera de Fotones (Parte 5/5)",
+      "script_hash": "468fc3e908127eac9c3555f8004516266fb9b4bed9d153c47c0449467b5ef20d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_photon-sphere-stagnation_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 38.76,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Deep near a black hole, light particles are forced into a permanent, circular orbit, creating a shell of trapped history. This final investigation reveals the impossible physics of the photon sphere.\n- Photons orbit at 1.5 times the Schwarzschild radius.\n- Observers would see their own back by looking forward.\n- This region acts as a perfect, indestructible time-loop mirror.",
+          "hashtags": [
+            "#PhotonSphere",
+            "#BlackHolePhysics",
+            "#EventHorizon",
+            "#CosmicParadox"
+          ],
+          "tags": [
+            "space mystery",
+            "horizon archive",
+            "black hole",
+            "photon sphere",
+            "astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "Gravity is so intense here that light itself becomes a prisoner, orbiting forever in a perfect, glowing ring.\nCan information truly escape this eternal loop of light, or is history erased?"
+        }
+      },
+      "id": "d667674b0926a58a5d81bcacf693f7a8",
+      "created_at": "2026-12-18T07:43:02.328332+00:00",
+      "updated_at": "2026-12-18T07:46:48.444017+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15091,7 +15195,7 @@
     },
     "video_generation_es_short1": {
       "is_locked": false,
-      "locked_at": 1797492900.402785,
+      "locked_at": 1797579610.5203211,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short3": {
@@ -15474,6 +15578,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T13:54:13.769943+00:00"
+      },
+      {
+        "topic_slug": "photon-sphere-stagnation",
+        "core_subject": "Photon Sphere Light Trapping",
+        "script_hash": "468fc3e908127eac9c3555f8004516266fb9b4bed9d153c47c0449467b5ef20d",
+        "normalized_title": "luz atrapada en el tiempo la esfera de fotones",
+        "description_signature": "4c48327f58dc8995c10ac7086215358da9762742ba689299ad1e05445f1c0ab5",
+        "description_preview": "Cerca de un agujero negro, los fotones son forzados a una \u00f3rbita circular permanente, creando una capa de historia atrapada. Esta investigaci\u00f3n final revela la f\u00edsica imposible de la esfera de fotones.\n\n- Los fotones orbitan a 1.5 veces el radio de Schwarzschild.\n- Un observador ver\u00eda su propia espa",
+        "hashtag_set": [
+          "#EsferaDeFotones",
+          "#AgujeroNegro",
+          "#FisicaCuantica",
+          "#HorizonteDeSucesos"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T07:43:02.306336+00:00"
       }
     ],
     "fr": [
@@ -17740,6 +17860,17 @@
           "fb_link": "https://www.facebook.com/reel/2346045282602927",
           "scheduled": true,
           "recorded_at": "2026-12-17T13:58:02.185817+00:00"
+        },
+        "short1": {
+          "title": "Luz atrapada en el tiempo: La Esfera de Fotones (Parte 5/5)",
+          "core_subject": "Photon Sphere Light Trapping",
+          "video_type": "short",
+          "yt_video_id": "3jTP9JTWODA",
+          "yt_link": "https://www.youtube.com/shorts/3jTP9JTWODA",
+          "fb_video_id": "4809689235928779",
+          "fb_link": "https://www.facebook.com/reel/4809689235928779",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T07:46:48.421424+00:00"
         }
       },
       "fr": {
@@ -17918,10 +18049,10 @@
       "updated_at": "2026-12-18T07:00:37.716224+00:00"
     },
     "es": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-17T13:58:02.196842+00:00"
+      "updated_at": "2026-12-18T07:46:48.433876+00:00"
     },
     "en": {
       "series_number": 2,

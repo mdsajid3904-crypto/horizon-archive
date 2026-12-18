@@ -92,6 +92,25 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Matière étrange et étoiles à quarks ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122116051299560238"
+    },
+    {
+      "id": "youtube_es_3jTP9JTWODA",
+      "platform": "youtube",
+      "lang": "es",
+      "video_id": "3jTP9JTWODA",
+      "publish_at_utc": "2026-12-18T12:30:00Z",
+      "comment_text": "¿Qué opinas sobre Física de la Esfera de Fotones? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_4809689235928779",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "4809689235928779",
+      "publish_at_utc": "2026-12-18T12:30:00Z",
+      "comment_text": "¿Crees que la ciencia logrará explicar por completo Física de la Esfera de Fotones? ¡Sigue nuestra página para no perderte el próximo episodio!",
+      "retry_count": 0,
+      "post_id": "122116922403551592"
     }
   ]
 }

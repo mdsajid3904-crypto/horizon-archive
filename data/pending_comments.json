@@ -1,63 +1,6 @@
 {
   "comments": [
     {
-      "id": "youtube_de_J5Th2qyxd44",
-      "platform": "youtube",
-      "lang": "de",
-      "video_id": "J5Th2qyxd44",
-      "publish_at_utc": "2026-12-18T12:00:00Z",
-      "comment_text": "Was denkst du über Licht im Vakuum: Das Rätsel der Leere – Fall #03? Teile deine Gedanken zur nächsten kosmischen Entdeckung!",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_de_1761326578747811",
-      "platform": "facebook",
-      "lang": "de",
-      "video_id": "1761326578747811",
-      "publish_at_utc": "2026-12-18T12:00:00Z",
-      "comment_text": "Wird die Wissenschaft Licht im Vakuum: Das Rätsel der Leere – Fall #03 jemals vollständig erklären können? Folge unserer Seite für die nächsten Entdeckungen!",
-      "retry_count": 0,
-      "post_id": "122117642133554203"
-    },
-    {
-      "id": "youtube_fr_CALb0VbPwUg",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "CALb0VbPwUg",
-      "publish_at_utc": "2026-12-18T12:15:00Z",
-      "comment_text": "Que pensez-vous de Matière étrange et étoiles à quarks ? Partagez votre point de vue pour la suite de l'enquête !",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1480015294307860",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1480015294307860",
-      "publish_at_utc": "2026-12-18T12:15:00Z",
-      "comment_text": "Pensez-vous que la science expliquera un jour Matière étrange et étoiles à quarks ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
-      "retry_count": 0,
-      "post_id": "122116051299560238"
-    },
-    {
-      "id": "youtube_es_3jTP9JTWODA",
-      "platform": "youtube",
-      "lang": "es",
-      "video_id": "3jTP9JTWODA",
-      "publish_at_utc": "2026-12-18T12:30:00Z",
-      "comment_text": "¿Qué opinas sobre Física de la Esfera de Fotones? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_es_4809689235928779",
-      "platform": "facebook",
-      "lang": "es",
-      "video_id": "4809689235928779",
-      "publish_at_utc": "2026-12-18T12:30:00Z",
-      "comment_text": "¿Crees que la ciencia logrará explicar por completo Física de la Esfera de Fotones? ¡Sigue nuestra página para no perderte el próximo episodio!",
-      "retry_count": 0,
-      "post_id": "122116922403551592"
-    },
-    {
       "id": "youtube_ja_reLfZnw4u8c",
       "platform": "youtube",
       "lang": "ja",

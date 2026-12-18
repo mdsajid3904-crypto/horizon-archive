@@ -291,6 +291,49 @@ class DatabaseManager:
         entry = local.get("slot_registry", {}).get(publish_date_bdt, {}).get((lang or "en").lower(), {}).get(slot)
         return bool(entry and (entry.get("yt_video_id") or entry.get("fb_video_id")))
 
+    def check_short_cap_and_gap(
+        self,
+        lang: str,
+        target_utc: datetime,
+        max_per_24h: int = 3,
+        min_gap_hours: float = 3.75,
+    ) -> Tuple[bool, str]:
+        """
+        Enforces rolling 24h cap (<=3 Shorts/Reels) and minimum gap (>=3.75h) per language
+        to prevent calendar/timezone cap violations and reach-splitting clusters.
+        """
+        local = self._read_local()
+        reg = local.get("slot_registry", {})
+        lang_key = (lang or "en").lower()
+        target_ts = target_utc.astimezone(timezone.utc).timestamp()
+
+        short_times: List[float] = []
+        for date_str, langs_map in reg.items():
+            slots_map = (langs_map or {}).get(lang_key) or {}
+            for s_name, s_info in slots_map.items():
+                if s_name not in ("short1", "short2", "short3") or not isinstance(s_info, dict):
+                    continue
+                if not (s_info.get("yt_video_id") or s_info.get("fb_video_id")):
+                    continue
+                pub_iso = s_info.get("publish_at_utc") or s_info.get("recorded_at")
+                if pub_iso:
+                    try:
+                        dt = datetime.fromisoformat(str(pub_iso).replace("Z", "+00:00"))
+                        short_times.append(dt.astimezone(timezone.utc).timestamp())
+                    except Exception:
+                        pass
+
+        recent_24h = [t for t in short_times if abs(target_ts - t) <= 86400]
+        if len(recent_24h) >= max_per_24h:
+            return False, f"Rolling 24h cap reached ({len(recent_24h)}/{max_per_24h}) for {lang_key.upper()}"
+
+        for t in short_times:
+            gap_h = abs(target_ts - t) / 3600.0
+            if gap_h < min_gap_hours:
+                return False, f"Minimum Short gap < {min_gap_hours}h ({gap_h:.2f}h) for {lang_key.upper()}"
+
+        return True, "OK"
+
     # ==========================================
     # LAYER 3: Used Stock Media Tracking
     # ==========================================

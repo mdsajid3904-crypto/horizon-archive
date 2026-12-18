@@ -1,15 +1,6 @@
 {
   "comments": [
     {
-      "id": "youtube_en_rwB0SQzGg7g",
-      "platform": "youtube",
-      "lang": "en",
-      "video_id": "rwB0SQzGg7g",
-      "publish_at_utc": "2026-12-18T17:00:00Z",
-      "comment_text": "What is your take on Neutron Star Starquakes? Share your thoughts as we uncover the next cosmic anomaly!",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_en_1173603228592486",
       "platform": "facebook",
       "lang": "en",
@@ -20,15 +11,6 @@
       "post_id": "122110637193568246"
     },
     {
-      "id": "youtube_fr_Gry7MaLP_LA",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "Gry7MaLP_LA",
-      "publish_at_utc": "2026-12-18T17:15:00Z",
-      "comment_text": "Que pensez-vous de Un trou noir de lumière pure ? Partie 3/5 ? Partagez votre point de vue pour la suite de l'enquête !",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_fr_1863947991519701",
       "platform": "facebook",
       "lang": "fr",
@@ -37,15 +19,6 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Un trou noir de lumière pure ? Partie 3/5 ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122116164687560238"
-    },
-    {
-      "id": "youtube_es_SM8_rLwlcLM",
-      "platform": "youtube",
-      "lang": "es",
-      "video_id": "SM8_rLwlcLM",
-      "publish_at_utc": "2026-12-18T19:00:00Z",
-      "comment_text": "¿Qué opinas sobre ¿El vacío empuja? La Fuerza de Casimir? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
-      "retry_count": 0
     },
     {
       "id": "facebook_es_2597827220712216",
@@ -76,15 +49,6 @@
       "retry_count": 0
     },
     {
-      "id": "youtube_pt_P-FudujiBJQ",
-      "platform": "youtube",
-      "lang": "pt",
-      "video_id": "P-FudujiBJQ",
-      "publish_at_utc": "2026-12-18T21:00:00Z",
-      "comment_text": "O que você acha sobre Convecção de Fluidos Supercríticos em Anãs Brancas? Compartilhe sua opinião para os próximos mistérios!",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_pt_1518178383738960",
       "platform": "facebook",
       "lang": "pt",
@@ -95,15 +59,6 @@
       "post_id": "122115076383554752"
     },
     {
-      "id": "youtube_fr_AOKnPb4F-AI",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "AOKnPb4F-AI",
-      "publish_at_utc": "2026-12-18T21:15:00Z",
-      "comment_text": "Que pensez-vous de Anomalies de courbure géodésique dans le Supervide d'Eridanus ? Partagez votre point de vue pour la suite de l'enquête !",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_fr_1200573679135484",
       "platform": "facebook",
       "lang": "fr",
@@ -112,15 +67,6 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Anomalies de courbure géodésique dans le Supervide d'Eridanus ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122116319523560238"
-    },
-    {
-      "id": "youtube_en_m5bTOsNVAcM",
-      "platform": "youtube",
-      "lang": "en",
-      "video_id": "m5bTOsNVAcM",
-      "publish_at_utc": "2026-12-18T22:00:00Z",
-      "comment_text": "What is your take on Acoustic Levitation in Planetary Nebulae? Share your thoughts as we uncover the next cosmic anomaly!",
-      "retry_count": 0
     },
     {
       "id": "facebook_en_1928195421885854",

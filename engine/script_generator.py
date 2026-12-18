@@ -41,14 +41,10 @@ def format_series_badge(lang: str, part: int, total: int = 5) -> str:
     return tpl.format(part=part, total=total)
 
 TITLE_STYLES = [
-    "Curiosity Gap Question",
-    "Scale / Number Shock",
-    "What Happens If...",
-    "The Hidden Anomaly",
-    "Impossible Structure",
-    "Scientific Paradox",
-    "Unexplained Discovery",
-    "Extreme Boundary"
+    "Surprising Number / Scale Shock",
+    "Direct Curiosity Question",
+    "What If... Comparison",
+    "Little-Known Scientific Fact",
 ]
 
 
@@ -407,8 +403,8 @@ class ScriptGenerator:
 
         settings = db.get_dashboard_settings()
         last_style = settings.get("last_title_style", "")
-        available_styles = [s for s in TITLE_STYLES if s != last_style]
-        chosen_style = random.choice(available_styles)
+        idx = (TITLE_STYLES.index(last_style) + 1) % len(TITLE_STYLES) if last_style in TITLE_STYLES else 0
+        chosen_style = TITLE_STYLES[idx]
 
         s_info = series_info or db.get_next_series_info(lang)
         part_num = int(s_info.get("part", 1))
@@ -439,10 +435,10 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
 2. WORD COUNT & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 85 to 105 words (~30-38 seconds spoken). Split into 10 to 12 ultra-fast-paced scenes (~8-10 words each, every 2.5-3.5 seconds the visual changes!) so scrollers stay locked in to the very end.
-3. COLD-OPEN 3-SECOND HOOK: Scene 1 MUST hit immediately with the most mysterious fact, impossible paradox, or unanswered question. Strictly ZERO generic welcome or intro lines!
-4. 2-SECOND CLIFFHANGER CTA: The final 2 seconds MUST end on a razor-sharp curiosity cliffhanger tied to the next episode or full investigation — ZERO "like and subscribe", ZERO "follow me", ZERO "comment below".
-5. HIGH-CTR VIRAL TITLE (Style: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
-   - Spark deep curiosity and cleanly include the series tag ({part_label}) for non-teaser shorts. Never include any URL or link.
+3. COLD-OPEN 1.5s SCROLL-STOP HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 seconds with a punchy, bold visual hook and shocking fact — ZERO slow intro or "Welcome to".
+4. RE-WATCH & COMMENT-WORTHY ENDING: End the final scene with a natural, thought-provoking question or subtle perspective twist (NOT spammy "comment below" / "like and subscribe" bait) that sparks curiosity and re-watches.
+5. HIGH-CTR VIRAL TITLE (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
+   - Use ONLY the assigned angle ({chosen_style}) and NEVER repeat the same opening verb, adjective, or dramatic phrasing from recent titles. Include the series tag ({part_label}) for non-teaser shorts.
 6. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
 7. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
    - `visual_keywords`: 3-4 unambiguous inanimate visual nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears"). NEVER write ambiguous words like "person", "face", "human", "web", or "titan" alone!
@@ -540,6 +536,10 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
         result["series_part"] = part_num
         result["series_total"] = total_parts
         result["series_badge"] = format_series_badge("en", part_num, total_parts)
+        try:
+            db.update_dashboard_settings({"last_title_style": chosen_style})
+        except Exception:
+            pass
         return result
 
     def generate_long_script(self, custom_topic: Optional[str] = None, _retry: int = 0, lang: str = "en") -> Dict[str, Any]:
@@ -550,8 +550,8 @@ Ensure 10 to 12 scenes total and 85 to 105 narration words total.
 
         settings = db.get_dashboard_settings()
         last_style = settings.get("last_title_style", "")
-        available_styles = [s for s in TITLE_STYLES if s != last_style]
-        chosen_style = random.choice(available_styles)
+        idx = (TITLE_STYLES.index(last_style) + 1) % len(TITLE_STYLES) if last_style in TITLE_STYLES else 0
+        chosen_style = TITLE_STYLES[idx]
 
         prompt = f"""
 You are the executive documentary writer for "{BRAND_NAME}" — high-RPM, ultra-bingeable 8-12 minute YouTube documentaries.
@@ -667,8 +667,8 @@ Return valid JSON:
 
         settings = db.get_dashboard_settings()
         last_style = settings.get("last_title_style", "")
-        available_styles = [s for s in TITLE_STYLES if s != last_style]
-        chosen_style = random.choice(available_styles)
+        idx = (TITLE_STYLES.index(last_style) + 1) % len(TITLE_STYLES) if last_style in TITLE_STYLES else 0
+        chosen_style = TITLE_STYLES[idx]
 
         # Step 1: Generate Master Blueprint with 6 Acts outline
         blueprint_prompt = f"""
@@ -897,14 +897,15 @@ You are a top viral YouTube strategist and native copywriter for "{brand}" ({lan
 Adapt all titles, thumbnail headline, descriptions, and topic-specific hashtags into natural, high-CTR native {lang_name}.
 STRICT RULES:
 1. Everything MUST be 100% written in natural idiomatic {lang_name} — NO clunky machine typos, NO leftover English sentences!
-2. `thumbnail_title`: strictly 2 to 4 ultra-bold curiosity words in {lang_name}.
-3. `title`: engaging viral curiosity-gap title in {lang_name} (STRICTLY under 68 chars, ZERO URLs). {badge_rule}
+2. `thumbnail_title` & `hook_text`: strictly 2 to 5 ultra-bold curiosity words in {lang_name} (for thumbnail & 1.5s opening frame).
+3. `title`: engaging viral curiosity-gap title in {lang_name} (STRICTLY under 68 chars, ZERO URLs). Vary opening verbs & structure — NEVER repeat consecutive verbs/formulas (e.g., never repeat 'hurler'/'ELLE A HURLÉ' back-to-back). {badge_rule}
 {fb_caption_rule}
 5. Generate 4 UNIQUE, topic-specific YouTube hashtags in {lang_name} tailored strictly to this subject (not generic static tags; NO timestamps or chapters).
 6. Do NOT generate comment-bait lines ("comment below", "pinned comment", "like and subscribe").
 
 INPUT:
 Title: {master_script.get('title')}
+Opening Hook: {master_script.get('hook_text', master_script.get('thumbnail_title', ''))}
 Thumbnail Hook: {master_script.get('thumbnail_title', '')}
 Core Subject: {master_script.get('core_subject')}
 YouTube Description: {master_script.get('youtube_metadata', {}).get('description', '')}
@@ -915,6 +916,7 @@ Return ONLY valid JSON:
 {{
   "title": "Native Viral Title in {lang_name}",
   "core_subject": "Localized scientific subject name in {lang_name}",
+  "hook_text": "3-5 BOLD OPENING WORDS IN {lang_name}",
   "thumbnail_title": "2-4 BOLD WORDS",
   "youtube_metadata": {{
     "description": "Adapted YouTube description in {lang_name}",
@@ -951,6 +953,7 @@ Return ONLY valid JSON:
         translated_pkg["language"] = target_lang
         translated_pkg["title"] = _sanitize_title(translated_meta.get("title") or master_script.get("title", ""), max_chars=70)
         translated_pkg["core_subject"] = translated_meta.get("core_subject") or master_script.get("core_subject", "")
+        translated_pkg["hook_text"] = translated_meta.get("hook_text") or master_script.get("hook_text", "")
         translated_pkg["thumbnail_title"] = translated_meta.get("thumbnail_title") or master_script.get("thumbnail_title")
         if native_badge:
             translated_pkg["series_badge"] = native_badge

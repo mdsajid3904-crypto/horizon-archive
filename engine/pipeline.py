@@ -273,6 +273,12 @@ class VideoPipeline:
             print(f"[SKIP] Slot ({primary_lang.upper()}, {slot}, {publish_date_bdt}) already published! Blocking duplicate.")
             return {"status": "skipped_duplicate", "lang": primary_lang, "slot": slot, "date": publish_date_bdt}
 
+        if target_lang and not custom_topic:
+            cap_ok, cap_reason = db.check_short_cap_and_gap(primary_lang, pub_dt)
+            if not cap_ok:
+                print(f"[SKIP] Cap/Gap Safeguard triggered: {cap_reason}")
+                return {"status": "skipped_cap_guard", "lang": primary_lang, "slot": slot, "reason": cap_reason}
+
         lock_key = f"video_generation_{primary_lang}_{slot}" if target_lang else "video_generation"
         if not db.acquire_lock(lock_key, f"shorts_{slot}"):
             print(f"[WARN] Lock '{lock_key}' active. Continuing carefully...")
@@ -360,8 +366,9 @@ class VideoPipeline:
                 audio_mixer.mix_scene_audio(l_voice, l_scenes, l_scene_durs, l_mixed, lang=lang)
 
                 badge = pkg_script.get("series_badge") if slot != "short3" else None
+                hook_txt = pkg_script.get("hook_text") or " ".join((pkg_script.get("title") or "").split()[:5])
                 l_mp4 = video_composer.compose_final_video(
-                    rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=True, lang=lang, series_badge=badge
+                    rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=True, lang=lang, series_badge=badge, hook_text=hook_txt
                 )
                 l_linked = db.get_daily_long_video(lang, publish_date_bdt) if slot == "short3" else None
                 return lang, {
@@ -439,6 +446,7 @@ class VideoPipeline:
                             "title": ordered_pkgs[l_code].get("title", title),
                             "core_subject": core_subject,
                             "video_type": "short",
+                            "publish_at_utc": pub_dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                             "yt_video_id": yt_r.get("video_id"),
                             "yt_link": yt_r.get("link"),
                             "fb_video_id": fb_r.get("video_id"),

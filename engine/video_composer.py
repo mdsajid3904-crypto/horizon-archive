@@ -195,6 +195,7 @@ class VideoComposer:
         is_shorts: bool = True,
         lang: str = "en",
         series_badge: Optional[str] = None,
+        hook_text: Optional[str] = None,
     ) -> str:
         """
         Composes final MP4 with unique visual variation, native-script watermark,
@@ -242,7 +243,18 @@ class VideoComposer:
             f"shadowcolor=black@0.5:shadowx=2:shadowy=2"
         )
 
-        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..4.5s inside strict 80% width safe zone)
+        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..4.5s) & Immediate 1.5s Bold Scroll-Stop Hook
+        if is_shorts and hook_text:
+            hook_clean = " ".join(str(hook_text).strip().split())
+            if hook_clean:
+                hook_esc = escape_drawtext(hook_clean)
+                hook_sz = _fit_drawtext_fontsize(hook_clean, abs_font, max_safe_w, start_size=46, min_size=26)
+                filters.append(
+                    f"drawtext=text='{hook_esc}':"
+                    f"fontfile='{escaped_font}':fontsize={hook_sz}:fontcolor=#FFE600:"
+                    f"box=1:boxcolor=black@0.82:boxborderw=18:x=(w-text_w)/2:y=290:"
+                    f"enable='between(t,0,1.6)'"
+                )
         if is_shorts and series_badge:
             badge_esc = escape_drawtext(series_badge)
             badge_sz = _fit_drawtext_fontsize(series_badge, abs_font, max_safe_w, start_size=34, min_size=22)

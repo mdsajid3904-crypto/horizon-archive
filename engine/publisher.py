@@ -222,7 +222,6 @@ class SocialPublisher:
                         playlist_id = add_video_to_youtube_master_playlist(lang, video_id, access_token=token)
                     except Exception as pe:
                         print(f"[WARN] Master playlist error [{lang.upper()}]: {pe}")
-                if video_id:
                     try:
                         eff_pub_utc = schedule_time_utc if (should_schedule and schedule_time_utc) else datetime.now(timezone.utc)
                         c_text = build_first_comment(

@@ -46,9 +46,11 @@ BANNED_HALAL_TAGS = {
     "musician", "band", "saxophone", "trumpet", "flute",
     "watermark", "logo", "text", "subscribe", "intro", "outro", "greenscreen",
     "mockup", "typography", "banner", "lowerthird", "youtube", "tiktok",
-    # Irrelevant urban/indoor/bulb clips that pollute space/ocean queries
+    # Irrelevant urban/indoor/bulb/matchstick clips that pollute space/ocean queries
     "hotel", "elevator", "office", "bedroom", "livingroom", "kitchen", "restaurant",
     "shopping", "mall", "lobby", "apartment", "fashion", "wedding", "party", "bulb",
+    "matchstick", "matches", "candle", "lighter", "fireplace", "campfire", "cigarette",
+    "lamp", "desk", "paper", "book", "toy", "plastic", "bottle", "cup",
 }
 
 NO_HUMAN_AI_CLAUSE = (
@@ -71,6 +73,9 @@ AMBIGUOUS_QUERY_MAP = {
     "lightbulb": "supernova starlight plasma corona",
     "mercury": "scorched cratered planet surface",
     "iris": "spiral galaxy cosmic dust",
+    "fire": "solar flare coronal plasma",
+    "flame": "stellar nebula plasma",
+    "match": "supernova starlight plasma corona",
 }
 
 

@@ -1317,6 +1317,14 @@
       "script_hash": "ff34c70b2438b682a1f9b59d7d2e9d50b3977d60f03d679074811199ce36694b",
       "video_type": "short",
       "created_at": "2026-12-18T21:27:43.774501+00:00"
+    },
+    {
+      "topic_slug": "baryonic-mass-deficit-anomaly",
+      "core_subject": "Missing Baryonic Mass",
+      "title": "\uc6b0\uc8fc \ubb3c\uc9c8\uc758 \uc808\ubc18\uc774 \uc0ac\ub77c\uc84c\ub2e4? (\ud30c\ud2b8 1/5)",
+      "script_hash": "b1dfe72e71798e03305b7eca67ea95ed25113b48550e529b544108bcaefe04e2",
+      "video_type": "short",
+      "created_at": "2026-12-18T22:04:53.329625+00:00"
     }
   ],
   "used_media_ids": [
@@ -16562,6 +16570,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "baryonic-mass-deficit-anomaly",
+      "title": "\uc6b0\uc8fc \ubb3c\uc9c8\uc758 \uc808\ubc18\uc774 \uc0ac\ub77c\uc84c\ub2e4? (\ud30c\ud2b8 1/5)",
+      "script_hash": "b1dfe72e71798e03305b7eca67ea95ed25113b48550e529b544108bcaefe04e2",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_baryonic-mass-deficit-anomaly_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short1",
+        "duration": 37.92,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Half of the ordinary matter predicted by cosmological models has vanished from observation. We investigate the invisible signature of the universe's greatest structural void.\n- Ordinary matter accounts for only 5% of cosmic density\n- Half of all expected baryons are currently undetected\n- Intergalactic filaments hold the key to this mass",
+          "hashtags": [
+            "#CosmicMystery",
+            "#BaryonDeficit",
+            "#DeepSpaceAnomaly",
+            "#MissingMatter"
+          ],
+          "tags": [
+            "cosmology",
+            "missing matter",
+            "baryons",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Half of all ordinary matter in the universe is nowhere to be found.\nWhat if the foundation of our reality is hiding in plain sight?"
+        }
+      },
+      "id": "a1b2763c4aaf6bc9113f901f055496ca",
+      "created_at": "2026-12-18T22:04:53.368175+00:00",
+      "updated_at": "2026-12-18T22:16:14.128884+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16628,7 +16677,7 @@
     },
     "video_generation_ko_short1": {
       "is_locked": false,
-      "locked_at": 1797545007.910283,
+      "locked_at": 1797631269.8565104,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short2": {
@@ -18571,6 +18620,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T08:24:12.391701+00:00"
+      },
+      {
+        "topic_slug": "baryonic-mass-deficit-anomaly",
+        "core_subject": "Missing Baryonic Mass",
+        "script_hash": "b1dfe72e71798e03305b7eca67ea95ed25113b48550e529b544108bcaefe04e2",
+        "normalized_title": "\uc6b0\uc8fc \ubb3c\uc9c8\uc758 \uc808\ubc18\uc774 \uc0ac\ub77c\uc84c\ub2e4 \ud30c\ud2b8 1 5",
+        "description_signature": "174b1f01727b6e68aa03944646b419b9e7084637564ce2c8286555fa9c47830d",
+        "description_preview": "\uc6b0\uc8fc\ub860\uc801 \ubaa8\ub378\uc774 \uc608\uce21\ud55c \uc77c\ubc18 \ubb3c\uc9c8\uc758 \uc808\ubc18\uc774 \uad00\uce21\uc0c1\uc5d0\uc11c \uc644\uc804\ud788 \uc790\ucde8\ub97c \uac10\ucdc4\uc2b5\ub2c8\ub2e4. \uc6b0\uc8fc \ucd5c\ub300\uc758 \uad6c\uc870\uc801 \uacf5\ud5c8 \uc18d\uc5d0 \uc228\uaca8\uc9c4 \ubcf4\uc774\uc9c0 \uc54a\ub294 \ud754\uc801\uc744 \ucd94\uc801\ud569\ub2c8\ub2e4. \uc77c\ubc18 \ubb3c\uc9c8\uc740 \uc6b0\uc8fc \ubc00\ub3c4\uc758 \ub2e8 5%\uc5d0 \ubd88\uacfc\ud558\uba70, \uc608\uce21\ub41c \ubc14\ub9ac\uc628\uc758 \uc808\ubc18\uc740 \uc5ec\uc804\ud788 \ubc1c\uacac\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4. \uc740\ud558 \uac04 \ud544\ub77c\uba58\ud2b8\uac00 \uc774 \uac70\ub300\ud55c \uc9c8\ub7c9\uc758 \uc5f4\uc1e0\ub97c \uc950\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ubc14\ub9ac\uc628\uacb0\ud54d",
+          "#\uc554\ud751\ubb3c\uc9c8",
+          "#\uc6b0\uc8fc\ub860"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T22:04:53.329625+00:00"
       }
     ]
   },
@@ -19949,6 +20014,20 @@
           "scheduled": true,
           "recorded_at": "2026-12-18T21:39:27.441050+00:00"
         }
+      },
+      "ko": {
+        "short1": {
+          "title": "\uc6b0\uc8fc \ubb3c\uc9c8\uc758 \uc808\ubc18\uc774 \uc0ac\ub77c\uc84c\ub2e4? (\ud30c\ud2b8 1/5)",
+          "core_subject": "Missing Baryonic Mass",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T03:30:00Z",
+          "yt_video_id": "sNSGwkhLJV4",
+          "yt_link": "https://www.youtube.com/shorts/sNSGwkhLJV4",
+          "fb_video_id": "1681126106845014",
+          "fb_link": "https://www.facebook.com/reel/1681126106845014",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T22:16:14.091765+00:00"
+        }
       }
     }
   },
@@ -19979,9 +20058,9 @@
     },
     "ko": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-18T04:25:22.740459+00:00"
+      "updated_at": "2026-12-18T22:16:14.112188+00:00"
     },
     "pt": {
       "series_number": 2,

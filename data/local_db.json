@@ -1301,6 +1301,14 @@
       "script_hash": "f1573569af9d01e0eab82c55d5188467d8179f601a2acea224567496987003df",
       "video_type": "short",
       "created_at": "2026-12-18T19:40:28.875119+00:00"
+    },
+    {
+      "topic_slug": "hyper-velocity-supermassive-black-hole-ejection",
+      "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+      "title": "A 20-Million-MPH Black Hole Is Fleeing Its Galaxy (5/5)",
+      "script_hash": "ac94ac52cece000de4f997db1a12be8bf917e24e862a4948db56081b8199f60b",
+      "video_type": "short",
+      "created_at": "2026-12-18T21:07:00.018141+00:00"
     }
   ],
   "used_media_ids": [
@@ -16424,6 +16432,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "hyper-velocity-supermassive-black-hole-ejection",
+      "title": "A 20-Million-MPH Black Hole Is Fleeing Its Galaxy (5/5)",
+      "script_hash": "ac94ac52cece000de4f997db1a12be8bf917e24e862a4948db56081b8199f60b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_hyper-velocity-supermassive-black-hole-ejection.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short3",
+        "duration": 41.81,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A supermassive singularity is tearing through intergalactic space, leaving a trail of newborn stars in its wake. This cosmic anomaly challenges our understanding of galactic stability and gravitational physics.\n- Velocity clocked at 20 million miles per hour.\n- The object is leaving a massive wake of compressed gas.\n- It was likely ejected during a three-way galactic collision.",
+          "hashtags": [
+            "#BlackHole",
+            "#Hypervelocity",
+            "#CosmicAnomaly",
+            "#DeepSpace"
+          ],
+          "tags": [
+            "space mystery",
+            "black hole",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A supermassive black hole is currently fleeing its home galaxy at 20 million miles per hour.\nWhat could possibly possess the gravitational force to launch a billion-solar-mass titan into the void?"
+        }
+      },
+      "id": "8259b7a8726834be1155e7c3dcda2e6a",
+      "created_at": "2026-12-18T21:07:00.068359+00:00",
+      "updated_at": "2026-12-18T21:18:52.221882+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16480,7 +16529,7 @@
     },
     "video_generation_en_short3": {
       "is_locked": false,
-      "locked_at": 1797541655.9643848,
+      "locked_at": 1797627844.4227207,
       "locked_by": "shorts_short3"
     },
     "video_generation_ja_short1": {
@@ -17547,6 +17596,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-18T19:26:34.536862+00:00"
+      },
+      {
+        "topic_slug": "hyper-velocity-supermassive-black-hole-ejection",
+        "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+        "script_hash": "ac94ac52cece000de4f997db1a12be8bf917e24e862a4948db56081b8199f60b",
+        "normalized_title": "a 20 million mph black hole is fleeing its galaxy 5 5",
+        "description_signature": "34e5353eb46607fc244f002af0cfd9da5988bfe6d2f90936dfb78865c5971696",
+        "description_preview": "A supermassive singularity is tearing through intergalactic space, leaving a trail of newborn stars in its wake. This cosmic anomaly challenges our understanding of galactic stability and gravitational physics.\n- Velocity clocked at 20 million miles per hour.\n- The object is leaving a massive wake o",
+        "hashtag_set": [
+          "#BlackHole",
+          "#Hypervelocity",
+          "#CosmicAnomaly",
+          "#DeepSpace"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T21:07:00.018141+00:00"
       }
     ],
     "pt": [
@@ -19752,6 +19817,18 @@
           "fb_link": "https://www.facebook.com/1461566567041140/videos/2107474613295673/",
           "scheduled": true,
           "recorded_at": "2026-12-18T19:33:40.517024+00:00"
+        },
+        "short3": {
+          "title": "A 20-Million-MPH Black Hole Is Fleeing Its Galaxy (5/5)",
+          "core_subject": "Hyper-velocity Supermassive Black Hole ejection",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T02:30:00Z",
+          "yt_video_id": "-yeKxZf3Yy0",
+          "yt_link": "https://www.youtube.com/shorts/-yeKxZf3Yy0",
+          "fb_video_id": "2426129321463307",
+          "fb_link": "https://www.facebook.com/reel/2426129321463307",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T21:18:52.204442+00:00"
         }
       }
     }

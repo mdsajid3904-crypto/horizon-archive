@@ -1245,6 +1245,14 @@
       "script_hash": "69d8858c2a7e03bcee204b06f0e190234d7af6bb0c49268ded175139b9b38547",
       "video_type": "long",
       "created_at": "2026-12-18T14:16:24.314658+00:00"
+    },
+    {
+      "topic_slug": "super-critical-fluid-convection",
+      "core_subject": "Supercritical Fluid Convection in White Dwarf Cores",
+      "title": "Estrela morta ferve por dentro? Parte 3/5",
+      "script_hash": "bba7a2e72410b25b9850b78380d45a6ab87d268f4f519b76fae5683e3a5e053b",
+      "video_type": "short",
+      "created_at": "2026-12-18T15:33:59.874012+00:00"
     }
   ],
   "used_media_ids": [
@@ -9422,6 +9430,66 @@
       "clip_id": "2568412",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T14:10:50.440403+00:00"
+    },
+    {
+      "clip_id": "6201464",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:31:21.254069+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:31:29.629517+00:00"
+    },
+    {
+      "clip_id": "6803696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:31:37.988899+00:00"
+    },
+    {
+      "clip_id": "9364066",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:31:46.086664+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:31:54.331845+00:00"
+    },
+    {
+      "clip_id": "7313276",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:03.148355+00:00"
+    },
+    {
+      "clip_id": "7468596",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:11.446476+00:00"
+    },
+    {
+      "clip_id": "63190",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:19.887528+00:00"
+    },
+    {
+      "clip_id": "4988319",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:28.224385+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:36.375686+00:00"
+    },
+    {
+      "clip_id": "1850081",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:44.467388+00:00"
+    },
+    {
+      "clip_id": "2745257",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:32:52.920497+00:00"
     }
   ],
   "videos": [
@@ -15865,6 +15933,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "super-critical-fluid-convection",
+      "title": "Estrela morta ferve por dentro? Parte 3/5",
+      "script_hash": "bba7a2e72410b25b9850b78380d45a6ab87d268f4f519b76fae5683e3a5e053b",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_super-critical-fluid-convection_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short2",
+        "duration": 41.54,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within a cooling white dwarf, physics reaches a breaking point where matter behaves like both liquid and gas. This anomalous convection cycle refuses to stop, defying standard stellar cooling models.\n* Supercritical fluids lack distinct phase boundaries.\n* Core temperatures remain unexpectedly stable for eons.\n* Convection currents generate unexplained magnetic pulses.",
+          "hashtags": [
+            "#WhiteDwarf",
+            "#StellarPhysics",
+            "#SupercriticalFluid",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "white dwarf",
+            "stellar evolution",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star's heart is boiling with a fluid that shouldn't exist.\nWhat happens when the laws of thermodynamics simply stop applying?"
+        }
+      },
+      "id": "bf3fcf58492720940363aa32fbba4a05",
+      "created_at": "2026-12-18T15:33:59.904122+00:00",
+      "updated_at": "2026-12-18T15:41:36.130050+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15996,7 +16105,7 @@
     },
     "video_generation_pt_short2": {
       "is_locked": false,
-      "locked_at": 1797521420.0437067,
+      "locked_at": 1797607783.7303119,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_short1": {
@@ -17150,6 +17259,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T09:43:22.332826+00:00"
+      },
+      {
+        "topic_slug": "super-critical-fluid-convection",
+        "core_subject": "Supercritical Fluid Convection in White Dwarf Cores",
+        "script_hash": "bba7a2e72410b25b9850b78380d45a6ab87d268f4f519b76fae5683e3a5e053b",
+        "normalized_title": "estrela morta ferve por dentro",
+        "description_signature": "29b53221c7c0f75a0c40f17dce38abe8498bac24c93ff7eef4bd5f221ba36376",
+        "description_preview": "Nas profundezas de uma an\u00e3 branca em resfriamento, a f\u00edsica atinge um ponto de ruptura onde a mat\u00e9ria se comporta simultaneamente como l\u00edquido e g\u00e1s. Esse ciclo de convec\u00e7\u00e3o an\u00f4malo recusa-se a parar, desafiando os modelos padr\u00e3o de resfriamento estelar.\n\n* Fluidos supercr\u00edticos n\u00e3o possuem limites ",
+        "hashtag_set": [
+          "#An\u00e3Branca",
+          "#F\u00edsicaEstelar",
+          "#Mist\u00e9rioC\u00f3smico",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T15:33:59.874012+00:00"
       }
     ],
     "ja": [
@@ -18999,6 +19124,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-18T14:24:15.639588+00:00"
         }
+      },
+      "pt": {
+        "short2": {
+          "title": "Estrela morta ferve por dentro? Parte 3/5",
+          "core_subject": "Supercritical Fluid Convection in White Dwarf Cores",
+          "video_type": "short",
+          "yt_video_id": "P-FudujiBJQ",
+          "yt_link": "https://www.youtube.com/shorts/P-FudujiBJQ",
+          "fb_video_id": "1518178383738960",
+          "fb_link": "https://www.facebook.com/reel/1518178383738960",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T15:41:36.102810+00:00"
+        }
       }
     }
   },
@@ -19035,9 +19173,9 @@
     },
     "pt": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-18T09:49:21.192612+00:00"
+      "updated_at": "2026-12-18T15:41:36.117560+00:00"
     },
     "fr": {
       "series_number": 2,

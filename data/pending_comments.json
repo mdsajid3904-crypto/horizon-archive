@@ -93,6 +93,25 @@
       "publish_at_utc": "2026-12-18T19:15:00Z",
       "comment_text": "Pensez-vous que la science expliquera un jour Anomalies de courbure géodésique dans le supervide d'Éridan ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0
+    },
+    {
+      "id": "youtube_pt_P-FudujiBJQ",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "P-FudujiBJQ",
+      "publish_at_utc": "2026-12-18T21:00:00Z",
+      "comment_text": "O que você acha sobre Convecção de Fluidos Supercríticos em Anãs Brancas? Compartilhe sua opinião para os próximos mistérios!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1518178383738960",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1518178383738960",
+      "publish_at_utc": "2026-12-18T21:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Convecção de Fluidos Supercríticos em Anãs Brancas? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0,
+      "post_id": "122115076383554752"
     }
   ]
 }

@@ -1157,6 +1157,14 @@
       "script_hash": "d0d598a12d6345e0c52b87706a4845cc31e8c57c3cb246defa20878134f1a587",
       "video_type": "long",
       "created_at": "2026-12-18T05:43:49.942195+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-b-field-anomaly",
+      "core_subject": "Magnetar Magnetic Field Stagnation",
+      "title": "\uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uba48\ucdc4\ub2e4: \uc808\ub300 \uc5bc\uc5b4\ubd99\uc740 \ub9c8\uadf8\ub124\ud0c0\uc758 \uc790\uae30\uc7a5",
+      "script_hash": "4bb7ded6f4ea4b98fead27ceb028c989f9d3c012c3818dcee0772edfa4e1b9c3",
+      "video_type": "long",
+      "created_at": "2026-12-18T06:17:22.596915+00:00"
     }
   ],
   "used_media_ids": [
@@ -8664,6 +8672,81 @@
       "clip_id": "1335759",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T05:40:22.855675+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:07:48.380053+00:00"
+    },
+    {
+      "clip_id": "1846734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:10:19.262775+00:00"
+    },
+    {
+      "clip_id": "933577",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:10:32.727653+00:00"
+    },
+    {
+      "clip_id": "4518359",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:10:48.363808+00:00"
+    },
+    {
+      "clip_id": "7687604",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:11:03.410259+00:00"
+    },
+    {
+      "clip_id": "2508931",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:11:16.902156+00:00"
+    },
+    {
+      "clip_id": "2635217",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:11:31.249015+00:00"
+    },
+    {
+      "clip_id": "1654074",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:11:44.812064+00:00"
+    },
+    {
+      "clip_id": "1601387",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:11:59.489761+00:00"
+    },
+    {
+      "clip_id": "6047465",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:12:13.284700+00:00"
+    },
+    {
+      "clip_id": "7322223",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:12:27.580876+00:00"
+    },
+    {
+      "clip_id": "14979",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:12:42.814450+00:00"
+    },
+    {
+      "clip_id": "4629347",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:12:57.168328+00:00"
+    },
+    {
+      "clip_id": "10398079",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:13:10.349040+00:00"
+    },
+    {
+      "clip_id": "11052",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:13:24.512781+00:00"
     }
   ],
   "videos": [
@@ -14649,6 +14732,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-b-field-anomaly",
+      "title": "\uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uba48\ucdc4\ub2e4: \uc808\ub300 \uc5bc\uc5b4\ubd99\uc740 \ub9c8\uadf8\ub124\ud0c0\uc758 \uc790\uae30\uc7a5",
+      "script_hash": "4bb7ded6f4ea4b98fead27ceb028c989f9d3c012c3818dcee0772edfa4e1b9c3",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetar-b-field-anomaly_ko.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetar-b-field-anomaly_ko.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ko",
+        "duration": 554.008541,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the graveyard of dead stars, certain magnetars exhibit a terrifying defiance of thermodynamics. Their magnetic fields, usually volatile and decaying, have been observed entering a state of absolute stagnation, refusing to dissipate despite the crushing gravity of the stellar remnant. This phenomenon suggests that the very fabric of spacetime surrounding these objects is being warped into a permanent, non-evolving state of electromagnetic stasis.\n\nPhysicists are currently grappling with the implications of 'frozen' magnetism on a galactic scale. If the fundamental decay of energy is halted, these remnants act as eternal anchors of high-intensity radiation, creating permanent distortion zones that disrupt the surrounding interstellar medium. Understanding this stasis could unlock the secrets of how matter behaves under infinite pressure.\n\nCore discoveries include the detection of non-decaying X-ray pulses, the formation of anomalous light-echo rings that never expand, the observation of rigid magnetic flux tubes, the suppression of vacuum birefringence near the stellar poles, and the mapping of a localized time-dilation effect caused by electromagnetic tension. Explore the physics of the impossible.",
+          "hashtags": [
+            "#Magnetars",
+            "#StellarPhysics",
+            "#CosmicAnomalies",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "magnetar",
+            "neutron star",
+            "physics anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star that refuses to die, and a magnetic field that refuses to move. In the deepest corners of the galaxy, laws of physics are breaking down into a permanent, frozen state of electromagnetic terror. What happens when the universe stops decaying? The answer lies in the stasis of the void. #Magnetars #CosmicMystery #HorizonArchive"
+        }
+      },
+      "id": "41e662a97ef07925b5105a88ee8ceeaf",
+      "created_at": "2026-12-18T06:17:22.630710+00:00",
+      "updated_at": "2026-12-18T06:24:37.779821+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -14735,7 +14863,7 @@
     },
     "video_generation_ko_long": {
       "is_locked": false,
-      "locked_at": 1797401240.5008588,
+      "locked_at": 1797574028.3459737,
       "locked_by": "long_pipeline"
     },
     "video_generation_de_short1": {
@@ -16338,6 +16466,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T04:20:47.149516+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetar-b-field-anomaly",
+        "core_subject": "Magnetar Magnetic Field Stagnation",
+        "script_hash": "4bb7ded6f4ea4b98fead27ceb028c989f9d3c012c3818dcee0772edfa4e1b9c3",
+        "normalized_title": "\uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uba48\ucdc4\ub2e4 \uc808\ub300 \uc5bc\uc5b4\ubd99\uc740 \ub9c8\uadf8\ub124\ud0c0\uc758 \uc790\uae30\uc7a5",
+        "description_signature": "40c8c3a49b2550a55f5679e0bd7de47a3b9e69e14c4eabf2f68098949b5c0328",
+        "description_preview": "\uc8fd\uc740 \ubcc4\ub4e4\uc758 \ubb34\ub364 \uae4a\uc740 \uacf3, \uc77c\ubd80 \ub9c8\uadf8\ub124\ud0c0\ub4e4\uc774 \uc5f4\uc5ed\ud559 \ubc95\uce59\uc744 \uac70\uc2a4\ub974\ub294 \uae30\uc774\ud55c \ud604\uc0c1\uc744 \ubcf4\uc774\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ubcf8\ub798 \ud718\ubc1c\ub418\uace0 \uc18c\uba78\ud574\uc57c \ud560 \uac15\ub825\ud55c \uc790\uae30\uc7a5\uc774 \uc808\ub300\uc801\uc778 \uc815\uccb4 \uc0c1\ud0dc\uc5d0 \ube60\uc838 \uc601\uc6d0\ud788 \uc0ac\ub77c\uc9c0\uc9c0 \uc54a\ub294 \uac83\uc785\ub2c8\ub2e4. \uc774\ub294 \ub9c8\uadf8\ub124\ud0c0 \uc8fc\ubcc0\uc758 \uc2dc\uacf5\uac04 \uad6c\uc870 \uc790\uccb4\uac00 \uc804\uc790\uae30\uc801 \uc815\uc9c0 \uc0c1\ud0dc\ub85c \uace0\ucc29\ud654\ub418\uace0 \uc788\uc74c\uc744 \uc554\uc2dc\ud569\ub2c8\ub2e4.\n\n\ubb3c\ub9ac\ud559\uc790\ub4e4\uc740 \uc740\ud558\uacc4 \uaddc\ubaa8\uc5d0\uc11c \ubc1c\uc0dd\ud558\ub294 \uc774 '\uc5bc\uc5b4\ubd99\uc740 \uc790\uae30\uc7a5'\uc758 \uc758\ubbf8\ub97c \ud30c\ud5e4\uce58\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc5d0\ub108\uc9c0\uc758 \uadfc\ubcf8\uc801\uc778 \uc18c\uba78\uc774 \uba48\ucd98\ub2e4\uba74, \uc774 \uc794\ud574\ub4e4\uc740 \uc601\uc6d0\ud55c \uace0\uc5d0\ub108\uc9c0 \ubcf5\uc0ac\uc758 \ub2fb\uc774 \ub418\uc5b4 \uc8fc\ubcc0 \uc131\uac04 \ubb3c\uc9c8\uc744 \uc65c\uace1\uc2dc\ud0a4\ub294 \uc601\uad6c\uc801 \uc65c\uace1 \uc9c0\ub300\ub97c \ud615\uc131\ud558\uac8c \ub429\ub2c8\ub2e4. ",
+        "hashtag_set": [
+          "#\ub9c8\uadf8\ub124\ud0c0",
+          "#\uc6b0\uc8fc\ubb3c\ub9ac\ud559",
+          "#\uc2dc\uacf5\uac04\uc65c\uace1",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-18T06:17:22.596915+00:00"
       }
     ]
   },
@@ -17477,6 +17621,17 @@
           "fb_link": "https://www.facebook.com/reel/1683351240488349",
           "scheduled": true,
           "recorded_at": "2026-12-18T04:25:22.725131+00:00"
+        },
+        "long": {
+          "title": "\uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uba48\ucdc4\ub2e4: \uc808\ub300 \uc5bc\uc5b4\ubd99\uc740 \ub9c8\uadf8\ub124\ud0c0\uc758 \uc790\uae30\uc7a5",
+          "core_subject": "Magnetar Magnetic Field Stagnation",
+          "video_type": "medium",
+          "yt_video_id": "hPWcNRZDseo",
+          "yt_link": "https://www.youtube.com/watch?v=hPWcNRZDseo",
+          "fb_video_id": "2197706440835739",
+          "fb_link": "https://www.facebook.com/1445828488619849/videos/2197706440835739/",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T06:24:37.767542+00:00"
         }
       }
     }

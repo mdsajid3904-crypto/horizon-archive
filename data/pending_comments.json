@@ -75,6 +75,16 @@
       "publish_at_utc": "2026-12-19T00:30:00Z",
       "comment_text": "Do you think science will ever fully explain Hyper-velocity Supermassive Black Hole ejection? Follow our page so you don't miss the next investigation!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1522917183388236",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1522917183388236",
+      "publish_at_utc": "2026-12-19T01:00:00Z",
+      "comment_text": "Você acha que a ciência vai explicar completamente Dinâmica de ecos de luz em V1647 Orionis? Siga nossa página para acompanhar os próximos mistérios!",
+      "retry_count": 0,
+      "post_id": "122115133803554752"
     }
   ]
 }

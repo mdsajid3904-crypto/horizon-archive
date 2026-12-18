@@ -1293,6 +1293,14 @@
       "script_hash": "ee63e1239b3eebfd9d701250eeda53b62e3293be6a0cd15ebb0608eb6e1243d3",
       "video_type": "long",
       "created_at": "2026-12-18T19:26:34.536862+00:00"
+    },
+    {
+      "topic_slug": "v1647-orionis-light-echo-paradox",
+      "core_subject": "V1647 Orionis Light Echo Dynamics",
+      "title": "O pulsar imposs\u00edvel de V1647 Orionis: Parte 4/5",
+      "script_hash": "f1573569af9d01e0eab82c55d5188467d8179f601a2acea224567496987003df",
+      "video_type": "short",
+      "created_at": "2026-12-18T19:40:28.875119+00:00"
     }
   ],
   "used_media_ids": [
@@ -16375,6 +16383,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "v1647-orionis-light-echo-paradox",
+      "title": "O pulsar imposs\u00edvel de V1647 Orionis: Parte 4/5",
+      "script_hash": "f1573569af9d01e0eab82c55d5188467d8179f601a2acea224567496987003df",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_v1647-orionis-light-echo-paradox_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short3",
+        "duration": 44.02,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "V1647 Orionis defies standard stellar evolution by pulsing with impossible light echoes across its surrounding nebula. This erratic behavior challenges current models of how young protostars accumulate mass from their accretion disks.",
+          "hashtags": [
+            "#V1647Orionis",
+            "#LightEcho",
+            "#Protostar",
+            "#CosmicPulse"
+          ],
+          "tags": [
+            "space mystery",
+            "astrophysics",
+            "stellar evolution",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star is caught in a rhythmic pulse that shouldn't exist according to the laws of thermodynamics.\nWhat force is triggering these impossible light echoes in the total darkness of Orion?"
+        }
+      },
+      "id": "66d9b521ff9acbd7f2a28dec7bcd6a67",
+      "created_at": "2026-12-18T19:40:28.934744+00:00",
+      "updated_at": "2026-12-18T19:46:16.344453+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16426,7 +16475,7 @@
     },
     "video_generation_pt_short3": {
       "is_locked": false,
-      "locked_at": 1797449427.1332655,
+      "locked_at": 1797622579.1681383,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short3": {
@@ -17756,6 +17805,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-18T17:43:58.040812+00:00"
+      },
+      {
+        "topic_slug": "v1647-orionis-light-echo-paradox",
+        "core_subject": "V1647 Orionis Light Echo Dynamics",
+        "script_hash": "f1573569af9d01e0eab82c55d5188467d8179f601a2acea224567496987003df",
+        "normalized_title": "o pulsar imposs\u00edvel de v1647 orionis",
+        "description_signature": "ebc61ab7d482e02c1171588f61bb60319ab640ace05f1b64a264662633d055b0",
+        "description_preview": "V1647 Orionis desafia a evolu\u00e7\u00e3o estelar convencional ao emitir ecos de luz imposs\u00edveis atrav\u00e9s da nebulosa circundante. Este comportamento err\u00e1tico coloca em xeque os modelos atuais sobre como protoestrelas jovens acumulam massa a partir de seus discos de acre\u00e7\u00e3o.",
+        "hashtag_set": [
+          "#V1647Orionis",
+          "#EcosDeLuz",
+          "#Protoestrela",
+          "#Mist\u00e9riosC\u00f3smicos"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T19:40:28.875119+00:00"
       }
     ],
     "ja": [
@@ -19651,6 +19716,18 @@
           "fb_link": "https://www.facebook.com/1379805198560414/videos/1474987930982387/",
           "scheduled": true,
           "recorded_at": "2026-12-18T17:49:59.516607+00:00"
+        },
+        "short3": {
+          "title": "O pulsar imposs\u00edvel de V1647 Orionis: Parte 4/5",
+          "core_subject": "V1647 Orionis Light Echo Dynamics",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T01:00:00Z",
+          "yt_video_id": "PruzWxHx74M",
+          "yt_link": "https://www.youtube.com/shorts/PruzWxHx74M",
+          "fb_video_id": "1522917183388236",
+          "fb_link": "https://www.facebook.com/reel/1522917183388236",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T19:46:16.334614+00:00"
         }
       },
       "en": {

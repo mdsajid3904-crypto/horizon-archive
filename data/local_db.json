@@ -1213,6 +1213,14 @@
       "script_hash": "5500b9b09d925bacdaba26d16a43339f1ba7f748c8f47cc30d992a0192971415",
       "video_type": "short",
       "created_at": "2026-12-18T09:43:22.332826+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-crust-fracture",
+      "core_subject": "Neutron Star Starquakes",
+      "title": "Starquakes: When Dead Stars Literally Shatter (Part 3/5)",
+      "script_hash": "720993d048ff7076b3ade39b0c3a23875e93beea17bc8125ac8ba139a86c61c8",
+      "video_type": "short",
+      "created_at": "2026-12-18T11:34:56.724595+00:00"
     }
   ],
   "used_media_ids": [
@@ -9145,6 +9153,56 @@
       "clip_id": "5512634",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T09:42:40.765232+00:00"
+    },
+    {
+      "clip_id": "5336747",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:33:24.931973+00:00"
+    },
+    {
+      "clip_id": "8173913",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:33:33.172800+00:00"
+    },
+    {
+      "clip_id": "11127",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:33:41.533938+00:00"
+    },
+    {
+      "clip_id": "2465170",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:33:49.804041+00:00"
+    },
+    {
+      "clip_id": "8182800",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:33:58.075510+00:00"
+    },
+    {
+      "clip_id": "6816101",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:34:06.476400+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:34:14.792600+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:34:23.017692+00:00"
+    },
+    {
+      "clip_id": "4390176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:34:31.203187+00:00"
+    },
+    {
+      "clip_id": "11000",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T11:34:39.365197+00:00"
     }
   ],
   "videos": [
@@ -15421,6 +15479,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "neutron-star-crust-fracture",
+      "title": "Starquakes: When Dead Stars Literally Shatter (Part 3/5)",
+      "script_hash": "720993d048ff7076b3ade39b0c3a23875e93beea17bc8125ac8ba139a86c61c8",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_neutron-star-crust-fracture.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short1",
+        "duration": 35.38,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "A neutron star's crust is billions of times stronger than steel, yet it periodically ruptures in violent cosmic cataclysms. This episode investigates the physical limits of matter under extreme gravitational pressure.",
+          "hashtags": [
+            "#NeutronStar",
+            "#Starquake",
+            "#CosmicPhysics",
+            "#ExtremeGravity"
+          ],
+          "tags": [
+            "neutron star",
+            "starquake",
+            "astrophysics",
+            "horizon archive",
+            "space mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A star's crust is stronger than steel, yet it just shattered.\nWhat happens when the core itself begins to tear apart?"
+        }
+      },
+      "id": "fefd591547079814b95bca3217fd29e6",
+      "created_at": "2026-12-18T11:34:56.761964+00:00",
+      "updated_at": "2026-12-18T11:41:56.088421+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15537,7 +15636,7 @@
     },
     "video_generation_en_short1": {
       "is_locked": false,
-      "locked_at": 1797507067.022353,
+      "locked_at": 1797593532.028489,
       "locked_by": "shorts_short1"
     },
     "video_generation_fr_short2": {
@@ -16416,6 +16515,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T21:10:52.597456+00:00"
+      },
+      {
+        "topic_slug": "neutron-star-crust-fracture",
+        "core_subject": "Neutron Star Starquakes",
+        "script_hash": "720993d048ff7076b3ade39b0c3a23875e93beea17bc8125ac8ba139a86c61c8",
+        "normalized_title": "starquakes when dead stars literally shatter",
+        "description_signature": "20f9849f6499d9b030977ba102e85ae32c90db13b20b5495d4e52b2edc7eac96",
+        "description_preview": "A neutron star's crust is billions of times stronger than steel, yet it periodically ruptures in violent cosmic cataclysms. This episode investigates the physical limits of matter under extreme gravitational pressure.",
+        "hashtag_set": [
+          "#NeutronStar",
+          "#Starquake",
+          "#CosmicPhysics",
+          "#ExtremeGravity"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T11:34:56.724595+00:00"
       }
     ],
     "pt": [
@@ -18346,6 +18461,17 @@
           "fb_link": "https://www.facebook.com/reel/2605540223299671",
           "scheduled": true,
           "recorded_at": "2026-12-17T21:14:50.343874+00:00"
+        },
+        "short1": {
+          "title": "Starquakes: When Dead Stars Literally Shatter (Part 3/5)",
+          "core_subject": "Neutron Star Starquakes",
+          "video_type": "short",
+          "yt_video_id": "rwB0SQzGg7g",
+          "yt_link": "https://www.youtube.com/shorts/rwB0SQzGg7g",
+          "fb_video_id": "1173603228592486",
+          "fb_link": "https://www.facebook.com/reel/1173603228592486",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T11:41:56.061159+00:00"
         }
       },
       "ja": {
@@ -18459,9 +18585,9 @@
     },
     "en": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-17T16:54:28.359060+00:00"
+      "updated_at": "2026-12-18T11:41:56.076038+00:00"
     },
     "ja": {
       "series_number": 2,

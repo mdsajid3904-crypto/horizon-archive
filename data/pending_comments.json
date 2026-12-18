@@ -149,6 +149,25 @@
       "comment_text": "Você acha que a ciência vai explicar completamente Vazios de Matéria Bariônica Escura? Siga nossa página para acompanhar os próximos mistérios!",
       "retry_count": 0,
       "post_id": "122114990811554752"
+    },
+    {
+      "id": "youtube_en_rwB0SQzGg7g",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "rwB0SQzGg7g",
+      "publish_at_utc": "2026-12-18T17:00:00Z",
+      "comment_text": "What is your take on Neutron Star Starquakes? Share your thoughts as we uncover the next cosmic anomaly!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1173603228592486",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1173603228592486",
+      "publish_at_utc": "2026-12-18T17:00:00Z",
+      "comment_text": "Do you think science will ever fully explain Neutron Star Starquakes? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0,
+      "post_id": "122110637193568246"
     }
   ]
 }

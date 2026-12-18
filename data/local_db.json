@@ -1141,6 +1141,14 @@
       "script_hash": "7f83da9d7fecad9ce33f83562cae77c6ff3afa50546493d9dac15123b9d141b0",
       "video_type": "short",
       "created_at": "2026-12-17T22:07:17.245952+00:00"
+    },
+    {
+      "topic_slug": "quantum-erasure-delay",
+      "core_subject": "Delayed Choice Quantum Eraser",
+      "title": "\uacfc\uac70\uac00 \ubc14\ub010\ub2e4\uace0? \uc591\uc790 \uc9c0\uc6b0\uac1c \uc2e4\ud5d8\uc758 \ucda9\uaca9\uc801 \uc9c4\uc2e4 (\ud30c\ud2b8 5/5)",
+      "script_hash": "7700a7e5d1299a8c78ebd080531a17de51124b89ff417a712d5a33f168dec517",
+      "video_type": "short",
+      "created_at": "2026-12-18T04:20:47.149516+00:00"
     }
   ],
   "used_media_ids": [
@@ -8533,6 +8541,66 @@
       "clip_id": "540830",
       "provider": "pixabay_photo",
       "used_at": "2026-12-17T22:06:19.441673+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:15.563660+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:23.712508+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:31.727331+00:00"
+    },
+    {
+      "clip_id": "5019173",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:39.934616+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:48.104486+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:18:56.087650+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:04.506409+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:12.586558+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:20.815223+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:28.949884+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:37.018050+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T04:19:44.892381+00:00"
     }
   ],
   "videos": [
@@ -14435,6 +14503,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-erasure-delay",
+      "title": "\uacfc\uac70\uac00 \ubc14\ub010\ub2e4\uace0? \uc591\uc790 \uc9c0\uc6b0\uac1c \uc2e4\ud5d8\uc758 \ucda9\uaca9\uc801 \uc9c4\uc2e4 (\ud30c\ud2b8 5/5)",
+      "script_hash": "7700a7e5d1299a8c78ebd080531a17de51124b89ff417a712d5a33f168dec517",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-erasure-delay_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short2",
+        "duration": 40.13,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Can a choice made today force reality to rewrite its own history? We explore the impossible physics of the delayed choice experiment.",
+          "hashtags": [
+            "#QuantumPhysics",
+            "#DelayedChoice",
+            "#WaveParticleDuality",
+            "#QuantumReality"
+          ],
+          "tags": [
+            "quantum mechanics",
+            "physics mystery",
+            "horizon archive",
+            "science anomaly",
+            "quantum eraser"
+          ]
+        },
+        "facebook": {
+          "caption": "A particle appears to choose its past after it has already occurred.\nThis final piece of the puzzle changes everything we know about time."
+        }
+      },
+      "id": "6070aa793cab0647195266b97334911c",
+      "created_at": "2026-12-18T04:20:47.193122+00:00",
+      "updated_at": "2026-12-18T04:25:22.752862+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14511,7 +14620,7 @@
     },
     "video_generation_ko_short2": {
       "is_locked": false,
-      "locked_at": 1797480719.7923672,
+      "locked_at": 1797567446.5926945,
       "locked_by": "shorts_short2"
     },
     "video_generation_ja_long": {
@@ -16092,6 +16201,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T22:07:17.245952+00:00"
+      },
+      {
+        "topic_slug": "quantum-erasure-delay",
+        "core_subject": "Delayed Choice Quantum Eraser",
+        "script_hash": "7700a7e5d1299a8c78ebd080531a17de51124b89ff417a712d5a33f168dec517",
+        "normalized_title": "\uacfc\uac70\uac00 \ubc14\ub010\ub2e4\uace0 \uc591\uc790 \uc9c0\uc6b0\uac1c \uc2e4\ud5d8\uc758 \ucda9\uaca9\uc801 \uc9c4\uc2e4 \ud30c\ud2b8 5 5",
+        "description_signature": "40f5601090adc04131efd8915361c374e1f6fb64e4fb167ff39994984fae19e0",
+        "description_preview": "\uc624\ub298\uc758 \uc120\ud0dd\uc774 \uacfc\uac70\uc758 \ubb3c\ub9ac\uc801 \uc2e4\uccb4\ub97c \uc7ac\uad6c\uc131\ud560 \uc218 \uc788\uc744\uae4c\uc694? \uc2dc\uac04\uc758 \uc778\uacfc\uc728\uc744 \ub4a4\ud754\ub4dc\ub294 \uc9c0\uc5f0 \uc120\ud0dd \uc591\uc790 \uc9c0\uc6b0\uac1c \uc2e4\ud5d8\uc758 \ubd88\uac00\ub2a5\ud55c \ubb3c\ub9ac \ubc95\uce59\uc744 \ud30c\ud5e4\uce69\ub2c8\ub2e4. \uc6b0\ub9ac\uac00 \uc54c\uace0 \uc788\ub358 \uc6b0\uc8fc\uc758 \uc2dc\uac04 \uac1c\ub150\uc774 \uc644\uc804\ud788 \ubb34\ub108\uc9c0\ub294 \ub9c8\uc9c0\ub9c9 \ud37c\uc990 \uc870\uac01\uc744 \ud655\uc778\ud558\uc138\uc694.",
+        "hashtag_set": [
+          "#\uc591\uc790\uc5ed\ud559",
+          "#\uc9c0\uc5f0\uc120\ud0dd\uc591\uc790\uc9c0\uc6b0\uac1c",
+          "#\uc2dc\uac04\uc758\ubbf8\uc2a4\ud130\ub9ac",
+          "#\uc591\uc790\ubb3c\ub9ac\ud559"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T04:20:47.149516+00:00"
       }
     ]
   },
@@ -17209,6 +17334,17 @@
           "fb_link": "https://www.facebook.com/reel/2358377868282438",
           "scheduled": true,
           "recorded_at": "2026-12-17T22:11:14.664399+00:00"
+        },
+        "short2": {
+          "title": "\uacfc\uac70\uac00 \ubc14\ub010\ub2e4\uace0? \uc591\uc790 \uc9c0\uc6b0\uac1c \uc2e4\ud5d8\uc758 \ucda9\uaca9\uc801 \uc9c4\uc2e4 (\ud30c\ud2b8 5/5)",
+          "core_subject": "Delayed Choice Quantum Eraser",
+          "video_type": "short",
+          "yt_video_id": "66s7yjTD3Gg",
+          "yt_link": "https://www.youtube.com/shorts/66s7yjTD3Gg",
+          "fb_video_id": "1683351240488349",
+          "fb_link": "https://www.facebook.com/reel/1683351240488349",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T04:25:22.725131+00:00"
         }
       }
     }
@@ -17239,10 +17375,10 @@
       "updated_at": "2026-12-17T21:42:15.540424+00:00"
     },
     "ko": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-17T22:11:14.674939+00:00"
+      "updated_at": "2026-12-18T04:25:22.740459+00:00"
     },
     "pt": {
       "series_number": 2,

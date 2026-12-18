@@ -1261,6 +1261,14 @@
       "script_hash": "66a00ea8ba7380663f16a402f227a3345fe1769fa1e2b256a8cebd279627675c",
       "video_type": "short",
       "created_at": "2026-12-18T15:47:32.407069+00:00"
+    },
+    {
+      "topic_slug": "stellar-acoustic-levitation-anomaly",
+      "core_subject": "Acoustic Levitation in Planetary Nebulae",
+      "title": "Stars That Levitate Matter? Case #04 (Part 4/5)",
+      "script_hash": "24e55d5f4726420cfa29d3ab1f9e4f18491056264a85e793e63b2ac81ed3b246",
+      "video_type": "short",
+      "created_at": "2026-12-18T16:34:55.246975+00:00"
     }
   ],
   "used_media_ids": [
@@ -9553,6 +9561,61 @@
       "clip_id": "8474135",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T15:46:33.105670+00:00"
+    },
+    {
+      "clip_id": "284688",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:08.412493+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:16.837406+00:00"
+    },
+    {
+      "clip_id": "11127",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:25.363543+00:00"
+    },
+    {
+      "clip_id": "1852934",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:34.037279+00:00"
+    },
+    {
+      "clip_id": "2745257",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:42.556255+00:00"
+    },
+    {
+      "clip_id": "6099842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:51.461406+00:00"
+    },
+    {
+      "clip_id": "4726473",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:33:59.862843+00:00"
+    },
+    {
+      "clip_id": "6496937",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:34:08.055724+00:00"
+    },
+    {
+      "clip_id": "7508640",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:34:16.621706+00:00"
+    },
+    {
+      "clip_id": "2900559",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:34:24.969333+00:00"
+    },
+    {
+      "clip_id": "565645",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T16:34:33.417827+00:00"
     }
   ],
   "videos": [
@@ -16078,6 +16141,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "stellar-acoustic-levitation-anomaly",
+      "title": "Stars That Levitate Matter? Case #04 (Part 4/5)",
+      "script_hash": "24e55d5f4726420cfa29d3ab1f9e4f18491056264a85e793e63b2ac81ed3b246",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_stellar-acoustic-levitation-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 39.5,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Evidence suggests massive stellar gas clouds are defying gravity through self-sustaining resonance patterns. This discovery challenges our fundamental understanding of how nebulae structure their internal matter.\n\n* Observed harmonic frequencies within gas clouds.\n* Anti-gravity potential in ionized particle fields.\n* Geometric patterns forming without gravitational collapse.",
+          "hashtags": [
+            "#StellarResonance",
+            "#AcousticGravity",
+            "#NebulaMystery",
+            "#CosmicPhysics"
+          ],
+          "tags": [
+            "space anomaly",
+            "science mystery",
+            "horizon archive",
+            "nebula physics",
+            "astronomy"
+          ]
+        },
+        "facebook": {
+          "caption": "Gravity isn't the only force shaping the deep reaches of our universe.\nSomething is physically lifting matter against the pull of massive stars."
+        }
+      },
+      "id": "e7fac0b259153b1f2445e73cddde572f",
+      "created_at": "2026-12-18T16:34:55.282091+00:00",
+      "updated_at": "2026-12-18T16:45:52.702888+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16109,7 +16213,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797525500.878078,
+      "locked_at": 1797611534.2499452,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -17153,6 +17257,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T11:34:56.724595+00:00"
+      },
+      {
+        "topic_slug": "stellar-acoustic-levitation-anomaly",
+        "core_subject": "Acoustic Levitation in Planetary Nebulae",
+        "script_hash": "24e55d5f4726420cfa29d3ab1f9e4f18491056264a85e793e63b2ac81ed3b246",
+        "normalized_title": "stars that levitate matter case",
+        "description_signature": "79a08fe8d6d0280e595766a1649cf6c0bc7c05d7181e0ad317518a12c1c1726c",
+        "description_preview": "Evidence suggests massive stellar gas clouds are defying gravity through self-sustaining resonance patterns. This discovery challenges our fundamental understanding of how nebulae structure their internal matter.\n\n* Observed harmonic frequencies within gas clouds.\n* Anti-gravity potential in ionized",
+        "hashtag_set": [
+          "#StellarResonance",
+          "#AcousticGravity",
+          "#NebulaMystery",
+          "#CosmicPhysics"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T16:34:55.246975+00:00"
       }
     ],
     "pt": [
@@ -19268,6 +19388,19 @@
           "scheduled": true,
           "recorded_at": "2026-12-18T15:41:36.102810+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "Stars That Levitate Matter? Case #04 (Part 4/5)",
+          "core_subject": "Acoustic Levitation in Planetary Nebulae",
+          "video_type": "short",
+          "yt_video_id": "m5bTOsNVAcM",
+          "yt_link": "https://www.youtube.com/shorts/m5bTOsNVAcM",
+          "fb_video_id": "1928195421885854",
+          "fb_link": "https://www.facebook.com/reel/1928195421885854",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T16:45:52.667663+00:00"
+        }
       }
     }
   },
@@ -19286,9 +19419,9 @@
     },
     "en": {
       "series_number": 2,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-18T11:41:56.076038+00:00"
+      "updated_at": "2026-12-18T16:45:52.686657+00:00"
     },
     "ja": {
       "series_number": 2,

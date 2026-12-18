@@ -112,6 +112,25 @@
       "comment_text": "Pensez-vous que la science expliquera un jour Anomalies de courbure géodésique dans le Supervide d'Eridanus ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
       "retry_count": 0,
       "post_id": "122116319523560238"
+    },
+    {
+      "id": "youtube_en_m5bTOsNVAcM",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "m5bTOsNVAcM",
+      "publish_at_utc": "2026-12-18T22:00:00Z",
+      "comment_text": "What is your take on Acoustic Levitation in Planetary Nebulae? Share your thoughts as we uncover the next cosmic anomaly!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1928195421885854",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1928195421885854",
+      "publish_at_utc": "2026-12-18T22:00:00Z",
+      "comment_text": "Do you think science will ever fully explain Acoustic Levitation in Planetary Nebulae? Follow our page so you don't miss the next investigation!",
+      "retry_count": 0,
+      "post_id": "122110732947568246"
     }
   ]
 }

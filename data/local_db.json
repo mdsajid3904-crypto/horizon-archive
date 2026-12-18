@@ -1237,6 +1237,14 @@
       "script_hash": "c11742bbfc87376b43242dd62182e32fdf3b3d7429c71465e2e8c1c20f60d668",
       "video_type": "short",
       "created_at": "2026-12-18T13:49:17.973925+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-geodesic-anomaly-of-eridanus",
+      "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+      "title": "La R\u00e9gion Cosmique O\u00f9 La G\u00e9om\u00e9trie Brise Les Lois De La Physique",
+      "script_hash": "69d8858c2a7e03bcee204b06f0e190234d7af6bb0c49268ded175139b9b38547",
+      "video_type": "long",
+      "created_at": "2026-12-18T14:16:24.314658+00:00"
     }
   ],
   "used_media_ids": [
@@ -9339,6 +9347,81 @@
       "clip_id": "7555693",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T13:48:24.042922+00:00"
+    },
+    {
+      "clip_id": "3897616",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:05:07.956852+00:00"
+    },
+    {
+      "clip_id": "2638158",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:07:50.143625+00:00"
+    },
+    {
+      "clip_id": "1846865",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:08:03.430541+00:00"
+    },
+    {
+      "clip_id": "458842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:08:17.723697+00:00"
+    },
+    {
+      "clip_id": "1853323",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:08:31.656722+00:00"
+    },
+    {
+      "clip_id": "6604346",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:08:44.544215+00:00"
+    },
+    {
+      "clip_id": "10555260",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:08:58.163289+00:00"
+    },
+    {
+      "clip_id": "354617",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:09:11.786343+00:00"
+    },
+    {
+      "clip_id": "11189",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:09:26.300663+00:00"
+    },
+    {
+      "clip_id": "916678",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:09:39.537184+00:00"
+    },
+    {
+      "clip_id": "8245250",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:09:53.625738+00:00"
+    },
+    {
+      "clip_id": "1819696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:10:07.929494+00:00"
+    },
+    {
+      "clip_id": "1655504",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:10:21.343819+00:00"
+    },
+    {
+      "clip_id": "4916366",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:10:35.471187+00:00"
+    },
+    {
+      "clip_id": "2568412",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T14:10:50.440403+00:00"
     }
   ],
   "videos": [
@@ -15738,6 +15821,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-geodesic-anomaly-of-eridanus",
+      "title": "La R\u00e9gion Cosmique O\u00f9 La G\u00e9om\u00e9trie Brise Les Lois De La Physique",
+      "script_hash": "69d8858c2a7e03bcee204b06f0e190234d7af6bb0c49268ded175139b9b38547",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-geodesic-anomaly-of-eridanus_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-geodesic-anomaly-of-eridanus_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "fr",
+        "duration": 554.5475829999999,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the vast expanse of the Eridanus void lies a region that defies standard cosmological geometry. Observations reveal a localized curvature anomaly where light paths do not follow the expected gravitational trajectories predicted by general relativity. This isn't just a shadow or a cluster of dark matter; it is a fundamental distortion in the fabric of spacetime itself.\n\nResearchers have scrutinized the cosmic microwave background radiation data to confirm that this region acts as a gravitational lens that shouldn't exist. There is no massive structure to account for the bending of light, yet the phenomenon persists, suggesting an interaction with an unknown energy state or a structural tear in the vacuum of space.\n\nWhat happens when the rules of Euclidean space fail to apply to a sector of the universe spanning millions of light-years? This investigation examines the data discrepancies and the theoretical implications of a space-time architecture that seems to be operating under a different set of physical laws. \n\nKey Discoveries: 1. Localized non-Euclidean spacetime warping. 2. Absence of baryonic matter at the center of the distortion. 3. Anomalous light-path deviation in the Eridanus sector. 4. Theoretical evidence of vacuum energy density fluctuations. 5. Inconsistency with standard Lambda-CDM model predictions.",
+          "hashtags": [
+            "#EridanusVoid",
+            "#CosmicAnomaly",
+            "#SpacePhysics",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "Eridanus",
+            "spacetime"
+          ]
+        },
+        "facebook": {
+          "caption": "In the deepest corners of the Eridanus void, light takes a path that physics says is impossible. There is no mass to bend it, no gravity to pull it, yet the very geometry of space is warped. Could this be the first evidence of a structural flaw in our universe? Discover the anomaly that leaves astrophysicists without an answer. #CosmicMystery #EridanusVoid #SpaceScience"
+        }
+      },
+      "id": "9da33f028b426e53643f9f5e85ba510a",
+      "created_at": "2026-12-18T14:16:24.364251+00:00",
+      "updated_at": "2026-12-18T14:24:15.648640+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -15864,7 +15991,7 @@
     },
     "video_generation_fr_long": {
       "is_locked": false,
-      "locked_at": 1797516651.7351077,
+      "locked_at": 1797602634.4829507,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short2": {
@@ -16507,6 +16634,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T11:50:32.582301+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-geodesic-anomaly-of-eridanus",
+        "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+        "script_hash": "69d8858c2a7e03bcee204b06f0e190234d7af6bb0c49268ded175139b9b38547",
+        "normalized_title": "la r\u00e9gion cosmique o\u00f9 la g\u00e9om\u00e9trie brise les lois de la physique",
+        "description_signature": "645af359fb10b1ae88231223753f2888613328387dd3035599f464966bf7ab45",
+        "description_preview": "Au c\u0153ur de la vaste \u00e9tendue du vide d'\u00c9ridan se trouve une r\u00e9gion qui d\u00e9fie la g\u00e9om\u00e9trie cosmologique standard. Des observations r\u00e9v\u00e8lent une anomalie de courbure localis\u00e9e o\u00f9 les trajectoires de la lumi\u00e8re ne suivent pas les pr\u00e9dictions de la relativit\u00e9 g\u00e9n\u00e9rale. Ce n'est pas seulement une ombre ou",
+        "hashtag_set": [
+          "#VideD\u00c9ridan",
+          "#G\u00e9om\u00e9trieCosmique",
+          "#AnomalieSpatioTemporelle",
+          "#AstrophysiqueAvanc\u00e9e"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-18T14:16:24.314658+00:00"
       }
     ],
     "en": [
@@ -18842,6 +18985,19 @@
           "fb_link": "https://www.facebook.com/reel/2597827220712216",
           "scheduled": true,
           "recorded_at": "2026-12-18T13:55:52.312775+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "La R\u00e9gion Cosmique O\u00f9 La G\u00e9om\u00e9trie Brise Les Lois De La Physique",
+          "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+          "video_type": "medium",
+          "yt_video_id": "0baQjxeAQd4",
+          "yt_link": "https://www.youtube.com/watch?v=0baQjxeAQd4",
+          "fb_video_id": "1537711674885504",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/1537711674885504/",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T14:24:15.639588+00:00"
         }
       }
     }

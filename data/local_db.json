@@ -1197,6 +1197,14 @@
       "script_hash": "afafcf318f925fdffaee67929363d3270c707330357c2d7554a7be5c1c8d7f72",
       "video_type": "short",
       "created_at": "2026-12-18T07:53:01.623324+00:00"
+    },
+    {
+      "topic_slug": "magnetar-magnetic-field-stagnation",
+      "core_subject": "Magnetar Magnetic Field Stagnation",
+      "title": "\uba48\ucdb0\ubc84\ub9b0 \ubcc4\uc758 \uc790\uae30\uc7a5: \uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uae68\uc84c\ub2e4 (\ud30c\ud2b8 1/5)",
+      "script_hash": "fd488c9a37828e093c295b380097282f7a046fe05648b50badfd7b1b9159da29",
+      "video_type": "short",
+      "created_at": "2026-12-18T08:24:12.391701+00:00"
     }
   ],
   "used_media_ids": [
@@ -9014,6 +9022,66 @@
       "clip_id": "1834713",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T07:52:17.736153+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:03.377700+00:00"
+    },
+    {
+      "clip_id": "9848134",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:11.336524+00:00"
+    },
+    {
+      "clip_id": "10074583",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:19.364667+00:00"
+    },
+    {
+      "clip_id": "6664688",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:27.291545+00:00"
+    },
+    {
+      "clip_id": "5215402",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:35.286816+00:00"
+    },
+    {
+      "clip_id": "4670035",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:43.342667+00:00"
+    },
+    {
+      "clip_id": "7254622",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:51.577865+00:00"
+    },
+    {
+      "clip_id": "4107510",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:22:59.564040+00:00"
+    },
+    {
+      "clip_id": "4190820",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:23:07.473424+00:00"
+    },
+    {
+      "clip_id": "7494361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:23:15.536944+00:00"
+    },
+    {
+      "clip_id": "936622",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:23:23.638341+00:00"
+    },
+    {
+      "clip_id": "11027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T08:23:31.742523+00:00"
     }
   ],
   "videos": [
@@ -15208,6 +15276,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "magnetar-magnetic-field-stagnation",
+      "title": "\uba48\ucdb0\ubc84\ub9b0 \ubcc4\uc758 \uc790\uae30\uc7a5: \uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uae68\uc84c\ub2e4 (\ud30c\ud2b8 1/5)",
+      "script_hash": "fd488c9a37828e093c295b380097282f7a046fe05648b50badfd7b1b9159da29",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_magnetar-magnetic-field-stagnation_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short3",
+        "duration": 41.88,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "A magnetar\u2019s magnetic field should decay over time, yet we have found one that remains unnaturally frozen in space. This anomaly forces us to rethink the fundamental laws of stellar electromagnetic decay.\n- Magnetars possess fields trillions of times stronger than Earth.\n- Magnetic stagnation violates standard magnetohydrodynamic evolution models.\n- Such frozen fields imply an unknown energy source inside dead stars.",
+          "hashtags": [
+            "#Magnetar",
+            "#NeutronStar",
+            "#MagneticAnomaly",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "magnetar",
+            "neutron star",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star is defying the laws of physics by freezing its own magnetic field in time.\nWhat happens to the fabric of spacetime when the universe's strongest magnets simply refuse to decay?"
+        }
+      },
+      "id": "18bff05d69b565c24322ccdddebc0951",
+      "created_at": "2026-12-18T08:24:12.411587+00:00",
+      "updated_at": "2026-12-18T08:32:47.309591+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15314,7 +15423,7 @@
     },
     "video_generation_ko_short3": {
       "is_locked": false,
-      "locked_at": 1797495485.745505,
+      "locked_at": 1797582079.1994772,
       "locked_by": "shorts_short3"
     },
     "video_generation_pt_short1": {
@@ -16977,6 +17086,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-18T06:17:22.596915+00:00"
+      },
+      {
+        "topic_slug": "magnetar-magnetic-field-stagnation",
+        "core_subject": "Magnetar Magnetic Field Stagnation",
+        "script_hash": "fd488c9a37828e093c295b380097282f7a046fe05648b50badfd7b1b9159da29",
+        "normalized_title": "\uba48\ucdb0\ubc84\ub9b0 \ubcc4\uc758 \uc790\uae30\uc7a5 \uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uae68\uc84c\ub2e4 \ud30c\ud2b8 1 5",
+        "description_signature": "751b3bf11c1ca983588b0b7ab9ebf53f4394d523987e78300f49d01e8ec188a7",
+        "description_preview": "\ub9c8\uadf8\ub124\ud0c0\uc758 \uac15\ub825\ud55c \uc790\uae30\uc7a5\uc740 \uc2dc\uac04\uc774 \ud750\ub984\uc5d0 \ub530\ub77c \uc11c\uc11c\ud788 \uc18c\uba78\ud574\uc57c \ud558\uc9c0\ub9cc, \uc790\uc5f0 \ubc95\uce59\uc744 \uac70\uc2a4\ub978 \ucc44 \uadf8 \uc0c1\ud0dc\ub85c \uace0\uc815\ub41c \uae30\uc774\ud55c \ubcc4\uc774 \ubc1c\uacac\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc774 \ube44\uc815\uc0c1\uc801\uc778 \ud604\uc0c1\uc740 \ud56d\uc131\uc758 \uc804\uc790\uae30\uc801 \ubd95\uad34\uc5d0 \ub300\ud55c \uae30\uc874\uc758 \ud45c\uc900 \ubaa8\ub378\uc744 \uc644\uc804\ud788 \ub4a4\ud754\ub4e4\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc9c0\uad6c\ubcf4\ub2e4 \uc218\uc870 \ubc30 \uac15\ud55c \uc790\uae30\uc7a5\uc744 \uac00\uc9c4 \ub9c8\uadf8\ub124\ud0c0 \ub0b4\ubd80\uc5d0\uc11c \ub3c4\ub300\uccb4 \ubb34\uc2a8 \uc77c\uc774 \uc77c\uc5b4\ub098\uace0 \uc788\ub294 \uac83\uc77c\uae4c\uc694? \uc8fd\uc740 \ubcc4\uc758 \uc2ec\uc7a5\ubd80\uc5d0\uc11c \uc5d0\ub108\uc9c0\uac00 \uacc4\uc18d\ud574\uc11c \uacf5\uae09\ub418\uace0 \uc788\ub2e4\ub294 \ub180\ub77c\uc6b4 \uac00\uc124\uc744 \ud30c\ud5e4\uccd0 \ubd05\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\ub9c8\uadf8\ub124\ud0c0",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\uc790\uae30\uc7a5\ubd95\uad34",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T08:24:12.391701+00:00"
       }
     ]
   },
@@ -18160,6 +18285,17 @@
           "fb_link": "https://www.facebook.com/1445828488619849/videos/2197706440835739/",
           "scheduled": true,
           "recorded_at": "2026-12-18T06:24:37.767542+00:00"
+        },
+        "short3": {
+          "title": "\uba48\ucdb0\ubc84\ub9b0 \ubcc4\uc758 \uc790\uae30\uc7a5: \uc6b0\uc8fc\uc758 \ubc95\uce59\uc774 \uae68\uc84c\ub2e4 (\ud30c\ud2b8 1/5)",
+          "core_subject": "Magnetar Magnetic Field Stagnation",
+          "video_type": "short",
+          "yt_video_id": "lUPhV1mNJzA",
+          "yt_link": "https://www.youtube.com/shorts/lUPhV1mNJzA",
+          "fb_video_id": "1209536594857958",
+          "fb_link": "https://www.facebook.com/reel/1209536594857958",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T08:32:47.298977+00:00"
         }
       },
       "de": {

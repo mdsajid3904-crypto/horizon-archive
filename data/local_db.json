@@ -1165,6 +1165,14 @@
       "script_hash": "4bb7ded6f4ea4b98fead27ceb028c989f9d3c012c3818dcee0772edfa4e1b9c3",
       "video_type": "long",
       "created_at": "2026-12-18T06:17:22.596915+00:00"
+    },
+    {
+      "topic_slug": "quantum-vacuum-birefringence",
+      "core_subject": "Vacuum Birefringence",
+      "title": "Licht im Vakuum: Das R\u00e4tsel der Leere \u2013 Fall #03 (Teil 3/5)",
+      "script_hash": "8bfdbc7cc75011c5faca2a9569dadfd72e05f8c3161a8d6e38eaf2fc0d0a9dbe",
+      "video_type": "short",
+      "created_at": "2026-12-18T06:49:41.250340+00:00"
     }
   ],
   "used_media_ids": [
@@ -8747,6 +8755,66 @@
       "clip_id": "11052",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T06:13:24.512781+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:08.776453+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:17.215423+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:25.477554+00:00"
+    },
+    {
+      "clip_id": "6220977",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:34.226549+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:42.628518+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:50.737245+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:47:59.106934+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:48:07.459729+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:48:15.620668+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:48:24.091045+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:48:32.532413+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T06:48:40.584760+00:00"
     }
   ],
   "videos": [
@@ -14777,6 +14845,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "quantum-vacuum-birefringence",
+      "title": "Licht im Vakuum: Das R\u00e4tsel der Leere \u2013 Fall #03 (Teil 3/5)",
+      "script_hash": "8bfdbc7cc75011c5faca2a9569dadfd72e05f8c3161a8d6e38eaf2fc0d0a9dbe",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-vacuum-birefringence_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short1",
+        "duration": 45.41,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Deep in the void, light behaves as if it is passing through solid glass. Vacuum birefringence suggests the empty vacuum is not truly empty at all.\n- Light polarization changes in extreme magnetic fields.\n- Quantum electrodynamics predicts a polarized vacuum state.\n- Direct observation near neutron stars defies classical physics.",
+          "hashtags": [
+            "#VacuumBirefringence",
+            "#QuantumVoid",
+            "#PolarizedLight",
+            "#AstrophysicsAnomaly"
+          ],
+          "tags": [
+            "quantum physics",
+            "space mystery",
+            "horizon archive",
+            "astrophysics",
+            "vacuum"
+          ]
+        },
+        "facebook": {
+          "caption": "Empty space is acting like a prism, bending light in ways that break classical physics.\nIs the vacuum of space hiding a secret structure we cannot see?"
+        }
+      },
+      "id": "db914d8fe5beabb8f2770b27d51ec741",
+      "created_at": "2026-12-18T06:49:41.287746+00:00",
+      "updated_at": "2026-12-18T07:00:37.731629+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -14868,7 +14977,7 @@
     },
     "video_generation_de_short1": {
       "is_locked": false,
-      "locked_at": 1797490057.5378025,
+      "locked_at": 1797576365.6968722,
       "locked_by": "shorts_short1"
     },
     "video_generation_es_short1": {
@@ -15062,6 +15171,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T06:52:10.341222+00:00"
+      },
+      {
+        "topic_slug": "quantum-vacuum-birefringence",
+        "core_subject": "Vacuum Birefringence",
+        "script_hash": "8bfdbc7cc75011c5faca2a9569dadfd72e05f8c3161a8d6e38eaf2fc0d0a9dbe",
+        "normalized_title": "licht im vakuum das r\u00e4tsel der leere fall",
+        "description_signature": "dd46da57c9de54671db87a0e3b337b04074f863ea915aa9a83a84535a1276dd1",
+        "description_preview": "Tief im All verh\u00e4lt sich Licht, als w\u00fcrde es durch massives Glas wandern. Die Vakuumbirefringenz beweist: Das Nichts ist keineswegs leer. Lichtpolarisation ver\u00e4ndert sich in extremen Magnetfeldern. Die Quantenelektrodynamik sagt diesen polarisierten Vakuumzustand voraus. Beobachtungen in der N\u00e4he vo",
+        "hashtag_set": [
+          "#Vakuumbirefringenz",
+          "#Quantenphysik",
+          "#Neutronenstern",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T06:49:41.250340+00:00"
       }
     ],
     "es": [
@@ -17633,15 +17758,28 @@
           "scheduled": true,
           "recorded_at": "2026-12-18T06:24:37.767542+00:00"
         }
+      },
+      "de": {
+        "short1": {
+          "title": "Licht im Vakuum: Das R\u00e4tsel der Leere \u2013 Fall #03 (Teil 3/5)",
+          "core_subject": "Vacuum Birefringence",
+          "video_type": "short",
+          "yt_video_id": "J5Th2qyxd44",
+          "yt_link": "https://www.youtube.com/shorts/J5Th2qyxd44",
+          "fb_video_id": "1761326578747811",
+          "fb_link": "https://www.facebook.com/reel/1761326578747811",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T07:00:37.698152+00:00"
+        }
       }
     }
   },
   "series_state": {
     "de": {
       "series_number": 2,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-17T06:56:17.825288+00:00"
+      "updated_at": "2026-12-18T07:00:37.716224+00:00"
     },
     "es": {
       "series_number": 2,

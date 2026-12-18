@@ -111,6 +111,25 @@
       "comment_text": "¿Crees que la ciencia logrará explicar por completo Física de la Esfera de Fotones? ¡Sigue nuestra página para no perderte el próximo episodio!",
       "retry_count": 0,
       "post_id": "122116922403551592"
+    },
+    {
+      "id": "youtube_ja_reLfZnw4u8c",
+      "platform": "youtube",
+      "lang": "ja",
+      "video_id": "reLfZnw4u8c",
+      "publish_at_utc": "2026-12-18T13:00:00Z",
+      "comment_text": "恒星コロナ質量放出による衝撃波の異常持続についてどう考えますか？次の宇宙ミステリーもぜひお楽しみに！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1538480055001703",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1538480055001703",
+      "publish_at_utc": "2026-12-18T13:00:00Z",
+      "comment_text": "科学はいつの日か恒星コロナ質量放出による衝撃波の異常持続の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122115282009570875"
     }
   ]
 }

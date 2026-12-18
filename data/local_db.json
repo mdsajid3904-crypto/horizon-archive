@@ -1189,6 +1189,14 @@
       "script_hash": "468fc3e908127eac9c3555f8004516266fb9b4bed9d153c47c0449467b5ef20d",
       "video_type": "short",
       "created_at": "2026-12-18T07:43:02.306336+00:00"
+    },
+    {
+      "topic_slug": "stellar-shockwave-paradox",
+      "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+      "title": "\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\uff1a\u5b87\u5b99\u306e\u5e38\u8b58\u3092\u8986\u3059\u6052\u661f\u306e\u7206\u767a\u3010\u7b2c4/5\u8a71\u3011",
+      "script_hash": "afafcf318f925fdffaee67929363d3270c707330357c2d7554a7be5c1c8d7f72",
+      "video_type": "short",
+      "created_at": "2026-12-18T07:53:01.623324+00:00"
     }
   ],
   "used_media_ids": [
@@ -8946,6 +8954,66 @@
       "clip_id": "8332729",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T07:42:27.483630+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:50:45.850448+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:50:54.178635+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:02.461535+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:10.833509+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:19.502773+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:27.835269+00:00"
+    },
+    {
+      "clip_id": "5129279",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:36.160323+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:44.558099+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:51:52.675880+00:00"
+    },
+    {
+      "clip_id": "987792",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:52:01.194278+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:52:09.610527+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:52:17.736153+00:00"
     }
   ],
   "videos": [
@@ -15099,6 +15167,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "stellar-shockwave-paradox",
+      "title": "\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\uff1a\u5b87\u5b99\u306e\u5e38\u8b58\u3092\u8986\u3059\u6052\u661f\u306e\u7206\u767a\u3010\u7b2c4/5\u8a71\u3011",
+      "script_hash": "afafcf318f925fdffaee67929363d3270c707330357c2d7554a7be5c1c8d7f72",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_stellar-shockwave-paradox_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short3",
+        "duration": 40.08,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "A massive stellar eruption sends a shockwave through the vacuum that refuses to fade. Why does this destructive energy persist across light-years of space?\n- Coronal mass ejections usually dissipate in the solar wind.\n- Observations show anomalous shock fronts maintaining structural integrity.\n- Physics cannot explain the lack of energy decay in the vacuum.",
+          "hashtags": [
+            "#StellarShockwave",
+            "#CoronalMassEjection",
+            "#CosmicAnomaly",
+            "#SpacePhysics"
+          ],
+          "tags": [
+            "stellar physics",
+            "shockwave",
+            "deep space mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A star releases a shockwave that defies the laws of thermodynamics by refusing to dissipate in the void.\nWhat force sustains this destructive energy millions of miles away from its source?"
+        }
+      },
+      "id": "f8f115251c32dc48bdf0b8d9a3a6634b",
+      "created_at": "2026-12-18T07:53:01.658814+00:00",
+      "updated_at": "2026-12-18T08:03:44.836433+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15200,7 +15309,7 @@
     },
     "video_generation_ja_short3": {
       "is_locked": false,
-      "locked_at": 1797493617.780904,
+      "locked_at": 1797580209.324995,
       "locked_by": "shorts_short3"
     },
     "video_generation_ko_short3": {
@@ -16578,6 +16687,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-18T05:43:49.942195+00:00"
+      },
+      {
+        "topic_slug": "stellar-shockwave-paradox",
+        "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+        "script_hash": "afafcf318f925fdffaee67929363d3270c707330357c2d7554a7be5c1c8d7f72",
+        "normalized_title": "\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2 \u5b87\u5b99\u306e\u5e38\u8b58\u3092\u8986\u3059\u6052\u661f\u306e\u7206\u767a \u7b2c4 5\u8a71",
+        "description_signature": "7a614c6a2976c5ff3f3dffcf0b020167f6ab3593c9906c6974e87ac5749b12fe",
+        "description_preview": "\u5de8\u5927\u306a\u6052\u661f\u304c\u653e\u3064\u7206\u767a\u30a8\u30cd\u30eb\u30ae\u30fc\u304c\u3001\u771f\u7a7a\u306e\u5b87\u5b99\u7a7a\u9593\u3067\u306a\u305c\u304b\u6e1b\u8870\u305b\u305a\u306b\u9032\u307f\u7d9a\u3051\u3066\u3044\u308b\u3002\u6570\u5149\u5e74\u306e\u5f7c\u65b9\u307e\u3067\u69cb\u9020\u3092\u7dad\u6301\u3059\u308b\u3053\u306e\u7834\u58ca\u7684\u30a8\u30cd\u30eb\u30ae\u30fc\u306e\u6b63\u4f53\u3068\u306f\uff1f\n\n\u901a\u5e38\u3001\u30b3\u30ed\u30ca\u8cea\u91cf\u653e\u51fa\u306f\u592a\u967d\u98a8\u306e\u4e2d\u3067\u62e1\u6563\u30fb\u6d88\u6ec5\u3059\u308b\u306f\u305a\u3060\u304c\u3001\u89b3\u6e2c\u30c7\u30fc\u30bf\u306f\u7269\u7406\u6cd5\u5247\u3092\u7121\u8996\u3057\u305f\u885d\u6483\u6ce2\u306e\u5b58\u5728\u3092\u793a\u3057\u3066\u3044\u308b\u3002\u73fe\u4ee3\u7269\u7406\u5b66\u3067\u306f\u8aac\u660e\u4e0d\u53ef\u80fd\u306a\u3053\u306e\u73fe\u8c61\u306e\u8b0e\u306b\u8feb\u308b\u3002",
+        "hashtag_set": [
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u6052\u661f\u7206\u767a",
+          "#\u885d\u6483\u6ce2",
+          "#\u5929\u4f53\u7269\u7406\u5b66"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T07:53:01.623324+00:00"
       }
     ],
     "ko": [
@@ -17989,6 +18114,17 @@
           "fb_link": "https://www.facebook.com/1480340638496773/videos/949071868217651/",
           "scheduled": true,
           "recorded_at": "2026-12-18T05:53:05.536989+00:00"
+        },
+        "short3": {
+          "title": "\u6d88\u3048\u306a\u3044\u885d\u6483\u6ce2\uff1a\u5b87\u5b99\u306e\u5e38\u8b58\u3092\u8986\u3059\u6052\u661f\u306e\u7206\u767a\u3010\u7b2c4/5\u8a71\u3011",
+          "core_subject": "Stellar Coronal Mass Ejection Shockwaves",
+          "video_type": "short",
+          "yt_video_id": "reLfZnw4u8c",
+          "yt_link": "https://www.youtube.com/shorts/reLfZnw4u8c",
+          "fb_video_id": "1538480055001703",
+          "fb_link": "https://www.facebook.com/reel/1538480055001703",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T08:03:44.825253+00:00"
         }
       },
       "ko": {

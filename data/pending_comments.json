@@ -73,6 +73,25 @@
       "comment_text": "Wird die Wissenschaft Licht im Vakuum: Das Rätsel der Leere – Fall #03 jemals vollständig erklären können? Folge unserer Seite für die nächsten Entdeckungen!",
       "retry_count": 0,
       "post_id": "122117642133554203"
+    },
+    {
+      "id": "youtube_fr_CALb0VbPwUg",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "CALb0VbPwUg",
+      "publish_at_utc": "2026-12-18T12:15:00Z",
+      "comment_text": "Que pensez-vous de Matière étrange et étoiles à quarks ? Partagez votre point de vue pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1480015294307860",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1480015294307860",
+      "publish_at_utc": "2026-12-18T12:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Matière étrange et étoiles à quarks ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0,
+      "post_id": "122116051299560238"
     }
   ]
 }

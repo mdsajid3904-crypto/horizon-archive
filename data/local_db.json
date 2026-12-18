@@ -1173,6 +1173,14 @@
       "script_hash": "8bfdbc7cc75011c5faca2a9569dadfd72e05f8c3161a8d6e38eaf2fc0d0a9dbe",
       "video_type": "short",
       "created_at": "2026-12-18T06:49:41.250340+00:00"
+    },
+    {
+      "topic_slug": "strange-matter-quark-star-anomaly",
+      "core_subject": "Strange Matter and Quark Stars",
+      "title": "La mati\u00e8re la plus infectieuse (Partie 2/5)",
+      "script_hash": "0fe344661538e22145bb3bc5cec093b3798f45a5a5c033c8e0200a4650170eef",
+      "video_type": "short",
+      "created_at": "2026-12-18T07:25:31.984520+00:00"
     }
   ],
   "used_media_ids": [
@@ -8815,6 +8823,66 @@
       "clip_id": "2601927",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T06:48:40.584760+00:00"
+    },
+    {
+      "clip_id": "6613380",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:23:23.678898+00:00"
+    },
+    {
+      "clip_id": "4513602",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:23:32.427578+00:00"
+    },
+    {
+      "clip_id": "2475886",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:23:40.830135+00:00"
+    },
+    {
+      "clip_id": "7640062",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:23:49.132831+00:00"
+    },
+    {
+      "clip_id": "4195181",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:23:57.292616+00:00"
+    },
+    {
+      "clip_id": "3407303",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:05.619073+00:00"
+    },
+    {
+      "clip_id": "10422309",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:14.191368+00:00"
+    },
+    {
+      "clip_id": "1125335",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:22.429921+00:00"
+    },
+    {
+      "clip_id": "1463606",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:30.517741+00:00"
+    },
+    {
+      "clip_id": "4751118",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:38.679635+00:00"
+    },
+    {
+      "clip_id": "5515005",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:46.711423+00:00"
+    },
+    {
+      "clip_id": "2573724",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T07:24:54.839522+00:00"
     }
   ],
   "videos": [
@@ -14886,6 +14954,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "strange-matter-quark-star-anomaly",
+      "title": "La mati\u00e8re la plus infectieuse (Partie 2/5)",
+      "script_hash": "0fe344661538e22145bb3bc5cec093b3798f45a5a5c033c8e0200a4650170eef",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_strange-matter-quark-star-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short1",
+        "duration": 39.34,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Strange matter is a theoretical substance so stable it could rewrite the laws of chemistry. If a single 'strangelet' touched Earth, our entire planet would transform into a dense, subatomic sludge within minutes.",
+          "hashtags": [
+            "#StrangeMatter",
+            "#QuarkStar",
+            "#PhysicsAnomaly",
+            "#NeutronStar"
+          ],
+          "tags": [
+            "strange matter",
+            "quark star",
+            "space mystery",
+            "horizon archive",
+            "physics paradox"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a material so infectious it rewrites every atom it touches.\nCase #02 reveals the terrifying reality of the Quark Star."
+        }
+      },
+      "id": "235a4051d5eab6d17e7f2f415be7098b",
+      "created_at": "2026-12-18T07:25:32.023308+00:00",
+      "updated_at": "2026-12-18T07:36:02.684486+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -15022,7 +15131,7 @@
     },
     "video_generation_fr_short1": {
       "is_locked": false,
-      "locked_at": 1797491759.6466527,
+      "locked_at": 1797578427.423076,
       "locked_by": "shorts_short1"
     }
   },
@@ -15591,6 +15700,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-17T15:51:00.348828+00:00"
+      },
+      {
+        "topic_slug": "strange-matter-quark-star-anomaly",
+        "core_subject": "Strange Matter and Quark Stars",
+        "script_hash": "0fe344661538e22145bb3bc5cec093b3798f45a5a5c033c8e0200a4650170eef",
+        "normalized_title": "la mati\u00e8re la plus infectieuse",
+        "description_signature": "9a75a2708d74ebc15079a907f9342fd634127625f5d933d1b052eb3af4fd1ca5",
+        "description_preview": "La mati\u00e8re \u00e9trange est une substance th\u00e9orique si stable qu'elle pourrait r\u00e9\u00e9crire les lois de la chimie. Si un seul 'strangelet' touchait la Terre, notre plan\u00e8te enti\u00e8re se transformerait en une bouillie subatomique dense en quelques minutes seulement.",
+        "hashtag_set": [
+          "#Mati\u00e8re\u00c9trange",
+          "#\u00c9toile\u00c0Quarks",
+          "#PhysiqueQuantique",
+          "#Cosmos"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T07:25:31.984520+00:00"
       }
     ],
     "en": [
@@ -17639,6 +17764,17 @@
           "fb_link": "https://www.facebook.com/reel/2635687763600157",
           "scheduled": true,
           "recorded_at": "2026-12-17T16:00:14.008980+00:00"
+        },
+        "short1": {
+          "title": "La mati\u00e8re la plus infectieuse (Partie 2/5)",
+          "core_subject": "Strange Matter and Quark Stars",
+          "video_type": "short",
+          "yt_video_id": "CALb0VbPwUg",
+          "yt_link": "https://www.youtube.com/shorts/CALb0VbPwUg",
+          "fb_video_id": "1480015294307860",
+          "fb_link": "https://www.facebook.com/reel/1480015294307860",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T07:36:02.658877+00:00"
         }
       },
       "pt": {
@@ -17813,9 +17949,9 @@
     },
     "fr": {
       "series_number": 2,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-17T12:02:33.972909+00:00"
+      "updated_at": "2026-12-18T07:36:02.672731+00:00"
     }
   }
 }

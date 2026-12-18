@@ -1277,6 +1277,14 @@
       "script_hash": "28936b4c217d413610c825e4a5123fb43a31b364c5137b5873bec8d06f3c13af",
       "video_type": "long",
       "created_at": "2026-12-18T17:43:58.040812+00:00"
+    },
+    {
+      "topic_slug": "pulsar-nanohertz-gravitational-wave-hum",
+      "core_subject": "Nanohertz Gravitational Wave Background",
+      "title": "400 estrellas muertas vibran en sincron\u00eda (Parte 2/5)",
+      "script_hash": "f595b10a41a262d688b17b284df1ae7dea8903c8022680df4b888bcf9a1d0875",
+      "video_type": "short",
+      "created_at": "2026-12-18T18:36:19.417257+00:00"
     }
   ],
   "used_media_ids": [
@@ -16254,6 +16262,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "pulsar-nanohertz-gravitational-wave-hum",
+      "title": "400 estrellas muertas vibran en sincron\u00eda (Parte 2/5)",
+      "script_hash": "f595b10a41a262d688b17b284df1ae7dea8903c8022680df4b888bcf9a1d0875",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_pulsar-nanohertz-gravitational-wave-hum_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short3",
+        "duration": 36.82,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Astronomers discover that hundreds of dead stellar remnants across the cosmos are pulsing in a synchronized rhythm. This persistent background hum points to an invisible ocean of spacetime waves shaking reality itself.\n\n\u2022 Pulsars acting as cosmic clocks across the galaxy\n\u2022 The omnipresent low-frequency hum detected by arrays\n\u2022 Spacetime distortion spanning light-years of distance",
+          "hashtags": [
+            "#PulsarTiming",
+            "#GravitationalWaves",
+            "#CosmicHum",
+            "#NeutronStars"
+          ],
+          "tags": [
+            "pulsar timing array",
+            "gravitational waves",
+            "cosmic hum",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Four hundred dead stars are suddenly pulsing with the exact same mysterious rhythm.\nWhat invisible force is keeping this cosmic orchestra perfectly synchronized?"
+        }
+      },
+      "id": "3681eb9cd6de8f16907864ba588a1df1",
+      "created_at": "2026-12-18T18:36:19.438014+00:00",
+      "updated_at": "2026-12-18T18:46:40.646363+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16295,7 +16344,7 @@
     },
     "video_generation_es_short3": {
       "is_locked": false,
-      "locked_at": 1797532056.781544,
+      "locked_at": 1797618657.3593662,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_long": {
@@ -16765,6 +16814,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T13:49:17.973925+00:00"
+      },
+      {
+        "topic_slug": "pulsar-nanohertz-gravitational-wave-hum",
+        "core_subject": "Nanohertz Gravitational Wave Background",
+        "script_hash": "f595b10a41a262d688b17b284df1ae7dea8903c8022680df4b888bcf9a1d0875",
+        "normalized_title": "400 estrellas muertas vibran en sincron\u00eda",
+        "description_signature": "8ad7a8466882bded82a9bfb02ed1508d3c58a9c5a5d047cc22be00905376fe46",
+        "description_preview": "Los astr\u00f3nomos han descubierto que cientos de restos estelares en todo el cosmos laten con un ritmo sincronizado. Este zumbido persistente apunta a un oc\u00e9ano invisible de ondas espaciotemporales que sacuden la realidad misma.\n\n\u2022 P\u00falsares actuando como relojes c\u00f3smicos en la galaxia\n\u2022 El omnipresente",
+        "hashtag_set": [
+          "#OndasGravitacionales",
+          "#P\u00falsares",
+          "#MisterioEspacial",
+          "#CienciaExtrema"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T18:36:19.417257+00:00"
       }
     ],
     "fr": [
@@ -19438,6 +19503,18 @@
           "fb_link": "https://www.facebook.com/reel/2597827220712216",
           "scheduled": true,
           "recorded_at": "2026-12-18T13:55:52.312775+00:00"
+        },
+        "short3": {
+          "title": "400 estrellas muertas vibran en sincron\u00eda (Parte 2/5)",
+          "core_subject": "Nanohertz Gravitational Wave Background",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T00:00:00Z",
+          "yt_video_id": "wZcmVDc5csg",
+          "yt_link": "https://www.youtube.com/shorts/wZcmVDc5csg",
+          "fb_video_id": "1829827521606612",
+          "fb_link": "https://www.facebook.com/reel/1829827521606612",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T18:46:40.635029+00:00"
         }
       },
       "fr": {

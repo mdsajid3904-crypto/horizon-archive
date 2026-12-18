@@ -1253,6 +1253,14 @@
       "script_hash": "bba7a2e72410b25b9850b78380d45a6ab87d268f4f519b76fae5683e3a5e053b",
       "video_type": "short",
       "created_at": "2026-12-18T15:33:59.874012+00:00"
+    },
+    {
+      "topic_slug": "eridanus-geodesic-anomaly",
+      "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+      "title": "Le Vide d'Eridanus d\u00e9fie la g\u00e9om\u00e9trie (Partie 4/5)",
+      "script_hash": "66a00ea8ba7380663f16a402f227a3345fe1769fa1e2b256a8cebd279627675c",
+      "video_type": "short",
+      "created_at": "2026-12-18T15:47:32.407069+00:00"
     }
   ],
   "used_media_ids": [
@@ -9490,6 +9498,61 @@
       "clip_id": "2745257",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T15:32:52.920497+00:00"
+    },
+    {
+      "clip_id": "8204368",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:08.313527+00:00"
+    },
+    {
+      "clip_id": "9488205",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:17.190171+00:00"
+    },
+    {
+      "clip_id": "5507177",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:25.501066+00:00"
+    },
+    {
+      "clip_id": "5074889",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:33.931679+00:00"
+    },
+    {
+      "clip_id": "3512133",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:42.523446+00:00"
+    },
+    {
+      "clip_id": "5009454",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:51.007318+00:00"
+    },
+    {
+      "clip_id": "7418284",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:45:59.356319+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:46:07.643997+00:00"
+    },
+    {
+      "clip_id": "7520535",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:46:16.212045+00:00"
+    },
+    {
+      "clip_id": "2725911",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:46:24.721784+00:00"
+    },
+    {
+      "clip_id": "8474135",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-18T15:46:33.105670+00:00"
     }
   ],
   "videos": [
@@ -15974,6 +16037,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "eridanus-geodesic-anomaly",
+      "title": "Le Vide d'Eridanus d\u00e9fie la g\u00e9om\u00e9trie (Partie 4/5)",
+      "script_hash": "66a00ea8ba7380663f16a402f227a3345fe1769fa1e2b256a8cebd279627675c",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_eridanus-geodesic-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 40.08,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Space-time itself is warping in the Eridanus Supervoid, defying established gravitational constants. This region forces us to reconsider the fundamental architecture of our universe.\n- The Eridanus Supervoid spans over 1.8 billion light-years of emptiness.\n- Anomalous curvature suggests non-Euclidean geometry at a galactic scale.\n- Standard physical laws fail to account for the observed light-bending patterns.",
+          "hashtags": [
+            "#EridanusSupervoid",
+            "#CosmicGeometry",
+            "#SpaceTimeAnomaly",
+            "#AstrophysicsMystery"
+          ],
+          "tags": [
+            "eridanus supervoid",
+            "cosmic geometry",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A massive void in space is bending light in ways that break the laws of physics.\nIs this a glitch in reality, or are we witnessing the fabric of the universe tearing?"
+        }
+      },
+      "id": "0e4a1041a4e41c96fffa8f2df9754666",
+      "created_at": "2026-12-18T15:47:32.445657+00:00",
+      "updated_at": "2026-12-18T15:59:28.440668+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16000,7 +16104,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797522427.7682815,
+      "locked_at": 1797608661.1164827,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {
@@ -16759,6 +16863,22 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-18T14:16:24.314658+00:00"
+      },
+      {
+        "topic_slug": "eridanus-geodesic-anomaly",
+        "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+        "script_hash": "66a00ea8ba7380663f16a402f227a3345fe1769fa1e2b256a8cebd279627675c",
+        "normalized_title": "le vide d eridanus d\u00e9fie la g\u00e9om\u00e9trie",
+        "description_signature": "1cd2573b1cf18fbf9808f1634730a887ebcd67abf35f0eb0327ea96fa4493298",
+        "description_preview": "L'espace-temps se d\u00e9forme au sein du Supervide d'Eridanus, d\u00e9fiant les constantes gravitationnelles \u00e9tablies. Cette r\u00e9gion nous force \u00e0 repenser l'architecture fondamentale de notre univers.\n\n- Le Supervide d'Eridanus s'\u00e9tend sur plus de 1,8 milliard d'ann\u00e9es-lumi\u00e8re.\n- Une courbure anormale sugg\u00e8re",
+        "hashtag_set": [
+          "#SupervideEridanus",
+          "#GeometrieCosmique",
+          "#AnomalieSpatiale",
+          "#PhysiqueTheorique"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-18T15:47:32.407069+00:00"
       }
     ],
     "en": [
@@ -19123,6 +19243,17 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/1537711674885504/",
           "scheduled": true,
           "recorded_at": "2026-12-18T14:24:15.639588+00:00"
+        },
+        "short3": {
+          "title": "Le Vide d'Eridanus d\u00e9fie la g\u00e9om\u00e9trie (Partie 4/5)",
+          "core_subject": "Geodesic Curvature Anomalies in the Eridanus Supervoid",
+          "video_type": "short",
+          "yt_video_id": "AOKnPb4F-AI",
+          "yt_link": "https://www.youtube.com/shorts/AOKnPb4F-AI",
+          "fb_video_id": "1200573679135484",
+          "fb_link": "https://www.facebook.com/reel/1200573679135484",
+          "scheduled": true,
+          "recorded_at": "2026-12-18T15:59:28.424063+00:00"
         }
       },
       "pt": {

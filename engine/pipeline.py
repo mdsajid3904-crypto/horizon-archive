@@ -18,6 +18,9 @@ from engine.config import (
     OUTPUT_DIR,
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
+    SHORTS_WIDTH,
+    SHORTS_HEIGHT,
+    SHORTS_FPS,
     SHORTS_MIN_DUR,
     SHORTS_MAX_DUR,
     MEDIUM_MIN_DUR,
@@ -26,12 +29,14 @@ from engine.config import (
     DEEP_DIVE_MAX_DUR,
     get_active_languages,
     get_channel_profile,
+    resolve_font_for_language,
 )
 from engine.db import db
 from engine.script_generator import script_gen
 from engine.voice_synthesizer import voice_engine
 from engine.media_fetcher import media_fetcher
 from engine.audio_mixer import audio_mixer
+from engine.motion_graphics import motion_graphics
 from engine.video_composer import video_composer
 from engine.thumbnail_generator import thumbnail_gen
 from engine.comments_manager import process_pending_comments
@@ -316,7 +321,8 @@ class VideoPipeline:
             scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=2.6)
             print(f"  [✓] Master Duration Baseline: {en_dur:.2f}s")
 
-            print("[3/6] Fetching 9:16 Halal visuals & rendering shared base clips (+4s tail cushion)...")
+            print("[3/6] Fetching 9:16 Halal visuals & rendering 60fps clips + animated HUD overlays (+4s tail cushion)...")
+            _, hud_font_path = resolve_font_for_language(primary_lang)
             rendered_clips = []
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
@@ -327,8 +333,18 @@ class VideoPipeline:
                     scene.get("flux_prompt", "authentic 35mm documentary observatory photo"),
                     is_shorts=True,
                 )
+                hud_overlay = motion_graphics.render_hud_overlay(
+                    scene=scene,
+                    duration=dur + pad,
+                    scene_idx=i + 1,
+                    width=SHORTS_WIDTH,
+                    height=SHORTS_HEIGHT,
+                    fps=SHORTS_FPS,
+                    font_path=hud_font_path,
+                    tag="s",
+                )
                 clip_path = video_composer.render_scene_clip(
-                    media_path, media_type, dur, i + 1, is_shorts=True, pad_tail_seconds=pad
+                    media_path, media_type, dur, i + 1, is_shorts=True, pad_tail_seconds=pad, hud_overlay_path=hud_overlay
                 )
                 rendered_clips.append(clip_path)
 

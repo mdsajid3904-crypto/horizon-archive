@@ -96,10 +96,11 @@ class VideoComposer:
         scene_idx: int,
         is_shorts: bool = True,
         pad_tail_seconds: float = 0.0,
+        hud_overlay_path: Optional[str] = None,
     ) -> str:
         """
-        Normalizes any input (video or still image) into a 30fps MP4 segment
-        matching exact target aspect ratio, with alternating dynamic Ken Burns motion.
+        Normalizes any input (video or still image) into a 60fps (Shorts) / 30fps (Long) MP4 segment
+        matching exact target aspect ratio, with alternating dynamic Ken Burns motion and optional HUD overlay.
         """
         w = SHORTS_WIDTH if is_shorts else LONG_WIDTH
         h = SHORTS_HEIGHT if is_shorts else LONG_HEIGHT
@@ -117,14 +118,16 @@ class VideoComposer:
             # Pre-scale image large enough for silky smooth zoompan without edge artifacts
             # Scene 1 gets a punchier kinetic zoom-in hook to lock viewers in the first 3 seconds!
             motion = 0 if scene_idx == 1 else (scene_idx % 4)
+            step_fast = 0.0014 if fps >= 50 else 0.0024
+            step_med = 0.0007 if fps >= 50 else 0.0012
             if scene_idx == 1:
-                zp = f"zoompan=z='min(zoom+0.0024,1.24)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
+                zp = f"zoompan=z='min(zoom+{step_fast},1.24)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
             elif motion == 0:
                 # Slow Zoom In
-                zp = f"zoompan=z='min(zoom+0.0012,1.20)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
+                zp = f"zoompan=z='min(zoom+{step_med},1.20)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
             elif motion == 1:
                 # Slow Zoom Out
-                zp = f"zoompan=z='max(1.20-0.0012*on,1.0)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
+                zp = f"zoompan=z='max(1.20-{step_med}*on,1.0)':d={dur_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
             elif motion == 2:
                 # Slow Pan Right
                 zp = f"zoompan=z='1.14':d={dur_frames}:x='(iw-iw/zoom)*on/{dur_frames}':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
@@ -132,24 +135,39 @@ class VideoComposer:
                 # Slow Pan Left
                 zp = f"zoompan=z='1.14':d={dur_frames}:x='(iw-iw/zoom)*(1-on/{dur_frames})':y='ih/2-(ih/zoom/2)':s={w}x{h}:fps={fps}"
 
+            sw = int(w * 1.5)
+            sh = int(h * 1.5)
             vf = (
-                f"scale={w*2}:{h*2}:force_original_aspect_ratio=increase,"
-                f"crop={w*2}:{h*2},"
+                f"scale={sw}:{sh}:force_original_aspect_ratio=increase,"
+                f"crop={sw}:{sh},"
                 f"{zp},"
-                f"eq=contrast=1.06:brightness=0.01:saturation=1.08"
+                f"eq=contrast=1.08:brightness=0.01:saturation=1.10"
             )
-            cmd = [
-                self.ffmpeg, "-y",
-                "-loop", "1",
-                "-i", media_path,
-                "-vf", vf,
-                "-t", f"{render_dur:.2f}",
-                "-c:v", "libx264",
-                "-pix_fmt", "yuv420p",
-                "-preset", "ultrafast",
-                "-threads", "0",
-                out_segment,
-            ]
+            if hud_overlay_path and os.path.exists(hud_overlay_path):
+                hud_y = int(h * 0.24) if is_shorts else int(h * 0.08)
+                cmd = [
+                    self.ffmpeg, "-y",
+                    "-loop", "1", "-i", media_path,
+                    "-i", hud_overlay_path,
+                    "-filter_complex", f"[0:v]{vf}[bg];[bg][1:v]overlay=(W-w)/2:{hud_y}:shortest=1[vout]",
+                    "-map", "[vout]",
+                    "-t", f"{render_dur:.2f}",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "ultrafast", "-threads", "0",
+                    out_segment,
+                ]
+            else:
+                cmd = [
+                    self.ffmpeg, "-y",
+                    "-loop", "1",
+                    "-i", media_path,
+                    "-vf", vf,
+                    "-t", f"{render_dur:.2f}",
+                    "-c:v", "libx264",
+                    "-pix_fmt", "yuv420p",
+                    "-preset", "ultrafast",
+                    "-threads", "0",
+                    out_segment,
+                ]
         else:
             # Bulletproof Copyright-Proof Cinematic Pipeline (Meta Rights Manager & Content ID Immune):
             # 1. Aggressive 1.24x optical punch-in + dynamic floating crop (shifts every pixel (x,y) per frame)
@@ -168,19 +186,32 @@ class VideoComposer:
                 f"hue=h=6,"
                 f"noise=c1s=6:c0s=4:allf=t+u"
             )
-            cmd = [
-                self.ffmpeg, "-y",
-                "-stream_loop", "6",
-                "-i", media_path,
-                "-vf", vf,
-                "-t", f"{render_dur:.2f}",
-                "-an",
-                "-c:v", "libx264",
-                "-pix_fmt", "yuv420p",
-                "-preset", "ultrafast",
-                "-threads", "0",
-                out_segment,
-            ]
+            if hud_overlay_path and os.path.exists(hud_overlay_path):
+                hud_y = int(h * 0.24) if is_shorts else int(h * 0.08)
+                cmd = [
+                    self.ffmpeg, "-y",
+                    "-stream_loop", "6", "-i", media_path,
+                    "-i", hud_overlay_path,
+                    "-filter_complex", f"[0:v]{vf}[bg];[bg][1:v]overlay=(W-w)/2:{hud_y}:shortest=1[vout]",
+                    "-map", "[vout]",
+                    "-t", f"{render_dur:.2f}",
+                    "-an", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "ultrafast", "-threads", "0",
+                    out_segment,
+                ]
+            else:
+                cmd = [
+                    self.ffmpeg, "-y",
+                    "-stream_loop", "6",
+                    "-i", media_path,
+                    "-vf", vf,
+                    "-t", f"{render_dur:.2f}",
+                    "-an",
+                    "-c:v", "libx264",
+                    "-pix_fmt", "yuv420p",
+                    "-preset", "ultrafast",
+                    "-threads", "0",
+                    out_segment,
+                ]
 
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         return out_segment
@@ -234,47 +265,47 @@ class VideoComposer:
         if color_adj:
             filters.append(color_adj)
 
-        # 1. Native-font semi-transparent corner watermark
-        wm_size = 26 if is_shorts else 24
+        # 1. Native-font semi-transparent corner watermark (subtle so center stays clean)
+        wm_size = 20 if is_shorts else 22
         brand_name = escape_drawtext(chan_profile.get("name", WATERMARK_TEXT))
         filters.append(
             f"drawtext=text='{brand_name}':fontfile='{escaped_font}':"
-            f"fontsize={wm_size}:fontcolor=white@0.65:x=40:y=50:"
-            f"shadowcolor=black@0.5:shadowx=2:shadowy=2"
+            f"fontsize={wm_size}:fontcolor=white@0.48:x=36:y=38:"
+            f"shadowcolor=black@0.45:shadowx=2:shadowy=2"
         )
 
-        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..4.5s) & Immediate 1.5s Bold Scroll-Stop Hook
+        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..3.8s) & Immediate 1.6s Bold Scroll-Stop Hook
         if is_shorts and hook_text:
             hook_clean = " ".join(str(hook_text).strip().split())
             if hook_clean:
                 hook_esc = escape_drawtext(hook_clean)
-                hook_sz = _fit_drawtext_fontsize(hook_clean, abs_font, max_safe_w, start_size=46, min_size=26)
+                hook_sz = _fit_drawtext_fontsize(hook_clean, abs_font, max_safe_w, start_size=44, min_size=26)
                 filters.append(
                     f"drawtext=text='{hook_esc}':"
                     f"fontfile='{escaped_font}':fontsize={hook_sz}:fontcolor=#FFE600:"
-                    f"box=1:boxcolor=black@0.82:boxborderw=18:x=(w-text_w)/2:y=290:"
+                    f"box=1:boxcolor=black@0.78:boxborderw=16:x=(w-text_w)/2:y=215:"
                     f"enable='between(t,0,1.6)'"
                 )
         if is_shorts and series_badge:
             badge_esc = escape_drawtext(series_badge)
-            badge_sz = _fit_drawtext_fontsize(series_badge, abs_font, max_safe_w, start_size=34, min_size=22)
+            badge_sz = _fit_drawtext_fontsize(series_badge, abs_font, max_safe_w, start_size=28, min_size=20)
             filters.append(
                 f"drawtext=text='{badge_esc}':"
-                f"fontfile='{escaped_font}':fontsize={badge_sz}:fontcolor=#FFE600:"
-                f"box=1:boxcolor=black@0.78:boxborderw=14:x=(w-text_w)/2:y=155:"
-                f"enable='between(t,0,4.5)'"
+                f"fontfile='{escaped_font}':fontsize={badge_sz}:fontcolor=#00E5FF:"
+                f"box=1:boxcolor=black@0.72:boxborderw=12:x=(w-text_w)/2:y=115:"
+                f"enable='between(t,0,3.8)'"
             )
 
-        # 2. Shorts: Final 2.5s Curiosity Funnel Banner strictly constrained inside 80% frame width
+        # 2. Shorts: Final 2.2s Curiosity Funnel Banner strictly constrained inside 80% frame width
         if is_shorts:
-            banner_start = max(0.0, total_duration - 2.5)
+            banner_start = max(0.0, total_duration - 2.2)
             raw_funnel = chan_profile.get("funnel_text", f"Search {WATERMARK_TEXT} on YouTube")
-            funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=32, min_size=20)
+            funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=30, min_size=20)
             funnel_msg = escape_drawtext(raw_funnel)
             filters.append(
                 f"drawtext=text='{funnel_msg}':"
                 f"fontfile='{escaped_font}':fontsize={funnel_sz}:fontcolor=white:"
-                f"box=1:boxcolor=black@0.82:boxborderw=16:x=(w-text_w)/2:y=h-430:"
+                f"box=1:boxcolor=black@0.78:boxborderw=14:x=(w-text_w)/2:y=h-280:"
                 f"enable='gte(t,{banner_start:.2f})'"
             )
 

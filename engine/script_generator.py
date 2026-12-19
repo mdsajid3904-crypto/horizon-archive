@@ -393,8 +393,9 @@ class ScriptGenerator:
         lang: str = "en",
     ) -> Dict[str, Any]:
         """
-        Generates a 9:16 Shorts script (28-42 seconds, 85-105 words) across 10-12 rapid visual scenes
-        with a 5-part numbered mini-series structure, 3s scroll-stopping hook, 2s cliffhanger CTA,
+        Generates a 9:16 Shorts script (32-50 seconds, 95-125 words) across 10-13 rapid visual scenes
+        with a 5-part numbered mini-series structure, myth-busting 1.5s scroll-stopping hook,
+        on-screen visual proof telemetry (motion_type/visual_stat), 2s cliffhanger CTA,
         and dynamic topic-specific hashtags (or unsolved teaser tied to the day's Long Video).
         """
         used_topics = db.get_used_topics()
@@ -434,17 +435,18 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
-2. WORD COUNT & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 85 to 105 words (~30-38 seconds spoken). Split into 10 to 12 ultra-fast-paced scenes (~8-10 words each, every 2.5-3.5 seconds the visual changes!) so scrollers stay locked in to the very end.
-3. COLD-OPEN 1.5s SCROLL-STOP HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 seconds with a punchy, bold visual hook and shocking fact — ZERO slow intro or "Welcome to".
-4. RE-WATCH & COMMENT-WORTHY ENDING: End the final scene with a natural, thought-provoking question or subtle perspective twist (NOT spammy "comment below" / "like and subscribe" bait) that sparks curiosity and re-watches.
-5. HIGH-CTR VIRAL TITLE (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
+2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 95 to 125 words (~34-48 seconds spoken). Split into 10 to 13 ultra-fast-paced scenes (~8-11 words each, every 2.5-3.5 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
+3. COLD-OPEN 1.5s SCROLL-STOP HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 seconds with a punchy pattern-interrupt contradiction or mind-bending "What if..." / "Everyone thinks X — actually, that's wrong" hook — ZERO slow intro or "Welcome to".
+4. ON-SCREEN VISUAL PROOF (HUD TELEMETRY): On 4 to 6 key scenes, include `motion_type` ("counter", "orbital", "scale_bar", or "timeline"), a short universal `visual_stat` (numbers/units like "40B SUNS", "200 km/s", "96% -> 0%", "+12h 31m"), and a 1-3 word `callout_label` so viewers see live animated numbers and diagrams proving every claim! For remaining scenes set `motion_type: "cinematic"`.
+5. RE-WATCH & COMMENT-WORTHY ENDING: End the final scene with a natural, thought-provoking question or subtle perspective twist (NOT spammy "comment below" / "like and subscribe" bait) that sparks curiosity and re-watches.
+6. HIGH-CTR VIRAL TITLE (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
    - Use ONLY the assigned angle ({chosen_style}) and NEVER repeat the same opening verb, adjective, or dramatic phrasing from recent titles. Include the series tag ({part_label}) for non-teaser shorts.
-6. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
-7. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
+7. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
+8. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
    - `visual_keywords`: 3-4 unambiguous inanimate visual nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears"). NEVER write ambiguous words like "person", "face", "human", "web", or "titan" alone!
    - `flux_prompt`: Authentic raw 35mm documentary camera / observatory description including "{NO_HUMAN_PROMPT_CLAUSE}". Strictly NEVER include "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo".
-8. BANNED CLICHES: Never use {BANNED_WORDS}.
-9. FORBIDDEN PREVIOUS TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
+9. BANNED CLICHES: Never use {BANNED_WORDS}.
+10. FORBIDDEN PREVIOUS TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
 {"CUSTOM TOPIC REQUEST: " + custom_topic if custom_topic else ("Pick the core mystery from the Daily Long Video Teaser directive above." if linked_long_video else "Pick a fresh, jaw-dropping scientific mystery completely distinct from the forbidden list.")}
@@ -471,15 +473,19 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
   "scenes": [
     {{
       "scene_number": 1,
-      "narration": "Punchy 8-10 word hook narration for Scene 1.",
+      "narration": "Punchy 8-11 word hook narration for Scene 1.",
       "visual_keywords": "deep space galaxies cosmos nebula",
       "flux_prompt": "authentic 35mm observatory photograph, dramatic scale contrast, bright clear focal glow, no text, no logos, {NO_HUMAN_PROMPT_CLAUSE}",
-      "sfx_theme": "space"
+      "sfx_theme": "space",
+      "motion_type": "orbital",
+      "visual_stat": "40B SUNS",
+      "callout_label": "EVENT HORIZON"
     }}
   ]
 }}
 Allowed sfx_theme values: "ocean", "space", "wind", "rain".
-Ensure 10 to 12 scenes total and 85 to 105 narration words total.
+Allowed motion_type values: "counter", "orbital", "scale_bar", "timeline", "cinematic".
+Ensure 10 to 13 scenes total and 95 to 125 narration words total.
 """
         result = self._call_gemini(prompt, max_tokens=4096)
 

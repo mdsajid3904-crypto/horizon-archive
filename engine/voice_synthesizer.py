@@ -225,11 +225,11 @@ class VoiceSynthesizer:
         font_family = font_family.split(",")[0].strip()
 
         if is_shorts:
-            font_size = 64 if lang_lower in ["ja", "ko"] else 70
-            margin_v = 740
+            font_size = 68 if lang_lower in ["ja", "ko"] else 76
+            margin_v = 480
             margin_lr = int(width * 0.10)  # Strict 80% max safe frame width (10% margin each side)
-            outline = 7
-            shadow = 3
+            outline = 8
+            shadow = 4
         else:
             font_size = 44 if lang_lower in ["ja", "ko"] else 50
             margin_v = 85
@@ -256,7 +256,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         events: List[str] = []
 
         if is_shorts:
-            # Group into punchy 2-3 word chunks (or ~10 chars for Japanese)
+            # Group into ultra-punchy 1-2 word pop captions (or ~7 chars for Japanese)
             groups: List[List[Dict[str, Any]]] = []
             buf: List[Dict[str, Any]] = []
             for tok in tokens:
@@ -264,13 +264,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 if lang_lower == "ja":
                     char_len = sum(len(t["text"]) for t in buf)
                     ends_sentence = tok["text"].endswith(("。", "！", "？", ".", "!", "?"))
-                    if char_len >= 9 or len(buf) >= 4 or ends_sentence:
+                    if char_len >= 7 or len(buf) >= 3 or ends_sentence:
                         groups.append(buf)
                         buf = []
                 else:
                     char_len = sum(len(t["text"]) for t in buf)
                     ends_sentence = tok["text"].endswith((".", "!", "?", "。", "！", "？"))
-                    if len(buf) >= 3 or (len(buf) >= 2 and char_len >= 14) or ends_sentence:
+                    if len(buf) >= 2 or char_len >= 11 or ends_sentence:
                         groups.append(buf)
                         buf = []
             if buf:
@@ -289,7 +289,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     for j, w in enumerate(g):
                         txt = w["text"].upper() if lang_lower not in ["ja", "ko"] else w["text"]
                         if j == active_idx:
-                            parts.append(r"{\c&H0000EAFF&}" + txt + r"{\c&H00FFFFFF&}")
+                            parts.append(r"{\fscx112\fscy112\t(0,75,\fscx100\fscy100)\c&H0000EAFF&}" + txt + r"{\c&H00FFFFFF&}")
                         else:
                             parts.append(txt)
                     display_text = joiner.join(parts)

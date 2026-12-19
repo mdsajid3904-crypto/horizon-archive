@@ -1405,6 +1405,14 @@
       "script_hash": "6c2b7f6f6078b2aeaf35032665cb2b464bbbe7d6718b8e8c02d1c43a16048f2d",
       "video_type": "short",
       "created_at": "2026-12-19T11:30:25.278914+00:00"
+    },
+    {
+      "topic_slug": "photon-ring-echo-anomaly",
+      "core_subject": "Photon Rings in Black Hole Shadows",
+      "title": "Anneaux de Lumi\u00e8re : Le Pi\u00e8ge \u00c9ternel (Partie 5/5)",
+      "script_hash": "3224a1297ee780de059ad24cec855bf41eec43315dc81c2e525d2f3c7419afa1",
+      "video_type": "short",
+      "created_at": "2026-12-19T11:42:19.764993+00:00"
     }
   ],
   "used_media_ids": [
@@ -10402,6 +10410,56 @@
       "clip_id": "4651185",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T11:29:03.458403+00:00"
+    },
+    {
+      "clip_id": "5096532",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:39:55.917689+00:00"
+    },
+    {
+      "clip_id": "5949683",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:08.202302+00:00"
+    },
+    {
+      "clip_id": "10032445",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:17.027197+00:00"
+    },
+    {
+      "clip_id": "2998780",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:25.749304+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:37.713309+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:46.387671+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:40:54.981196+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:41:05.729348+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:41:14.548979+00:00"
+    },
+    {
+      "clip_id": "1219954",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:41:23.311096+00:00"
     }
   ],
   "videos": [
@@ -17685,6 +17743,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "photon-ring-echo-anomaly",
+      "title": "Anneaux de Lumi\u00e8re : Le Pi\u00e8ge \u00c9ternel (Partie 5/5)",
+      "script_hash": "3224a1297ee780de059ad24cec855bf41eec43315dc81c2e525d2f3c7419afa1",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_photon-ring-echo-anomaly_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short2",
+        "duration": 42.38,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Gravity warps light into infinite, nested rings around a black hole's event horizon. This final analysis reveals why these echoes are the universe's ultimate data storage.\n- Infinite sub-rings exist.\n- Light orbits indefinitely.\n- Universal memory archive.",
+          "hashtags": [
+            "#BlackHole",
+            "#PhotonRing",
+            "#Astrophysics",
+            "#SpaceAnomaly",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "photon ring",
+            "black hole",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Light doesn't just pass a black hole; it gets trapped in an infinite, nested loop of mirrors.\nWhat happens to the information stored in these eternal light echoes?"
+        }
+      },
+      "id": "dcc212e34836f7bcf2fb50a317ad0f1f",
+      "created_at": "2026-12-19T11:42:19.810788+00:00",
+      "updated_at": "2026-12-19T11:53:34.097949+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17806,7 +17906,7 @@
     },
     "video_generation_fr_short2": {
       "is_locked": false,
-      "locked_at": 1797594421.0999923,
+      "locked_at": 1797680346.765159,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_long": {
@@ -18567,6 +18667,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T07:06:50.749089+00:00"
+      },
+      {
+        "topic_slug": "photon-ring-echo-anomaly",
+        "core_subject": "Photon Rings in Black Hole Shadows",
+        "script_hash": "3224a1297ee780de059ad24cec855bf41eec43315dc81c2e525d2f3c7419afa1",
+        "normalized_title": "anneaux de lumi\u00e8re le pi\u00e8ge \u00e9ternel",
+        "description_signature": "0e0b7c0d8003302a6bc60d2f049046d6c2de5f3bcaeb83dc68ab9fc610d5867f",
+        "description_preview": "La gravit\u00e9 d\u00e9forme la lumi\u00e8re en anneaux imbriqu\u00e9s \u00e0 l'infini autour de l'horizon des \u00e9v\u00e9nements. Cette analyse finale r\u00e9v\u00e8le pourquoi ces \u00e9chos constituent la m\u00e9moire ultime de l'univers.\n\n- Existence d'anneaux subordonn\u00e9s infinis.\n- Orbites lumineuses sans fin.\n- L'archive universelle des donn\u00e9es.",
+        "hashtag_set": [
+          "#TrousNoirs",
+          "#Astrophysique",
+          "#EspaceTemps",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T11:42:19.764993+00:00"
       }
     ],
     "en": [
@@ -21189,6 +21305,18 @@
           "fb_link": "https://www.facebook.com/reel/30544982338438427",
           "scheduled": true,
           "recorded_at": "2026-12-19T07:18:36.072153+00:00"
+        },
+        "short2": {
+          "title": "Anneaux de Lumi\u00e8re : Le Pi\u00e8ge \u00c9ternel (Partie 5/5)",
+          "core_subject": "Photon Rings in Black Hole Shadows",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T17:15:00Z",
+          "yt_video_id": "1j2IY-5BScc",
+          "yt_link": "https://www.youtube.com/shorts/1j2IY-5BScc",
+          "fb_video_id": "1211913261272385",
+          "fb_link": "https://www.facebook.com/reel/1211913261272385",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T11:53:34.043767+00:00"
         }
       },
       "pt": {
@@ -21427,10 +21555,10 @@
       "updated_at": "2026-12-19T09:40:00.656254+00:00"
     },
     "fr": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-19T07:18:36.086246+00:00"
+      "updated_at": "2026-12-19T11:53:34.060378+00:00"
     }
   }
 }

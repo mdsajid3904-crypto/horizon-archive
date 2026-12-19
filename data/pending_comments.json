@@ -39,6 +39,24 @@
       "comment_text": "¿Crees que la ciencia logrará explicar por completo Paradoja de velocidad de púlsares natales? ¡Sigue nuestra página para no perderte el próximo episodio!",
       "retry_count": 0,
       "post_id": "122117281227551592"
+    },
+    {
+      "id": "youtube_fr_0Kt75MiXxGo",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "0Kt75MiXxGo",
+      "publish_at_utc": "2026-12-19T19:15:00Z",
+      "comment_text": "Qu'est-ce qui vous intrigue le plus à propos de Sursaut radio rapide du magnétar SGR 1935+2154 ? Partagez votre hypothèse !\n\nDécouvrez toute la série documentaire ici : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_3151180438390414",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "3151180438390414",
+      "publish_at_utc": "2026-12-19T19:15:00Z",
+      "comment_text": "Pensez-vous que la science expliquera un jour Sursaut radio rapide du magnétar SGR 1935+2154 ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
+      "retry_count": 0
     }
   ]
 }

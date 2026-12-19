@@ -1421,6 +1421,14 @@
       "script_hash": "24ff646d3636d6ab93e9ff9b665e285c1a84a472a208c9ff2992dd3b534ff859",
       "video_type": "short",
       "created_at": "2026-12-19T13:39:16.448004+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-echo",
+      "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+      "title": "L'\u00e9veil monstrueux d'une \u00e9toile morte d\u00e9fie la physique",
+      "script_hash": "4ad293c0d1a07269a1204d9d95103904180246f2504ac75c23f88377b9b8355c",
+      "video_type": "long",
+      "created_at": "2026-12-19T14:25:02.968505+00:00"
     }
   ],
   "used_media_ids": [
@@ -10518,6 +10526,161 @@
       "clip_id": "7225766",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T13:37:38.981607+00:00"
+    },
+    {
+      "clip_id": "849639",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:52:52.163926+00:00"
+    },
+    {
+      "clip_id": "7637681",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:58:58.741893+00:00"
+    },
+    {
+      "clip_id": "7643300",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:59:10.188373+00:00"
+    },
+    {
+      "clip_id": "7484464",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:59:32.380885+00:00"
+    },
+    {
+      "clip_id": "1190254",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:59:50.334494+00:00"
+    },
+    {
+      "clip_id": "2152379",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:00:08.271047+00:00"
+    },
+    {
+      "clip_id": "1882395",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:00:25.621931+00:00"
+    },
+    {
+      "clip_id": "2036304",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:00:45.624017+00:00"
+    },
+    {
+      "clip_id": "10511926",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:00:56.440803+00:00"
+    },
+    {
+      "clip_id": "5410319",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:01:15.356712+00:00"
+    },
+    {
+      "clip_id": "2401967",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:01:33.916622+00:00"
+    },
+    {
+      "clip_id": "2578154",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:01:53.182634+00:00"
+    },
+    {
+      "clip_id": "937871",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:02:13.169126+00:00"
+    },
+    {
+      "clip_id": "3763664",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:02:31.049865+00:00"
+    },
+    {
+      "clip_id": "1281053",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:02:49.330274+00:00"
+    },
+    {
+      "clip_id": "5238453",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:03:09.012665+00:00"
+    },
+    {
+      "clip_id": "1866822",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:03:26.726738+00:00"
+    },
+    {
+      "clip_id": "4734144",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:03:44.896623+00:00"
+    },
+    {
+      "clip_id": "60549",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:04:02.753873+00:00"
+    },
+    {
+      "clip_id": "4830248",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:04:22.757964+00:00"
+    },
+    {
+      "clip_id": "1452986",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:04:41.450215+00:00"
+    },
+    {
+      "clip_id": "3778206",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:04:58.728015+00:00"
+    },
+    {
+      "clip_id": "3175042",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:05:16.610899+00:00"
+    },
+    {
+      "clip_id": "1395982",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:05:34.732388+00:00"
+    },
+    {
+      "clip_id": "5541335",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:05:55.233133+00:00"
+    },
+    {
+      "clip_id": "4664313",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:06:11.328890+00:00"
+    },
+    {
+      "clip_id": "5603424",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:06:28.599884+00:00"
+    },
+    {
+      "clip_id": "3357028",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:06:48.144132+00:00"
+    },
+    {
+      "clip_id": "2910663",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:07:07.455395+00:00"
+    },
+    {
+      "clip_id": "3506781",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:07:25.520125+00:00"
+    },
+    {
+      "clip_id": "8026175",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T14:07:42.865354+00:00"
     }
   ],
   "videos": [
@@ -17884,6 +18047,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-echo",
+      "title": "L'\u00e9veil monstrueux d'une \u00e9toile morte d\u00e9fie la physique",
+      "script_hash": "4ad293c0d1a07269a1204d9d95103904180246f2504ac75c23f88377b9b8355c",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetar-x-ray-echo_fr.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetar-x-ray-echo_fr.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "fr",
+        "duration": 1959.1550000000002,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "Deep within the Milky Way, a solitary magnetar has shattered our understanding of high-energy astrophysics. This dense stellar remnant, possessing a magnetic field trillions of times stronger than Earth's, recently unleashed a burst of energy so profound it defied established luminosity thresholds. The event, characterized by a near-instantaneous release of radiation, presents a unique challenge to current magnetohydrodynamic models of neutron star crust fracturing.\n\nAstronomers utilizing wide-field orbital sensors have meticulously mapped the spectral footprint of this anomaly. By analyzing the interaction between the magnetar's intense magnetic flux and the surrounding interstellar medium, researchers are uncovering evidence of crustal quakes that propagate energy at relativistic speeds. This documentary explores the mechanisms behind such extreme emissions and their implications for the life cycle of compact objects.\n\nThe findings indicate that these bursts are not mere stochastic noise but are deeply linked to the internal structural integrity of the magnetar itself. As the star undergoes internal magnetic reconnection, the resulting shockwaves reorganize the surrounding space-time fabric. This investigation synthesizes data from multi-messenger observations to construct a coherent picture of these violent cosmic events.\n\nKey discoveries include: the precise measurement of magnetic reconnection rates, the detection of non-thermal X-ray spectral components, the correlation between crustal shifts and burst duration, the mapping of interstellar plasma dispersion, the identification of localized magnetic field instabilities, the validation of synchrotron emission models, the observation of relativistic particle acceleration, and the quantification of energy dissipation in vacuum environments. Keywords: Magnetar, Neutron Star, Astrophysics, Fast Radio Burst, Stellar Remnant, High-Energy Physics, Space Science, Horizon Archive.",
+          "hashtags": [
+            "#SGR1935",
+            "#MagnetarDynamics",
+            "#StellarCataclysm",
+            "#NeutronStarPhysics"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "magnetar",
+            "neutron star"
+          ]
+        },
+        "facebook": {
+          "caption": "A single millisecond of activity from a dead star has rewritten the rules of energy release in the cosmos. How can a remnant no larger than a city generate more power than the entire sun produces in a year? The silence of deep space is broken by a signal that shouldn't exist. #SGR1935 #MagnetarDynamics #StellarCataclysm"
+        }
+      },
+      "id": "964fa1c56536969613b52dfe92aadb6d",
+      "created_at": "2026-12-19T14:25:03.017998+00:00",
+      "updated_at": "2026-12-19T14:41:15.051726+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -18010,7 +18217,7 @@
     },
     "video_generation_fr_long": {
       "is_locked": false,
-      "locked_at": 1797602634.4829507,
+      "locked_at": 1797688290.6020336,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short2": {
@@ -18798,6 +19005,23 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T11:42:19.764993+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetar-x-ray-echo",
+        "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+        "script_hash": "4ad293c0d1a07269a1204d9d95103904180246f2504ac75c23f88377b9b8355c",
+        "normalized_title": "l \u00e9veil monstrueux d une \u00e9toile morte d\u00e9fie la physique",
+        "description_signature": "d8dfaf30e679f1af65ad6c61554ba255f532a3cceeb319c51ba29a779ade20a1",
+        "description_preview": "Au c\u0153ur de notre galaxie, un magn\u00e9tar solitaire vient de bouleverser nos connaissances en astrophysique des hautes \u00e9nergies. Ce r\u00e9sidu stellaire, dot\u00e9 d'un champ magn\u00e9tique des billions de fois sup\u00e9rieur \u00e0 celui de la Terre, a lib\u00e9r\u00e9 une d\u00e9charge d'\u00e9nergie si colossale qu'elle d\u00e9passe les limites th",
+        "hashtag_set": [
+          "#Magnetar",
+          "#Astronomie",
+          "#Espace",
+          "#Astrophysique",
+          "#HorizonArchive"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-19T14:25:02.968505+00:00"
       }
     ],
     "en": [
@@ -21644,6 +21868,19 @@
           "fb_link": "https://www.facebook.com/reel/1697207418565056",
           "scheduled": true,
           "recorded_at": "2026-12-19T13:44:43.693072+00:00"
+        }
+      },
+      "fr": {
+        "long": {
+          "title": "L'\u00e9veil monstrueux d'une \u00e9toile morte d\u00e9fie la physique",
+          "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+          "video_type": "deep_dive",
+          "yt_video_id": "0Kt75MiXxGo",
+          "yt_link": "https://www.youtube.com/watch?v=0Kt75MiXxGo",
+          "fb_video_id": "3151180438390414",
+          "fb_link": "https://www.facebook.com/1546911721830039/videos/3151180438390414/",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T14:41:15.032690+00:00"
         }
       }
     }

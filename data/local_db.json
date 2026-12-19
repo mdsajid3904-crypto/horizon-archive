@@ -1349,6 +1349,14 @@
       "script_hash": "b1cce39e1704d4526cedc9c7853d937387484edca3b7a8f90352e6c3dc45ca39",
       "video_type": "long",
       "created_at": "2026-12-19T05:38:09.950003+00:00"
+    },
+    {
+      "topic_slug": "magnetohydrodynamic-solar-corona-heat-anomaly",
+      "core_subject": "Solar Corona Thermal Paradox",
+      "title": "\ud0dc\uc591 \ud45c\uba74\ubcf4\ub2e4 \ub300\uae30 \uc18d\uc774 300\ubc30 \ub354 \ub728\uac70\uc6b4 \ubbf8\uc2a4\ud130\ub9ac",
+      "script_hash": "398d8bc160480e087656bb43c282b2f31f7623409fb2f7e82b7a1c4ed544d046",
+      "video_type": "long",
+      "created_at": "2026-12-19T06:11:23.465067+00:00"
     }
   ],
   "used_media_ids": [
@@ -9956,6 +9964,81 @@
       "clip_id": "6657951",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T05:33:41.420859+00:00"
+    },
+    {
+      "clip_id": "1642514",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:02:28.664307+00:00"
+    },
+    {
+      "clip_id": "11579",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:04:20.921527+00:00"
+    },
+    {
+      "clip_id": "8190232",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:04:31.436595+00:00"
+    },
+    {
+      "clip_id": "4824555",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:04:46.274267+00:00"
+    },
+    {
+      "clip_id": "7230223",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:05:01.322738+00:00"
+    },
+    {
+      "clip_id": "102971",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:05:14.115275+00:00"
+    },
+    {
+      "clip_id": "7305573",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:05:27.865228+00:00"
+    },
+    {
+      "clip_id": "2384",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:05:41.717069+00:00"
+    },
+    {
+      "clip_id": "526918",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:05:52.628070+00:00"
+    },
+    {
+      "clip_id": "2498605",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:06:05.647426+00:00"
+    },
+    {
+      "clip_id": "11032",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:06:19.125881+00:00"
+    },
+    {
+      "clip_id": "8585265",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:06:33.008149+00:00"
+    },
+    {
+      "clip_id": "5225358",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:06:47.968926+00:00"
+    },
+    {
+      "clip_id": "7079057",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:07:00.428401+00:00"
+    },
+    {
+      "clip_id": "7305542",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:07:12.779787+00:00"
     }
   ],
   "videos": [
@@ -16947,6 +17030,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "magnetohydrodynamic-solar-corona-heat-anomaly",
+      "title": "\ud0dc\uc591 \ud45c\uba74\ubcf4\ub2e4 \ub300\uae30 \uc18d\uc774 300\ubc30 \ub354 \ub728\uac70\uc6b4 \ubbf8\uc2a4\ud130\ub9ac",
+      "script_hash": "398d8bc160480e087656bb43c282b2f31f7623409fb2f7e82b7a1c4ed544d046",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_magnetohydrodynamic-solar-corona-heat-anomaly_ko.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_magnetohydrodynamic-solar-corona-heat-anomaly_ko.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ko",
+        "duration": 581.298999,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the outer atmosphere of our home star lies one of the most enduring paradoxes in stellar astrophysics. While the visible surface of the Sun burns at a steady 5,500 degrees Celsius, the tenuous corona extending millions of kilometers into space suddenly reaches blistering temperatures exceeding two million degrees. Standard thermodynamic laws dictate that heat should dissipate with distance from the core, yet this vast ethereal halo defies every known principle of thermal conduction. Researchers have spent decades trying to decode the invisible magnetic mechanisms driving this extreme temperature inversion.\n\nThrough advanced spaceborne observatories and magnetohydrodynamic simulations, modern astrophysics continues to probe the chaotic boundary layers of stellar atmospheres. We examine the complex interplay of magnetic reconnection events and high-frequency Alfv\u00e9n waves that might be transferring raw energy across vast spatial gradients. Understanding this stellar corona provides crucial insight into magnetic confinement and plasma physics across distant star systems throughout the galaxy.\n\nExplore the intricate physics governing stellar coronas and extreme plasma dynamics. This comprehensive archive investigates the invisible forces heating cosmic atmospheres far beyond normal thermodynamic limits, revealing the profound mysteries hidden within ordinary star systems across the universe.\n\nKey Discoveries:\n- The solar surface maintains a baseline temperature of approximately 5,500 degrees Celsius.\n- The corona reaches temperatures between one and three million degrees.\n- Nanoflares release localized magnetic bursts across the outer plasma.\n- Alfv\u00e9n waves channel kinetic energy upward through the magnetic field lines.\n- Thermal inversion challenges conventional thermodynamic dissipation models.\n\nspace documentary, solar physics, astrophysics, stellar atmosphere, horizon archive",
+          "hashtags": [
+            "#SolarPhysics",
+            "#Astrophysics",
+            "#StellarAtmospheres",
+            "#CosmicAnomalies"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive"
+          ]
+        },
+        "facebook": {
+          "caption": "The outer atmosphere of our star burns millions of degrees hotter than the surface it leaves behind, violating basic thermodynamic laws. What invisible mechanism fuels this extreme solar anomaly? Follow our deep space archive to uncover the universe's most hidden thermodynamic secrets. #SolarPhysics #Astrophysics #CosmicAnomalies"
+        }
+      },
+      "id": "518878be29b8936d087331e3b7d6b95b",
+      "created_at": "2026-12-19T06:11:23.497367+00:00",
+      "updated_at": "2026-12-19T06:18:42.259634+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -17033,7 +17158,7 @@
     },
     "video_generation_ko_long": {
       "is_locked": false,
-      "locked_at": 1797574028.3459737,
+      "locked_at": 1797660041.1720464,
       "locked_by": "long_pipeline"
     },
     "video_generation_de_short1": {
@@ -19020,6 +19145,23 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T04:12:56.615888+00:00"
+      },
+      {
+        "topic_slug": "magnetohydrodynamic-solar-corona-heat-anomaly",
+        "core_subject": "Solar Corona Thermal Paradox",
+        "script_hash": "398d8bc160480e087656bb43c282b2f31f7623409fb2f7e82b7a1c4ed544d046",
+        "normalized_title": "\ud0dc\uc591 \ud45c\uba74\ubcf4\ub2e4 \ub300\uae30 \uc18d\uc774 300\ubc30 \ub354 \ub728\uac70\uc6b4 \ubbf8\uc2a4\ud130\ub9ac",
+        "description_signature": "5267dbdce51199d82db06199d79f0c5fcb4d4973a2c0dde4028c5fc6d5934b3a",
+        "description_preview": "\uc6b0\ub9ac \ud0dc\uc591\uc758 \uc678\uacfd \ub300\uae30 \uc18d\uc5d0\ub294 \ud604\ub300 \ucc9c\uccb4\ubb3c\ub9ac\ud559\uc758 \uac00\uc7a5 \ud480\ub9ac\uc9c0 \uc54a\ub294 \uc218\uc218\uaed8\ub07c\uac00 \uc228\uaca8\uc838 \uc788\uc2b5\ub2c8\ub2e4. \ub208\uc5d0 \ubcf4\uc774\ub294 \ud0dc\uc591 \ud45c\uba74\uc740 \uc12d\uc528 5,500\ub3c4\ub97c \uc720\uc9c0\ud558\ub294 \ubc18\uba74, \uc218\ubc31\ub9cc \ud0ac\ub85c\ubbf8\ud130 \ubc16\uc73c\ub85c \ubed7\uc5b4 \uc788\ub294 \ucf54\ub85c\ub098\uc758 \uc628\ub3c4\ub294 \ubb34\ub824 200\ub9cc\ub3c4\ub97c \uc6c3\ub3d5\ub2c8\ub2e4. \uc5f4\uc5ed\ud559 \uc81c2\ubc95\uce59\uc5d0 \ub530\ub974\uba74 \uc911\uc2ec\uc5d0\uc11c \uba40\uc5b4\uc9c8\uc218\ub85d \uc628\ub3c4\uac00 \ub0ae\uc544\uc838\uc57c \ud558\uc9c0\ub9cc, \uc774 \uac70\ub300\ud55c \uac00\uc2a4\uc758 \uace0\ub824\ub294 \ubaa8\ub4e0 \uc5f4\uc804\ub3c4 \ubc95\uce59\uc744 \uc815\uba74\uc73c\ub85c \uac70\ubd80\ud569\ub2c8\ub2e4. \uacfc\ud559\uc790\ub4e4\uc740 \uc218\uc2ed \ub144 \ub3d9\uc548 \uc774 \uadf9\ub2e8\uc801\uc778 \uc628\ub3c4 \uc5ed\uc804\uc744 \uc77c\uc73c\ud0a4\ub294 \ubcf4\uc774\uc9c0 \uc54a\ub294 \uc790\uae30\uc7a5 \uba54\ucee4\ub2c8\uc998\uc744 \ucd94\uc801\ud574 \uc654\uc2b5\ub2c8\ub2e4.\n\n\ucca8\ub2e8 \uc6b0\uc8fc \uad00\uce21\uc18c\uc640 \uc790\uae30\uc720\uccb4\uc5ed\ud559 \uc2dc\ubbac\ub808\uc774\uc158\uc744 \ud1b5\ud574 \ud604\ub300 \ucc9c",
+        "hashtag_set": [
+          "#\ud0dc\uc591\ucf54\ub85c\ub098",
+          "#\ubcc4\uc758\ube44\ubc00",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559",
+          "#\uc6b0\uc8fc\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ud638\ub77c\uc774\uc98c\uc544\uce74\uc774\ube0c"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-19T06:11:23.465067+00:00"
       }
     ]
   },
@@ -20446,6 +20588,17 @@
           "fb_link": "https://www.facebook.com/reel/1188369950302983",
           "scheduled": true,
           "recorded_at": "2026-12-19T04:17:07.470631+00:00"
+        },
+        "long": {
+          "title": "\ud0dc\uc591 \ud45c\uba74\ubcf4\ub2e4 \ub300\uae30 \uc18d\uc774 300\ubc30 \ub354 \ub728\uac70\uc6b4 \ubbf8\uc2a4\ud130\ub9ac",
+          "core_subject": "Solar Corona Thermal Paradox",
+          "video_type": "medium",
+          "yt_video_id": "BSoJs1ETJV8",
+          "yt_link": "https://www.youtube.com/watch?v=BSoJs1ETJV8",
+          "fb_video_id": "2533534480509647",
+          "fb_link": "https://www.facebook.com/1445828488619849/videos/2533534480509647/",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T06:18:42.245445+00:00"
         }
       }
     }

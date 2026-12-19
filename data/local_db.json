@@ -1437,6 +1437,14 @@
       "script_hash": "ff6be652907e78f9534532d470c2fbed471819c2056c0ddadac4813384b3f771",
       "video_type": "short",
       "created_at": "2026-12-19T15:29:19.560538+00:00"
+    },
+    {
+      "topic_slug": "sgr-1935-2154-radio-echoes",
+      "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+      "title": "Le r\u00e9veil du magn\u00e9tar : un signal impossible (Partie 1/5)",
+      "script_hash": "ee7ed7e96b13f0c2d59fc028830f98fe8970a247d1510edd32e34c917b9fa0e7",
+      "video_type": "short",
+      "created_at": "2026-12-19T15:42:55.110885+00:00"
     }
   ],
   "used_media_ids": [
@@ -10739,6 +10747,61 @@
       "clip_id": "4776316",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T15:26:46.607600+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:40:19.605722+00:00"
+    },
+    {
+      "clip_id": "7854186",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:40:31.792387+00:00"
+    },
+    {
+      "clip_id": "6577149",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:40:40.802589+00:00"
+    },
+    {
+      "clip_id": "7205366",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:40:49.647418+00:00"
+    },
+    {
+      "clip_id": "3354067",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:01.069323+00:00"
+    },
+    {
+      "clip_id": "2431529",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:11.073964+00:00"
+    },
+    {
+      "clip_id": "716644",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:20.406960+00:00"
+    },
+    {
+      "clip_id": "8450635",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:31.883721+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:40.853841+00:00"
+    },
+    {
+      "clip_id": "11658",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:41:50.203936+00:00"
+    },
+    {
+      "clip_id": "5326668",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:42:01.672830+00:00"
     }
   ],
   "videos": [
@@ -18190,6 +18253,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "sgr-1935-2154-radio-echoes",
+      "title": "Le r\u00e9veil du magn\u00e9tar : un signal impossible (Partie 1/5)",
+      "script_hash": "ee7ed7e96b13f0c2d59fc028830f98fe8970a247d1510edd32e34c917b9fa0e7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_sgr-1935-2154-radio-echoes_fr.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "fr",
+        "slot": "short3",
+        "duration": 43.01,
+        "languages": [
+          "fr"
+        ],
+        "youtube": {
+          "description": "A dormant magnetar has unleashed a signal that defies our current understanding of stellar physics. These radio echoes suggest a catastrophic internal reconfiguration happening deep within the neutron star's core.",
+          "hashtags": [
+            "#SGR1935",
+            "#Magnetar",
+            "#FastRadioBurst",
+            "#DeepSpaceAnomaly",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "magnetar",
+            "fast radio burst",
+            "neutron star",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star 30,000 light-years away just shattered the laws of physics with a single scream.\nWhat kind of internal collapse could generate an echo that ignores the known limits of magnetic energy?"
+        }
+      },
+      "id": "0d07c6bbe5d630b3146a14e6fedf9f72",
+      "created_at": "2026-12-19T15:42:55.147654+00:00",
+      "updated_at": "2026-12-19T15:50:43.136507+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -18216,7 +18321,7 @@
     },
     "video_generation_fr_short3": {
       "is_locked": false,
-      "locked_at": 1797608661.1164827,
+      "locked_at": 1797694782.1420004,
       "locked_by": "shorts_short3"
     },
     "video_generation_en_short2": {
@@ -19121,6 +19226,23 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-19T14:25:02.968505+00:00"
+      },
+      {
+        "topic_slug": "sgr-1935-2154-radio-echoes",
+        "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+        "script_hash": "ee7ed7e96b13f0c2d59fc028830f98fe8970a247d1510edd32e34c917b9fa0e7",
+        "normalized_title": "le r\u00e9veil du magn\u00e9tar un signal impossible",
+        "description_signature": "09bcd5c3b61d94049f5466df838804a4a6adddda25186e72a0f86b8c16f0153d",
+        "description_preview": "Un magn\u00e9tar que l'on croyait inerte vient de lib\u00e9rer un signal qui d\u00e9fie toutes nos lois de la physique stellaire. Ces \u00e9chos radio r\u00e9v\u00e8lent une reconfiguration interne catastrophique, survenue au c\u0153ur m\u00eame de cette \u00e9toile \u00e0 neutrons.",
+        "hashtag_set": [
+          "#Astronomie",
+          "#Magn\u00e9tar",
+          "#Espace",
+          "#PhysiqueQuantique",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T15:42:55.110885+00:00"
       }
     ],
     "en": [
@@ -21996,6 +22118,18 @@
           "fb_link": "https://www.facebook.com/1546911721830039/videos/3151180438390414/",
           "scheduled": true,
           "recorded_at": "2026-12-19T14:41:15.032690+00:00"
+        },
+        "short3": {
+          "title": "Le r\u00e9veil du magn\u00e9tar : un signal impossible (Partie 1/5)",
+          "core_subject": "SGR 1935+2154 Fast Radio Burst Echoes",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T21:15:00Z",
+          "yt_video_id": "cCKFffFHMUA",
+          "yt_link": "https://www.youtube.com/shorts/cCKFffFHMUA",
+          "fb_video_id": "1711968513894917",
+          "fb_link": "https://www.facebook.com/reel/1711968513894917",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T15:50:43.125011+00:00"
         }
       },
       "pt": {

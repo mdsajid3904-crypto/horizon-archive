@@ -1373,6 +1373,14 @@
       "script_hash": "1376cd64321034c852b5f5eb841e6278d8d5c96d4d15bb3b10b4d91e080c9754",
       "video_type": "short",
       "created_at": "2026-12-19T07:06:50.749089+00:00"
+    },
+    {
+      "topic_slug": "intergalactic-rogue-black-hole",
+      "core_subject": "Intergalactic Rogue Black Hole Trajectory",
+      "title": "Un agujero negro invisible cruza el cosmos Parte 2/5",
+      "script_hash": "795ebd4e99e6af8279c5106ace3f0e81d1e8938e4d9b18450a3c64f4adc27110",
+      "video_type": "short",
+      "created_at": "2026-12-19T07:28:57.407924+00:00"
     }
   ],
   "used_media_ids": [
@@ -10160,6 +10168,61 @@
       "clip_id": "2601927",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T07:06:01.061801+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:25:25.690575+00:00"
+    },
+    {
+      "clip_id": "10427641",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:25:37.959876+00:00"
+    },
+    {
+      "clip_id": "11027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:25:47.072102+00:00"
+    },
+    {
+      "clip_id": "2255",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:25:56.477961+00:00"
+    },
+    {
+      "clip_id": "1596358",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:08.380024+00:00"
+    },
+    {
+      "clip_id": "5095328",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:17.248155+00:00"
+    },
+    {
+      "clip_id": "8347890",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:26.171483+00:00"
+    },
+    {
+      "clip_id": "5904446",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:37.973536+00:00"
+    },
+    {
+      "clip_id": "7494361",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:47.236225+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:26:56.191279+00:00"
+    },
+    {
+      "clip_id": "8693889",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T07:27:07.475898+00:00"
     }
   ],
   "videos": [
@@ -17276,6 +17339,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "intergalactic-rogue-black-hole",
+      "title": "Un agujero negro invisible cruza el cosmos Parte 2/5",
+      "script_hash": "795ebd4e99e6af8279c5106ace3f0e81d1e8938e4d9b18450a3c64f4adc27110",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_intergalactic-rogue-black-hole_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short1",
+        "duration": 45.91,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "An unseen supermassive void plows through the intergalactic medium at unthinkable speeds. Discover the mechanics behind this wandering gravitational abyss.\n- 3 million miles per hour velocity vector\n- Zero parent host galaxy tether\n- Invisible shockwave compression front",
+          "hashtags": [
+            "#RogueBlackHole",
+            "#Supermassive",
+            "#CosmicVelocity",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "intergalactic black hole",
+            "rogue black hole trajectory",
+            "supermassive anomaly",
+            "horizon archive",
+            "deep space mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "A runaway supermassive black hole is hurtling through the cosmic void at three million miles per hour.\nWhat happens when this invisible apex predator collides with a stellar nursery?"
+        }
+      },
+      "id": "4b4fa8a083856c3be1b1af8a80c767ef",
+      "created_at": "2026-12-19T07:28:57.443778+00:00",
+      "updated_at": "2026-12-19T07:38:50.411941+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17372,7 +17476,7 @@
     },
     "video_generation_es_short1": {
       "is_locked": false,
-      "locked_at": 1797579610.5203211,
+      "locked_at": 1797665015.3317716,
       "locked_by": "shorts_short1"
     },
     "video_generation_ja_short3": {
@@ -17819,6 +17923,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T18:36:19.417257+00:00"
+      },
+      {
+        "topic_slug": "intergalactic-rogue-black-hole",
+        "core_subject": "Intergalactic Rogue Black Hole Trajectory",
+        "script_hash": "795ebd4e99e6af8279c5106ace3f0e81d1e8938e4d9b18450a3c64f4adc27110",
+        "normalized_title": "un agujero negro invisible cruza el cosmos",
+        "description_signature": "4d0ad6e2eae95e0e9102014eedbd83de1f6d4e96309f0710092cf55f1ab76d3b",
+        "description_preview": "Un vac\u00edo supermasivo invisible atraviesa el medio intergal\u00e1ctico a velocidades impensables. Descubre la mec\u00e1nica detr\u00e1s de este abismo gravitacional errante. \n\n- Vector de velocidad de 4.8 millones de kil\u00f3metros por hora\n- Cero atadura a una galaxia anfitriona\n- Frente de compresi\u00f3n por onda de choq",
+        "hashtag_set": [
+          "#AgujeroNegroErrante",
+          "#VelocidadC\u00f3smica",
+          "#Astronom\u00edaExtrema",
+          "#Anomal\u00edaEspacial"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T07:28:57.407924+00:00"
       }
     ],
     "fr": [
@@ -20666,6 +20786,18 @@
           "fb_link": "https://www.facebook.com/reel/1829827521606612",
           "scheduled": true,
           "recorded_at": "2026-12-18T18:46:40.635029+00:00"
+        },
+        "short1": {
+          "title": "Un agujero negro invisible cruza el cosmos Parte 2/5",
+          "core_subject": "Intergalactic Rogue Black Hole Trajectory",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T12:30:00Z",
+          "yt_video_id": "EYU65AUOdQ0",
+          "yt_link": "https://www.youtube.com/shorts/EYU65AUOdQ0",
+          "fb_video_id": "1853580442360674",
+          "fb_link": "https://www.facebook.com/reel/1853580442360674",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T07:38:50.385513+00:00"
         }
       },
       "fr": {
@@ -20875,9 +21007,9 @@
     },
     "es": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-18T13:55:52.328116+00:00"
+      "updated_at": "2026-12-19T07:38:50.398273+00:00"
     },
     "en": {
       "series_number": 2,

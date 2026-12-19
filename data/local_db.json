@@ -1357,6 +1357,14 @@
       "script_hash": "398d8bc160480e087656bb43c282b2f31f7623409fb2f7e82b7a1c4ed544d046",
       "video_type": "long",
       "created_at": "2026-12-19T06:11:23.465067+00:00"
+    },
+    {
+      "topic_slug": "quantum-foam-density-anomaly",
+      "core_subject": "Quantum Vacuum Energy Density",
+      "title": "Die absurdeste Fehlkalkulation der Physik (Teil 4/5)",
+      "script_hash": "1cd30af79c0d22a842118e1f6dabfcd339fe5ae7a4a8c46204e1a1fd477a3b8c",
+      "video_type": "short",
+      "created_at": "2026-12-19T06:44:32.053056+00:00"
     }
   ],
   "used_media_ids": [
@@ -10039,6 +10047,56 @@
       "clip_id": "7305542",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T06:07:12.779787+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:41:25.438958+00:00"
+    },
+    {
+      "clip_id": "5512634",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:41:37.167835+00:00"
+    },
+    {
+      "clip_id": "11000",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:41:46.458374+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:41:55.737204+00:00"
+    },
+    {
+      "clip_id": "65317",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:06.538215+00:00"
+    },
+    {
+      "clip_id": "2991478",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:16.593439+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:26.194604+00:00"
+    },
+    {
+      "clip_id": "1066410",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:38.365602+00:00"
+    },
+    {
+      "clip_id": "11146",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:47.142729+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T06:42:55.890535+00:00"
     }
   ],
   "videos": [
@@ -17072,6 +17130,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "quantum-foam-density-anomaly",
+      "title": "Die absurdeste Fehlkalkulation der Physik (Teil 4/5)",
+      "script_hash": "1cd30af79c0d22a842118e1f6dabfcd339fe5ae7a4a8c46204e1a1fd477a3b8c",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-foam-density-anomaly_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short1",
+        "duration": 46.68,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Discover the staggering mathematical miscalculation that broke quantum mechanics. Explore the mysterious vacuum energy gap hiding in the fabric of space.",
+          "hashtags": [
+            "#QuantumVacuum",
+            "#VacuumEnergy",
+            "#CosmologicalConstant",
+            "#QuantumPhysics"
+          ],
+          "tags": [
+            "quantum vacuum",
+            "vacuum energy",
+            "cosmological constant",
+            "horizon archive",
+            "quantum anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Line 1: Physics predicted an energy density off by a factor of ten to the one hundred twentieth power.\nLine 2: Discover why empty space is mathematically heavier than the entire observable universe."
+        }
+      },
+      "id": "c3ebe0c94cd477988bee30c35af5dac2",
+      "created_at": "2026-12-19T06:44:32.098156+00:00",
+      "updated_at": "2026-12-19T06:49:16.751792+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17163,7 +17262,7 @@
     },
     "video_generation_de_short1": {
       "is_locked": false,
-      "locked_at": 1797576365.6968722,
+      "locked_at": 1797662384.085264,
       "locked_by": "shorts_short1"
     },
     "video_generation_es_short1": {
@@ -17373,6 +17472,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T06:49:41.250340+00:00"
+      },
+      {
+        "topic_slug": "quantum-foam-density-anomaly",
+        "core_subject": "Quantum Vacuum Energy Density",
+        "script_hash": "1cd30af79c0d22a842118e1f6dabfcd339fe5ae7a4a8c46204e1a1fd477a3b8c",
+        "normalized_title": "die absurdeste fehlkalkulation der physik",
+        "description_signature": "7d1fbb82058e942ebf9247261c818fc686a92edeb04e0414dcc150df64be9a3e",
+        "description_preview": "Entdecke den mathematischen Rechenfehler, der die Quantenmechanik an ihre Grenzen brachte. Erforsche die r\u00e4tselhafte Energiel\u00fccke im Gef\u00fcge der Raumzeit, die Physiker weltweit vor ein ungel\u00f6stes R\u00e4tsel stellt.",
+        "hashtag_set": [
+          "#Vakuumenergie",
+          "#Quantenphysik",
+          "#KosmologischeKonstante",
+          "#PhysikR\u00e4tsel"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T06:44:32.053056+00:00"
       }
     ],
     "es": [
@@ -20600,15 +20715,29 @@
           "scheduled": true,
           "recorded_at": "2026-12-19T06:18:42.245445+00:00"
         }
+      },
+      "de": {
+        "short1": {
+          "title": "Die absurdeste Fehlkalkulation der Physik (Teil 4/5)",
+          "core_subject": "Quantum Vacuum Energy Density",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T12:00:00Z",
+          "yt_video_id": "lf2V4aao_SA",
+          "yt_link": "https://www.youtube.com/shorts/lf2V4aao_SA",
+          "fb_video_id": "1155022437321980",
+          "fb_link": "https://www.facebook.com/reel/1155022437321980",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T06:49:16.723295+00:00"
+        }
       }
     }
   },
   "series_state": {
     "de": {
       "series_number": 2,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-18T07:00:37.716224+00:00"
+      "updated_at": "2026-12-19T06:49:16.735531+00:00"
     },
     "es": {
       "series_number": 3,

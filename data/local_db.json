@@ -1381,6 +1381,14 @@
       "script_hash": "795ebd4e99e6af8279c5106ace3f0e81d1e8938e4d9b18450a3c64f4adc27110",
       "video_type": "short",
       "created_at": "2026-12-19T07:28:57.407924+00:00"
+    },
+    {
+      "topic_slug": "solar-corona-thermal-paradox",
+      "core_subject": "Solar Corona Thermal Paradox",
+      "title": "\ud0dc\uc591\uc758 \ubbf8\uc2a4\ud130\ub9ac: \ud45c\uba74\ubcf4\ub2e4 300\ubc30 \ub728\uac70\uc6b4 \ub300\uae30 (\ud30c\ud2b8 3/5)",
+      "script_hash": "52d85b19401d7561d9b688149b36c20e582fd93611f7c747622da39f7755b9ae",
+      "video_type": "short",
+      "created_at": "2026-12-19T08:08:22.857024+00:00"
     }
   ],
   "used_media_ids": [
@@ -10223,6 +10231,56 @@
       "clip_id": "8693889",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T07:27:07.475898+00:00"
+    },
+    {
+      "clip_id": "323350",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:05:51.820125+00:00"
+    },
+    {
+      "clip_id": "11585",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:04.847007+00:00"
+    },
+    {
+      "clip_id": "2387476",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:13.648375+00:00"
+    },
+    {
+      "clip_id": "4316903",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:22.457153+00:00"
+    },
+    {
+      "clip_id": "3999887",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:35.053455+00:00"
+    },
+    {
+      "clip_id": "4152539",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:43.951661+00:00"
+    },
+    {
+      "clip_id": "2681021",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:06:52.778132+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:07:05.422491+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:07:14.494169+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T08:07:23.356395+00:00"
     }
   ],
   "videos": [
@@ -17380,6 +17438,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "solar-corona-thermal-paradox",
+      "title": "\ud0dc\uc591\uc758 \ubbf8\uc2a4\ud130\ub9ac: \ud45c\uba74\ubcf4\ub2e4 300\ubc30 \ub728\uac70\uc6b4 \ub300\uae30 (\ud30c\ud2b8 3/5)",
+      "script_hash": "52d85b19401d7561d9b688149b36c20e582fd93611f7c747622da39f7755b9ae",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_solar-corona-thermal-paradox_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short3",
+        "duration": 40.75,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "The Sun defies basic thermodynamics, trapping heat in its outer atmosphere while the surface remains cooler. We investigate the mechanism behind this impossible temperature inversion.\n- Solar surface temperature reaches 5,500 degrees Celsius.\n- The corona spikes to over 1.5 million degrees Celsius.\n- This thermal paradox remains one of astrophysics' greatest unsolved puzzles.",
+          "hashtags": [
+            "#SolarParadox",
+            "#Astrophysics",
+            "#SunMystery",
+            "#CoronalHeating",
+            "#SpaceAnomaly"
+          ],
+          "tags": [
+            "solar corona",
+            "sun mystery",
+            "astrophysics",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Why is the Sun's outer atmosphere hundreds of times hotter than the surface burning beneath it?\nThis thermal violation breaks every rule of physics we thought we understood."
+        }
+      },
+      "id": "13f63fdd6e22e441b5a84be176489602",
+      "created_at": "2026-12-19T08:08:22.886060+00:00",
+      "updated_at": "2026-12-19T08:20:37.454384+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17486,7 +17586,7 @@
     },
     "video_generation_ko_short3": {
       "is_locked": false,
-      "locked_at": 1797582079.1994772,
+      "locked_at": 1797667521.6020255,
       "locked_by": "shorts_short3"
     },
     "video_generation_pt_short1": {
@@ -19519,6 +19619,23 @@
         ],
         "video_type": "long",
         "created_at": "2026-12-19T06:11:23.465067+00:00"
+      },
+      {
+        "topic_slug": "solar-corona-thermal-paradox",
+        "core_subject": "Solar Corona Thermal Paradox",
+        "script_hash": "52d85b19401d7561d9b688149b36c20e582fd93611f7c747622da39f7755b9ae",
+        "normalized_title": "\ud0dc\uc591\uc758 \ubbf8\uc2a4\ud130\ub9ac \ud45c\uba74\ubcf4\ub2e4 300\ubc30 \ub728\uac70\uc6b4 \ub300\uae30 \ud30c\ud2b8 3 5",
+        "description_signature": "2281f30cc0f2e78f49e5ea0e7c95947be81f4f8bcc4936b23566ee15a621ee60",
+        "description_preview": "\ud0dc\uc591\uc740 \uae30\ubcf8\uc801\uc778 \uc5f4\uc5ed\ud559 \ubc95\uce59\uc744 \uac70\uc2a4\ub974\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ud45c\uba74\ubcf4\ub2e4 \ud6e8\uc52c \ubc14\uae65\ucabd \ub300\uae30 \uc628\ub3c4\uac00 \uc555\ub3c4\uc801\uc73c\ub85c \ub192\uc740 \uc774 \uae30\uc774\ud55c \ud604\uc0c1\uc740 \ud604\ub300 \ucc9c\uccb4\ubb3c\ub9ac\ud559\uc758 \uac00\uc7a5 \ud070 \uc218\uc218\uaed8\ub07c \uc911 \ud558\ub098\uc785\ub2c8\ub2e4. \ud0dc\uc591 \ud45c\uba74\uc740 \uc57d 5,500\ub3c4\uc778 \ubc18\uba74, \ucf54\ub85c\ub098 \uc628\ub3c4\ub294 150\ub9cc \ub3c4\ub97c \ub118\uc5b4\uc12d\ub2c8\ub2e4. \ub3c4\ub300\uccb4 \ubb34\uc5c7\uc774 \uc774 \uac70\ub300\ud55c \uc628\ub3c4 \uc5ed\uc804 \ud604\uc0c1\uc744 \ub9cc\ub4e4\uc5b4\ub0b4\ub294 \uac83\uc77c\uae4c\uc694? \ud0dc\uc591 \ub300\uae30\uac00 \uc65c \uc774\ub807\uac8c \ube44\uc815\uc0c1\uc801\uc778 \uc5f4\uc744 \ub0b4\ubfdc\ub294\uc9c0 \uadf8 \ubbf8\uc2a4\ud130\ub9ac\ud55c \uba54\ucee4\ub2c8\uc998\uc744 \ud30c\ud5e4\uccd0 \ubd05\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\ud0dc\uc591\ubbf8\uc2a4\ud130\ub9ac",
+          "#\ucf54\ub85c\ub098\uc628\ub3c4\uc5ed\uc124",
+          "#\ucc9c\uccb4\ubb3c\ub9ac\ud559",
+          "#\ud0dc\uc591\ub300\uae30",
+          "#\uc6b0\uc8fc\uacfc\ud559"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T08:08:22.857024+00:00"
       }
     ]
   },
@@ -20980,6 +21097,18 @@
           "fb_link": "https://www.facebook.com/1445828488619849/videos/2533534480509647/",
           "scheduled": true,
           "recorded_at": "2026-12-19T06:18:42.245445+00:00"
+        },
+        "short3": {
+          "title": "\ud0dc\uc591\uc758 \ubbf8\uc2a4\ud130\ub9ac: \ud45c\uba74\ubcf4\ub2e4 300\ubc30 \ub728\uac70\uc6b4 \ub300\uae30 (\ud30c\ud2b8 3/5)",
+          "core_subject": "Solar Corona Thermal Paradox",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T13:30:00Z",
+          "yt_video_id": "mj93KQAMo-w",
+          "yt_link": "https://www.youtube.com/shorts/mj93KQAMo-w",
+          "fb_video_id": "3645094418982448",
+          "fb_link": "https://www.facebook.com/reel/3645094418982448",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T08:20:37.438884+00:00"
         }
       },
       "de": {

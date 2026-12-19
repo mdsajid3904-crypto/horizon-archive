@@ -1397,6 +1397,14 @@
       "script_hash": "09adac4f1c841929dccc8628bc74affeb4d832f51f4c82c0d307dcd0767e4a58",
       "video_type": "short",
       "created_at": "2026-12-19T09:34:52.821255+00:00"
+    },
+    {
+      "topic_slug": "quantum-gravity-time-dilation-anomaly",
+      "core_subject": "Gravitational Time Dilation in Micro-Black Holes",
+      "title": "Zeit stoppt im Quanten-Abgrund: Die Schwerkraft-Falle (Teil 5/5)",
+      "script_hash": "6c2b7f6f6078b2aeaf35032665cb2b464bbbe7d6718b8e8c02d1c43a16048f2d",
+      "video_type": "short",
+      "created_at": "2026-12-19T11:30:25.278914+00:00"
     }
   ],
   "used_media_ids": [
@@ -10344,6 +10352,56 @@
       "clip_id": "3023131",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T09:33:38.659195+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:27:32.857154+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:27:46.666920+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:27:55.595910+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:04.727078+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:16.752006+00:00"
+    },
+    {
+      "clip_id": "2681039",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:25.772065+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:34.812307+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:45.992511+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:28:54.902884+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T11:29:03.458403+00:00"
     }
   ],
   "videos": [
@@ -17585,6 +17643,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-gravity-time-dilation-anomaly",
+      "title": "Zeit stoppt im Quanten-Abgrund: Die Schwerkraft-Falle (Teil 5/5)",
+      "script_hash": "6c2b7f6f6078b2aeaf35032665cb2b464bbbe7d6718b8e8c02d1c43a16048f2d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-gravity-time-dilation-anomaly_de.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "de",
+        "slot": "short2",
+        "duration": 44.9,
+        "languages": [
+          "de"
+        ],
+        "youtube": {
+          "description": "Gravity warps time so severely at subatomic scales that reality effectively stalls. Discover the terminal point where physics collapses into a permanent, frozen state.\n- Time dilates to near-zero near subatomic event horizons.\n- Gravitational intensity exceeds 10^30 times earth's surface.\n- Quantum mechanics and general relativity fail to reconcile here.",
+          "hashtags": [
+            "#QuantumGravity",
+            "#TimeDilation",
+            "#MicroBlackHoles",
+            "#Astrophysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "quantum physics",
+            "general relativity",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Time stops existing when gravity reaches the subatomic threshold.\nCould this frozen point be the ultimate edge of our observable universe?"
+        }
+      },
+      "id": "0b5c547dfae94f296b4a1ac4a9cc5d91",
+      "created_at": "2026-12-19T11:30:25.319597+00:00",
+      "updated_at": "2026-12-19T11:37:31.584777+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17596,7 +17696,7 @@
     },
     "video_generation_de_short2": {
       "is_locked": false,
-      "locked_at": 1797421208.0508895,
+      "locked_at": 1797679580.7346888,
       "locked_by": "shorts_short2"
     },
     "video_generation_es_short2": {
@@ -17902,6 +18002,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T06:44:32.053056+00:00"
+      },
+      {
+        "topic_slug": "quantum-gravity-time-dilation-anomaly",
+        "core_subject": "Gravitational Time Dilation in Micro-Black Holes",
+        "script_hash": "6c2b7f6f6078b2aeaf35032665cb2b464bbbe7d6718b8e8c02d1c43a16048f2d",
+        "normalized_title": "zeit stoppt im quanten abgrund die schwerkraft falle",
+        "description_signature": "2ecf004792f67ed498d97aac86caefeadabee7403583a8bb6b451470197e666a",
+        "description_preview": "Schwerkraft kr\u00fcmmt die Zeit im subatomaren Bereich so extrem, dass die Realit\u00e4t buchst\u00e4blich einfriert. Entdecke den kritischen Wendepunkt, an dem die Physik in einen permanenten Stillstand \u00fcbergeht.\n\n- Zeitdilatation nahe subatomaren Ereignishorizonten\n- Gravitationsst\u00e4rke \u00fcbersteigt die der Erdobe",
+        "hashtag_set": [
+          "#Quantengravitation",
+          "#Zeitdilatation",
+          "#SchwarzesLoch",
+          "#RaumAnomalie"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T11:30:25.278914+00:00"
       }
     ],
     "es": [
@@ -21257,16 +21373,28 @@
           "fb_link": "https://www.facebook.com/reel/1155022437321980",
           "scheduled": true,
           "recorded_at": "2026-12-19T06:49:16.723295+00:00"
+        },
+        "short2": {
+          "title": "Zeit stoppt im Quanten-Abgrund: Die Schwerkraft-Falle (Teil 5/5)",
+          "core_subject": "Gravitational Time Dilation in Micro-Black Holes",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T17:00:00Z",
+          "yt_video_id": "-gdhRNwNfag",
+          "yt_link": "https://www.youtube.com/shorts/-gdhRNwNfag",
+          "fb_video_id": "1053701054456671",
+          "fb_link": "https://www.facebook.com/reel/1053701054456671",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T11:37:31.554046+00:00"
         }
       }
     }
   },
   "series_state": {
     "de": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-19T06:49:16.735531+00:00"
+      "updated_at": "2026-12-19T11:37:31.570568+00:00"
     },
     "es": {
       "series_number": 3,

@@ -1325,6 +1325,14 @@
       "script_hash": "b1dfe72e71798e03305b7eca67ea95ed25113b48550e529b544108bcaefe04e2",
       "video_type": "short",
       "created_at": "2026-12-18T22:04:53.329625+00:00"
+    },
+    {
+      "topic_slug": "faint-young-sun-paradox",
+      "core_subject": "Faint Young Sun Paradox",
+      "title": "\u5730\u7403\u304c\u51cd\u308a\u3064\u304b\u306a\u304b\u3063\u305f\u7406\u7531\uff1f\u7b2c5/5\u8a71\uff1a\u5fae\u5149\u306e\u592a\u967d\u30d1\u30e9\u30c9\u30c3\u30af\u30b9",
+      "script_hash": "6e173f7c1b85a93199dcb0393a5770486bd8066dd3b1a157f1b2848c551d5814",
+      "video_type": "short",
+      "created_at": "2026-12-19T03:40:17.092073+00:00"
     }
   ],
   "used_media_ids": [
@@ -9747,6 +9755,66 @@
       "clip_id": "3023131",
       "provider": "pixabay_photo",
       "used_at": "2026-12-18T21:27:07.996226+00:00"
+    },
+    {
+      "clip_id": "3030466",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:08.483794+00:00"
+    },
+    {
+      "clip_id": "4115144",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:16.674509+00:00"
+    },
+    {
+      "clip_id": "5933365",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:24.996030+00:00"
+    },
+    {
+      "clip_id": "2929744",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:33.621245+00:00"
+    },
+    {
+      "clip_id": "2160347",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:42.056648+00:00"
+    },
+    {
+      "clip_id": "8153413",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:50.446441+00:00"
+    },
+    {
+      "clip_id": "4651185",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:38:58.900997+00:00"
+    },
+    {
+      "clip_id": "1383996",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:39:07.299515+00:00"
+    },
+    {
+      "clip_id": "2390290",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:39:16.151283+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:39:24.540809+00:00"
+    },
+    {
+      "clip_id": "4573674",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:39:32.952418+00:00"
+    },
+    {
+      "clip_id": "2244138",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T03:39:41.544876+00:00"
     }
   ],
   "videos": [
@@ -16611,6 +16679,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "faint-young-sun-paradox",
+      "title": "\u5730\u7403\u304c\u51cd\u308a\u3064\u304b\u306a\u304b\u3063\u305f\u7406\u7531\uff1f\u7b2c5/5\u8a71\uff1a\u5fae\u5149\u306e\u592a\u967d\u30d1\u30e9\u30c9\u30c3\u30af\u30b9",
+      "script_hash": "6e173f7c1b85a93199dcb0393a5770486bd8066dd3b1a157f1b2848c551d5814",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_faint-young-sun-paradox_ja.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ja",
+        "slot": "short2",
+        "duration": 40.46,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Earth's early history reveals a climate paradox that defies standard solar evolution models. Scientists are still debating how early life survived the deep freeze.",
+          "hashtags": [
+            "#FaintYoungSun",
+            "#Paleoclimatology",
+            "#EarthHistory",
+            "#SolarParadox"
+          ],
+          "tags": [
+            "science mystery",
+            "horizon archive",
+            "space anomaly",
+            "paleoclimatology",
+            "solar physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Our sun was 30 percent dimmer, yet Earth didn't freeze solid.\nWhat invisible mechanism shielded our planet from an eternal ice age?"
+        }
+      },
+      "id": "e2fdd796189d77bb943ec08ef3409873",
+      "created_at": "2026-12-19T03:40:17.129181+00:00",
+      "updated_at": "2026-12-19T03:46:53.409402+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16682,7 +16791,7 @@
     },
     "video_generation_ja_short2": {
       "is_locked": false,
-      "locked_at": 1797392369.5879326,
+      "locked_at": 1797651430.9204674,
       "locked_by": "shorts_short2"
     },
     "video_generation_ko_short2": {
@@ -18330,6 +18439,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T21:27:43.774501+00:00"
+      },
+      {
+        "topic_slug": "faint-young-sun-paradox",
+        "core_subject": "Faint Young Sun Paradox",
+        "script_hash": "6e173f7c1b85a93199dcb0393a5770486bd8066dd3b1a157f1b2848c551d5814",
+        "normalized_title": "\u5730\u7403\u304c\u51cd\u308a\u3064\u304b\u306a\u304b\u3063\u305f\u7406\u7531 \u7b2c5 5\u8a71 \u5fae\u5149\u306e\u592a\u967d\u30d1\u30e9\u30c9\u30c3\u30af\u30b9",
+        "description_signature": "fe242fc5433f887befbe61ab6fbefd5271e886c34f5476c2ef6637c7852d6f2e",
+        "description_preview": "\u592a\u53e4\u306e\u5730\u7403\u306f\u3001\u73fe\u5728\u306e\u592a\u967d\u3088\u308a30\uff05\u3082\u6697\u304b\u3063\u305f\u3002\u7269\u7406\u5b66\u306e\u5e38\u8b58\u3067\u306f\u5730\u7403\u5168\u4f53\u304c\u6c37\u306b\u8986\u308f\u308c\u3066\u3044\u305f\u306f\u305a\u3060\u304c\u3001\u751f\u547d\u306f\u306a\u305c\u751f\u304d\u6b8b\u3063\u305f\u306e\u304b\uff1f\u6a19\u6e96\u7684\u306a\u592a\u967d\u9032\u5316\u30e2\u30c7\u30eb\u3092\u8986\u3059\u3001\u79d1\u5b66\u754c\u6700\u5927\u306e\u672a\u89e3\u6c7a\u30df\u30b9\u30c6\u30ea\u30fc\u3092\u89e3\u304d\u660e\u304b\u3059\u3002",
+        "hashtag_set": [
+          "#\u5fae\u5149\u306e\u592a\u967d\u30d1\u30e9\u30c9\u30c3\u30af\u30b9",
+          "#\u5730\u7403\u53f2\u306e\u8b0e",
+          "#\u5730\u8cea\u5b66\u30df\u30b9\u30c6\u30ea\u30fc",
+          "#HorizonArchive"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T03:40:17.092073+00:00"
       }
     ],
     "ko": [
@@ -20013,6 +20138,18 @@
           "fb_link": "https://www.facebook.com/reel/1736756968164668",
           "scheduled": true,
           "recorded_at": "2026-12-18T21:39:27.441050+00:00"
+        },
+        "short2": {
+          "title": "\u5730\u7403\u304c\u51cd\u308a\u3064\u304b\u306a\u304b\u3063\u305f\u7406\u7531\uff1f\u7b2c5/5\u8a71\uff1a\u5fae\u5149\u306e\u592a\u967d\u30d1\u30e9\u30c9\u30c3\u30af\u30b9",
+          "core_subject": "Faint Young Sun Paradox",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T09:00:00Z",
+          "yt_video_id": "ImvLKssJQwI",
+          "yt_link": "https://www.youtube.com/shorts/ImvLKssJQwI",
+          "fb_video_id": "1947587023282753",
+          "fb_link": "https://www.facebook.com/reel/1947587023282753",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T03:46:53.388682+00:00"
         }
       },
       "ko": {
@@ -20051,10 +20188,10 @@
       "updated_at": "2026-12-18T16:45:52.686657+00:00"
     },
     "ja": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-18T21:39:27.456815+00:00"
+      "updated_at": "2026-12-19T03:46:53.399971+00:00"
     },
     "ko": {
       "series_number": 3,

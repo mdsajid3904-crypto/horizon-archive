@@ -1341,6 +1341,14 @@
       "script_hash": "a7b685ab98e33e653872570711cc0dd4614c3b368100539e6bc46417aa6f304e",
       "video_type": "short",
       "created_at": "2026-12-19T04:12:56.615888+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-burst",
+      "core_subject": "Magnetar Anomalous X-Ray Pulsations",
+      "title": "\u6b7b\u3093\u3060\u661f\u304c\u653e\u3063\u305f1000\u5146\u30ac\u30a6\u30b9\u306e\u885d\u6483",
+      "script_hash": "b1cce39e1704d4526cedc9c7853d937387484edca3b7a8f90352e6c3dc45ca39",
+      "video_type": "long",
+      "created_at": "2026-12-19T05:38:09.950003+00:00"
     }
   ],
   "used_media_ids": [
@@ -9873,6 +9881,81 @@
       "clip_id": "7555693",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T04:12:09.705775+00:00"
+    },
+    {
+      "clip_id": "3033448",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:30:01.496794+00:00"
+    },
+    {
+      "clip_id": "2638126",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:31:12.103398+00:00"
+    },
+    {
+      "clip_id": "108969",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:31:22.212583+00:00"
+    },
+    {
+      "clip_id": "6904401",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:31:34.064855+00:00"
+    },
+    {
+      "clip_id": "67574",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:31:45.998720+00:00"
+    },
+    {
+      "clip_id": "2370246",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:31:58.041812+00:00"
+    },
+    {
+      "clip_id": "880462",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:32:09.583564+00:00"
+    },
+    {
+      "clip_id": "1669469",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:32:21.535414+00:00"
+    },
+    {
+      "clip_id": "744351",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:32:31.791146+00:00"
+    },
+    {
+      "clip_id": "5352822",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:32:43.056709+00:00"
+    },
+    {
+      "clip_id": "1986657",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:32:54.443982+00:00"
+    },
+    {
+      "clip_id": "1908283",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:33:06.139597+00:00"
+    },
+    {
+      "clip_id": "2138992",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:33:18.200578+00:00"
+    },
+    {
+      "clip_id": "7997033",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:33:29.738318+00:00"
+    },
+    {
+      "clip_id": "6657951",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T05:33:41.420859+00:00"
     }
   ],
   "videos": [
@@ -16819,6 +16902,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-x-ray-burst",
+      "title": "\u6b7b\u3093\u3060\u661f\u304c\u653e\u3063\u305f1000\u5146\u30ac\u30a6\u30b9\u306e\u885d\u6483",
+      "script_hash": "b1cce39e1704d4526cedc9c7853d937387484edca3b7a8f90352e6c3dc45ca39",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-magnetar-x-ray-burst_ja.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-magnetar-x-ray-burst_ja.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "ja",
+        "duration": 487.5175,
+        "languages": [
+          "ja"
+        ],
+        "youtube": {
+          "description": "Deep within the silence of the interstellar medium, a dead star has suddenly unleashed a burst of energy so violent it defied every known law of stellar decay. This magnetar, a crushed core of neutron-degenerate matter, maintains a magnetic field so intense it warps the very geometry of space-time around it. \n\nAstronomers observing the remnant have recorded a sudden, inexplicable shift in the star\u2019s X-ray emission frequency. This event suggests that the internal structure of the star is not a solid crust, but a complex, shifting system of superfluid vortices that can suddenly snap under extreme pressure. \n\nThis investigation explores the mechanics of these catastrophic starquakes and the implications for our understanding of extreme density physics. As we map these radio-silent outbursts, we uncover a hidden, chaotic architecture governing the most powerful magnetic objects in the known universe.\n\nVerified Discoveries:\n1. Magnetic field strength exceeding 10^15 Gauss, capable of distorting atomic shapes.\n2. Sudden X-ray pulse frequency shifts indicating internal superfluid instability.\n3. Emission of high-energy gamma-ray bursts without visible supernova precursors.\n4. Spontaneous starquake events triggering localized space-time ripples.\n5. Evidence of crustal fractures releasing stored magnetic potential energy.\n\n#Magnetar #Astrophysics #SpaceMystery #CosmicPhenomena",
+          "hashtags": [
+            "#Magnetar",
+            "#Astrophysics",
+            "#SpaceMystery",
+            "#CosmicPhenomena"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "magnetar",
+            "neutron star",
+            "starquake"
+          ]
+        },
+        "facebook": {
+          "caption": "A star that died millions of years ago has just released a pulse of energy so powerful it shattered local space-time. This isn't a supernova, but a silent, invisible starquake occurring in the deepest reaches of the galaxy. What triggers a dead object to scream with the power of a trillion suns? The answer lies in the physics of the impossible. #Magnetar #Astrophysics #Cosmos"
+        }
+      },
+      "id": "dca5e3e08ff2f8dc957e2567c9b11c17",
+      "created_at": "2026-12-19T05:38:09.977475+00:00",
+      "updated_at": "2026-12-19T05:41:47.524939+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -16900,7 +17028,7 @@
     },
     "video_generation_ja_long": {
       "is_locked": false,
-      "locked_at": 1797572082.4914174,
+      "locked_at": 1797658131.3568277,
       "locked_by": "long_pipeline"
     },
     "video_generation_ko_long": {
@@ -18554,6 +18682,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T03:40:17.092073+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-magnetar-x-ray-burst",
+        "core_subject": "Magnetar Anomalous X-Ray Pulsations",
+        "script_hash": "b1cce39e1704d4526cedc9c7853d937387484edca3b7a8f90352e6c3dc45ca39",
+        "normalized_title": "\u6b7b\u3093\u3060\u661f\u304c\u653e\u3063\u305f1000\u5146\u30ac\u30a6\u30b9\u306e\u885d\u6483",
+        "description_signature": "acf9bbf78858f25c3b91689e05375320a12ac6dc4786e1c730c561cf71c7477b",
+        "description_preview": "\u9759\u307e\u308a\u8fd4\u3063\u305f\u661f\u9593\u7a7a\u9593\u306e\u6df1\u90e8\u3067\u3001\u6b7b\u3093\u3060\u661f\u304c\u65e2\u77e5\u306e\u6052\u661f\u9032\u5316\u306e\u6cd5\u5247\u3092\u8986\u3059\u66b4\u529b\u7684\u306a\u30a8\u30cd\u30eb\u30ae\u30fc\u30d0\u30fc\u30b9\u30c8\u3092\u7a81\u7136\u89e3\u304d\u653e\u3061\u307e\u3057\u305f\u3002\u4e2d\u6027\u5b50\u661f\u306e\u5d29\u58ca\u3057\u305f\u5185\u6838\u3067\u3042\u308b\u3053\u306e\u30de\u30b0\u30cd\u30bf\u30fc\u306f\u3001\u5468\u56f2\u306e\u6642\u7a7a\u306e\u5e7e\u4f55\u5b66\u3092\u6b6a\u3081\u308b\u307b\u3069\u306e\u5f37\u70c8\u306a\u78c1\u5834\u3092\u7dad\u6301\u3057\u3066\u3044\u307e\u3059\u3002\n\n\u6b8b\u9ab8\u3092\u89b3\u6e2c\u3057\u3066\u3044\u305f\u5929\u6587\u5b66\u8005\u306f\u3001\u661f\u306eX\u7dda\u653e\u5c04\u5468\u6ce2\u6570\u306b\u7a81\u7136\u306e\u4e0d\u53ef\u89e3\u306a\u5909\u5316\u3092\u8a18\u9332\u3057\u307e\u3057\u305f\u3002\u3053\u306e\u51fa\u6765\u4e8b\u306f\u3001\u661f\u306e\u5185\u90e8\u69cb\u9020\u304c\u56fa\u4f53\u306e\u5730\u6bbb\u3067\u306f\u306a\u304f\u3001\u6975\u5ea6\u306e\u5727\u529b\u4e0b\u3067\u7a81\u7136\u7834\u65ad\u3059\u308b\u53ef\u80fd\u6027\u306e\u3042\u308b\u6d41\u52d5\u7684\u306a\u8d85\u6d41\u52d5\u6e26\u306e\u8907\u96d1\u306a\u30b7\u30b9\u30c6\u30e0\u3067\u3042\u308b\u3053\u3068\u3092\u793a\u5506\u3057\u3066\u3044\u307e\u3059\u3002\n\n\u672c\u8abf\u67fb\u3067\u306f\u3001\u3053\u3046\u3057\u305f\u30ab\u30bf\u30b9\u30c8\u30ed\u30d5\u30a3\u30c3\u30af\u306a\u30b9\u30bf\u30fc\u30af\u30a7\u30a4\u30af\uff08\u661f\u9707\uff09\u306e\u30e1\u30ab\u30cb\u30ba\u30e0\u3068\u3001\u6975\u9650\u5bc6\u5ea6\u7269\u7406\u5b66\u306e\u7406\u89e3\u306b\u5bfe\u3059\u308b\u5f71\u97ff\u3092\u7d10\u89e3\u304d\u307e\u3059\u3002\u96fb\u6ce2\u3092\u767a\u3057\u306a\u3044\u3053\u3046",
+        "hashtag_set": [
+          "#\u30de\u30b0\u30cd\u30bf\u30fc",
+          "#\u5b87\u5b99\u306e\u8b0e",
+          "#\u5929\u4f53\u7269\u7406\u5b66",
+          "#\u4e2d\u6027\u5b50\u661f"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-19T05:38:09.950003+00:00"
       }
     ],
     "ko": [
@@ -20265,6 +20409,17 @@
           "fb_link": "https://www.facebook.com/reel/1947587023282753",
           "scheduled": true,
           "recorded_at": "2026-12-19T03:46:53.388682+00:00"
+        },
+        "long": {
+          "title": "\u6b7b\u3093\u3060\u661f\u304c\u653e\u3063\u305f1000\u5146\u30ac\u30a6\u30b9\u306e\u885d\u6483",
+          "core_subject": "Magnetar Anomalous X-Ray Pulsations",
+          "video_type": "medium",
+          "yt_video_id": "Vc7VtQyGvKc",
+          "yt_link": "https://www.youtube.com/watch?v=Vc7VtQyGvKc",
+          "fb_video_id": "1478250847857528",
+          "fb_link": "https://www.facebook.com/1480340638496773/videos/1478250847857528/",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T05:41:47.512972+00:00"
         }
       },
       "ko": {

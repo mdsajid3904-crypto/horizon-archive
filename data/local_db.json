@@ -1389,6 +1389,14 @@
       "script_hash": "52d85b19401d7561d9b688149b36c20e582fd93611f7c747622da39f7755b9ae",
       "video_type": "short",
       "created_at": "2026-12-19T08:08:22.857024+00:00"
+    },
+    {
+      "topic_slug": "super-massive-quasar-jets",
+      "core_subject": "Relativistic Quasar Jet Precession",
+      "title": "O Chicote C\u00f3smico de 1 Milh\u00e3o de Anos (Parte 4/5)",
+      "script_hash": "09adac4f1c841929dccc8628bc74affeb4d832f51f4c82c0d307dcd0767e4a58",
+      "video_type": "short",
+      "created_at": "2026-12-19T09:34:52.821255+00:00"
     }
   ],
   "used_media_ids": [
@@ -10281,6 +10289,61 @@
       "clip_id": "1834713",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T08:07:23.356395+00:00"
+    },
+    {
+      "clip_id": "6803696",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:31:57.008553+00:00"
+    },
+    {
+      "clip_id": "11176",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:09.783846+00:00"
+    },
+    {
+      "clip_id": "10610016",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:18.803160+00:00"
+    },
+    {
+      "clip_id": "2680050",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:27.598145+00:00"
+    },
+    {
+      "clip_id": "6620619",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:39.167773+00:00"
+    },
+    {
+      "clip_id": "2381918",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:48.029017+00:00"
+    },
+    {
+      "clip_id": "707069",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:32:57.352714+00:00"
+    },
+    {
+      "clip_id": "8474135",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:33:08.610268+00:00"
+    },
+    {
+      "clip_id": "11027",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:33:17.511278+00:00"
+    },
+    {
+      "clip_id": "6099842",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:33:26.880407+00:00"
+    },
+    {
+      "clip_id": "3023131",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T09:33:38.659195+00:00"
     }
   ],
   "videos": [
@@ -17480,6 +17543,48 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "super-massive-quasar-jets",
+      "title": "O Chicote C\u00f3smico de 1 Milh\u00e3o de Anos (Parte 4/5)",
+      "script_hash": "09adac4f1c841929dccc8628bc74affeb4d832f51f4c82c0d307dcd0767e4a58",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_super-massive-quasar-jets_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short1",
+        "duration": 47.16,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the core of a distant active galaxy, a supermassive black hole is firing a beam of plasma that spans millions of light years. This jet isn't stationary; it is physically precessing like a wobbling gyroscope, carving a massive spiral through the intergalactic void.",
+          "hashtags": [
+            "#Quasar",
+            "#BlackHole",
+            "#CosmicJet",
+            "#Astrophysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "quasar",
+            "black hole",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A beam of plasma that has been firing for a million years is now tearing through space.\nWhat happens when the beam finally hits a neighboring galaxy?"
+        }
+      },
+      "id": "4582b8d8bc895f7992072284ac426ab1",
+      "created_at": "2026-12-19T09:34:52.873006+00:00",
+      "updated_at": "2026-12-19T09:40:00.673439+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17591,7 +17696,7 @@
     },
     "video_generation_pt_short1": {
       "is_locked": false,
-      "locked_at": 1797586830.1520889,
+      "locked_at": 1797672641.8814752,
       "locked_by": "shorts_short1"
     },
     "video_generation_en_short1": {
@@ -18942,6 +19047,23 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T19:40:28.875119+00:00"
+      },
+      {
+        "topic_slug": "super-massive-quasar-jets",
+        "core_subject": "Relativistic Quasar Jet Precession",
+        "script_hash": "09adac4f1c841929dccc8628bc74affeb4d832f51f4c82c0d307dcd0767e4a58",
+        "normalized_title": "o chicote c\u00f3smico de 1 milh\u00e3o de anos",
+        "description_signature": "27e14f7d1323b22b3a3ac4e4a2bba5de696dbde1972f34b8a15983cf3c0efd08",
+        "description_preview": "No cora\u00e7\u00e3o de uma gal\u00e1xia distante, um buraco negro supermassivo dispara um feixe de plasma que se estende por milh\u00f5es de anos-luz. Este jato n\u00e3o est\u00e1 parado; ele oscila fisicamente como um girosc\u00f3pio, esculpindo uma espiral massiva atrav\u00e9s do vazio intergal\u00e1ctico.",
+        "hashtag_set": [
+          "#Astrof\u00edsica",
+          "#BuracoNegro",
+          "#Quasar",
+          "#Mist\u00e9riosDoUniverso",
+          "#Espa\u00e7o"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T09:34:52.821255+00:00"
       }
     ],
     "ja": [
@@ -20987,6 +21109,18 @@
           "fb_link": "https://www.facebook.com/reel/1522917183388236",
           "scheduled": true,
           "recorded_at": "2026-12-18T19:46:16.334614+00:00"
+        },
+        "short1": {
+          "title": "O Chicote C\u00f3smico de 1 Milh\u00e3o de Anos (Parte 4/5)",
+          "core_subject": "Relativistic Quasar Jet Precession",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T15:00:00Z",
+          "yt_video_id": "eIsjUoh0Gsk",
+          "yt_link": "https://www.youtube.com/shorts/eIsjUoh0Gsk",
+          "fb_video_id": "1434562608754166",
+          "fb_link": "https://www.facebook.com/reel/1434562608754166",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T09:40:00.639136+00:00"
         }
       },
       "en": {
@@ -21160,9 +21294,9 @@
     },
     "pt": {
       "series_number": 2,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-18T15:41:36.117560+00:00"
+      "updated_at": "2026-12-19T09:40:00.656254+00:00"
     },
     "fr": {
       "series_number": 2,

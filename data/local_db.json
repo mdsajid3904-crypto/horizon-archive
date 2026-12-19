@@ -1461,6 +1461,14 @@
       "script_hash": "394efac08950bf192a153bfffb637d0a050c6c9590543e03b8037bf9f608b94f",
       "video_type": "long",
       "created_at": "2026-12-19T18:05:08.456246+00:00"
+    },
+    {
+      "topic_slug": "the-stellar-void-of-bootes-ii",
+      "core_subject": "The anomalous mass-to-light ratio of the Bootes II ultra-faint dwarf galaxy",
+      "title": "The Galaxy That Shouldn't Exist: 99% Dark Matter Mystery",
+      "script_hash": "1663361a9f76fbc5313cf9251d78994bec768b30f4db4a3165617dd579747936",
+      "video_type": "long",
+      "created_at": "2026-12-19T19:34:31.114753+00:00"
     }
   ],
   "used_media_ids": [
@@ -11028,6 +11036,26 @@
       "clip_id": "67532",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T17:41:34.638199+00:00"
+    },
+    {
+      "clip_id": "2254769",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T19:19:49.490469+00:00"
+    },
+    {
+      "clip_id": "74021",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T19:27:24.736594+00:00"
+    },
+    {
+      "clip_id": "9328565",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T19:28:26.726505+00:00"
+    },
+    {
+      "clip_id": "6571095",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T19:29:25.790357+00:00"
     }
   ],
   "videos": [
@@ -18606,6 +18634,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "the-stellar-void-of-bootes-ii",
+      "title": "The Galaxy That Shouldn't Exist: 99% Dark Matter Mystery",
+      "script_hash": "1663361a9f76fbc5313cf9251d78994bec768b30f4db4a3165617dd579747936",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-stellar-void-of-bootes-ii.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-stellar-void-of-bootes-ii_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "en",
+        "duration": 1927.2774999999997,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Deep within the cosmic darkness lies an object that defies the standard model of galaxy formation. Bo\u00f6tes II, an ultra-faint dwarf galaxy, possesses a mass-to-light ratio so extreme that it suggests the presence of a massive, unseen structure held together by forces currently beyond our comprehension. This documentary investigates the gravitational signatures that hint at a dark matter architecture far more complex than previously theorized.\n\nAstronomers have mapped the velocity dispersion of the few stars residing within this tiny cluster, revealing a frantic orbital motion that demands a colossal gravitational anchor. Without this invisible scaffolding, the galaxy would have disintegrated into the intergalactic medium eons ago. By analyzing the spectral data of these isolated stars, we peel back the layers of a system that exists on the razor's edge of structural stability.\n\nWe examine the data captured by deep-space arrays, focusing on the chemical abundance patterns that distinguish this remnant from typical dwarf galaxies. The lack of heavy elements suggests a primitive origin, while the structural elongation points toward a violent tidal history that has yet to be fully reconciled with current cosmological simulations. The anomaly forces a re-evaluation of how dark matter clusters in the early universe.\n\nAs we push into the theoretical limits of gravity, we explore the potential for self-interacting dark matter models to explain the internal integrity of Bo\u00f6tes II. This exploration serves as a gateway to understanding the invisible skeleton of the universe, where the most significant structures are often those that emit no light at all. Discover the secrets of the most elusive stellar system ever identified.\n\nKey discoveries: Extreme mass-to-light ratios, anomalous velocity dispersion in dwarf systems, evidence for non-baryonic gravitational scaffolding, primitive chemical signatures, tidal disruption patterns, dark matter halo density profiles, spectral velocity mapping, structural stability limits.\n\nKeywords: Bo\u00f6tes II, dark matter, ultra-faint dwarf galaxies, astrophysics, cosmic structure, stellar dynamics, gravitational anomalies, deep space exploration, horizon archive.",
+          "hashtags": [
+            "#BootesII",
+            "#DarkMatterAnomaly",
+            "#UltraFaintDwarf",
+            "#CosmicScaffolding"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "dark matter",
+            "dwarf galaxy"
+          ]
+        },
+        "facebook": {
+          "caption": "A galaxy composed almost entirely of shadows. Bo\u00f6tes II challenges everything we know about how stars gather in the deep void. Gravity is hiding a massive secret in the dark. #BootesII #DarkMatter #AstronomyDeepDive"
+        }
+      },
+      "id": "83f798011001c26323084c6cd70529d0",
+      "created_at": "2026-12-19T19:34:31.149910+00:00",
+      "updated_at": "2026-12-19T19:42:53.734586+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -18652,7 +18724,7 @@
     },
     "video_generation_en_long": {
       "is_locked": false,
-      "locked_at": 1797621468.128237,
+      "locked_at": 1797707517.1277175,
       "locked_by": "long_pipeline"
     },
     "video_generation_pt_short3": {
@@ -19892,6 +19964,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T16:34:46.024410+00:00"
+      },
+      {
+        "topic_slug": "the-stellar-void-of-bootes-ii",
+        "core_subject": "The anomalous mass-to-light ratio of the Bootes II ultra-faint dwarf galaxy",
+        "script_hash": "1663361a9f76fbc5313cf9251d78994bec768b30f4db4a3165617dd579747936",
+        "normalized_title": "the galaxy that shouldn t exist 99 dark matter mystery",
+        "description_signature": "26267f1bad276b62beb7842d3379c792af99fcfb5518addb370c344a9b73c5b5",
+        "description_preview": "Deep within the cosmic darkness lies an object that defies the standard model of galaxy formation. Bo\u00f6tes II, an ultra-faint dwarf galaxy, possesses a mass-to-light ratio so extreme that it suggests the presence of a massive, unseen structure held together by forces currently beyond our comprehensio",
+        "hashtag_set": [
+          "#BootesII",
+          "#DarkMatterAnomaly",
+          "#UltraFaintDwarf",
+          "#CosmicScaffolding"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-19T19:34:31.114753+00:00"
       }
     ],
     "pt": [
@@ -22512,6 +22600,17 @@
           "fb_link": "https://www.facebook.com/reel/1517353090335981",
           "scheduled": true,
           "recorded_at": "2026-12-19T16:45:36.387630+00:00"
+        },
+        "long": {
+          "title": "The Galaxy That Shouldn't Exist: 99% Dark Matter Mystery",
+          "core_subject": "The anomalous mass-to-light ratio of the Bootes II ultra-faint dwarf galaxy",
+          "video_type": "deep_dive",
+          "yt_video_id": "e63WMPynSDA",
+          "yt_link": "https://www.youtube.com/watch?v=e63WMPynSDA",
+          "fb_video_id": "1760367998762983",
+          "fb_link": "https://www.facebook.com/1461566567041140/videos/1760367998762983/",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T19:42:53.715752+00:00"
         }
       }
     }

@@ -1429,6 +1429,14 @@
       "script_hash": "4ad293c0d1a07269a1204d9d95103904180246f2504ac75c23f88377b9b8355c",
       "video_type": "long",
       "created_at": "2026-12-19T14:25:02.968505+00:00"
+    },
+    {
+      "topic_slug": "primordial-black-hole-echoes",
+      "core_subject": "Primordial Black Hole Hawking Radiation Echoes",
+      "title": "Ecos fantasma revelam a origem do cosmos Parte 5/5",
+      "script_hash": "ff6be652907e78f9534532d470c2fbed471819c2056c0ddadac4813384b3f771",
+      "video_type": "short",
+      "created_at": "2026-12-19T15:29:19.560538+00:00"
     }
   ],
   "used_media_ids": [
@@ -10681,6 +10689,56 @@
       "clip_id": "8026175",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T14:07:42.865354+00:00"
+    },
+    {
+      "clip_id": "5480855",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:25:03.174974+00:00"
+    },
+    {
+      "clip_id": "1656071",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:25:19.528320+00:00"
+    },
+    {
+      "clip_id": "2759656",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:25:29.935164+00:00"
+    },
+    {
+      "clip_id": "7426160",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:25:39.349320+00:00"
+    },
+    {
+      "clip_id": "1891218",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:25:53.938467+00:00"
+    },
+    {
+      "clip_id": "4167939",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:26:03.508651+00:00"
+    },
+    {
+      "clip_id": "4403116",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:26:13.003781+00:00"
+    },
+    {
+      "clip_id": "8794993",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:26:27.490042+00:00"
+    },
+    {
+      "clip_id": "10528056",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:26:37.159187+00:00"
+    },
+    {
+      "clip_id": "4776316",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T15:26:46.607600+00:00"
     }
   ],
   "videos": [
@@ -18091,6 +18149,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "primordial-black-hole-echoes",
+      "title": "Ecos fantasma revelam a origem do cosmos Parte 5/5",
+      "script_hash": "ff6be652907e78f9534532d470c2fbed471819c2056c0ddadac4813384b3f771",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_primordial-black-hole-echoes_pt.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "pt",
+        "slot": "short2",
+        "duration": 48.62,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Invisible subatomic black holes created before star formation are finally detected through microwave background anomalies. Discover how primordial singularities rewrite early cosmic history.",
+          "hashtags": [
+            "#PrimordialBlackHoles",
+            "#CosmicMicrowave",
+            "#AstrophysicsMystery",
+            "#SingularityPhysics"
+          ],
+          "tags": [
+            "primordial black holes",
+            "hawking radiation",
+            "cosmic microwave background",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Trillions of invisible black holes are quietly echoing the birth of our universe.\nThe final secret of the ancient cosmos is about to collapse."
+        }
+      },
+      "id": "bcfef19199de21ce027e17d9cddaf493",
+      "created_at": "2026-12-19T15:29:19.593263+00:00",
+      "updated_at": "2026-12-19T15:35:42.184517+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -18222,7 +18321,7 @@
     },
     "video_generation_pt_short2": {
       "is_locked": false,
-      "locked_at": 1797607783.7303119,
+      "locked_at": 1797693796.748371,
       "locked_by": "shorts_short2"
     },
     "video_generation_fr_short1": {
@@ -19635,6 +19734,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T09:34:52.821255+00:00"
+      },
+      {
+        "topic_slug": "primordial-black-hole-echoes",
+        "core_subject": "Primordial Black Hole Hawking Radiation Echoes",
+        "script_hash": "ff6be652907e78f9534532d470c2fbed471819c2056c0ddadac4813384b3f771",
+        "normalized_title": "ecos fantasma revelam a origem do cosmos",
+        "description_signature": "f9b73f17704290613a05b5522502dd6cda1f71a9db15953b257f1771090720e2",
+        "description_preview": "Buracos negros subat\u00f4micos invis\u00edveis criados antes da forma\u00e7\u00e3o estelar s\u00e3o finalmente detetados atrav\u00e9s de anomalias na radia\u00e7\u00e3o c\u00f3smica de fundo. Descubra como estas singularidades primordiais reescrevem a hist\u00f3ria inicial do nosso universo.",
+        "hashtag_set": [
+          "#BuracosNegrosPrimordiais",
+          "#FundoCosmico",
+          "#MisterioAstrofisico",
+          "#FisicaDeSingularidades"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T15:29:19.560538+00:00"
       }
     ],
     "ja": [
@@ -21882,6 +21997,20 @@
           "scheduled": true,
           "recorded_at": "2026-12-19T14:41:15.032690+00:00"
         }
+      },
+      "pt": {
+        "short2": {
+          "title": "Ecos fantasma revelam a origem do cosmos Parte 5/5",
+          "core_subject": "Primordial Black Hole Hawking Radiation Echoes",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T21:00:00Z",
+          "yt_video_id": "C8H0lj4eT7Q",
+          "yt_link": "https://www.youtube.com/shorts/C8H0lj4eT7Q",
+          "fb_video_id": "1067642539713594",
+          "fb_link": "https://www.facebook.com/reel/1067642539713594",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T15:35:42.141901+00:00"
+        }
       }
     }
   },
@@ -21917,10 +22046,10 @@
       "updated_at": "2026-12-19T04:17:07.485824+00:00"
     },
     "pt": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-19T09:40:00.656254+00:00"
+      "updated_at": "2026-12-19T15:35:42.164899+00:00"
     },
     "fr": {
       "series_number": 3,

@@ -1333,6 +1333,14 @@
       "script_hash": "6e173f7c1b85a93199dcb0393a5770486bd8066dd3b1a157f1b2848c551d5814",
       "video_type": "short",
       "created_at": "2026-12-19T03:40:17.092073+00:00"
+    },
+    {
+      "topic_slug": "non-baryonic-mirror-matter",
+      "core_subject": "Mirror Matter Theory",
+      "title": "\uc6b0\uc8fc \uc606 \uc228\uaca8\uc9c4 \uc30d\ub465\uc774 \uc138\uacc4? \uac70\uc6b8 \ubb3c\uc9c8\uc758 \ube44\ubc00 (\ud30c\ud2b8 2/5)",
+      "script_hash": "a7b685ab98e33e653872570711cc0dd4614c3b368100539e6bc46417aa6f304e",
+      "video_type": "short",
+      "created_at": "2026-12-19T04:12:56.615888+00:00"
     }
   ],
   "used_media_ids": [
@@ -9815,6 +9823,56 @@
       "clip_id": "2244138",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T03:39:41.544876+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:10:55.417535+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:03.866953+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:12.305129+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:20.524143+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:28.931242+00:00"
+    },
+    {
+      "clip_id": "4989538",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:36.838786+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:45.307619+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:11:53.687343+00:00"
+    },
+    {
+      "clip_id": "4396563",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:12:01.707862+00:00"
+    },
+    {
+      "clip_id": "7555693",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T04:12:09.705775+00:00"
     }
   ],
   "videos": [
@@ -16720,6 +16778,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "non-baryonic-mirror-matter",
+      "title": "\uc6b0\uc8fc \uc606 \uc228\uaca8\uc9c4 \uc30d\ub465\uc774 \uc138\uacc4? \uac70\uc6b8 \ubb3c\uc9c8\uc758 \ube44\ubc00 (\ud30c\ud2b8 2/5)",
+      "script_hash": "a7b685ab98e33e653872570711cc0dd4614c3b368100539e6bc46417aa6f304e",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_non-baryonic-mirror-matter_ko.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "ko",
+        "slot": "short2",
+        "duration": 38.64,
+        "languages": [
+          "ko"
+        ],
+        "youtube": {
+          "description": "Evidence suggests a shadow reality exists alongside our own, composed of particles we cannot touch. This invisible sector may hold the key to the universe's missing mass.\n- Mirror particles interact only via gravity.\n- Asymmetry in weak force hints at shadow sectors.\n- Dark matter could be ordinary matter's mirror twin.",
+          "hashtags": [
+            "#MirrorMatter",
+            "#ShadowSector",
+            "#DarkMatter",
+            "#CosmicPhysics"
+          ],
+          "tags": [
+            "mirror matter",
+            "shadow universe",
+            "science mystery",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent, invisible universe is likely overlapping our own reality right now.\nWhat if every atom in your body has a twin you can never touch?"
+        }
+      },
+      "id": "c7221be0f43a3f76baa6d2ffed446579",
+      "created_at": "2026-12-19T04:12:56.692601+00:00",
+      "updated_at": "2026-12-19T04:17:07.497864+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -16796,7 +16895,7 @@
     },
     "video_generation_ko_short2": {
       "is_locked": false,
-      "locked_at": 1797567446.5926945,
+      "locked_at": 1797653411.27676,
       "locked_by": "shorts_short2"
     },
     "video_generation_ja_long": {
@@ -18761,6 +18860,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T22:04:53.329625+00:00"
+      },
+      {
+        "topic_slug": "non-baryonic-mirror-matter",
+        "core_subject": "Mirror Matter Theory",
+        "script_hash": "a7b685ab98e33e653872570711cc0dd4614c3b368100539e6bc46417aa6f304e",
+        "normalized_title": "\uc6b0\uc8fc \uc606 \uc228\uaca8\uc9c4 \uc30d\ub465\uc774 \uc138\uacc4 \uac70\uc6b8 \ubb3c\uc9c8\uc758 \ube44\ubc00 \ud30c\ud2b8 2 5",
+        "description_signature": "f5f821e80b136009892b300c16d5197231cf284d77872351422619e34c0ebe1d",
+        "description_preview": "\uc6b0\uc8fc\uc5d0\ub294 \uc6b0\ub9ac\uac00 \ub9cc\uc9c8 \uc218 \uc5c6\ub294 \uc785\uc790\ub4e4\ub85c \uad6c\uc131\ub41c \uadf8\ub9bc\uc790 \ud604\uc2e4\uc774 \uc874\uc7ac\ud560\uc9c0\ub3c4 \ubaa8\ub985\ub2c8\ub2e4. \uc774 \ubcf4\uc774\uc9c0 \uc54a\ub294 \uc601\uc5ed\uc740 \ud604\ub300 \ubb3c\ub9ac\ud559\uc758 \ucd5c\ub300 \ub09c\uc81c\uc778 '\uc6b0\uc8fc\uc758 \uc0ac\ub77c\uc9c4 \uc9c8\ub7c9'\uc744 \ud574\uacb0\ud560 \uc5f4\uc1e0\uac00 \ub420 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uac70\uc6b8 \ubb3c\uc9c8\uc740 \uc624\uc9c1 \uc911\ub825\uc744 \ud1b5\ud574\uc11c\ub9cc \uc6b0\ub9ac\uc640 \uc0c1\ud638\uc791\uc6a9\ud558\uba70, \uc57d\ub825\uc758 \ube44\ub300\uce6d\uc131\uc740 \ub610 \ub2e4\ub978 \uadf8\ub9bc\uc790 \uc139\ud130\uac00 \uc874\uc7ac\ud568\uc744 \uc554\uc2dc\ud569\ub2c8\ub2e4. \uc554\ud751 \ubb3c\uc9c8\uc774 \uc0ac\uc2e4\uc740 \uc6b0\ub9ac\uac00 \uc544\ub294 \ubcf4\ud1b5 \ubb3c\uc9c8\uc758 \uac70\uc6b8 \uc30d\ub465\uc774\uc77c \uac00\ub2a5\uc131\uc744 \ud0d0\uad6c\ud569\ub2c8\ub2e4.",
+        "hashtag_set": [
+          "#\uac70\uc6b8\ubb3c\uc9c8",
+          "#\uadf8\ub9bc\uc790\uc6b0\uc8fc",
+          "#\uc554\ud751\ubb3c\uc9c8",
+          "#\uc6b0\uc8fc\ub860"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T04:12:56.615888+00:00"
       }
     ]
   },
@@ -20164,6 +20279,18 @@
           "fb_link": "https://www.facebook.com/reel/1681126106845014",
           "scheduled": true,
           "recorded_at": "2026-12-18T22:16:14.091765+00:00"
+        },
+        "short2": {
+          "title": "\uc6b0\uc8fc \uc606 \uc228\uaca8\uc9c4 \uc30d\ub465\uc774 \uc138\uacc4? \uac70\uc6b8 \ubb3c\uc9c8\uc758 \ube44\ubc00 (\ud30c\ud2b8 2/5)",
+          "core_subject": "Mirror Matter Theory",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T09:30:00Z",
+          "yt_video_id": "3Ka3BY3QmHA",
+          "yt_link": "https://www.youtube.com/shorts/3Ka3BY3QmHA",
+          "fb_video_id": "1188369950302983",
+          "fb_link": "https://www.facebook.com/reel/1188369950302983",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T04:17:07.470631+00:00"
         }
       }
     }
@@ -20195,9 +20322,9 @@
     },
     "ko": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-18T22:16:14.112188+00:00"
+      "updated_at": "2026-12-19T04:17:07.485824+00:00"
     },
     "pt": {
       "series_number": 2,

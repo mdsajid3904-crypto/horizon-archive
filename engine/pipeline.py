@@ -21,6 +21,9 @@ from engine.config import (
     SHORTS_WIDTH,
     SHORTS_HEIGHT,
     SHORTS_FPS,
+    LONG_WIDTH,
+    LONG_HEIGHT,
+    LONG_FPS,
     SHORTS_MIN_DUR,
     SHORTS_MAX_DUR,
     MEDIUM_MIN_DUR,
@@ -578,7 +581,8 @@ class VideoPipeline:
             scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=6.0)
             print(f"  [✓] Baseline Duration: {en_dur / 60:.2f} minutes")
 
-            print("[4/7] Fetching 16:9 Halal stock clips & rendering base visuals (+15s tail cushion)...")
+            print("[4/7] Fetching 16:9 Halal stock clips & rendering base visuals + milestone HUDs (+15s tail cushion)...")
+            _, long_hud_font = resolve_font_for_language(primary_lang)
             rendered_clips = []
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
@@ -589,8 +593,20 @@ class VideoPipeline:
                     scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
                     is_shorts=False,
                 )
+                hud_overlay = None
+                if i == 0 or (i % 6 == 0) or scene.get("visual_stat"):
+                    hud_overlay = motion_graphics.render_hud_overlay(
+                        scene=scene,
+                        duration=min(dur + pad, 6.0),
+                        scene_idx=i + 1,
+                        width=LONG_WIDTH,
+                        height=LONG_HEIGHT,
+                        fps=LONG_FPS,
+                        font_path=long_hud_font,
+                        tag="l",
+                    )
                 clip_path = video_composer.render_scene_clip(
-                    media_path, media_type, dur, i + 1, is_shorts=False, pad_tail_seconds=pad
+                    media_path, media_type, dur, i + 1, is_shorts=False, pad_tail_seconds=pad, hud_overlay_path=hud_overlay
                 )
                 rendered_clips.append(clip_path)
 

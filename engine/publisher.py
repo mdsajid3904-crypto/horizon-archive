@@ -152,7 +152,9 @@ class SocialPublisher:
         if hashtags:
             clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags]
             if is_shorts and "#shorts" not in [t.lower() for t in clean_tags]:
-                clean_tags = clean_tags[:3] + ["#shorts"]
+                clean_tags = clean_tags[:4] + ["#shorts"]
+            else:
+                clean_tags = clean_tags[:5]
             tag_block = " ".join(clean_tags)
             if tag_block not in clean_desc:
                 clean_desc = f"{clean_desc}\n\n{tag_block}".strip()
@@ -289,16 +291,22 @@ class SocialPublisher:
             clean_desc = re.sub(r"(?:https?://|www\.)\S+", "", description or "", flags=re.IGNORECASE).strip()
 
             if is_shorts:
-                # Strictly 2 engaging hook lines for Reels (zero URLs or spam blocks)
+                # Strictly 2 engaging hook lines + 4-5 dynamic topic hashtags for Reels discovery (zero URLs)
                 hook_lines = [ln.strip() for ln in clean_desc.splitlines() if ln.strip()]
                 if len(hook_lines) >= 2:
                     clean_desc = "\n".join(hook_lines[:2])
                 elif len(hook_lines) == 1:
                     parts = [p.strip() for p in re.split(r"(?<=[.!?。！？])\s+", hook_lines[0]) if p.strip()]
                     clean_desc = f"{parts[0]}\n{parts[1]}" if len(parts) >= 2 else hook_lines[0]
-            else:
                 if hashtags and "#" not in clean_desc:
                     clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:4]]
+                    if "#reels" not in [t.lower() for t in clean_tags]:
+                        clean_tags.append("#reels")
+                    if clean_tags:
+                        clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags[:5])}".strip()
+            else:
+                if hashtags and "#" not in clean_desc:
+                    clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:5]]
                     if clean_tags:
                         clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
 

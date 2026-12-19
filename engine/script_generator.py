@@ -441,7 +441,7 @@ VIRAL SHORTS RETENTION RULES:
 5. RE-WATCH & COMMENT-WORTHY ENDING: End the final scene with a natural, thought-provoking question or subtle perspective twist (NOT spammy "comment below" / "like and subscribe" bait) that sparks curiosity and re-watches.
 6. HIGH-CTR VIRAL TITLE (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
    - Use ONLY the assigned angle ({chosen_style}) and NEVER repeat the same opening verb, adjective, or dramatic phrasing from recent titles. Include the series tag ({part_label}) for non-teaser shorts.
-7. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4 unique hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly) — NEVER reuse generic static hashtag blocks!
+7. DYNAMIC TOPIC-SPECIFIC HASHTAGS: Generate 4-5 unique viral hashtags specific to THIS exact mystery (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly #Astrophysics) — NEVER reuse generic static hashtag blocks!
 8. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
    - `visual_keywords`: 3-4 unambiguous inanimate visual nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears"). NEVER write ambiguous words like "person", "face", "human", "web", or "titan" alone!
    - `flux_prompt`: Authentic raw 35mm documentary camera / observatory description including "{NO_HUMAN_PROMPT_CLAUSE}". Strictly NEVER include "National Geographic", "NatGeo", "BBC", "Discovery", "NASA logo".
@@ -906,7 +906,7 @@ STRICT RULES:
 2. `thumbnail_title` & `hook_text`: strictly 2 to 5 ultra-bold curiosity words in {lang_name} (for thumbnail & 1.5s opening frame).
 3. `title`: engaging viral curiosity-gap title in {lang_name} (STRICTLY under 68 chars, ZERO URLs). Vary opening verbs & structure — NEVER repeat consecutive verbs/formulas (e.g., never repeat 'hurler'/'ELLE A HURLÉ' back-to-back). {badge_rule}
 {fb_caption_rule}
-5. Generate 4 UNIQUE, topic-specific YouTube hashtags in {lang_name} tailored strictly to this subject (not generic static tags; NO timestamps or chapters).
+5. Generate 4-5 UNIQUE, high-discovery topic-specific YouTube/Facebook hashtags in {lang_name} tailored strictly to this subject (not generic static tags; NO timestamps or chapters).
 6. Do NOT generate comment-bait lines ("comment below", "pinned comment", "like and subscribe").
 
 INPUT:

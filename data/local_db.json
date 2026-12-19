@@ -1445,6 +1445,14 @@
       "script_hash": "ee7ed7e96b13f0c2d59fc028830f98fe8970a247d1510edd32e34c917b9fa0e7",
       "video_type": "short",
       "created_at": "2026-12-19T15:42:55.110885+00:00"
+    },
+    {
+      "topic_slug": "quantum-metric-singularity-echo",
+      "core_subject": "Quantum Metric Singularity Echoes",
+      "title": "99.9% of Space Echoes Die (Part 5/5)",
+      "script_hash": "67d64eab3b91fd0371065eac9fdae2b28436a4a2a8977949b5f2031afc640c2d",
+      "video_type": "short",
+      "created_at": "2026-12-19T16:34:46.024410+00:00"
     }
   ],
   "used_media_ids": [
@@ -10802,6 +10810,61 @@
       "clip_id": "5326668",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T15:42:01.672830+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:32:36.793222+00:00"
+    },
+    {
+      "clip_id": "316692",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:32:48.610605+00:00"
+    },
+    {
+      "clip_id": "8096092",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:32:57.272402+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:06.146684+00:00"
+    },
+    {
+      "clip_id": "1834713",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:17.901673+00:00"
+    },
+    {
+      "clip_id": "333165",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:26.674372+00:00"
+    },
+    {
+      "clip_id": "2896379",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:35.524784+00:00"
+    },
+    {
+      "clip_id": "10285734",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:46.819735+00:00"
+    },
+    {
+      "clip_id": "2601927",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:33:55.323708+00:00"
+    },
+    {
+      "clip_id": "1205261",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:34:03.747271+00:00"
+    },
+    {
+      "clip_id": "11171",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T16:34:14.875626+00:00"
     }
   ],
   "videos": [
@@ -18295,6 +18358,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quantum-metric-singularity-echo",
+      "title": "99.9% of Space Echoes Die (Part 5/5)",
+      "script_hash": "67d64eab3b91fd0371065eac9fdae2b28436a4a2a8977949b5f2031afc640c2d",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quantum-metric-singularity-echo.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "en",
+        "slot": "short2",
+        "duration": 43.51,
+        "languages": [
+          "en"
+        ],
+        "youtube": {
+          "description": "Discover the invisible quantum metric echoes that refuse to fade across spacetime. Explore the absolute limits of universal physics and ancient cosmic resonance.",
+          "hashtags": [
+            "#QuantumSingularity",
+            "#SpacetimeEcho",
+            "#CosmicResonance",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "quantum metric",
+            "singularity echo",
+            "spacetime physics",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Line 1: Every quantum echo should vanish instantly inside the absolute void.\nLine 2: Yet, one impossible signal persists across eternity in Case #05."
+        }
+      },
+      "id": "e6fdebd4946f9e44c430cdf072e48514",
+      "created_at": "2026-12-19T16:34:46.059221+00:00",
+      "updated_at": "2026-12-19T16:45:36.427138+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -18326,7 +18430,7 @@
     },
     "video_generation_en_short2": {
       "is_locked": false,
-      "locked_at": 1797611534.2499452,
+      "locked_at": 1797697848.668938,
       "locked_by": "shorts_short2"
     },
     "video_generation_pt_long": {
@@ -19565,6 +19669,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-18T21:07:00.018141+00:00"
+      },
+      {
+        "topic_slug": "quantum-metric-singularity-echo",
+        "core_subject": "Quantum Metric Singularity Echoes",
+        "script_hash": "67d64eab3b91fd0371065eac9fdae2b28436a4a2a8977949b5f2031afc640c2d",
+        "normalized_title": "99 9 of space echoes die",
+        "description_signature": "d6701cbb8d29678990c9394a018237e11104f6e6b60bbeeb0d705628e10015da",
+        "description_preview": "Discover the invisible quantum metric echoes that refuse to fade across spacetime. Explore the absolute limits of universal physics and ancient cosmic resonance.",
+        "hashtag_set": [
+          "#QuantumSingularity",
+          "#SpacetimeEcho",
+          "#CosmicResonance",
+          "#Astrophysics"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T16:34:46.024410+00:00"
       }
     ],
     "pt": [
@@ -22145,6 +22265,20 @@
           "scheduled": true,
           "recorded_at": "2026-12-19T15:35:42.141901+00:00"
         }
+      },
+      "en": {
+        "short2": {
+          "title": "99.9% of Space Echoes Die (Part 5/5)",
+          "core_subject": "Quantum Metric Singularity Echoes",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T22:00:00Z",
+          "yt_video_id": "d8w11yEMVjw",
+          "yt_link": "https://www.youtube.com/shorts/d8w11yEMVjw",
+          "fb_video_id": "1517353090335981",
+          "fb_link": "https://www.facebook.com/reel/1517353090335981",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T16:45:36.387630+00:00"
+        }
       }
     }
   },
@@ -22162,10 +22296,10 @@
       "updated_at": "2026-12-19T13:44:43.705485+00:00"
     },
     "en": {
-      "series_number": 2,
-      "next_part": 5,
+      "series_number": 3,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-18T16:45:52.686657+00:00"
+      "updated_at": "2026-12-19T16:45:36.405137+00:00"
     },
     "ja": {
       "series_number": 3,

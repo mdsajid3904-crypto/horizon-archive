@@ -1413,6 +1413,14 @@
       "script_hash": "3224a1297ee780de059ad24cec855bf41eec43315dc81c2e525d2f3c7419afa1",
       "video_type": "short",
       "created_at": "2026-12-19T11:42:19.764993+00:00"
+    },
+    {
+      "topic_slug": "pulsar-kick-velocity-anomaly",
+      "core_subject": "Pulsar Natal Kick Velocity Paradox",
+      "title": "Estrellas muertas huyendo a 5 millones de km/h (Parte 3/5)",
+      "script_hash": "24ff646d3636d6ab93e9ff9b665e285c1a84a472a208c9ff2992dd3b534ff859",
+      "video_type": "short",
+      "created_at": "2026-12-19T13:39:16.448004+00:00"
     }
   ],
   "used_media_ids": [
@@ -10460,6 +10468,56 @@
       "clip_id": "1219954",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T11:41:23.311096+00:00"
+    },
+    {
+      "clip_id": "8433579",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:04.958097+00:00"
+    },
+    {
+      "clip_id": "8433579",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:17.049586+00:00"
+    },
+    {
+      "clip_id": "2559142",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:26.847289+00:00"
+    },
+    {
+      "clip_id": "58326",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:36.991033+00:00"
+    },
+    {
+      "clip_id": "8443155",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:48.695699+00:00"
+    },
+    {
+      "clip_id": "4752609",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:36:58.555583+00:00"
+    },
+    {
+      "clip_id": "2971136",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:37:08.074723+00:00"
+    },
+    {
+      "clip_id": "3014614",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:37:20.283774+00:00"
+    },
+    {
+      "clip_id": "6318497",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:37:29.964358+00:00"
+    },
+    {
+      "clip_id": "7225766",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T13:37:38.981607+00:00"
     }
   ],
   "videos": [
@@ -17785,6 +17843,47 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "pulsar-kick-velocity-anomaly",
+      "title": "Estrellas muertas huyendo a 5 millones de km/h (Parte 3/5)",
+      "script_hash": "24ff646d3636d6ab93e9ff9b665e285c1a84a472a208c9ff2992dd3b534ff859",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_pulsar-kick-velocity-anomaly_es.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "es",
+        "slot": "short2",
+        "duration": 46.66,
+        "languages": [
+          "es"
+        ],
+        "youtube": {
+          "description": "Calculations fail as newborn stellar remnants are launched across space at hyper-velocities that defy standard supernova physics.\n- Natal kick speeds exceeding 3,000,000 km/h\n- Asymmetric core collapse mechanics\n- Missing progenitor momentum drivers",
+          "hashtags": [
+            "#PulsarAnomaly",
+            "#NeutronStarPhysics",
+            "#StellarMechanics",
+            "#DeepSpaceMystery"
+          ],
+          "tags": [
+            "pulsar kick velocity",
+            "neutron star mystery",
+            "supernova asymmetry",
+            "horizon archive",
+            "space anomaly"
+          ]
+        },
+        "facebook": {
+          "caption": "Line 1: A dead star accelerates across the cosmos at three million miles per hour.\nLine 2: Standard supernova models cannot explain how it gathered such insane kinetic energy."
+        }
+      },
+      "id": "382baca7d142275b633f75f16674fa9d",
+      "created_at": "2026-12-19T13:39:16.495201+00:00",
+      "updated_at": "2026-12-19T13:44:43.715821+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -17801,7 +17900,7 @@
     },
     "video_generation_es_short2": {
       "is_locked": false,
-      "locked_at": 1797601522.853945,
+      "locked_at": 1797687261.2919717,
       "locked_by": "shorts_short2"
     },
     "video_generation_de_short3": {
@@ -18360,6 +18459,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T07:28:57.407924+00:00"
+      },
+      {
+        "topic_slug": "pulsar-kick-velocity-anomaly",
+        "core_subject": "Pulsar Natal Kick Velocity Paradox",
+        "script_hash": "24ff646d3636d6ab93e9ff9b665e285c1a84a472a208c9ff2992dd3b534ff859",
+        "normalized_title": "estrellas muertas huyendo a 5 millones de km h",
+        "description_signature": "e7b64cee0df476e66e8a2cf9ddac1d77002740fa22a9acb533d39fee6a78a228",
+        "description_preview": "Los c\u00e1lculos fallan cuando los nuevos restos estelares son lanzados a trav\u00e9s del espacio a hipervelocidades que desaf\u00edan la f\u00edsica de supernovas convencional.\n\n- Velocidades de retroceso natal superiores a 3,000,000 km/h\n- Mec\u00e1nicas de colapso de n\u00facleo asim\u00e9trico\n- Impulsores de momento progenitor ",
+        "hashtag_set": [
+          "#PulsarFugitivo",
+          "#EstrellasDeNeutrones",
+          "#FisicaEstelar",
+          "#MisterioEspacial"
+        ],
+        "video_type": "short",
+        "created_at": "2026-12-19T13:39:16.448004+00:00"
       }
     ],
     "fr": [
@@ -21515,6 +21630,22 @@
           "recorded_at": "2026-12-19T11:37:31.554046+00:00"
         }
       }
+    },
+    "2026-12-20": {
+      "es": {
+        "short2": {
+          "title": "Estrellas muertas huyendo a 5 millones de km/h (Parte 3/5)",
+          "core_subject": "Pulsar Natal Kick Velocity Paradox",
+          "video_type": "short",
+          "publish_at_utc": "2026-12-19T19:00:00Z",
+          "yt_video_id": "8qMFve1_4T8",
+          "yt_link": "https://www.youtube.com/shorts/8qMFve1_4T8",
+          "fb_video_id": "1697207418565056",
+          "fb_link": "https://www.facebook.com/reel/1697207418565056",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T13:44:43.693072+00:00"
+        }
+      }
     }
   },
   "series_state": {
@@ -21526,9 +21657,9 @@
     },
     "es": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-19T07:38:50.398273+00:00"
+      "updated_at": "2026-12-19T13:44:43.705485+00:00"
     },
     "en": {
       "series_number": 2,

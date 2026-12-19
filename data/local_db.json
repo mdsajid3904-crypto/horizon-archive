@@ -1453,6 +1453,14 @@
       "script_hash": "67d64eab3b91fd0371065eac9fdae2b28436a4a2a8977949b5f2031afc640c2d",
       "video_type": "short",
       "created_at": "2026-12-19T16:34:46.024410+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-supermassive-black-hole-v-749",
+      "core_subject": "The 200,000-Light-Year Stellar Wake of Hyper-Velocity Black Hole V-749",
+      "title": "O Buraco Negro Fugitivo Que Est\u00e1 Rasgando o Universo",
+      "script_hash": "394efac08950bf192a153bfffb637d0a050c6c9590543e03b8037bf9f608b94f",
+      "video_type": "long",
+      "created_at": "2026-12-19T18:05:08.456246+00:00"
     }
   ],
   "used_media_ids": [
@@ -10865,6 +10873,161 @@
       "clip_id": "11171",
       "provider": "pixabay_photo",
       "used_at": "2026-12-19T16:34:14.875626+00:00"
+    },
+    {
+      "clip_id": "1840758",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:28:14.132782+00:00"
+    },
+    {
+      "clip_id": "63146",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:34:10.001935+00:00"
+    },
+    {
+      "clip_id": "8437462",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:34:20.019384+00:00"
+    },
+    {
+      "clip_id": "8204791",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:34:35.825409+00:00"
+    },
+    {
+      "clip_id": "5509645",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:34:51.547116+00:00"
+    },
+    {
+      "clip_id": "818535",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:35:05.949083+00:00"
+    },
+    {
+      "clip_id": "1759703",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:35:22.322697+00:00"
+    },
+    {
+      "clip_id": "1452987",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:35:39.023774+00:00"
+    },
+    {
+      "clip_id": "1842200",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:35:48.766320+00:00"
+    },
+    {
+      "clip_id": "2195585",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:36:03.797261+00:00"
+    },
+    {
+      "clip_id": "1594689",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:36:19.844676+00:00"
+    },
+    {
+      "clip_id": "11107",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:36:35.859516+00:00"
+    },
+    {
+      "clip_id": "1037806",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:36:52.759867+00:00"
+    },
+    {
+      "clip_id": "2725918",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:37:08.703514+00:00"
+    },
+    {
+      "clip_id": "1593881",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:37:24.786628+00:00"
+    },
+    {
+      "clip_id": "2695569",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:37:41.982413+00:00"
+    },
+    {
+      "clip_id": "3311091",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:37:59.445731+00:00"
+    },
+    {
+      "clip_id": "7305557",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:38:17.185760+00:00"
+    },
+    {
+      "clip_id": "2616911",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:38:33.814436+00:00"
+    },
+    {
+      "clip_id": "7912366",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:38:50.562748+00:00"
+    },
+    {
+      "clip_id": "5273779",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:39:06.479727+00:00"
+    },
+    {
+      "clip_id": "7305540",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:39:21.054458+00:00"
+    },
+    {
+      "clip_id": "3442835",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:39:36.353262+00:00"
+    },
+    {
+      "clip_id": "9263545",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:39:52.414285+00:00"
+    },
+    {
+      "clip_id": "1730077",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:40:07.869750+00:00"
+    },
+    {
+      "clip_id": "810545",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:40:22.866779+00:00"
+    },
+    {
+      "clip_id": "2797578",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:40:37.563316+00:00"
+    },
+    {
+      "clip_id": "2147493",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:40:52.336073+00:00"
+    },
+    {
+      "clip_id": "101633",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:41:07.052782+00:00"
+    },
+    {
+      "clip_id": "11151",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:41:20.364666+00:00"
+    },
+    {
+      "clip_id": "67532",
+      "provider": "pixabay_photo",
+      "used_at": "2026-12-19T17:41:34.638199+00:00"
     }
   ],
   "videos": [
@@ -18399,6 +18562,50 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-supermassive-black-hole-v-749",
+      "title": "O Buraco Negro Fugitivo Que Est\u00e1 Rasgando o Universo",
+      "script_hash": "394efac08950bf192a153bfffb637d0a050c6c9590543e03b8037bf9f608b94f",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-supermassive-black-hole-v-749_pt.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-supermassive-black-hole-v-749_pt.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "pt",
+        "duration": 1893.5374999999997,
+        "languages": [
+          "pt"
+        ],
+        "youtube": {
+          "description": "Deep within the intergalactic medium, an anomaly of impossible scale has been identified: a supermassive black hole traveling at hyper-velocity, leaving behind a 200,000-light-year trail of freshly ignited star formation. Unlike any known galactic core, this singular object is not orbiting a center of mass but is actively carving a path through the cosmic web. The sheer kinetic energy required to eject such a massive entity defies current gravitational models of galactic evolution. \n\nThis documentary explores the mechanics of this runaway behemoth and the peculiar compression of gas occurring in its wake. Through high-resolution spectral analysis, we examine how the interaction between the singularity and the surrounding intergalactic clouds creates a continuous star-birth sequence spanning millions of years. The phenomenon forces a reassessment of how black holes interact with the dark matter halos that typically tether them to their parent galaxies.\n\nKey scientific inquiry focuses on the gravitational slingshot effect that likely birthed this event and the long-term structural integrity of the trail it leaves behind. As we track its trajectory, we uncover evidence of intense radiation bursts that suggest the black hole is consuming local gas at an unprecedented rate. This investigation provides a rare window into the extreme dynamics of isolated supermassive objects in the dark vacuum of space.\n\nDiscoveries included are the discovery of the star-trail length, the measurement of the black hole's hyper-velocity, the analysis of ionized gas shockwaves, the observation of blue-shifted stellar remnants, the identification of gravitational wake signatures, the calculation of accretion disk energy, the mapping of the trajectory through the cosmic web, and the impact on local dark matter density. Scientific keywords: hyper-velocity black hole, intergalactic star formation, cosmic wake, gravitational slingshot, accretion dynamics, supermassive runaway, dark matter interaction, stellar birth sequence.",
+          "hashtags": [
+            "#HyperVelocitySingularity",
+            "#IntergalacticWake",
+            "#CosmicGash",
+            "#RunawayBlackHole"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "black hole",
+            "cosmic web"
+          ]
+        },
+        "facebook": {
+          "caption": "A supermassive object is carving a 200,000-light-year scar across the intergalactic void. It is moving at speeds that should be physically impossible for an object of its mass. Witness the trail of stars left in its wake as it drifts through the silence of the deep universe. #HyperVelocitySingularity #IntergalacticWake #CosmicGash"
+        }
+      },
+      "id": "cf0e91f0f7bcaf6d078c3e477365c024",
+      "created_at": "2026-12-19T18:05:08.488663+00:00",
+      "updated_at": "2026-12-19T18:12:46.051292+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
@@ -18435,7 +18642,7 @@
     },
     "video_generation_pt_long": {
       "is_locked": false,
-      "locked_at": 1797615062.1157873,
+      "locked_at": 1797701151.6371055,
       "locked_by": "long_pipeline"
     },
     "video_generation_es_short3": {
@@ -19992,6 +20199,22 @@
         ],
         "video_type": "short",
         "created_at": "2026-12-19T15:29:19.560538+00:00"
+      },
+      {
+        "topic_slug": "the-rogue-supermassive-black-hole-v-749",
+        "core_subject": "The 200,000-Light-Year Stellar Wake of Hyper-Velocity Black Hole V-749",
+        "script_hash": "394efac08950bf192a153bfffb637d0a050c6c9590543e03b8037bf9f608b94f",
+        "normalized_title": "o buraco negro fugitivo que est\u00e1 rasgando o universo",
+        "description_signature": "4e34e7e05d4e2ddeb8785d5de5532ca9d63f55f09459b42c55cde7525575e5f0",
+        "description_preview": "Nas profundezas do meio intergal\u00e1ctico, uma anomalia de propor\u00e7\u00f5es imposs\u00edveis foi identificada: um buraco negro supermassivo viajando a uma velocidade extrema, deixando para tr\u00e1s um rastro de 200.000 anos-luz de estrelas rec\u00e9m-nascidas. Diferente de qualquer n\u00facleo gal\u00e1ctico conhecido, este objeto ",
+        "hashtag_set": [
+          "#BuracoNegroErrante",
+          "#RastroC\u00f3smico",
+          "#Mist\u00e9riosDoEspa\u00e7o",
+          "#Astrof\u00edsicaExtrema"
+        ],
+        "video_type": "long",
+        "created_at": "2026-12-19T18:05:08.456246+00:00"
       }
     ],
     "ja": [
@@ -22264,6 +22487,17 @@
           "fb_link": "https://www.facebook.com/reel/1067642539713594",
           "scheduled": true,
           "recorded_at": "2026-12-19T15:35:42.141901+00:00"
+        },
+        "long": {
+          "title": "O Buraco Negro Fugitivo Que Est\u00e1 Rasgando o Universo",
+          "core_subject": "The 200,000-Light-Year Stellar Wake of Hyper-Velocity Black Hole V-749",
+          "video_type": "deep_dive",
+          "yt_video_id": "7K4HPHu106w",
+          "yt_link": "https://www.youtube.com/watch?v=7K4HPHu106w",
+          "fb_video_id": "1495088482738589",
+          "fb_link": "https://www.facebook.com/1379805198560414/videos/1495088482738589/",
+          "scheduled": true,
+          "recorded_at": "2026-12-19T18:12:46.040399+00:00"
         }
       },
       "en": {
